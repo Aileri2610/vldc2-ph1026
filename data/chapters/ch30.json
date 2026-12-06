@@ -1,0 +1,109 @@
+{
+  "id": "ch30",
+  "number": "30",
+  "part": "em",
+  "title": "Độ tự cảm",
+  "titleEn": "Inductance",
+  "accent": "#059669",
+  "overview": "Khảo sát hiện tượng tự cảm và hỗ cảm, năng lượng tích trữ trong từ trường của cuộn cảm và cáp đồng trục, quá trình quá độ nạp/xả dòng trong mạch R–L, cùng dao động điện từ tự do trong mạch L–C và R–L–C.",
+  "concepts": [
+    {
+      "id": "self-inductance",
+      "title": "Độ tự cảm L & Suất điện động tự cảm",
+      "badge": "Quán tính dòng điện",
+      "summary": "Cuộn cảm đóng vai trò như 'quán tính' của dòng điện: nó chống lại mọi sự thay đổi đột ngột của cường độ dòng điện bằng một suất điện động tự cảm $\\mathcal{E}_L = -L\\,di/dt$.",
+      "formulas": [
+        {
+          "id": "formula-inductance",
+          "label": "Định nghĩa tự cảm L, solenoid dài & cáp đồng trục",
+          "unit": "H (Henry = Wb/A = V·s/A)",
+          "latex": "L = \\frac{N\\Phi_B}{i}, \\qquad \\mathcal{E}_L = -L\\frac{di}{dt}, \\qquad L_{\\text{solenoid}} = \\mu_0 n^2 A l, \\qquad L_{\\text{cáp}} = \\frac{\\mu_0 l}{2\\pi}\\ln\\left(\\frac{b}{a}\\right)",
+          "notes": "Khi dòng qua cuộn cảm thay đổi, dòng điện qua cuộn cảm lý tưởng <strong>liên tục theo thời gian</strong> (không thể nhảy bậc tức thời trừ khi điện áp vô cực).",
+          "appearsIn": [
+            { "chapterId": "ch29", "anchor": "faraday-lenz", "label": "Trường hợp riêng của Faraday (Ch.29)" },
+            { "chapterId": "ch31-32", "anchor": "", "label": "Cảm kháng X_L = ωL trong mạch xoay chiều (Ch.31–32)" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "magnetic-energy",
+      "title": "Năng lượng cuộn cảm & Mật độ năng lượng từ trường",
+      "badge": "Năng lượng trường",
+      "summary": "Công suất tích lũy vào cuộn cảm là $P_L = Li\\,di/dt = d(\\frac{1}{2}Li^2)/dt$; năng lượng này nằm phân bố trong không gian từ trường với mật độ $u_B$.",
+      "formulas": [
+        {
+          "id": "formula-mag-energy",
+          "label": "Năng lượng từ trường & Mật độ năng lượng u_B",
+          "unit": "U_B: J | u_B: J/m³",
+          "latex": "U_B = \\frac{1}{2} L i^2, \\qquad u_B = \\frac{B^2}{2\\mu_0}",
+          "notes": "So sánh đối xứng hoàn hảo với tụ điện ở Ch.24: $U_E = \\frac{1}{2}CV^2$ và $u_E = \\frac{1}{2}\\varepsilon_0 E^2$.",
+          "appearsIn": [
+            { "chapterId": "ch24", "anchor": "electric-energy", "label": "Đối xứng với mật độ năng lượng điện u_E (Ch.24)" },
+            { "chapterId": "ch31-32", "anchor": "", "label": "Năng lượng sóng điện từ u = u_E + u_B (Ch.31–32)" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rl-lc-circuits",
+      "title": "Quá trình quá độ mạch R–L & Dao động mạch L–C",
+      "badge": "Mạch động lực học",
+      "summary": "Trong mạch $R$–$L$, dòng điện tăng hoặc giảm theo hàm mũ với hằng số thời gian $\\tau = L/R$. Trong mạch $L$–$C$ lý tưởng, năng lượng dao động điều hòa qua lại giữa tụ điện và cuộn cảm.",
+      "formulas": [
+        {
+          "id": "formula-rl-lc",
+          "label": "Mạch R–L tăng/giảm dòng & Tần số cộng hưởng mạch L–C",
+          "unit": "τ: s | ω: rad/s | f: Hz",
+          "latex": "i_{\\text{tăng}}(t) = \\frac{\\mathcal{E}}{R}\\left(1 - e^{-t/\\tau}\\right), \\qquad i_{\\text{giảm}}(t) = I_0 e^{-t/\\tau}, \\qquad \\tau = \\frac{L}{R}, \\qquad \\omega_0 = \\frac{1}{\\sqrt{LC}}",
+          "notes": "Mẹo giải nhanh mạch hỗn hợp $R$–$L$–$C$ (bài 30.65, 30.69, 30.73): tại $t = 0^+$ (ngay sau đóng khóa), cuộn cảm như <strong>hở mạch</strong> ($i_L = 0$) còn tụ chưa nạp như <strong>nối tắt</strong> ($V_C = 0$). Tại $t \\to \\infty$ (xác lập DC), cuộn cảm như <strong>dây nối tắt</strong> ($V_L = 0$) còn tụ như <strong>hở mạch</strong> ($i_C = 0$).",
+          "appearsIn": [
+            { "chapterId": "ch31-32", "anchor": "", "label": "Tần số cộng hưởng mạch RLC xoay chiều (Ch.31–32)" }
+          ]
+        }
+      ]
+    }
+  ],
+  "explanation": [
+    {
+      "title": "Quy tắc vàng giải bài toán đóng/ngắt khóa mạch R–L–C (Bài 30.65, 30.69, 30.75)",
+      "points": [
+        { "label": "t = 0⁺", "text": "<strong>Ngay sau khi đóng khóa:</strong> Dòng qua cuộn cảm không đổi đột ngột ($i_L(0^+) = i_L(0^-)$); điện áp trên tụ không đổi đột ngột ($V_C(0^+) = V_C(0^-)$)." },
+        { "label": "t → ∞", "text": "<strong>Sau thời gian rất dài (xác lập DC):</strong> $di/dt = 0 \\Rightarrow$ cuộn cảm lý tưởng trở thành đoạn dây dẫn ($V_L = 0$); tụ điện nạp đầy nên ngắt dòng ($i_C = 0$)." },
+        { "label": "Ngắt khóa", "text": "Khi ngắt khóa khỏi nguồn nhưng cuộn cảm vẫn nối kín với bóng đèn $R_1$ (bài 30.75), dòng $i_L$ ban đầu giữ nguyên đi qua đèn → có thể tạo điện áp cảm ứng <strong>lớn hơn cả suất điện động nguồn</strong> làm đèn lóe sáng!" }
+      ]
+    }
+  ],
+  "workedExamples": [
+    {
+      "id": "ch30-self-1",
+      "badge": "Ví dụ tự soạn",
+      "title": "Hằng số thời gian và năng lượng từ trường trong mạch R–L",
+      "problem": "Mạch $R$–$L$ nối tiếp gồm $\\mathcal{E} = 24\\,\\text{V}$, $R = 12\\,\\Omega$, $L = 0{,}60\\,\\text{H}$. Tính hằng số thời gian $\\tau$, dòng điện tại $t = \\tau$ và năng lượng từ trường cực đại.",
+      "steps": [
+        "Hằng số thời gian: $\\tau = L/R = 0{,}60 / 12 = 0{,}050\\,\\text{s} = 50\\,\\text{ms}$.",
+        "Dòng xác lập $I_{\\max} = \\mathcal{E}/R = 2{,}0\\,\\text{A}$. Tại $t = \\tau$: $i(\\tau) = I_{\\max}(1 - e^{-1}) \\approx 2{,}0(0{,}632) = 1{,}26\\,\\text{A}$.",
+        "Năng lượng cực đại: $U_B = \\frac{1}{2}L I_{\\max}^2 = \\frac{1}{2}(0{,}60)(2{,}0)^2 = 1{,}20\\,\\text{J}$."
+      ],
+      "result": "$\\tau = 50\\,\\text{ms}$, $i(\\tau) = 1{,}26\\,\\text{A}$, $U_{B,\\max} = 1{,}20\\,\\text{J}$."
+    }
+  ],
+  "visualizations": {
+    "twoD": {
+      "module": "ch30-2d",
+      "title": "Đồ thị đáp ứng quá độ mạch R–L & Dao động năng lượng mạch L–C",
+      "description": "Chỉnh L, R, C, ε để xem đường cong nạp/xả dòng i(t), điện áp V_L(t) theo hằng số thời gian τ = L/R hoặc dao động U_E(t) ↔ U_B(t)."
+    },
+    "threeD": {
+      "supported": true,
+      "module": "ch30-3d",
+      "title": "Mô hình 3D Cáp đồng trục & Vỏ trụ tích phân năng lượng từ trường",
+      "description": "Minh họa trực tiếp bài 30.51: xoay 3D xem lõi bán kính a, vỏ ngoài bán kính b và lớp vỏ trụ vi phân r → r + dr tích phân ra L = (μ₀l/2π)ln(b/a)."
+    }
+  },
+  "related": [
+    { "chapterId": "ch29", "anchor": "", "relation": "Kiến thức tiên quyết", "title": "Chương 29: Cảm ứng Điện từ", "description": "Suất điện động tự cảm là hệ quả trực tiếp của định luật Faraday." },
+    { "chapterId": "ch24", "anchor": "", "relation": "Ứng dụng chung", "title": "Chương 24: Điện dung & Điện môi", "description": "Tụ điện và cuộn cảm là cặp linh kiện đối ngẫu tạo mạch dao động LC." },
+    { "chapterId": "ch31-32", "anchor": "", "relation": "Học tiếp theo", "title": "Chương 31 & 32: Dao động & Sóng ĐT", "description": "Mở rộng sang mạch xoay chiều RLC nối tiếp có nguồn điều hòa." }
+  ]
+}

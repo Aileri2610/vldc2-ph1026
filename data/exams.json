@@ -1,0 +1,40 @@
+{
+  "exams": [
+    {
+      "id": "exam-01",
+      "code": "Đề mẫu 01",
+      "title": "Đề thi mẫu cuối kì số 1 (Điện tĩnh – Nhiệt động lực học I)",
+      "subtitle": "Gom kiến thức trọng tâm: 12 câu trắc nghiệm tổng hợp + Tự luận Ch.22 (Định luật Gauss) & Ch.19 (Chu trình p-V Nguyên lý I).",
+      "durationMin": 90,
+      "mcqRefs": [],
+      "essayRefs": ["ch22:22.39", "ch19:19.63"]
+    },
+    {
+      "id": "exam-02",
+      "code": "Đề mẫu 02",
+      "title": "Đề thi mẫu cuối kì số 2 (Cảm ứng điện từ – Chu trình động cơ)",
+      "subtitle": "Gom kiến thức trọng tâm: 12 câu trắc nghiệm tổng hợp + Tự luận Ch.29 (Thanh trượt Faraday–Lenz) & Ch.20 (Chu trình Carnot / Stirling).",
+      "durationMin": 90,
+      "mcqRefs": [],
+      "essayRefs": ["ch29:29.55", "ch20:20.49"]
+    },
+    {
+      "id": "exam-03",
+      "code": "Đề mẫu 03",
+      "title": "Đề thi mẫu cuối kì số 3 (Từ trường – Khí lý tưởng & Tụ điện)",
+      "subtitle": "Gom kiến thức trọng tâm: 12 câu trắc nghiệm tổng hợp + Tự luận Ch.27 (Hạt chuyển động xoắn ốc) & Ch.18 (Thuyết động học khí lý tưởng).",
+      "durationMin": 90,
+      "mcqRefs": [],
+      "essayRefs": ["ch27:27.61", "ch18:18.61"]
+    },
+    {
+      "id": "exam-04",
+      "code": "Đề mẫu 04",
+      "title": "Đề thi mẫu cuối kì số 4 (Mạch RLC & Sóng ĐT – Nguyên lý II)",
+      "subtitle": "Gom kiến thức trọng tâm: 12 câu trắc nghiệm tổng hợp + Tự luận Ch.31-32 (Mạch RLC nối tiếp) & Ch.20 (Chu trình Otto & Entropy).",
+      "durationMin": 90,
+      "mcqRefs": [],
+      "essayRefs": ["ch31-32:31.59", "ch20:20.53"]
+    }
+  ]
+}

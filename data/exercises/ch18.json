@@ -1,0 +1,151 @@
+{
+  "chapterId": "ch18",
+  "sourceFile": "Assignments of Physics II - PH1026 - All - for printing.pdf",
+  "exercises": [
+    {
+      "id": "18.55",
+      "code": "18.55(55)",
+      "type": "problem",
+      "source": "PH1026 PDF • Ch.18",
+      "difficulty": "co-ban",
+      "tags": ["khi-ly-tuong"],
+      "title": "Tính khối lượng khí propan đã tiêu thụ trong bình trụ",
+      "statementVi": "Một bình trụ cao $1{,}00\\,\\text{m}$, đường kính trong $0{,}120\\,\\text{m}$ chứa khí propan ($M = 44{,}1\\,\\text{g/mol}$) ở nhiệt độ không đổi $22{,}0^\\circ\\text{C}$. Áp suất dư ban đầu là $1{,}30 \\times 10^6\\,\\text{Pa}$, sau khi dùng giảm còn $2{,}50 \\times 10^5\\,\\text{Pa}$. Tính khối lượng khí propan đã sử dụng.",
+      "statementEn": "Cylinder 1.00 m tall, inner diameter 0.120 m holds propane (M = 44.1 g/mol) at 22.0 C. Gauge pressure drops from 1.30e6 Pa to 2.50e5 Pa. Find mass used.",
+      "answer": "$\\Delta m = 0{,}213\\,\\text{kg} = 213\\,\\text{g}$.",
+      "verified": true,
+      "relatedConcepts": ["ch18#ideal-gas"],
+      "steps": [
+        "Thể tích bình $V = \\pi(0{,}0600)^2(1{,}00) = 1{,}131 \\times 10^{-2}\\,\\text{m}^3$; $T = 295{,}15\\,\\text{K}$.",
+        "Độ giảm áp suất tuyệt đối bằng độ giảm áp suất dư: $\\Delta p = 1{,}30\\times 10^6 - 2{,}50\\times 10^5 = 1{,}05\\times 10^6\\,\\text{Pa}$.",
+        "Khối lượng đã dùng: $\\Delta m = \\frac{\\Delta p\\,V}{RT}M = \\frac{(1{,}05\\times 10^6)(1{,}131\\times 10^{-2})}{(8{,}314)(295{,}15)}(44{,}1\\times 10^{-3}) \\approx 0{,}213\\,\\text{kg}$."
+      ]
+    },
+    {
+      "id": "18.61",
+      "code": "18.61(61)",
+      "type": "problem",
+      "source": "PH1026 PDF • Ch.18",
+      "difficulty": "trung-binh",
+      "tags": ["khi-ly-tuong"],
+      "title": "Số bình khí bơm khinh khí cầu 750 m³ và tải trọng nâng được (H₂ vs He)",
+      "statementVi": "Một khinh khí cầu thể tích $750\\,\\text{m}^3$ cần bơm đầy khí hydro ($M = 2{,}02\\,\\text{g/mol}$) ở áp suất khí quyển $1{,}01\\times 10^5\\,\\text{Pa}$. <strong>(a)</strong> Nếu khí chứa trong các bình $1{,}90\\,\\text{m}^3$ ở áp suất dư $1{,}20\\times 10^6\\,\\text{Pa}$ (đẳng nhiệt), cần bao nhiêu bình? <strong>(b)</strong> Tính tải trọng nâng được (ngoài trọng lượng khí) ở $15{,}0^\\circ\\text{C}$ biết $\\rho_{\\text{kk}} = 1{,}23\\,\\text{kg/m}^3$. <strong>(c)</strong> Tính lại nếu dùng Heli ($M = 4{,}00\\,\\text{g/mol}$).",
+      "statementEn": "Balloon 750 m^3 filled with H2 at 1.01e5 Pa from 1.90 m^3 cylinders at gauge 1.20e6 Pa. (a) Number of cylinders. (b) Payload weight at 15.0 C (rho_air = 1.23 kg/m^3). (c) Repeat for He.",
+      "answer": "(a) $34$ bình (tính lượng khí chảy ra được ở $\\Delta p = 1{,}20\\times 10^6\\,\\text{Pa}$: $33{,}2$ bình; nếu tính tổng khí trong bình: $31$ bình); (b) $8{,}42 \\times 10^3\\,\\text{N}$; (c) $7{,}80 \\times 10^3\\,\\text{N}$.",
+      "verified": true,
+      "relatedConcepts": ["ch18#ideal-gas"],
+      "steps": [
+        "<strong>(a)</strong> Mỗi bình chỉ xả khí cho tới khi áp suất giảm về $p_{\\text{atm}}$, nên độ giảm áp suất hữu ích mỗi bình là $\\Delta p = p_{\\text{dư}} = 1{,}20\\times 10^6\\,\\text{Pa}$. Số bình: $N = \\frac{p_{\\text{atm}} V_b}{\\Delta p V_c} = \\frac{(1{,}01\\times 10^5)(750)}{(1{,}20\\times 10^6)(1{,}90)} = 33{,}2 \\Rightarrow$ cần $34$ bình.",
+        "<strong>(b)–(c)</strong> Khối lượng riêng khí ở $T = 288{,}15\\,\\text{K}$: $\\rho_{\\text{H}_2} = \\frac{pM}{RT} = 0{,}0852\\,\\text{kg/m}^3 \\Rightarrow W_{\\text{nâng}} = (\\rho_{\\text{kk}} - \\rho_{\\text{H}_2})V_b g \\approx 8{,}42 \\times 10^3\\,\\text{N}$. Tương tự cho He ($\\rho_{\\text{He}} = 0{,}1686\\,\\text{kg/m}^3$): $W_{\\text{nâng}} \\approx 7{,}80 \\times 10^3\\,\\text{N}$."
+      ]
+    },
+    {
+      "id": "18.65",
+      "code": "18.65(65)",
+      "type": "problem",
+      "source": "PH1026 PDF • Ch.18",
+      "difficulty": "co-ban",
+      "tags": ["khi-ly-tuong"],
+      "title": "Ước lượng số nguyên tử trong cơ thể một sinh viên nặng 50 kg",
+      "statementVi": "Ước lượng số nguyên tử trong cơ thể một sinh viên nặng $50\\,\\text{kg}$, giả sử cơ thể chủ yếu là nước ($M = 18{,}0\\,\\text{g/mol}$, mỗi phân tử $\\text{H}_2\\text{O}$ gồm 3 nguyên tử).",
+      "statementEn": "Estimate number of atoms in a 50-kg student assuming mostly water (18.0 g/mol, 3 atoms per molecule).",
+      "answer": "$N \\approx 5{,}0 \\times 10^{27}$ nguyên tử.",
+      "verified": true,
+      "relatedConcepts": ["ch18#ideal-gas"],
+      "steps": [
+        "Số mol nước: $n = \\frac{50\\,\\text{kg}}{18{,}0\\times 10^{-3}\\,\\text{kg/mol}} \\approx 2{,}78\\times 10^3\\,\\text{mol}$.",
+        "Tổng số nguyên tử: $N = 3 n N_A = 3(2{,}78\\times 10^3)(6{,}022\\times 10^{23}) \\approx 5{,}0 \\times 10^{27}$ nguyên tử."
+      ]
+    },
+    {
+      "id": "18.69",
+      "code": "18.69(73)",
+      "type": "problem",
+      "source": "PH1026 PDF • Ch.18",
+      "difficulty": "trung-binh",
+      "tags": ["the-lennard-jones"],
+      "title": "Phân tích thế năng tương tác phân tử Lennard-Jones 6–12",
+      "statementVi": "Cho hàm thế năng tương tác giữa hai phân tử $U(r) = U_0\\left[(R_0/r)^{12} - 2(R_0/r)^6\\right]$. <strong>(a)</strong> Mô tả đồ thị $U(r)$ và $F(r)$. <strong>(b)–(c)</strong> Tìm $r_1$ tại đó $U(r_1)=0$, $r_2$ tại đó $F(r_2)=0$ (vị trí cân bằng) và tỷ số $r_1/r_2$. <strong>(d)</strong> Công tối thiểu để tách hai phân tử từ $r_2$ ra vô cực?",
+      "statementEn": "Lennard-Jones 6-12 potential U(r) = U0[(R0/r)^12 - 2(R0/r)^6]. Find r1 where U=0, r2 where F=0, ratio r1/r2, and dissociation work from r2 to infinity.",
+      "answer": "(c) $r_1 = 2^{-1/6} R_0 \\approx 0{,}891 R_0$, $r_2 = R_0$ (vị trí cân bằng bền), $r_1/r_2 = 2^{-1/6} \\approx 0{,}891$; (d) $W = U_0$.",
+      "verified": true,
+      "relatedConcepts": ["ch18#lennard-jones-humidity"],
+      "steps": [
+        "Giải $U(r_1) = 0 \\Rightarrow (R_0/r_1)^6 = 2 \\Rightarrow r_1 = R_0 / 2^{1/6} \\approx 0{,}891 R_0$.",
+        "Lực tương tác $F(r) = -\\frac{dU}{dr} = \\frac{12 U_0}{R_0}\\left[(R_0/r)^{13} - (R_0/r)^7\\right] = 0 \\Rightarrow r_2 = R_0$ (đáy giếng thế với $U(R_0) = -U_0$).",
+        "Để tách hai phân tử từ $r_2 = R_0$ ra $r\\to\\infty$ ($U(\\infty) = 0$) cần công $W = U(\\infty) - U(R_0) = +U_0$."
+      ]
+    },
+    {
+      "id": "18.71",
+      "code": "18.71(75)",
+      "type": "problem",
+      "source": "PH1026 PDF • Ch.18",
+      "difficulty": "co-ban",
+      "tags": ["thuyet-dong-hoc"],
+      "title": "So sánh tốc độ âm thanh với v_rms và (v_x)_rms của phân tử Nitơ ở 27 °C",
+      "statementVi": "Tốc độ âm thanh trong không khí ở $27^\\circ\\text{C}$ khoảng $350\\,\\text{m/s}$. Tính để so sánh <strong>(a)</strong> $v_{\\text{rms}}$ và <strong>(b)</strong> $(v_x)_{\\text{rms}}$ của phân tử $\\text{N}_2$ ($M = 28{,}0\\,\\text{g/mol}$) ở cùng nhiệt độ.",
+      "statementEn": "Compare sound speed (350 m/s at 27 C) with (a) v_rms and (b) v_x,rms of N2 (28.0 g/mol).",
+      "answer": "(a) $v_{\\text{rms}} = 517\\,\\text{m/s}$; (b) $(v_x)_{\\text{rms}} = 299\\,\\text{m/s}$.",
+      "verified": true,
+      "relatedConcepts": ["ch18#kinetic-theory"],
+      "steps": [
+        "$T = 300{,}15\\,\\text{K}$, $M = 28{,}0\\times 10^{-3}\\,\\text{kg/mol}$.",
+        "$v_{\\text{rms}} = \\sqrt{\\frac{3RT}{M}} = 517\\,\\text{m/s}$; $(v_x)_{\\text{rms}} = \\frac{v_{\\text{rms}}}{\\sqrt{3}} = 299\\,\\text{m/s}$ (cùng bậc độ lớn với tốc độ âm thanh)."
+      ]
+    },
+    {
+      "id": "18.73",
+      "code": "18.73(77)",
+      "type": "problem",
+      "source": "PH1026 PDF • Ch.18",
+      "difficulty": "trung-binh",
+      "tags": ["thuyet-dong-hoc"],
+      "title": "Nhiệt độ thoát khí quyển của phân tử N₂ và H₂ trên Trái Đất và Mặt Trăng",
+      "statementVi": "<strong>(a)</strong> Chứng minh vật khối lượng $m$ thoát khỏi hành tinh (bán kính $R_p$, gia tốc $g$) khi có động năng $> m g R_p$. <strong>(b)</strong> Tìm nhiệt độ để động năng tịnh tiến trung bình của $\\text{N}_2$ ($28{,}0\\,\\text{g/mol}$) và $\\text{H}_2$ ($2{,}02\\,\\text{g/mol}$) đạt ngưỡng thoát khỏi Trái Đất. <strong>(c)</strong> Tính lại cho Mặt Trăng ($g = 1{,}63\\,\\text{m/s}^2, R_p = 1740\\,\\text{km}$). <strong>(d)</strong> Giải thích vì sao Mặt Trăng gần như không có khí quyển.",
+      "statementEn": "(a) Show escape KE is m g R_p. (b) Temperature where average KE of N2 and H2 equals escape energy on Earth. (c) Repeat for Moon. (d) Explain why Moon has no atmosphere.",
+      "answer": "(b) Trái Đất: $T_{\\text{N}_2} \\approx 1{,}40\\times 10^5\\,\\text{K}$, $T_{\\text{H}_2} \\approx 1{,}01\\times 10^4\\,\\text{K}$; (c) Mặt Trăng: $T_{\\text{N}_2} \\approx 6{,}37\\times 10^3\\,\\text{K}$, $T_{\\text{H}_2} \\approx 459\\,\\text{K}$. (d) Nhiệt độ thoát trên Mặt Trăng thấp nên đuôi phân bố Maxwell dễ dàng thoát sạch ra không gian.",
+      "verified": true,
+      "relatedConcepts": ["ch18#kinetic-theory"],
+      "steps": [
+        "<strong>(a)</strong> Thế năng hấp dẫn tại bề mặt $U = -GMm/R_p = -mgR_p$ (do $g = GM/R_p^2$), nên cần $K > mgR_p$ để $E_{\\text{cơ}} > 0$.",
+        "<strong>(b)–(c)</strong> Từ $\\frac{3}{2}k_B T = m_{\\text{pt}} g R_p \\Rightarrow T = \\frac{2 M g R_p}{3 R}$. Thay $g R_p = 6{,}25\\times 10^7\\,\\text{m}^2/\\text{s}^2$ (Trái Đất) và $2{,}84\\times 10^6\\,\\text{m}^2/\\text{s}^2$ (Mặt Trăng) thu các giá trị trên."
+      ]
+    },
+    {
+      "id": "18.77",
+      "code": "18.77(81)",
+      "type": "problem",
+      "source": "PH1026 PDF • Ch.18",
+      "difficulty": "co-ban",
+      "tags": ["thuyet-dong-hoc"],
+      "title": "Nhiệt dung mol của tinh thể hai chiều (2D crystal)",
+      "statementVi": "Xét tinh thể hai chiều chỉ dày một lớp nguyên tử (các nguyên tử chỉ dao động trong mặt phẳng 2D của tinh thể). <strong>(a)</strong> Tính nhiệt dung mol gần nhiệt độ phòng (theo $R$ và $\\text{J/mol}\\cdot\\text{K}$). <strong>(b)</strong> Ở nhiệt độ rất thấp, nhiệt dung mol sẽ lớn hơn, nhỏ hơn hay bằng kết quả câu (a)?",
+      "statementEn": "Two-dimensional crystal: (a) molar heat capacity near room temperature; (b) comparison at very low temperatures.",
+      "answer": "(a) $C = 2R = 16{,}6\\,\\text{J/(mol}\\cdot\\text{K)}$; (b) <strong>Nhỏ hơn</strong> $2R$ (tiến về 0 khi $T\\to 0$ do hiệu ứng lượng tử 'đóng băng' các bậc tự do dao động).",
+      "verified": true,
+      "relatedConcepts": ["ch18#kinetic-theory"],
+      "steps": [
+        "Mỗi nguyên tử dao động trong mặt phẳng 2D có 2 bậc động năng ($v_x, v_y$) và 2 bậc thế năng đàn hồi ($x, y$) = 4 bậc tự do. Theo phân bố đều: $U = 4(\\frac{1}{2}RT) = 2RT \\Rightarrow C = dU/dT = 2R \\approx 16{,}6\\,\\text{J/(mol}\\cdot\\text{K)}$."
+      ]
+    },
+    {
+      "id": "18.85",
+      "code": "18.85(89)",
+      "type": "problem",
+      "source": "PH1026 PDF • Ch.18",
+      "difficulty": "co-ban",
+      "tags": ["khi-ly-tuong"],
+      "title": "Xác định độ ẩm tương đối của không khí bằng nhiệt độ điểm sương",
+      "statementVi": "Nhiệt độ phòng là $30{,}0^\\circ\\text{C}$ (áp suất hơi bão hòa $4{,}25\\times 10^3\\,\\text{Pa}$). Làm lạnh dần một lon kim loại đến $16{,}0^\\circ\\text{C}$ (áp suất hơi bão hòa $1{,}81\\times 10^3\\,\\text{Pa}$) thì giọt nước bắt đầu đọng trên vỏ lon. Tính độ ẩm tương đối của không khí trong phòng.",
+      "statementEn": "Room at 30.0 C (P_sat = 4.25e3 Pa); dew forms at 16.0 C (P_sat = 1.81e3 Pa). Find relative humidity.",
+      "pdfNote": "Trang 25 PDF in nhầm số hiệu 18.77(81) lần thứ hai cho bài Điểm sương (thực chất là 18.85(89) như tiêu đề chương).",
+      "answer": "$\\text{RH} = 42{,}6\\%$.",
+      "verified": true,
+      "relatedConcepts": ["ch18#lennard-jones-humidity"],
+      "steps": [
+        "Áp suất riêng phần thực tế của hơi nước trong phòng bằng đúng áp suất bão hòa tại điểm sương $16{,}0^\\circ\\text{C}$: $$\\text{RH} = \\frac{1{,}81\\times 10^3}{4{,}25\\times 10^3}\\times 100\\% \\approx 42{,}6\\%$$"
+      ]
+    }
+  ]
+}

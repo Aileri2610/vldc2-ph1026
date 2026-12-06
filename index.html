@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vật lý đại cương 2 (PH1026) — Học &amp; Ôn tập tương tác</title>
+  <meta name="description" content="Website tự học và ôn thi môn Vật lý đại cương 2 (PH1026): lý thuyết KaTeX, minh họa 2D/3D tương tác, bài tập có lời giải từng bước và sơ đồ liên kết kiến thức.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+</head>
+<body data-page="home">
+  <header class="topbar" id="topbar"></header>
+  <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar" aria-label="Điều hướng chương"></aside>
+
+    <main class="main-content">
+      <div class="content-container">
+        <div id="fileProtocolNotice"></div>
+
+        <!-- Hero -->
+        <section class="hero-card" aria-labelledby="heroTitle">
+          <div class="hero-eyebrow">
+            <span class="badge badge-accent">PH1026 • Vật lý đại cương 2</span>
+            <span class="badge badge-neutral">13 Chương • Điện từ học &amp; Nhiệt học</span>
+          </div>
+          <h1 id="heroTitle">Tự học &amp; Ôn thi Vật lý đại cương 2</h1>
+          <p class="hero-lead">
+            Tổng hợp lý thuyết cốt lõi, công thức hiển thị bằng KaTeX, hình minh họa <strong>2D &amp; 3D tương tác</strong>,
+            hệ thống bài tập trích từ bộ bài tập PH1026 kèm lời giải từng bước và sơ đồ kết nối kiến thức giữa các chương.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="chapter.html?id=ch21">Bắt đầu Chương 21 →</a>
+            <a class="btn" href="#concept-map-section">Xem sơ đồ khái niệm</a>
+            <a class="btn" href="exercises.html">Kho bài tập theo chủ đề</a>
+            <a class="btn btn-soft" href="exams.html">Đề thi mẫu cuối kì (12 TN + 2 TL)</a>
+          </div>
+          <div class="stats-row" id="homeStats"></div>
+        </section>
+
+        <!-- Concept Map tương tác -->
+        <section class="section-block" id="concept-map-section" aria-labelledby="cmTitle">
+          <div class="section-header">
+            <div>
+              <h2 id="cmTitle">Sơ đồ Liên kết Kiến thức (Concept Map)</h2>
+              <p class="section-subtitle">
+                Di chuột hoặc chạm vào một chương để làm nổi bật các mối quan hệ <strong>tiên quyết</strong>, <strong>mở rộng</strong> và <strong>ứng dụng chung</strong>. Bấm nút chương để mở nhanh.
+              </p>
+            </div>
+          </div>
+          <div class="concept-map-card" id="conceptMapRoot"></div>
+        </section>
+
+        <!-- Danh sách chương Phần I -->
+        <section class="section-block" aria-labelledby="partEmTitle">
+          <div class="section-header">
+            <div>
+              <h2 id="partEmTitle">Phần I: Điện từ học</h2>
+              <p class="section-subtitle">10 chương từ điện tĩnh học, từ trường, cảm ứng điện từ đến dao động và sóng điện từ (Ch.21–25, Ch.27–32).</p>
+            </div>
+          </div>
+          <div class="chapter-grid" id="gridPartEm"></div>
+        </section>
+
+        <!-- Danh sách chương Phần II -->
+        <section class="section-block" aria-labelledby="partThTitle">
+          <div class="section-header">
+            <div>
+              <h2 id="partThTitle">Phần II: Nhiệt học &amp; Nhiệt động lực học</h2>
+              <p class="section-subtitle">3 chương về tính chất nhiệt của vật chất, Nguyên lý I và Nguyên lý II Nhiệt động lực học (Ch.18–20).</p>
+            </div>
+          </div>
+          <div class="chapter-grid" id="gridPartTh"></div>
+        </section>
+
+        <footer class="site-footer" id="siteFooter"></footer>
+      </div>
+    </main>
+  </div>
+
+  <!-- Search Modal -->
+  <div class="modal-overlay" id="searchModal" hidden role="dialog" aria-modal="true" aria-label="Tìm kiếm khái niệm và công thức"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+  <script src="data/bundle.js"></script>
+  <script src="js/theme.js"></script>
+  <script src="js/progress.js"></script>
+  <script src="js/data-loader.js"></script>
+  <script src="js/math-render.js"></script>
+  <script src="js/nav.js"></script>
+  <script src="js/search.js"></script>
+  <script src="js/concept-map.js"></script>
+  <script src="js/home-page.js"></script>
+</body>
+</html>

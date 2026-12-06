@@ -1,0 +1,137 @@
+{
+  "id": "ch22",
+  "number": "22",
+  "part": "em",
+  "title": "Định luật Gauss",
+  "titleEn": "Gauss' Law",
+  "accent": "#0284C7",
+  "overview": "Định luật Gauss liên hệ trực tiếp thông lượng điện trường qua một mặt kín bất kỳ với tổng điện tích nằm bên trong mặt đó. Đây là công cụ mạnh nhất để tính nhanh điện trường của các phân bố đối xứng cầu, trụ, phẳng và phân tích vật dẫn cân bằng tĩnh điện.",
+  "concepts": [
+    {
+      "id": "electric-flux",
+      "title": "Thông lượng điện trường",
+      "badge": "Đại lượng tích phân mặt",
+      "summary": "Thông lượng điện trường $\\Phi_E$ đo lượng đường sức điện đi qua một bề mặt $S$, với vectơ diện tích $d\\vec{A}$ hướng theo pháp tuyến ngoài của mặt kín.",
+      "formulas": [
+        {
+          "id": "formula-flux",
+          "label": "Thông lượng điện trường (đều & tổng quát)",
+          "unit": "N·m²/C hoặc V·m",
+          "latex": "\\Phi_E = \\vec{E}\\cdot\\vec{A} = EA\\cos\\phi \\qquad \\Longrightarrow \\qquad \\Phi_E = \\iint_S \\vec{E}\\cdot d\\vec{A}",
+          "notes": "Góc $\\phi$ là góc giữa $\\vec{E}$ và vectơ pháp tuyến ngoài $\\hat{n}$ (chú ý không nhầm với góc hợp bởi $\\vec{E}$ và mặt phẳng!).",
+          "appearsIn": [
+            { "chapterId": "ch29", "anchor": "", "label": "Tương tự Từ thông Φ_B (Ch.29)" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gauss-law",
+      "title": "Định luật Gauss cho điện trường",
+      "badge": "Phương trình Maxwell thứ nhất",
+      "summary": "Thông lượng điện trường toàn phần qua mọi mặt kín (mặt Gauss) chỉ phụ thuộc vào tổng đại số điện tích $Q_{\\text{enc}}$ chứa bên trong mặt kín đó, không phụ thuộc hình dạng mặt Gauss hay điện tích bên ngoài.",
+      "formulas": [
+        {
+          "id": "formula-gauss",
+          "label": "Định luật Gauss",
+          "unit": "N·m²/C",
+          "latex": "\\Phi_E = \\oint_S \\vec{E}\\cdot d\\vec{A} = \\frac{Q_{\\text{enc}}}{\\varepsilon_0}",
+          "notes": "Định luật Gauss tương đương với định luật Coulomb nhờ tính chất $E \\propto 1/r^2$ và diện tích mặt cầu $4\\pi r^2$.",
+          "appearsIn": [
+            { "chapterId": "ch21", "anchor": "coulomb-law", "label": "Suy ra từ Định luật Coulomb (Ch.21)" },
+            { "chapterId": "ch24", "anchor": "", "label": "Tính điện dung tụ phẳng/cầu/trụ (Ch.24)" },
+            { "chapterId": "ch28", "anchor": "", "label": "So sánh Định luật Gauss cho từ trường & Ampère (Ch.28)" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "symmetric-fields",
+      "title": "Điện trường các phân bố đối xứng kinh điển",
+      "badge": "Công thức ứng dụng nhanh",
+      "summary": "Nhờ chọn mặt Gauss phù hợp (mặt cầu đồng tâm, mặt trụ đồng trục, hộp trụ xuyên mặt phẳng), ta rút ngay $E$ ra khỏi dấu tích phân.",
+      "formulas": [
+        {
+          "id": "formula-gauss-apps",
+          "label": "Quả cầu đặc đều, dây thẳng vô hạn & mặt phẳng vô hạn",
+          "unit": "N/C",
+          "latex": "E_{\\text{cầu}}(r < R) = \\frac{Qr}{4\\pi\\varepsilon_0 R^3} = \\frac{\\rho r}{3\\varepsilon_0}, \\qquad E_{\\text{dây}}(r) = \\frac{\\lambda}{2\\pi\\varepsilon_0 r}, \\qquad E_{\\text{phẳng}} = \\frac{\\sigma}{2\\varepsilon_0}",
+          "notes": "Bên ngoài quả cầu tích điện đối xứng cầu ($r > R$), điện trường giống hệt điện tích điểm $Q$ đặt tại tâm: $E = Q/(4\\pi\\varepsilon_0 r^2)$. Bên trong vỏ cầu rỗng tích điện đều: $E = 0$.",
+          "appearsIn": [
+            { "chapterId": "ch23", "anchor": "", "label": "Tích phân E(r) tìm điện thế V(r) (Ch.23)" },
+            { "chapterId": "ch24", "anchor": "", "label": "Cáp đồng trục & quả cầu dẫn (Ch.24)" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "conductors-equilibrium",
+      "title": "Vật dẫn ở trạng thái cân bằng tĩnh điện",
+      "badge": "Tính chất cốt lõi",
+      "summary": "Bên trong phần đặc của vật dẫn cân bằng tĩnh điện, cường độ điện trường bằng không ($\\vec{E}_{\\text{trong}} = \\vec{0}$); mọi điện tích dư chỉ phân bố trên bề mặt ngoài (hoặc mặt trong hốc nếu trong hốc có điện tích cảm ứng).",
+      "formulas": [
+        {
+          "id": "formula-conductor-surface",
+          "label": "Điện trường ngay sát bề mặt vật dẫn",
+          "unit": "N/C",
+          "latex": "E_{\\text{sát bề mặt}} = \\frac{\\sigma}{\\varepsilon_0} \\quad (\\text{vuông góc bề mặt})",
+          "notes": "Lưu ý hệ số là $\\sigma/\\varepsilon_0$ (gấp đôi tấm cách điện mỏng $\\sigma/2\\varepsilon_0$) vì điện trường bên trong vật dẫn bằng 0.",
+          "appearsIn": [
+            { "chapterId": "ch23", "anchor": "", "label": "Vật dẫn là miền đẳng thế (Ch.23)" }
+          ]
+        }
+      ]
+    }
+  ],
+  "explanation": [
+    {
+      "title": "Quy trình 4 bước giải bài toán Định luật Gauss",
+      "points": [
+        { "label": "1", "text": "Nhận diện <strong>tính đối xứng</strong> của hệ điện tích: đối xứng cầu, đối xứng trụ (dây/ống dài vô hạn) hay đối xứng phẳng." },
+        { "label": "2", "text": "Chọn <strong>mặt Gauss kín</strong> đi qua điểm cần tính sao cho $\\vec{E}$ có độ lớn không đổi và vuông góc hoặc song song với từng phần mặt." },
+        { "label": "3", "text": "Tính tổng điện tích <strong>bên trong mặt Gauss</strong> $Q_{\\text{enc}}$ (nếu $\\rho(r)$ không đều phải tích phân $Q_{\\text{enc}} = \\int \\rho\\,dV$)." },
+        { "label": "4", "text": "Áp dụng $E \\cdot A_{\\text{hiệu dụng}} = Q_{\\text{enc}}/\\varepsilon_0$ để rút ra $E(r)$ và vẽ đồ thị theo từng miền." }
+      ]
+    },
+    {
+      "title": "Mẹo giải nhanh bài toán hốc rỗng lệch tâm (Bài 22.61)",
+      "points": [
+        { "label": "Ý tưởng", "text": "Coi quả cầu đặc có lỗ rỗng là <strong>chồng chất</strong> của quả cầu đặc nguyên vẹn mật độ $+\\rho$ và quả cầu nhỏ lấp đầy lỗ rỗng mật độ $-\\rho$." },
+        { "label": "Kết quả đẹp", "text": "Bên trong lỗ rỗng: $\\vec{E} = \\frac{\\rho\\vec{r}}{3\\varepsilon_0} + \\frac{(-\\rho)(\\vec{r}-\\vec{b})}{3\\varepsilon_0} = \\frac{\\rho\\vec{b}}{3\\varepsilon_0}$ — là một <strong>điện trường đều</strong> không phụ thuộc vị trí trong lỗ!" }
+      ]
+    }
+  ],
+  "workedExamples": [
+    {
+      "id": "ch22-self-1",
+      "badge": "Ví dụ tự soạn",
+      "title": "Điện trường bên trong và bên ngoài quả cầu cách điện tích điện đều",
+      "problem": "Một quả cầu cách điện bán kính $R = 0{,}10\\,\\text{m}$ tích điện đều theo thể tích với tổng điện tích $Q = +2{,}0\\,\\text{nC}$. Tính cường độ điện trường tại $r_1 = 0{,}05\\,\\text{m}$ và $r_2 = 0{,}20\\,\\text{m}$ kể từ tâm.",
+      "steps": [
+        "Tại $r_1 = 0{,}05\\,\\text{m} \\lt  R$: chọn mặt cầu Gauss bán kính $r_1$. Điện tích nằm trong mặt cầu tỷ lệ với thể tích: $Q_{\\text{enc}} = Q(r_1/R)^3 = Q/8$.",
+        "Từ $E_1(4\\pi r_1^2) = Q_{\\text{enc}}/\\varepsilon_0 \\Rightarrow E_1 = \\frac{k_e Q r_1}{R^3} = \\frac{(8{,}988\\times 10^9)(2{,}0\\times 10^{-9})(0{,}05)}{0{,}10^3} \\approx 899\\,\\text{N/C}$.",
+        "Tại $r_2 = 0{,}20\\,\\text{m} > R$: mặt cầu Gauss bao toàn bộ $Q$, nên $E_2 = \\frac{k_e Q}{r_2^2} = \\frac{(8{,}988\\times 10^9)(2{,}0\\times 10^{-9})}{0{,}20^2} \\approx 449\\,\\text{N/C}$."
+      ],
+      "result": "$E(0{,}05\\,\\text{m}) \\approx 899\\,\\text{N/C}$ (hướng ra ngoài); $E(0{,}20\\,\\text{m}) \\approx 449\\,\\text{N/C}$ (hướng ra ngoài)."
+    }
+  ],
+  "visualizations": {
+    "twoD": {
+      "module": "ch22-2d",
+      "title": "Đồ thị E(r) tương tác cho Quả cầu đặc, Vỏ cầu đồng tâm & Cáp đồng trục",
+      "description": "Kéo thanh bán kính khảo sát r để quan sát đồng thời mặt cắt Gauss, điện tích bao trong Q_enc và giá trị E(r) trên đồ thị."
+    },
+    "threeD": {
+      "supported": true,
+      "module": "ch22-3d",
+      "title": "Mặt Gauss 3D (Mặt cầu / Mặt trụ) & Thông lượng điện trường",
+      "description": "Xoay 360° và thay đổi bán kính mặt Gauss trong suốt để thấy sự thay đổi của vectơ pháp tuyến, mật độ đường sức và điện tích bao trong Q_enc."
+    }
+  },
+  "related": [
+    { "chapterId": "ch21", "anchor": "", "relation": "Kiến thức tiên quyết", "title": "Chương 21: Điện tích & Điện trường", "description": "Định luật Coulomb 1/r² là cơ sở vật lý trực tiếp dẫn tới Định luật Gauss." },
+    { "chapterId": "ch23", "anchor": "", "relation": "Ứng dụng tiếp theo", "title": "Chương 23: Điện thế", "description": "Dùng E(r) tìm được từ Gauss rồi tích phân để tính hiệu điện thế V_ab cho vỏ cầu và cáp đồng trục." },
+    { "chapterId": "ch24", "anchor": "", "relation": "Ứng dụng trực tiếp", "title": "Chương 24: Điện dung & Điện môi", "description": "Tính nhanh điện dung của tụ phẳng, tụ cầu và tụ trụ bằng định luật Gauss." },
+    { "chapterId": "ch28", "anchor": "", "relation": "Mở rộng tương tự", "title": "Chương 28: Nguồn gốc Từ trường", "description": "Định luật Gauss cho từ trường (∮B·dA = 0) và Định luật Ampère có cùng tư duy khai thác đối xứng." }
+  ]
+}

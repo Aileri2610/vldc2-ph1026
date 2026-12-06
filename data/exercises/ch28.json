@@ -1,0 +1,239 @@
+{
+  "chapterId": "ch28",
+  "sourceFile": "Assignments of Physics II - PH1026 - All - for printing.pdf",
+  "exercises": [
+    {
+      "id": "28.47",
+      "code": "28.47(52)",
+      "type": "problem",
+      "source": "PH1026 PDF • Ch.28",
+      "difficulty": "co-ban",
+      "tags": ["biot-savart", "luc-lorentz"],
+      "title": "Lực từ tác dụng lên electron bay thẳng về phía dây dẫn mang dòng",
+      "statementVi": "Một dây dẫn thẳng dài mang dòng $I = 2{,}50\\,\\text{A}$. Tại thời điểm một electron ở cách dây $r = 4{,}50\\,\\text{cm}$ và bay với tốc độ $v = 6{,}00 \\times 10^4\\,\\text{m/s}$ hướng thẳng vuông góc về phía dây, tính độ lớn và hướng lực từ (so với chiều dòng điện) tác dụng lên electron.",
+      "statementEn": "Long straight wire carries 2.50 A. Electron at 4.50 cm moves at 6.00e4 m/s directly toward wire. Find magnitude and direction of magnetic force on electron.",
+      "answer": "$F = 1{,}07 \\times 10^{-19}\\,\\text{N}$, hướng <strong>ngược chiều dòng điện $I$</strong>.",
+      "verified": true,
+      "relatedConcepts": ["ch28#biot-savart", "ch27#lorentz-force"],
+      "steps": [
+        "Cảm ứng từ tại vị trí electron: $B = \\frac{\\mu_0 I}{2\\pi r} = \\frac{(4\\pi\\times 10^{-7})(2{,}50)}{2\\pi(0{,}0450)} = 1{,}111 \\times 10^{-5}\\,\\text{T}$ (vuông góc $\\vec{v}$).",
+        "Độ lớn lực: $F = evB = (1{,}602\\times 10^{-19})(6{,}00\\times 10^4)(1{,}111\\times 10^{-5}) \\approx 1{,}07 \\times 10^{-19}\\,\\text{N}$. Áp dụng quy tắc bàn tay phải cho $q = -e \\lt  0$ → lực hướng <strong>ngược chiều dòng $I$</strong>."
+      ]
+    },
+    {
+      "id": "28.49",
+      "code": "28.49(54)",
+      "type": "problem",
+      "source": "PH1026 PDF • Ch.28",
+      "difficulty": "trung-binh",
+      "tags": ["biot-savart", "luc-lorentz"],
+      "title": "Lực từ lên proton bắn giữa hai nhánh dây song song mắc điện trở 25 Ω và 10 Ω",
+      "statementVi": "Trong mạch trang 14 PDF, hai đoạn dây ngang dài mắc song song nguồn $100{,}0\\,\\text{V}$ chứa điện trở $25{,}0\\,\\Omega$ (trên) và $10{,}0\\,\\Omega$ (dưới), cách nhau $5{,}00\\,\\text{cm}$. Một proton bắn ở tốc độ $650\\,\\text{km/s}$ từ trung điểm giữa hai dây hướng lên dây trên. Tính độ lớn và hướng lực từ ban đầu.",
+      "statementEn": "Two parallel horizontal wires (25.0 ohm upper, 10.0 ohm lower) across 100.0 V, separated by 5.00 cm. Proton fired at 650 km/s from midpoint toward upper wire. Find initial magnetic force.",
+      "answer": "$F = 5{,}0 \\times 10^{-18}\\,\\text{N}$, hướng <strong>sang trái</strong> (hoặc song song hai dây theo chiều dòng nhánh dưới).",
+      "verified": true,
+      "relatedConcepts": ["ch28#biot-savart"],
+      "steps": [
+        "Dòng qua hai nhánh chạy cùng chiều từ trái sang phải (hoặc phải sang trái tùy cực pin $100\\,\\text{V}$): $I_1 = 100/25 = 4{,}00\\,\\text{A}$, $I_2 = 100/10 = 10{,}0\\,\\text{A}$.",
+        "Tại trung điểm ($r = 0{,}0250\\,\\text{m}$), hai từ trường ngược chiều nên $B_{\\text{net}} = \\frac{\\mu_0 (I_2 - I_1)}{2\\pi r} = \\frac{(4\\pi\\times 10^{-7})(6{,}00)}{2\\pi(0{,}0250)} = 4{,}80 \\times 10^{-5}\\,\\text{T}$.",
+        "Lực từ lên proton: $F = e v B_{\\text{net}} = (1{,}602\\times 10^{-19})(6{,}50\\times 10^5)(4{,}80\\times 10^{-5}) \\approx 5{,}00 \\times 10^{-18}\\,\\text{N}$."
+      ]
+    },
+    {
+      "id": "28.53",
+      "code": "28.53(58)",
+      "type": "problem",
+      "source": "PH1026 PDF • Ch.28",
+      "difficulty": "co-ban",
+      "tags": ["tu-truong", "dinh-luat-ampere"],
+      "title": "Dùng Định luật Gauss cho từ trường bác bỏ trường B = B₀(x/a)î",
+      "statementVi": "Một kỹ sư tuyên bố tạo được từ trường trong chân không $\\vec{B} = B_0(x/a)\\hat{i}$. Hãy dùng Định luật Gauss cho từ trường với mặt kín hình hộp chữ nhật chứng minh điều này bất khả thi.",
+      "statementEn": "Show using Gauss's law for magnetism that B = B0(x/a)i in vacuum is impossible.",
+      "answer": "Thông lượng qua hình hộp $\\Phi_B = \\frac{B_0}{a}(x_2 - x_1)\\Delta y\\Delta z \\neq 0$, vi phạm $\\oint \\vec{B}\\cdot d\\vec{A} = 0$.",
+      "verified": true,
+      "relatedConcepts": ["ch27#gauss-magnetism"],
+      "steps": [
+        "Xét hình hộp kín song song các trục tọa độ từ $x_1$ đến $x_2$, diện tích mặt vuông góc $Ox$ là $A$. Chỉ có hai mặt $x = x_1$ và $x = x_2$ có từ thông khác 0.",
+        "Tổng từ thông: $\\Phi_B = B(x_2)A - B(x_1)A = \\frac{B_0 A}{a}(x_2 - x_1) \\neq 0$, mâu thuẫn với định luật Gauss cho từ trường $\\oint \\vec{B}\\cdot d\\vec{A} = 0$."
+      ]
+    },
+    {
+      "id": "28.55",
+      "code": "28.55(59)",
+      "type": "problem",
+      "source": "PH1026 PDF • Ch.28",
+      "difficulty": "trung-binh",
+      "tags": ["biot-savart", "nguyen-ly-chong-chat"],
+      "title": "Từ trường tổng hợp của hai dây dẫn thẳng song song tại các điểm P, Q, S",
+      "statementVi": "Hai dây thẳng song song cách nhau $1{,}00\\,\\text{m}$ (hình trang 14 PDF). Dây trái mang $I_1 = 6{,}00\\,\\text{A}$ hướng vào trang giấy. <strong>(a)</strong> Tìm $I_2$ (độ lớn và chiều) để từ trường tại $P$ (bên phải dây 2 đoạn $0{,}50\\,\\text{m}$) bằng 0. <strong>(b)</strong> Tính $\\vec{B}$ tại $Q$ (bên trái dây 1 đoạn $0{,}50\\,\\text{m}$). <strong>(c)</strong> Tính độ lớn $B$ tại $S$ (cách dây 1 đoạn $0{,}60\\,\\text{m}$, dây 2 đoạn $0{,}80\\,\\text{m}$).",
+      "statementEn": "Two parallel wires 1.00 m apart, I1 = 6.00 A into page. (a) Find I2 so B=0 at P (0.50 m right of wire 2). (b) B at Q (0.50 m left of wire 1). (c) B at S (0.60 m from wire 1, 0.80 m from wire 2).",
+      "answer": "(a) $I_2 = 2{,}00\\,\\text{A}$ hướng <strong>ra khỏi trang giấy</strong>; (b) $B_Q = 2{,}13\\,\\mu\\text{T}$ hướng lên; (c) $B_S = 2{,}06\\,\\mu\\text{T}$ (vì $0{,}6^2+0{,}8^2=1{,}0^2 \\Rightarrow \\vec{B}_1 \\perp \\vec{B}_2$).",
+      "verified": true,
+      "relatedConcepts": ["ch28#biot-savart"],
+      "steps": [
+        "<strong>(a)</strong> Tại $P$: $r_1 = 1{,}50\\,\\text{m}$, $r_2 = 0{,}50\\,\\text{m}$. Để triệt tiêu, $I_2$ phải ngược chiều $I_1$ (hướng ra ngoài) và $I_2/r_2 = I_1/r_1 \\Rightarrow I_2 = 6{,}00(0{,}50/1{,}50) = 2{,}00\\,\\text{A}$.",
+        "<strong>(b)</strong> Tại $Q$: $B_1 = \\frac{\\mu_0(6)}{2\\pi(0{,}5)} = 2{,}40\\,\\mu\\text{T}$ (lên), $B_2 = \\frac{\\mu_0(2)}{2\\pi(1{,}5)} = 0{,}267\\,\\mu\\text{T}$ (xuống) → $B_Q = 2{,}13\\,\\mu\\text{T}$ hướng lên.",
+        "<strong>(c)</strong> Tam giác $S$-dây1-dây2 vuông tại $S$ nên $\\vec{B}_1 \\perp \\vec{B}_2$: $B_1 = 2{,}00\\,\\mu\\text{T}$, $B_2 = 0{,}50\\,\\mu\\text{T} \\Rightarrow B_S = \\sqrt{2{,}00^2 + 0{,}50^2} \\approx 2{,}06\\,\\mu\\text{T}$."
+      ]
+    },
+    {
+      "id": "28.61",
+      "code": "28.61(64)",
+      "type": "problem",
+      "source": "PH1026 PDF • Ch.28",
+      "difficulty": "trung-binh",
+      "tags": ["biot-savart", "luc-tu-day-dan"],
+      "title": "Lực từ tổng hợp của dây thẳng dài lên khung dây chữ nhật",
+      "statementVi": "Dây thẳng dài AB mang dòng $I_1 = 14{,}0\\,\\text{A}$. Khung chữ nhật cạnh $20{,}0\\,\\text{cm} \\times 10{,}0\\,\\text{cm}$ mang dòng $I_2 = 5{,}00\\,\\text{A}$ (cùng chiều kim đồng hồ) đặt đồng phẳng, cạnh gần cách dây $2{,}6\\,\\text{cm}$. Tính độ lớn và hướng lực từ tổng hợp tác dụng lên khung.",
+      "statementEn": "Long straight wire carries 14.0 A next to rectangular loop (20.0 cm x 10.0 cm, 5.00 A, closest side 2.6 cm). Find net magnetic force on loop.",
+      "answer": "$F_{\\text{net}} = 8{,}55 \\times 10^{-5}\\,\\text{N}$, hướng <strong>về phía dây dẫn AB</strong> (lực hút).",
+      "verified": true,
+      "relatedConcepts": ["ch28#biot-savart"],
+      "steps": [
+        "Hai cạnh bên $10{,}0\\,\\text{cm}$ chịu lực bằng nhau, ngược chiều nên triệt tiêu. Cạnh gần ($d_1 = 2{,}6\\,\\text{cm}$) cùng chiều dòng AB nên bị <strong>hút</strong>; cạnh xa ($d_2 = 12{,}6\\,\\text{cm}$) ngược chiều nên bị <strong>đẩy</strong>.",
+        "Tổng lực hút: $F = \\frac{\\mu_0 I_1 I_2 L}{2\\pi}\\left(\\frac{1}{d_1} - \\frac{1}{d_2}\\right) = (2\\times 10^{-7})(14)(5)(0{,}20)\\left(\\frac{1}{0{,}026} - \\frac{1}{0{,}126}\\right) \\approx 8{,}55 \\times 10^{-5}\\,\\text{N}$."
+      ]
+    },
+    {
+      "id": "28.69",
+      "code": "28.69(71)",
+      "type": "problem",
+      "source": "PH1026 PDF • Ch.28",
+      "difficulty": "trung-binh",
+      "tags": ["dinh-luat-ampere", "phan-bo-lien-tuc"],
+      "title": "Dây trụ đặc có mật độ dòng không đều J = αr",
+      "statementVi": "Một dây dẫn trụ dài bán kính $R$ mang tổng dòng $I$ với mật độ dòng $J(r) = \\alpha r$. <strong>(a)</strong> Biểu diễn hằng số $\\alpha$ theo $I$ và $R$. <strong>(b)</strong> Dùng định luật Ampère tính $B(r)$ với $r \\le R$ và $r \\ge R$.",
+      "statementEn": "Long cylindrical wire radius R carries total current I with J = alpha*r. (a) Express alpha in terms of I and R. (b) Find B(r) for r <= R and r >= R.",
+      "answer": "(a) $\\alpha = \\frac{3I}{2\\pi R^3}$; (b) $r \\le R: B = \\frac{\\mu_0 I r^2}{2\\pi R^3}$; $r \\ge R: B = \\frac{\\mu_0 I}{2\\pi r}$.",
+      "verified": true,
+      "relatedConcepts": ["ch28#ampere-law"],
+      "steps": [
+        "<strong>(a)</strong> $I = \\int_0^R (\\alpha r)(2\\pi r\\,dr) = \\frac{2\\pi\\alpha R^3}{3} \\Rightarrow \\alpha = \\frac{3I}{2\\pi R^3}$.",
+        "<strong>(b)</strong> Với $r \\le R$: $I_{\\text{enc}} = \\int_0^r \\alpha r'(2\\pi r'\\,dr') = I(r/R)^3 \\Rightarrow B(2\\pi r) = \\mu_0 I r^3/R^3 \\Rightarrow B = \\frac{\\mu_0 I r^2}{2\\pi R^3}$. Với $r \\ge R$: $B = \\frac{\\mu_0 I}{2\\pi r}$."
+      ]
+    },
+    {
+      "id": "28.73",
+      "code": "28.73(75)",
+      "type": "problem",
+      "source": "PH1026 PDF • Ch.28",
+      "difficulty": "trung-binh",
+      "tags": ["dinh-luat-ampere"],
+      "title": "Tìm vị trí ngoài ống đồng rỗng có cùng từ trường như tại r = 2a bên trong thành ống",
+      "statementVi": "Một ống đồng rỗng bán kính trong $a$, ngoài $3a$ mang dòng đều $I$ trên tiết diện. Tìm khoảng cách $r_{\\text{ngoài}} > 3a$ kể từ trục ống để cảm ứng từ $B$ bằng đúng cảm ứng từ tại bán kính $r = 2a$ trong thành ống.",
+      "statementEn": "Hollow copper cylinder inner radius a, outer 3a carries uniform current I. At what distance outside is B equal to B at radius 2a inside?",
+      "answer": "$r_{\\text{ngoài}} = \\frac{16}{3}a \\approx 5{,}33 a$.",
+      "verified": true,
+      "relatedConcepts": ["ch28#ampere-law"],
+      "steps": [
+        "Diện tích tiết diện đồng: $A = \\pi((3a)^2 - a^2) = 8\\pi a^2$. Dòng nằm trong vòng bán kính $2a$: $I_{\\text{enc}} = I\\frac{(2a)^2 - a^2}{8a^2} = \\frac{3}{8}I$.",
+        "Cảm ứng từ tại $2a$: $B(2a) = \\frac{\\mu_0 (3I/8)}{2\\pi(2a)} = \\frac{3\\mu_0 I}{32\\pi a}$. Cho bằng $B_{\\text{ngoài}} = \\frac{\\mu_0 I}{2\\pi r_{\\text{ngoài}}} \\Rightarrow r_{\\text{ngoài}} = \\frac{16}{3}a$."
+      ]
+    },
+    {
+      "id": "28.75",
+      "code": "28.75(77)",
+      "type": "problem",
+      "source": "PH1026 PDF • Ch.28",
+      "difficulty": "nang-cao",
+      "tags": ["dinh-luat-ampere", "phan-bo-lien-tuc"],
+      "title": "Dây trụ đặc có mật độ dòng parabol J(r) = (2I₀/πa²)[1 − (r/a)²]",
+      "statementVi": "Một dây dẫn trụ đặc bán kính $a$ có mật độ dòng $\\vec{J}(r) = \\frac{2I_0}{\\pi a^2}\\left[1 - (r/a)^2\\right]\\hat{k}$ với $r \\le a$. <strong>(a)</strong> Chứng minh tổng dòng là $I_0$. <strong>(b)</strong> Tìm $B$ khi $r \\ge a$. <strong>(c)–(d)</strong> Tìm $I_{\\text{enc}}(r)$ và $B(r)$ khi $r \\le a$; kiểm tra liên tục tại $r = a$.",
+      "statementEn": "Solid cylinder radius a with J = (2I0/pi a^2)[1 - (r/a)^2] k. (a) Show total current is I0. (b) B for r >= a. (c)-(d) I_enc and B for r <= a.",
+      "answer": "(b) $B = \\frac{\\mu_0 I_0}{2\\pi r}$; (c) $I_{\\text{enc}} = I_0\\left(\\frac{2r^2}{a^2} - \\frac{r^4}{a^4}\\right)$; (d) $B = \\frac{\\mu_0 I_0}{2\\pi a^2}\\left(2r - \\frac{r^3}{a^2}\\right)$ (khớp tại $r=a$).",
+      "verified": true,
+      "relatedConcepts": ["ch28#ampere-law"],
+      "steps": [
+        "<strong>(a) & (c)</strong> $I_{\\text{enc}}(r) = \\int_0^r \\frac{2I_0}{\\pi a^2}\\left(1 - \\frac{r'^2}{a^2}\\right)2\\pi r'\\,dr' = I_0\\left(\\frac{2r^2}{a^2} - \\frac{r^4}{a^4}\\right)$. Thay $r = a \\Rightarrow I_{\\text{tot}} = I_0(2-1) = I_0$.",
+        "<strong>(b) & (d)</strong> Chia cho $2\\pi r$: với $r \\le a$, $B = \\frac{\\mu_0 I_0}{2\\pi a^2}\\left(2r - \\frac{r^3}{a^2}\\right)$; với $r \\ge a$, $B = \\frac{\\mu_0 I_0}{2\\pi r}$. Tại $r = a$ cả hai đều cho $\\frac{\\mu_0 I_0}{2\\pi a}$."
+      ]
+    },
+    {
+      "id": "28.79",
+      "code": "28.79(81)",
+      "type": "problem",
+      "source": "PH1026 PDF • Ch.28",
+      "difficulty": "trung-binh",
+      "tags": ["dinh-luat-ampere"],
+      "title": "Từ trường của mặt phẳng dòng điện vô hạn (n dây trên đơn vị dài)",
+      "statementVi": "Các dây dẫn dài mang dòng $I$ theo chiều $+y$ xếp sát nhau trong mặt phẳng $xy$ thành mặt phẳng dòng vô hạn, mật độ $n$ dây trên mỗi đơn vị dài dọc trục $x$. Tìm độ lớn và hướng $\\vec{B}$ tại khoảng cách $a$ <strong>(a)</strong> bên dưới và <strong>(b)</strong> bên trên mặt dòng.",
+      "statementEn": "Infinite current sheet in xy-plane with current +y, n conductors per unit length along x. Find B (a) below and (b) above the sheet.",
+      "answer": "Đều, không phụ thuộc khoảng cách $a$: $B = \\frac{1}{2}\\mu_0 n I$; hướng $-x$ phía trên ($z>0$) và hướng $+x$ phía dưới ($z\\lt 0$).",
+      "verified": true,
+      "relatedConcepts": ["ch28#ampere-law"],
+      "steps": [
+        "Chọn vòng Ampère hình chữ nhật rộng $L$ dọc trục $x$, cắt xuyên qua mặt dòng với hai cạnh đối xứng ở $z = +a$ và $z = -a$.",
+        "Dòng xuyên qua vòng $I_{\\text{enc}} = n L I$. Theo đối xứng $2 B L = \\mu_0 n L I \\Rightarrow B = \\frac{1}{2}\\mu_0 n I$."
+      ]
+    },
+    {
+      "id": "28.81",
+      "code": "*28.81(83)",
+      "type": "problem",
+      "source": "PH1026 PDF • Ch.28",
+      "difficulty": "co-ban",
+      "tags": ["tu-truong"],
+      "title": "Mômen từ trung bình mỗi nguyên tử sắt từ độ từ hóa M",
+      "statementVi": "Một miếng sắt (Fe, $\\rho = 7{,}86 \\times 10^3\\,\\text{kg/m}^3$, $M_{\\text{Fe}} = 55{,}85\\,\\text{g/mol}$) có độ từ hóa $M = 6{,}50 \\times 10^4\\,\\text{A/m}$. Tính mômen lưỡng cực từ trung bình mỗi nguyên tử theo $\\text{A}\\cdot\\text{m}^2$ và theo magneton Bohr ($\\mu_B = 9{,}274 \\times 10^{-24}\\,\\text{A}\\cdot\\text{m}^2$).",
+      "statementEn": "Iron has magnetization M = 6.50e4 A/m. Find average magnetic dipole moment per atom in A.m^2 and Bohr magnetons.",
+      "answer": "$\\mu_{\\text{atom}} \\approx 7{,}67 \\times 10^{-25}\\,\\text{A}\\cdot\\text{m}^2 \\approx 0{,}0827\\,\\mu_B$.",
+      "verified": true,
+      "relatedConcepts": ["ch28#magnetization"],
+      "steps": [
+        "Mật độ nguyên tử sắt: $n = \\frac{\\rho N_A}{M_{\\text{Fe}}} = \\frac{(7{,}86\\times 10^3)(6{,}022\\times 10^{23})}{55{,}85\\times 10^{-3}} \\approx 8{,}475 \\times 10^{28}\\,\\text{m}^{-3}$.",
+        "Mômen từ trung bình: $\\mu = \\frac{M}{n} = \\frac{6{,}50\\times 10^4}{8{,}475\\times 10^{28}} \\approx 7{,}67 \\times 10^{-25}\\,\\text{A}\\cdot\\text{m}^2 = 0{,}0827\\,\\mu_B$."
+      ]
+    },
+    {
+      "id": "28.Q1",
+      "code": "Q1",
+      "type": "question",
+      "source": "PH1026 PDF • Ch.28 Questions",
+      "difficulty": "ly-thuyet",
+      "tags": ["biot-savart", "ly-thuyet-co-ban"],
+      "title": "Tại sao dây dẫn mang dòng không bị chính từ trường rất mạnh của nó đẩy đi?",
+      "statementVi": "Công thức $B = \\mu_0 I/(2\\pi r)$ cho thấy từ trường ngay sát dây dẫn cực lớn. Tại sao dây vẫn cân bằng mà không tự đẩy mình đi?",
+      "statementEn": "B = mu0 I / (2pi r) is huge near a wire. Why is the wire still at equilibrium?",
+      "answer": "Một vật không thể tự gây ngoại lực lên chính nó (định luật III Newton); các phần tử dòng trong dây đối xứng quanh trục hút nhau hướng vào tâm (hiệu ứng co thắt pinch), tổng lực bằng 0.",
+      "verified": true,
+      "relatedConcepts": ["ch28#biot-savart"],
+      "steps": [
+        "Các sợi dòng song song cùng chiều bên trong tiết diện dây hút nhau hướng xuyên tâm vào trục đối xứng, nên hợp lực lên toàn dây bằng 0."
+      ]
+    },
+    {
+      "id": "28.Q2",
+      "code": "Q2",
+      "type": "question",
+      "source": "PH1026 PDF • Ch.28 Questions",
+      "difficulty": "ly-thuyet",
+      "tags": ["dinh-luat-ampere", "ly-thuyet-co-ban"],
+      "title": "Công thức B = μ₀In có còn đúng cho solenoid tiết diện vuông không?",
+      "statementVi": "Công thức $B = \\mu_0 n I$ có còn đúng cho một ống solenoid rất dài có tiết diện hình vuông thay vì hình tròn không?",
+      "statementEn": "Is B = mu0 I n still valid for a long solenoid with square cross section?",
+      "answer": "<strong>Vẫn đúng</strong>, miễn là ống solenoid rất dài so với kích thước tiết diện ngang.",
+      "verified": true,
+      "relatedConcepts": ["ch28#ampere-law"],
+      "steps": [
+        "Khi chứng minh $B = \\mu_0 n I$ bằng vòng Ampère hình chữ nhật song song trục ống, ta không hề sử dụng giả thiết tiết diện tròn mà chỉ cần từ trường bên trong đều song song trục và bên ngoài xấp xỉ 0."
+      ]
+    },
+    {
+      "id": "28.Q3",
+      "code": "Q3",
+      "type": "question",
+      "source": "PH1026 PDF • Ch.28 Questions",
+      "difficulty": "ly-thuyet",
+      "tags": ["momen-tu", "ly-thuyet-co-ban"],
+      "title": "Thiết kế thí nghiệm đơn giản đo mômen từ của kim la bàn",
+      "statementVi": "Thiết kế thí nghiệm dùng ít dụng cụ nhất để đo mômen từ $\\mu$ của một kim la bàn.",
+      "statementEn": "Design an experimental setup to measure the magnetic moment of a compass needle using as little equipment as possible.",
+      "answer": "Cho kim la bàn dao động nhỏ quanh vị trí cân bằng trong từ trường Trái Đất $B_{\\text{ngang}}$ (đã biết) để đo chu kỳ $T = 2\\pi\\sqrt{I_{\\text{quán tính}}/(\\mu B_{\\text{ngang}})}$ (hoặc dùng 1 dây dẫn thẳng mang dòng $I$ tạo $B_{\\text{dây}}$ làm lệch kim góc $\\theta$ để xác định $B_{\\text{ngang}}$ trước).",
+      "verified": true,
+      "relatedConcepts": ["ch27#magnetic-force-wire"],
+      "steps": [
+        "Đo khối lượng $m$, chiều dài $L$ kim → tính mômen quán tính $I_{\\text{qt}} \\approx \\frac{1}{12}mL^2$. Đo chu kỳ dao động nhỏ $T$ bằng đồng hồ bấm giờ → suy ra $\\mu = \\frac{4\\pi^2 I_{\\text{qt}}}{T^2 B_{\\text{ngang}}}$."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "id": "ch19",
+  "number": "19",
+  "part": "th",
+  "title": "Nguyên lý Thứ nhất Nhiệt động lực học",
+  "titleEn": "The First Law of Thermodynamics",
+  "accent": "#EA580C",
+  "overview": "Phát biểu định luật bảo toàn năng lượng cho hệ nhiệt động: độ biến thiên nội năng ΔU = Q − W. Chương này phân tích công giãn nở trên đồ thị p–V, bốn đẳng quá trình kinh điển của khí lý tưởng và phương trình khí thực Van der Waals.",
+  "concepts": [
+    {
+      "id": "first-law",
+      "title": "Nguyên lý Thứ nhất Nhiệt động lực học & Công giãn nở",
+      "badge": "Bảo toàn năng lượng",
+      "summary": "Nội năng $U$ là <strong>hàm trạng thái</strong> (chỉ phụ thuộc trạng thái đầu–cuối, không phụ thuộc đường đi), còn nhiệt lượng $Q$ và công $W$ là <strong>hàm quá trình</strong> (phụ thuộc đường đi trên đồ thị $p$–$V$).",
+      "formulas": [
+        {
+          "id": "formula-first-law",
+          "label": "Nguyên lý I & Công cơ học do khí thực hiện",
+          "unit": "J (Joule)",
+          "latex": "\\Delta U = Q - W, \\qquad W = \\int_{V_1}^{V_2} p\\,dV, \\qquad \\Delta U_{\\text{khí lý tưởng}} = n C_V \\Delta T",
+          "notes": "Quy ước dấu theo giáo trình Young & Freedman: $Q > 0$ khi hệ <strong>nhận nhiệt</strong>; $W > 0$ khi hệ <strong>giãn nở sinh công</strong> ($V_2 > V_1$). Với chu trình khép kín: $\\Delta U_{\\text{chu trình}} = 0 \\Rightarrow W_{\\text{chu trình}} = Q_{\\text{tổng}}$.",
+          "appearsIn": [
+            { "chapterId": "ch20", "anchor": "", "label": "Tính hiệu suất chu trình động cơ (Ch.20)" },
+            { "chapterId": "ch25", "anchor": "emf-power", "label": "Tỏa nhiệt Joule & bảo toàn năng lượng (Ch.25)" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "four-processes",
+      "title": "Bốn đẳng quá trình cơ bản của khí lý tưởng",
+      "badge": "Bảng công thức ôn thi",
+      "summary": "Mối liên hệ nhiệt dung mol $C_P - C_V = R$ và hệ số đoạn nhiệt $\\gamma = C_P / C_V$ (đơn nguyên tử: $C_V = \\frac{3}{2}R, \\gamma = 1{,}67$; lưỡng nguyên tử: $C_V = \\frac{5}{2}R, \\gamma = 1{,}40$).",
+      "formulas": [
+        {
+          "id": "formula-processes",
+          "label": "Đẳng tích, Đẳng áp, Đẳng nhiệt & Đoạn nhiệt",
+          "unit": "J",
+          "latex": "\\begin{aligned} &\\text{Đẳng tích } (V=\\text{const}):\\; W = 0,\\; Q = \\Delta U = nC_V\\Delta T \\\\ &\\text{Đẳng áp } (p=\\text{const}):\\; W = p\\Delta V = nR\\Delta T,\\; Q = nC_P\\Delta T \\\\ &\\text{Đẳng nhiệt } (T=\\text{const}):\\; \\Delta U = 0,\\; Q = W = nRT\\ln(V_2/V_1) \\\\ &\\text{Đoạn nhiệt } (Q=0):\\; pV^\\gamma = \\text{const},\\; TV^{\\gamma-1} = \\text{const},\\; W = -\\Delta U = -nC_V\\Delta T \\end{aligned}",
+          "notes": "Trên đồ thị $p$–$V$, đường đoạn nhiệt luôn <strong>dốc hơn</strong> đường đẳng nhiệt tại cùng một giao điểm (vì $\\gamma > 1$).",
+          "appearsIn": [
+            { "chapterId": "ch20", "anchor": "", "label": "Ghép thành chu trình Carnot, Otto, Diesel, Stirling (Ch.20)" }
+          ]
+        }
+      ]
+    }
+  ],
+  "explanation": [
+    {
+      "title": "Chiến lược giải mọi bài toán chu trình p–V (Bài 19.48, 19.63, 19.64)",
+      "points": [
+        { "label": "1", "text": "Lập bảng 3 thông số $(p, V, T)$ cho từng đỉnh của chu trình bằng $pV = nRT$ và $TV^{\\gamma-1} = \\text{const}$." },
+        { "label": "2", "text": "Tính lần lượt $\\Delta U, W, Q$ cho từng quá trình nhỏ và kiểm tra điều kiện khép kín $\\sum \\Delta U = 0$." },
+        { "label": "3", "text": "Kiểm tra dấu nhanh: chu trình đi <strong>cùng chiều kim đồng hồ</strong> trên đồ thị $p$–$V$ có $W_{\\text{tổng}} > 0$ (động cơ); <strong>ngược chiều kim đồng hồ</strong> có $W_{\\text{tổng}} \\lt  0$ (máy lạnh)." }
+      ]
+    }
+  ],
+  "workedExamples": [
+    {
+      "id": "ch19-self-1",
+      "badge": "Ví dụ tự soạn",
+      "title": "So sánh công và nhiệt khi khí đơn nguyên tử giãn nở đẳng áp và đẳng nhiệt",
+      "problem": "$1{,}00\\,\\text{mol}$ khí lý tưởng đơn nguyên tử ở $T_1 = 300\\,\\text{K}$ giãn nở tăng gấp đôi thể tích ($V_2 = 2V_1$). Tính $W, \\Delta U, Q$ nếu quá trình là (a) đẳng nhiệt, (b) đẳng áp.",
+      "steps": [
+        "(a) Đẳng nhiệt: $\\Delta U = 0$; $Q = W = nRT_1\\ln 2 = (1)(8{,}314)(300)(0{,}6931) \\approx 1729\\,\\text{J}$.",
+        "(b) Đẳng áp: $T_2 = 2T_1 = 600\\,\\text{K} \\Rightarrow W = nR\\Delta T = 2494\\,\\text{J}$; $\\Delta U = \\frac{3}{2}nR\\Delta T = 3741\\,\\text{J}$; $Q = \\Delta U + W = 6235\\,\\text{J}$."
+      ],
+      "result": "Đẳng nhiệt: $W = Q = 1729\\,\\text{J}, \\Delta U = 0$; Đẳng áp: $W = 2494\\,\\text{J}, \\Delta U = 3741\\,\\text{J}, Q = 6235\\,\\text{J}$."
+    }
+  ],
+  "visualizations": {
+    "twoD": {
+      "module": "ch19-2d",
+      "title": "Biểu đồ p–V tương tác — 4 đẳng quá trình & Diện tích công W = ∫p dV",
+      "description": "Chọn loại quá trình (đẳng áp, đẳng nhiệt, đoạn nhiệt, đẳng tích), kéo thanh tỷ số thể tích V₂/V₁ và xem ngay diện tích công W, nhiệt Q và ΔU."
+    },
+    "threeD": {
+      "supported": true,
+      "module": "ch19-3d",
+      "title": "Mặt trạng thái p–V–T 3D của khí lý tưởng",
+      "description": "Xoay 360° quan sát bề mặt cong p = nRT/V với các đường đẳng nhiệt, đẳng áp, đẳng tích và đoạn nhiệt nổi bật trực tiếp trên mặt trạng thái."
+    }
+  },
+  "related": [
+    { "chapterId": "ch18", "anchor": "", "relation": "Kiến thức tiên quyết", "title": "Chương 18: Tính chất Nhiệt của Vật chất", "description": "Cung cấp phương trình pV = nRT và nhiệt dung mol C_V." },
+    { "chapterId": "ch20", "anchor": "", "relation": "Học tiếp theo • Tiên quyết", "title": "Chương 20: Nguyên lý II Nhiệt động lực học", "description": "Áp dụng Nguyên lý I cho các chu trình nhiệt động hoàn chỉnh và giới hạn hiệu suất Carnot." }
+  ]
+}

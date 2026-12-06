@@ -1,0 +1,203 @@
+{
+  "id": "ch21",
+  "number": "21",
+  "part": "em",
+  "title": "Điện tích và Điện trường",
+  "titleEn": "Electric Charge and Electric Field",
+  "accent": "#2563EB",
+  "overview": "Chương mở đầu của phần Điện từ học xây dựng khái niệm điện tích, định luật Coulomb cho lực tương tác tĩnh điện và khái niệm trường vật lý — cường độ điện trường E. Đây là nền tảng trực tiếp cho Định luật Gauss (Ch.22), Điện thế (Ch.23) và Dòng điện (Ch.25).",
+  "concepts": [
+    {
+      "id": "electric-charge",
+      "title": "Điện tích, Bảo toàn & Lượng tử hóa điện tích",
+      "badge": "Khái niệm nền tảng",
+      "summary": "Vật chất cấu tạo từ proton ($+e$), electron ($-e$) và neutron (trung hòa). Trong một hệ cô lập, tổng đại số điện tích luôn được bảo toàn và mọi điện tích tự do đều là bội nguyên của điện tích nguyên tố $e$.",
+      "formulas": [
+        {
+          "id": "charge-quantization",
+          "label": "Lượng tử hóa điện tích",
+          "unit": "C (Coulomb)",
+          "latex": "q = \\pm N e, \\quad e = 1{,}602 \\times 10^{-19}\\,\\text{C}",
+          "notes": "Với $N \\in \\mathbb{N}$. Vật dẫn (kim loại) có electron tự do di chuyển dễ dàng; vật cách điện (điện môi) giữ chặt electron quanh nguyên tử.",
+          "appearsIn": [
+            { "chapterId": "ch25", "anchor": "", "label": "Dòng điện & vận tốc trôi (Ch.25)" },
+            { "chapterId": "ch27", "anchor": "", "label": "Hạt mang điện trong từ trường (Ch.27)" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "coulomb-law",
+      "title": "Định luật Coulomb & Nguyên lý chồng chất lực điện",
+      "badge": "Định luật cơ bản",
+      "summary": "Độ lớn lực tương tác tĩnh điện giữa hai điện tích điểm đứng yên trong chân không tỷ lệ thuận với tích độ lớn hai điện tích và tỷ lệ nghịch với bình phương khoảng cách giữa chúng. Khi có nhiều điện tích, lực tổng hợp bằng tổng vectơ các lực thành phần.",
+      "formulas": [
+        {
+          "id": "formula-coulomb",
+          "label": "Định luật Coulomb (dạng vectơ)",
+          "unit": "N (Newton)",
+          "latex": "\\vec{F}_{12} = \\frac{1}{4\\pi\\varepsilon_0} \\frac{q_1 q_2}{r^2} \\hat{r}_{12}, \\quad k_e = \\frac{1}{4\\pi\\varepsilon_0} \\approx 8{,}988 \\times 10^9\\,\\text{N}\\cdot\\text{m}^2/\\text{C}^2",
+          "notes": "Hằng số điện môi chân không $\\varepsilon_0 = 8{,}854 \\times 10^{-12}\\,\\text{C}^2/(\\text{N}\\cdot\\text{m}^2)$. Hai điện tích cùng dấu đẩy nhau, trái dấu hút nhau.",
+          "appearsIn": [
+            { "chapterId": "ch22", "anchor": "", "label": "Suy ra Định luật Gauss (Ch.22)" },
+            { "chapterId": "ch23", "anchor": "", "label": "Thế năng tĩnh điện U (Ch.23)" },
+            { "chapterId": "ch27", "anchor": "", "label": "So sánh với lực Lorentz (Ch.27)" }
+          ]
+        },
+        {
+          "id": "formula-superposition",
+          "label": "Nguyên lý chồng chất lực điện",
+          "unit": "N",
+          "latex": "\\vec{F}_{\\text{net}} = \\sum_{i=1}^{n} \\vec{F}_i",
+          "notes": "Luôn chiếu lực lên các trục tọa độ $Ox, Oy$ trước khi cộng đại số — tránh cộng trực tiếp độ lớn khi các vectơ không cùng phương.",
+          "appearsIn": [
+            { "chapterId": "ch22", "anchor": "", "label": "Chồng chất điện trường hình học rỗng (Ch.22)" },
+            { "chapterId": "ch28", "anchor": "", "label": "Nguyên lý chồng chất từ trường (Ch.28)" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "electric-field",
+      "title": "Cường độ điện trường và Đường sức điện",
+      "badge": "Đại lượng trường",
+      "summary": "Cường độ điện trường $\\vec{E}$ tại một điểm đặc trưng cho tác dụng lực lên một đơn vị điện tích thử dương đặt tại điểm đó. Đường sức điện là đường cong tiếp tuyến với $\\vec{E}$ tại mọi điểm, đi ra từ điện tích dương, đi vào điện tích âm và không bao giờ cắt nhau.",
+      "formulas": [
+        {
+          "id": "formula-efield-def",
+          "label": "Định nghĩa cường độ điện trường & Điện trường điện tích điểm",
+          "unit": "N/C hoặc V/m",
+          "latex": "\\vec{E} = \\frac{\\vec{F}_0}{q_0} \\quad \\Longrightarrow \\quad \\vec{E}_{\\text{điểm}} = \\frac{1}{4\\pi\\varepsilon_0} \\frac{q}{r^2} \\hat{r}",
+          "notes": "Điện trường đều có các đường sức song song, cách đều nhau ($\\vec{E} = \\text{const}$). Hạt mang điện $q$, khối lượng $m$ trong điện trường chịu gia tốc $\\vec{a} = \\frac{q\\vec{E}}{m}$.",
+          "appearsIn": [
+            { "chapterId": "ch23", "anchor": "", "label": "Liên hệ E = -∇V & Ống CRT (Ch.23)" },
+            { "chapterId": "ch24", "anchor": "", "label": "Điện trường trong tụ phẳng (Ch.24)" },
+            { "chapterId": "ch25", "anchor": "", "label": "Định luật Ohm vi mô J = σE (Ch.25)" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "continuous-distribution",
+      "title": "Điện trường của phân bố điện tích liên tục",
+      "badge": "Tích phân vật lý",
+      "summary": "Với vật tích điện liên tục (thanh, vòng, đĩa, mặt phẳng), ta chia vật thành các phần tử vi phân $dq$ (dùng mật độ dài $\\lambda = dq/dl$, mật độ mặt $\\sigma = dq/dA$, mật độ khối $\\rho = dq/dV$) rồi tích phân từng thành phần $dE_x, dE_y, dE_z$.",
+      "formulas": [
+        {
+          "id": "formula-continuous",
+          "label": "Công thức tích phân tổng quát & Mặt phẳng tích điện vô hạn",
+          "unit": "N/C",
+          "latex": "\\vec{E} = \\frac{1}{4\\pi\\varepsilon_0} \\int \\frac{dq}{r^2}\\,\\hat{r}, \\qquad E_{\\text{mặt phẳng vô hạn}} = \\frac{|\\sigma|}{2\\varepsilon_0}",
+          "notes": "Điện trường của mặt phẳng vô hạn tích điện đều có độ lớn không phụ thuộc khoảng cách tới mặt phẳng, hướng vuông góc ra xa (nếu $\\sigma > 0$) hoặc hướng vào mặt phẳng (nếu $\\sigma \\lt  0$).",
+          "appearsIn": [
+            { "chapterId": "ch22", "anchor": "", "label": "Chứng minh nhanh bằng Định luật Gauss (Ch.22)" },
+            { "chapterId": "ch23", "anchor": "", "label": "Điện thế của thanh & đĩa tích điện (Ch.23)" },
+            { "chapterId": "ch24", "anchor": "", "label": "Hai bản tụ phẳng song song (Ch.24)" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dipole-quadrupole",
+      "title": "Lưỡng cực điện & Phân tích tiệm cận xa (Tứ cực)",
+      "badge": "Mở rộng quan trọng",
+      "summary": "Lưỡng cực điện gồm hai điện tích $+q$ và $-q$ cách nhau khoảng $d$, đặc trưng bởi vectơ mômen lưỡng cực $\\vec{p} = q\\vec{d}$ (hướng từ $-q$ sang $+q$). Khi khảo sát rất xa ($r \\gg a$), điện trường điện tích điểm giảm như $1/r^2$, lưỡng cực giảm như $1/r^3$, còn tứ cực giảm như $1/r^4$.",
+      "formulas": [
+        {
+          "id": "formula-dipole",
+          "label": "Mômen lưỡng cực, mômen ngẫu lực & thế năng trong điện trường đều",
+          "unit": "p: C·m | τ: N·m | U: J",
+          "latex": "\\vec{p} = q\\vec{d}, \\qquad \\vec{\\tau} = \\vec{p} \\times \\vec{E}, \\qquad U = -\\vec{p}\\cdot\\vec{E}",
+          "notes": "Khi $r \\gg a$, sử dụng khai triển nhị thức $(1 + z)^n \\approx 1 + nz + \\frac{n(n-1)}{2}z^2$ (với $|z| \\ll 1$) để tìm biểu thức gần đúng của trường.",
+          "appearsIn": [
+            { "chapterId": "ch24", "anchor": "", "label": "Phân cực lưỡng cực trong chất điện môi (Ch.24)" },
+            { "chapterId": "ch27", "anchor": "", "label": "Tương tự mômen từ τ = μ × B (Ch.27)" }
+          ]
+        }
+      ]
+    }
+  ],
+  "explanation": [
+    {
+      "title": "Cách tránh nhầm dấu khi tính lực và điện trường",
+      "points": [
+        { "label": "Bước 1", "text": "<strong>Tách riêng độ lớn và chiều:</strong> Dùng trị tuyệt đối $|q|$ để tính độ lớn $E_i$ hoặc $F_i$ trước." },
+        { "label": "Bước 2", "text": "<strong>Xác định chiều bằng hình vẽ:</strong> Điện trường hướng <em>ra xa</em> điện tích dương ($+$) và <em>hướng về</em> điện tích âm ($-$)." },
+        { "label": "Bước 3", "text": "<strong>Chiếu lên hệ trục $Oxy$:</strong> Chỉ gắn dấu $+$ hoặc $-$ khi chiếu từng vectơ lên trục tọa độ rồi mới cộng đại số." }
+      ]
+    },
+    {
+      "title": "Quy trình 4 bước giải bài toán tích phân phân bố liên tục",
+      "points": [
+        { "label": "1", "text": "Chọn hệ trục thuận tiện và biểu diễn phần tử điện tích $dq$ theo biến hình học ($\\lambda\\,dy$, $\\lambda a\\,d\\theta$, $\\sigma\\,dA$...)." },
+        { "label": "2", "text": "Xác định khoảng cách $r$ từ $dq$ đến điểm khảo sát và góc chiếu $\\cos\\theta, \\sin\\theta$ của $d\\vec{E}$." },
+        { "label": "3", "text": "Kiểm tra tính đối xứng để loại sớm các thành phần triệt tiêu nhau (nếu có)." },
+        { "label": "4", "text": "Lấy tích phân độc lập từng thành phần tọa độ: $E_x = \\int dE_x$ và $E_y = \\int dE_y$." }
+      ]
+    },
+    {
+      "title": "Khi nào được bỏ qua trọng lực trong bài toán chuyển động hạt?",
+      "points": [
+        { "label": "Vi mô", "text": "Với <strong>electron, proton</strong> trong điện trường cỡ hàng trăm $\\text{V/m}$ trở lên (như bài 21.83): lực điện $F_e = eE \\sim 10^{-16}\\,\\text{N}$ lớn hơn trọng lực $mg \\sim 10^{-26}\\,\\text{N}$ tới <strong>10 bậc độ lớn</strong> → được bỏ qua trọng lực." },
+        { "label": "Vĩ mô", "text": "Với <strong>giọt dầu, hạt tro, quả cầu kim loại</strong> (như bài 21.71): trọng lực cùng bậc với lực điện → bắt buộc phải giữ lại trong phương trình cân bằng." }
+      ]
+    }
+  ],
+  "workedExamples": [
+    {
+      "id": "self-ex-1",
+      "badge": "Ví dụ tự soạn",
+      "title": "Điện trường tổng hợp của hai điện tích điểm trái dấu trên trục Ox",
+      "problem": "Đặt hai điện tích điểm $q_1 = +4{,}0\\,\\text{nC}$ tại gốc tọa độ $O(0, 0)$ và $q_2 = -9{,}0\\,\\text{nC}$ tại $x = 0{,}30\\,\\text{m}$. Tìm vị trí trên trục $Ox$ nơi cường độ điện trường tổng hợp bằng không.",
+      "steps": [
+        "Gọi điểm cần tìm có tọa độ $x$. Để $\\vec{E}_1 + \\vec{E}_2 = \\vec{0}$, hai vectơ phải ngược chiều và có cùng độ lớn. Vì $q_1$ và $q_2$ trái dấu nên điểm triệt tiêu nằm <strong>ngoài đoạn nối hai điện tích</strong> và gần điện tích có độ lớn nhỏ hơn ($|q_1| \\lt  |q_2|$), tức là vùng $x \\lt  0$.",
+        "Đặt $d = |x| > 0$ (tọa độ $x = -d$). Khoảng cách tới $q_1$ là $d$, khoảng cách tới $q_2$ là $d + 0{,}30$. Ta có phương trình độ lớn: $\\frac{k_e |q_1|}{d^2} = \\frac{k_e |q_2|}{(d + 0{,}30)^2}$.",
+        "Khai căn hai vế (vì các khoảng cách dương): $\\frac{2}{d} = \\frac{3}{d + 0{,}30} \\Rightarrow 3d = 2d + 0{,}60 \\Rightarrow d = 0{,}60\\,\\text{m}$."
+      ],
+      "result": "Điểm có điện trường tổng hợp bằng không nằm tại $x = -0{,}60\\,\\text{m}$ (cách $q_1$ một đoạn $0{,}60\\,\\text{m}$ về phía âm trục $Ox$)."
+    }
+  ],
+  "visualizations": {
+    "twoD": {
+      "module": "ch21-2d",
+      "title": "Mô phỏng đường sức điện & vectơ cường độ điện trường 2D",
+      "description": "Kéo trực tiếp điện tích q₁, q₂ hoặc điểm khảo sát P trên màn hình để quan sát sự chồng chất vectơ E₁ + E₂ = E và hình dạng đường sức điện."
+    },
+    "threeD": {
+      "supported": true,
+      "module": "ch21-3d",
+      "title": "Trường vectơ điện trường E(x, y, z) trong không gian 3D",
+      "description": "Xoay, phóng to và chuyển đổi giữa 4 cấu hình kinh điển của Chương 21: Đơn cực, Lưỡng cực, Tứ cực điện (bài 21.77) và Thanh tích điện hữu hạn (bài 21.87)."
+    }
+  },
+  "related": [
+    {
+      "chapterId": "ch22",
+      "anchor": "",
+      "relation": "Học tiếp theo • Tiên quyết",
+      "title": "Chương 22: Định luật Gauss",
+      "description": "Dùng đối xứng hình học để tính nhanh điện trường của mặt cầu, mặt trụ và mặt phẳng vô hạn thay vì tích phân trực tiếp."
+    },
+    {
+      "chapterId": "ch23",
+      "anchor": "",
+      "relation": "Học tiếp theo • Tiên quyết",
+      "title": "Chương 23: Điện thế",
+      "description": "Tính đại lượng vô hướng V(r) dễ hơn nhiều rồi lấy đạo hàm E = -∇V để suy ngược lại cường độ điện trường."
+    },
+    {
+      "chapterId": "ch24",
+      "anchor": "",
+      "relation": "Ứng dụng trực tiếp",
+      "title": "Chương 24: Điện dung và Điện môi",
+      "description": "Áp dụng điện trường mặt phẳng vô hạn cho tụ điện phẳng và mô hình lưỡng cực điện cho sự phân cực của điện môi."
+    },
+    {
+      "chapterId": "ch27",
+      "anchor": "",
+      "relation": "Mở rộng tương tự",
+      "title": "Chương 27: Từ trường và Lực từ",
+      "description": "Mở rộng lực tác dụng lên hạt mang điện sang lực Lorentz F = q(E + v × B) và so sánh mômen lưỡng cực điện với mômen từ."
+    }
+  ]
+}

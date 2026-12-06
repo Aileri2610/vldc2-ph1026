@@ -1,0 +1,227 @@
+{
+  "chapterId": "ch25",
+  "sourceFile": "Assignments of Physics II - PH1026 - All - for printing.pdf",
+  "exercises": [
+    {
+      "id": "25.53",
+      "code": "25.53(57)",
+      "type": "problem",
+      "source": "PH1026 PDF • Ch.25",
+      "difficulty": "co-ban",
+      "tags": ["dong-dien", "dien-tro"],
+      "title": "Điện trở suất, cường độ dòng và vận tốc trôi trong thanh dẫn tải dòng lớn",
+      "statementVi": "Một dây dẫn tiết diện tròn đường kính $2{,}50\\,\\text{mm}$, dài $14{,}0\\,\\text{m}$ có điện trở $0{,}104\\,\\Omega$. <strong>(a)</strong> Tính điện trở suất $\\rho$. <strong>(b)</strong> Nếu điện trường trong dây là $1{,}28\\,\\text{V/m}$, tính cường độ dòng điện $I$. <strong>(c)</strong> Biết mật độ electron tự do $n = 8{,}5 \\times 10^{28}\\,\\text{m}^{-3}$, tìm vận tốc trôi $v_d$.",
+      "statementEn": "Circular conductor diameter 2.50 mm, length 14.0 m, R = 0.104 ohm. (a) Resistivity. (b) Current if E = 1.28 V/m. (c) Drift speed if n = 8.5e28 m^-3.",
+      "answer": "(a) $\\rho = 3{,}65 \\times 10^{-8}\\,\\Omega\\cdot\\text{m}$; (b) $I = 172\\,\\text{A}$; (c) $v_d = 2{,}58 \\times 10^{-3}\\,\\text{m/s}$.",
+      "verified": true,
+      "relatedConcepts": ["ch25#current-drift", "ch25#ohm-resistance"],
+      "steps": [
+        "<strong>(a)</strong> Tiết diện $A = \\pi(1{,}25\\times 10^{-3})^2 = 4{,}909 \\times 10^{-6}\\,\\text{m}^2 \\Rightarrow \\rho = \\frac{RA}{L} = \\frac{0{,}104 \\times 4{,}909\\times 10^{-6}}{14{,}0} \\approx 3{,}65 \\times 10^{-8}\\,\\Omega\\cdot\\text{m}$.",
+        "<strong>(b)</strong> $I = JA = \\frac{E}{\\rho}A = \\frac{1{,}28}{3{,}646\\times 10^{-8}}(4{,}909\\times 10^{-6}) \\approx 172\\,\\text{A}$ (hoặc $V = EL = 17{,}92\\,\\text{V} \\Rightarrow I = V/R = 172\\,\\text{A}$).",
+        "<strong>(c)</strong> $v_d = \\frac{I}{neA} = \\frac{172{,}3}{(8{,}5\\times 10^{28})(1{,}602\\times 10^{-19})(4{,}909\\times 10^{-6})} \\approx 2{,}58 \\times 10^{-3}\\,\\text{m/s}$."
+      ]
+    },
+    {
+      "id": "25.55",
+      "code": "25.55(59)",
+      "type": "problem",
+      "source": "PH1026 PDF • Ch.25",
+      "difficulty": "co-ban",
+      "tags": ["dien-tro", "suat-dien-dong"],
+      "title": "Đo điện trở trên mỗi mét dây mà không có ôm kế",
+      "statementVi": "Một nguồn điện đo hở mạch bằng vôn kế lý tưởng được $12{,}6\\,\\text{V}$. Khi mắc $20{,}0\\,\\text{m}$ dây nối tiếp ampe kế lý tưởng thì $I_1 = 7{,}00\\,\\text{A}$; khi thay bằng $40{,}0\\,\\text{m}$ dây thì $I_2 = 4{,}20\\,\\text{A}$. Tìm điện trở của $1\\,\\text{m}$ dây.",
+      "statementEn": "Battery open-circuit voltage is 12.6 V. With 20.0 m of wire I = 7.00 A; with 40.0 m of wire I = 4.20 A. Find resistance per meter of wire.",
+      "answer": "$R_0 = 0{,}0600\\,\\Omega/\\text{m}$ (và điện trở trong nguồn $r = 0{,}60\\,\\Omega$).",
+      "verified": true,
+      "relatedConcepts": ["ch25#emf-power"],
+      "steps": [
+        "Gọi $r$ là điện trở trong nguồn và $R_0$ là điện trở mỗi mét dây. Từ $\\mathcal{E} = I(r + L R_0)$:",
+        "Với $L_1 = 20\\,\\text{m}$: $r + 20 R_0 = 12{,}6 / 7{,}00 = 1{,}80\\,\\Omega$. Với $L_2 = 40\\,\\text{m}$: $r + 40 R_0 = 12{,}6 / 4{,}20 = 3{,}00\\,\\Omega$.",
+        "Trừ hai phương trình: $20 R_0 = 1{,}20\\,\\Omega \\Rightarrow R_0 = 0{,}0600\\,\\Omega/\\text{m}$."
+      ]
+    },
+    {
+      "id": "25.65",
+      "code": "25.65(69)",
+      "type": "problem",
+      "source": "PH1026 PDF • Ch.25",
+      "difficulty": "co-ban",
+      "tags": ["suat-dien-dong"],
+      "title": "Tìm suất điện động và điện trở trong của pin khi phát và khi nạp",
+      "statementVi": "Hiệu điện thế hai cực pin là $8{,}4\\,\\text{V}$ khi có dòng $1{,}50\\,\\text{A}$ đi từ cực âm sang cực dương bên trong pin (phát điện). Khi dòng $3{,}50\\,\\text{A}$ đi theo chiều ngược lại (nạp điện), hiệu điện thế là $9{,}4\\,\\text{V}$. Tìm <strong>(a)</strong> điện trở trong $r$ và <strong>(b)</strong> suất điện động $\\mathcal{E}$.",
+      "statementEn": "Terminal voltage is 8.4 V when 1.50 A flows - to + inside battery, and 9.4 V when 3.50 A flows in reverse. Find (a) internal resistance r and (b) emf.",
+      "answer": "(a) $r = 0{,}20\\,\\Omega$; (b) $\\mathcal{E} = 8{,}70\\,\\text{V}$.",
+      "verified": true,
+      "relatedConcepts": ["ch25#emf-power"],
+      "steps": [
+        "Khi phát điện: $\\mathcal{E} - 1{,}50 r = 8{,}4$. Khi nạp điện: $\\mathcal{E} + 3{,}50 r = 9{,}4$.",
+        "Trừ hai phương trình: $5{,}00 r = 1{,}0 \\Rightarrow r = 0{,}20\\,\\Omega$, suy ra $\\mathcal{E} = 8{,}4 + 1{,}50(0{,}20) = 8{,}70\\,\\text{V}$."
+      ]
+    },
+    {
+      "id": "25.59",
+      "code": "25.59(63)",
+      "type": "problem",
+      "source": "PH1026 PDF • Ch.25",
+      "difficulty": "trung-binh",
+      "tags": ["dien-tro", "phan-bo-lien-tuc"],
+      "title": "Điện trở của vật dẫn hình nón cụt cao h, hai bán kính r₁ và r₂",
+      "statementVi": "Một khối vật liệu điện trở suất $\\rho$ có dạng hình nón cụt đặc cao $h$, bán kính hai đáy phẳng là $r_1$ và $r_2$. <strong>(a)</strong> Tính điện trở giữa hai mặt đáy bằng cách chia thành các đĩa mỏng. <strong>(b)</strong> Kiểm tra kết quả khi $r_1 = r_2$.",
+      "statementEn": "Solid truncated cone of resistivity rho, height h, end radii r1 and r2. (a) Calculate resistance between flat ends. (b) Show agreement when r1 = r2.",
+      "answer": "(a) $R = \\frac{\\rho h}{\\pi r_1 r_2}$; (b) Khi $r_1 = r_2 = r$, $R = \\frac{\\rho h}{\\pi r^2} = \\frac{\\rho h}{A}$.",
+      "verified": true,
+      "relatedConcepts": ["ch25#ohm-resistance"],
+      "steps": [
+        "<strong>(a)</strong> Ở độ cao $x \\in [0, h]$, bán kính lát cắt thay đổi tuyến tính: $r(x) = r_1 + \\frac{r_2 - r_1}{h}x$. Điện trở đĩa mỏng bề dày $dx$: $dR = \\frac{\\rho\\,dx}{\\pi r(x)^2}$.",
+        "Tích phân từ $0$ đến $h$ (đặt $u = r(x)$, $du = \\frac{r_2-r_1}{h}dx$): $$R = \\frac{\\rho h}{\\pi(r_2 - r_1)}\\int_{r_1}^{r_2} \\frac{du}{u^2} = \\frac{\\rho h}{\\pi(r_2 - r_1)}\\left(\\frac{1}{r_1} - \\frac{1}{r_2}\\right) = \\frac{\\rho h}{\\pi r_1 r_2}$$",
+        "<strong>(b)</strong> Khi $r_1 = r_2 = r$, $R = \\frac{\\rho h}{\\pi r^2}$, trùng khớp hoàn toàn công thức hình trụ đều."
+      ]
+    },
+    {
+      "id": "25.61",
+      "code": "25.61(65)",
+      "type": "problem",
+      "source": "PH1026 PDF • Ch.25",
+      "difficulty": "trung-binh",
+      "tags": ["dong-dien", "dien-moi", "tu-dien"],
+      "title": "Dòng điện rò qua chất điện môi thực trong tụ điện phẳng",
+      "statementVi": "Hai bản tụ phẳng mang điện tích $+Q$ và $-Q$, giữa hai bản là chất điện môi có hằng số điện môi $K$ và điện trở suất $\\rho$. Chứng minh dòng điện rò chạy qua điện môi là $I = \\frac{Q}{K\\varepsilon_0 \\rho}$.",
+      "statementEn": "Parallel plates with +Q and -Q filled with dielectric of constant K and resistivity rho. Show leakage current is I = Q / (K eps0 rho).",
+      "answer": "$I = \\frac{V}{R} = \\frac{Q/C}{\\rho d/A} = \\frac{Q}{K\\varepsilon_0 \\rho}$ (độc lập với diện tích $A$ và khoảng cách $d$!).",
+      "verified": true,
+      "relatedConcepts": ["ch25#ohm-resistance", "ch24#dielectrics"],
+      "steps": [
+        "Điện dung tụ $C = \\frac{K\\varepsilon_0 A}{d} \\Rightarrow V = \\frac{Q}{C} = \\frac{Qd}{K\\varepsilon_0 A}$.",
+        "Điện trở khối điện môi giữa hai bản $R = \\frac{\\rho d}{A}$.",
+        "Suy ra dòng rò $I = \\frac{V}{R} = \\frac{Qd/(K\\varepsilon_0 A)}{\\rho d/A} = \\frac{Q}{K\\varepsilon_0\\rho}$."
+      ]
+    },
+    {
+      "id": "25.69",
+      "code": "25.69(73)",
+      "type": "problem",
+      "source": "PH1026 PDF • Ch.25",
+      "difficulty": "trung-binh",
+      "tags": ["dien-tro", "dong-dien"],
+      "title": "Mạch nối tiếp điện trở Ohm và nhiệt điện trở phi tuyến",
+      "statementVi": "Ắc quy ô tô $12{,}6\\,\\text{V}$ (điện trở trong không đáng kể) mắc nối tiếp với điện trở $R = 3{,}2\\,\\Omega$ và một thermistor phi tuyến có đặc tuyến $V = \\alpha I + \\beta I^2$ với $\\alpha = 3{,}8\\,\\Omega$, $\\beta = 1{,}3\\,\\Omega/\\text{A}$. Tính cường độ dòng điện $I$ qua điện trở $3{,}2\\,\\Omega$.",
+      "statementEn": "A 12.6-V battery (r = 0) in series with a 3.2-ohm resistor and a thermistor V = alpha*I + beta*I^2 (alpha = 3.8 ohm, beta = 1.3 ohm/A). Find current I.",
+      "pdfNote": "Lưu ý: Bài 25.71(75) ngay phía dưới trong trang 8 file PDF bị in trùng nguyên văn đề bài này.",
+      "answer": "$I = 1{,}42\\,\\text{A}$.",
+      "verified": true,
+      "relatedConcepts": ["ch25#ohm-resistance"],
+      "steps": [
+        "Định luật vòng Kirchhoff: $12{,}6 = IR + (\\alpha I + \\beta I^2) = 3{,}2 I + 3{,}8 I + 1{,}3 I^2$.",
+        "Đưa về phương trình bậc hai: $1{,}3 I^2 + 7{,}0 I - 12{,}6 = 0$.",
+        "Lấy nghiệm dương: $I = \\frac{-7{,}0 + \\sqrt{7{,}0^2 + 4(1{,}3)(12{,}6)}}{2(1{,}3)} \\approx 1{,}42\\,\\text{A}$."
+      ]
+    },
+    {
+      "id": "25.75",
+      "code": "25.75(79)",
+      "type": "problem",
+      "source": "PH1026 PDF • Ch.25",
+      "difficulty": "trung-binh",
+      "tags": ["suat-dien-dong", "cong-suat-dien"],
+      "title": "Cân bằng công suất trong mạch gồm hai nguồn đấu ngược cực",
+      "statementVi": "Trong mạch kín trang 9 PDF gồm $\\mathcal{E}_1 = 12{,}0\\,\\text{V}$ ($r_1 = 1{,}0\\,\\Omega$), $\\mathcal{E}_2 = 8{,}0\\,\\text{V}$ ($r_2 = 1{,}0\\,\\Omega$) đấu xung đối và điện trở ngoài $R = 8{,}0\\,\\Omega$. Tìm: <strong>(a)</strong> dòng điện $I$; <strong>(b)</strong> tổng công suất tỏa nhiệt; <strong>(c)</strong> nguồn nào chuyển hóa năng thành điện năng và công suất bao nhiêu; <strong>(d)</strong> nguồn nào được nạp và công suất bao nhiêu; <strong>(e)</strong> kiểm tra bảo toàn năng lượng.",
+      "statementEn": "Circuit with E1 = 12.0 V (r1 = 1.0 ohm), E2 = 8.0 V (r2 = 1.0 ohm) opposing, and R = 8.0 ohm. Find (a) I, (b) total Joule dissipation, (c) battery producing electrical energy, (d) battery being charged, (e) energy balance.",
+      "pdfNote": "Trong trang 9 PDF, phần chữ in nhầm '80-Ω' còn hình vẽ kèm theo ghi đúng 'R = 8.0 Ω' theo giáo trình Young & Freedman. Lời giải dùng R = 8.0 Ω.",
+      "answer": "(a) $I = 0{,}40\\,\\text{A}$; (b) $P_{\\text{nhiệt}} = 1{,}60\\,\\text{W}$; (c) Nguồn $\\mathcal{E}_1$ phát $4{,}80\\,\\text{W}$; (d) Nguồn $\\mathcal{E}_2$ nạp $3{,}20\\,\\text{W}$; (e) $4{,}80 = 1{,}60 + 3{,}20\\,\\text{W}$.",
+      "verified": true,
+      "relatedConcepts": ["ch25#emf-power"],
+      "steps": [
+        "<strong>(a)</strong> $\\mathcal{E}_1 > \\mathcal{E}_2$ nên dòng chạy theo chiều $\\mathcal{E}_1$: $I = \\frac{\\mathcal{E}_1 - \\mathcal{E}_2}{R + r_1 + r_2} = \\frac{12{,}0 - 8{,}0}{8{,}0 + 1{,}0 + 1{,}0} = 0{,}40\\,\\text{A}$.",
+        "<strong>(b)</strong> Tổng công suất tỏa nhiệt: $P_{\\text{nhiệt}} = I^2(R + r_1 + r_2) = (0{,}40)^2(10{,}0) = 1{,}60\\,\\text{W}$.",
+        "<strong>(c)–(e)</strong> Nguồn $\\mathcal{E}_1$ phát điện: $P_1 = \\mathcal{E}_1 I = 4{,}80\\,\\text{W}$. Nguồn $\\mathcal{E}_2$ nhận điện chuyển thành hóa năng: $P_2 = \\mathcal{E}_2 I = 3{,}20\\,\\text{W}$. Tổng phát $4{,}80\\,\\text{W} =$ tổng tiêu thụ $1{,}60 + 3{,}20 = 4{,}80\\,\\text{W}$."
+      ]
+    },
+    {
+      "id": "25.77",
+      "code": "25.77(83)",
+      "type": "problem",
+      "source": "PH1026 PDF • Ch.25",
+      "difficulty": "nang-cao",
+      "tags": ["dong-dien", "dien-the"],
+      "title": "Thí nghiệm Tolman–Stewart đo tỷ số |q|/m của hạt tải điện trong kim loại",
+      "statementVi": "Một thanh kim loại dài $L$ chuyển động có gia tốc đều $a$ sang phải; các hạt tải điện tự do bị trễ lại, sinh ra điện trường đều $E$ kéo chúng cùng gia tốc $a$. <strong>(a)</strong> Biểu diễn $|q|/m$ theo $E$ và $a$. <strong>(b)</strong> Biểu diễn $|q|/m$ theo hiệu điện thế $V_{bc}$ giữa hai đầu thanh. <strong>(c)</strong> Nếu hạt tải điện mang dấu âm, đầu nào ($b$ trái hay $c$ phải) có điện thế cao hơn? <strong>(d)</strong> Với $L = 0{,}50\\,\\text{m}$ và electron, cần gia tốc $a$ bao nhiêu để tạo $V = 1{,}0\\,\\text{mV}$?",
+      "statementEn": "Tolman-Stewart simplified model: metal rod of length L accelerated at a to the right. (a) Express |q|/m via E and a. (b) Via V_bc. (c) Which end is at higher potential for negative charges? (d) Acceleration needed for V = 1.0 mV with L = 0.50 m.",
+      "answer": "(a) $|q|/m = a/E$; (b) $|q|/m = aL/V$; (c) Đầu $c$ (bên phải) có điện thế cao hơn; (d) $a = 3{,}52 \\times 10^8\\,\\text{m/s}^2$.",
+      "verified": true,
+      "relatedConcepts": ["ch25#current-drift"],
+      "steps": [
+        "<strong>(a)–(b)</strong> Lực điện tạo gia tốc $a$: $|q|E = ma \\Rightarrow \\frac{|q|}{m} = \\frac{a}{E}$. Vì $E$ đều dọc thanh nên $V = EL \\Rightarrow \\frac{|q|}{m} = \\frac{aL}{V}$.",
+        "<strong>(c)</strong> Electron dồn về đầu trái $b$ (tích điện âm), để lại đầu phải $c$ tích điện dương → đầu $c$ có điện thế cao hơn.",
+        "<strong>(d)</strong> $a = \\frac{eV}{m_e L} = \\frac{(1{,}602\\times 10^{-19})(1{,}0\\times 10^{-3})}{(9{,}109\\times 10^{-31})(0{,}50)} \\approx 3{,}52 \\times 10^8\\,\\text{m/s}^2$ (rất lớn, nên thí nghiệm thực tế dùng cuộn dây rất dài quay nhanh rồi hãm đột ngột)."
+      ]
+    },
+    {
+      "id": "25.Q1",
+      "code": "Q1",
+      "type": "question",
+      "source": "PH1026 PDF • Ch.25 Questions",
+      "difficulty": "ly-thuyet",
+      "tags": ["dien-tro", "ly-thuyet-co-ban"],
+      "title": "Đặc tuyến I–V của điôt bán dẫn, điện môi, siêu dẫn và tế bào quang điện",
+      "statementVi": "Mô tả định tính đường đặc tuyến dòng–áp ($I$–$V$) của: (a) điôt bán dẫn; (b) chất điện môi; (c) chất siêu dẫn; (d) tế bào quang điện.",
+      "statementEn": "Describe qualitatively the I-V relationships for (a) semiconductor diode, (b) dielectric, (c) superconductor, (d) photocell.",
+      "answer": "(a) Bất đối xứng (dẫn mạnh theo chiều thuận vượt ngưỡng, gần như chặn chiều ngược); (b) $I \\approx 0$ cho tới điện áp đánh thủng; (c) $V = 0$ với mọi $I \\lt  I_c$; (d) Có dòng quang điện bão hòa khi $V$ đủ dương và triệt tiêu tại điện áp hãm $-V_h$.",
+      "verified": true,
+      "relatedConcepts": ["ch25#ohm-resistance"],
+      "steps": [
+        "Cả bốn đối tượng đều là <strong>phần tử phi tuyến (không tuân theo định luật Ohm)</strong>, khác với dây kim loại có đặc tuyến là đường thẳng qua gốc tọa độ."
+      ]
+    },
+    {
+      "id": "25.Q2",
+      "code": "Q2",
+      "type": "question",
+      "source": "PH1026 PDF • Ch.25 Questions",
+      "difficulty": "ly-thuyet",
+      "tags": ["dien-tro", "ly-thuyet-co-ban"],
+      "title": "Bản chất điện trở và nguyên nhân điện trở kim loại tăng theo nhiệt độ",
+      "statementVi": "Nguồn gốc của điện trở là gì? Giải thích tại sao điện trở của hầu hết kim loại tăng khi bị nung nóng.",
+      "statementEn": "What is the origin of resistance? Explain why resistance of most conductors increases when heated.",
+      "answer": "Điện trở sinh ra do electron tự do va chạm với các ion nút mạng tinh thể. Khi nhiệt độ tăng, biên độ dao động nhiệt của ion mạng tăng mạnh → xác suất va chạm tăng → thời gian bay tự do giảm → điện trở tăng.",
+      "verified": true,
+      "relatedConcepts": ["ch25#ohm-resistance"],
+      "steps": [
+        "Ở góc độ vi mô, điện trở suất $\\rho = \\frac{m_e}{n e^2 \\tau}$. Với kim loại, $n$ gần như không đổi nhưng thời gian giữa hai lần va chạm $\\tau$ giảm khi nhiệt độ tăng."
+      ]
+    },
+    {
+      "id": "25.Q3",
+      "code": "Q3",
+      "type": "question",
+      "source": "PH1026 PDF • Ch.25 Questions",
+      "difficulty": "ly-thuyet",
+      "tags": ["cong-suat-dien", "ly-thuyet-co-ban"],
+      "title": "Giải thích nghịch lý giữa P = I²R và P = U²/R",
+      "statementVi": "Công thức $P = I^2 R$ cho thấy công suất tỏa nhiệt tỷ lệ thuận với $R$, còn $P = U^2/R$ lại tỷ lệ nghịch với $R$. Giải thích nghịch lý này như thế nào?",
+      "statementEn": "P = I^2 R implies proportionality to R, while P = U^2/R shows inverse relationship. How to resolve this paradox?",
+      "answer": "Không mâu thuẫn: $P \\propto R$ chỉ đúng khi giữ dòng $I$ không đổi (mắc nối tiếp), còn $P \\propto 1/R$ chỉ đúng khi giữ hiệu điện thế $U$ không đổi (mắc song song).",
+      "verified": true,
+      "relatedConcepts": ["ch25#emf-power"],
+      "steps": [
+        "Hai công thức hoàn toàn tương đương qua $U = IR$; khi thay đổi $R$ thì ít nhất một trong hai đại lượng $I$ hoặc $U$ phải thay đổi theo cấu trúc mạch."
+      ]
+    },
+    {
+      "id": "25.Q4",
+      "code": "Q4",
+      "type": "question",
+      "source": "PH1026 PDF • Ch.25 Questions",
+      "difficulty": "ly-thuyet",
+      "tags": ["suat-dien-dong", "ly-thuyet-co-ban"],
+      "title": "Bản chất lực lạ đẩy điện tích bên trong pin, máy phát điện và tế bào quang điện",
+      "statementVi": "Lực nào đóng vai trò đẩy điện tích ngược chiều điện trường bên trong: (a) pin hóa học; (b) máy phát điện; (c) tế bào quang điện?",
+      "statementEn": "What force drives charge inside (a) a battery, (b) a generator, (c) a photocell?",
+      "answer": "(a) Lực hóa học (phản ứng oxy hóa – khử); (b) Lực từ Lorentz lên electron trong dây dẫn chuyển động trong từ trường; (c) Động năng từ photon ánh sáng (hiệu ứng quang điện / quang điện trong).",
+      "verified": true,
+      "relatedConcepts": ["ch25#emf-power"],
+      "steps": [
+        "Mọi nguồn suất điện động đều cần một <strong>lực lạ</strong> (không phải lực tĩnh điện) thực hiện công để duy trì sự chênh lệch điện thế giữa hai cực."
+      ]
+    }
+  ]
+}

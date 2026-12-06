@@ -1,0 +1,107 @@
+{
+  "id": "ch18",
+  "number": "18",
+  "part": "th",
+  "title": "Tính chất Nhiệt của Vật chất",
+  "titleEn": "Thermal Properties of Matter",
+  "accent": "#D97706",
+  "overview": "Mở đầu Phần II (Nhiệt học), chương này kết nối các đại lượng vĩ mô (áp suất p, thể tích V, nhiệt độ T) với chuyển động vi mô của phân tử qua phương trình trạng thái khí lý tưởng, thuyết động học phân tử, định luật phân bố đều năng lượng, thế Lennard-Jones và độ ẩm tương đối.",
+  "concepts": [
+    {
+      "id": "ideal-gas",
+      "title": "Phương trình trạng thái khí lý tưởng & Số mol",
+      "badge": "Phương trình nền tảng",
+      "summary": "Với khí loãng ở áp suất không quá cao, áp suất tuyệt đối $p$ (chú ý $p_{\\text{tuyệt đối}} = p_{\\text{đồng hồ}} + p_{\\text{khí quyển}}$), thể tích $V$ và nhiệt độ tuyệt đối $T$ (Kelvin) liên hệ qua phương trình Clapeyron–Mendeleev.",
+      "formulas": [
+        {
+          "id": "formula-ideal-gas",
+          "label": "Phương trình khí lý tưởng & Khối lượng riêng khí",
+          "unit": "R = 8,314 J/(mol·K) | k_B = 1,381×10⁻²³ J/K",
+          "latex": "p V = n R T = N k_B T, \\qquad \\rho = \\frac{p M}{R T}, \\qquad n = \\frac{m}{M} = \\frac{N}{N_A}",
+          "notes": "Luôn đổi nhiệt độ sang Kelvin ($T(\\text{K}) = t(^\\circ\\text{C}) + 273{,}15$) và cộng áp suất khí quyển ($1{,}013\\times 10^5\\,\\text{Pa}$) khi đề cho áp suất dư (gauge pressure).",
+          "appearsIn": [
+            { "chapterId": "ch19", "anchor": "", "label": "Tính công & đẳng quá trình (Ch.19)" },
+            { "chapterId": "ch20", "anchor": "", "label": "Phân tích các chu trình nhiệt động (Ch.20)" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kinetic-theory",
+      "title": "Thuyết động học phân tử & Định luật phân bố đều năng lượng",
+      "badge": "Liên hệ vi mô – vĩ mô",
+      "summary": "Nhiệt độ tuyệt đối $T$ tỷ lệ trực tiếp với động năng tịnh tiến trung bình của mỗi phân tử. Mỗi bậc tự do $i$ (tịnh tiến, quay, dao động) đóng góp trung bình $\\frac{1}{2}k_B T$ năng lượng.",
+      "formulas": [
+        {
+          "id": "formula-vrms",
+          "label": "Động năng trung bình, tốc độ căn quân phương v_rms & Nhiệt dung mol",
+          "unit": "v_rms: m/s | C_V: J/(mol·K)",
+          "latex": "K_{\\text{tb}} = \\frac{3}{2}k_B T, \\qquad v_{\\text{rms}} = \\sqrt{\\frac{3RT}{M}}, \\qquad C_V = \\frac{i}{2}R \\; (\\text{rắn 3D: } 3R; \\text{ rắn 2D: } 2R)",
+          "notes": "Thành phần vận tốc theo một trục: $(v_x)_{\\text{rms}} = v_{\\text{rms}}/\\sqrt{3} = \\sqrt{RT/M}$. Với tinh thể 2D (bài 18.77): 2 bậc tịnh tiến + 2 bậc thế năng đàn hồi $= 4$ bậc tự do $\\Rightarrow C = 2R$.",
+          "appearsIn": [
+            { "chapterId": "ch19", "anchor": "", "label": "Nội năng khí lý tưởng ΔU = n C_V ΔT (Ch.19)" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lennard-jones-humidity",
+      "title": "Thế tương tác Lennard-Jones & Độ ẩm tương đối (Điểm sương)",
+      "badge": "Tương tác phân tử & Chuyển pha",
+      "summary": "Tương tác giữa hai phân tử trung hòa (đẩy ở gần, hút Van der Waals ở xa) được mô tả bằng thế Lennard-Jones 6–12. Độ ẩm tương đối của không khí xác định qua tỷ số áp suất hơi bão hòa ở nhiệt độ điểm sương và nhiệt độ phòng.",
+      "formulas": [
+        {
+          "id": "formula-lj-rh",
+          "label": "Thế Lennard-Jones & Độ ẩm tương đối RH",
+          "unit": "U: J | RH: %",
+          "latex": "U(r) = U_0\\left[\\left(\\frac{R_0}{r}\\right)^{12} - 2\\left(\\frac{R_0}{r}\\right)^6\\right], \\qquad \\text{RH} = \\frac{p_{\\text{bão hòa}}(T_{\\text{sương}})}{p_{\\text{bão hòa}}(T_{\\text{phòng}})} \\times 100\\%",
+          "notes": "Vị trí cân bằng bền ($F = -dU/dr = 0$) nằm tại đáy giếng thế $r_2 = R_0$ với độ sâu $U(R_0) = -U_0$.",
+          "appearsIn": [
+            { "chapterId": "ch23", "anchor": "potential-energy", "label": "Tương tự quan hệ lực – thế F = -dU/dr (Ch.23)" }
+          ]
+        }
+      ]
+    }
+  ],
+  "explanation": [
+    {
+      "title": "3 lỗi sai phổ biến nhất khi giải bài tập Chương 18",
+      "points": [
+        { "label": "1", "text": "<strong>Quên cộng áp suất khí quyển:</strong> Khi đề cho <em>gauge pressure</em> (áp suất dư trên đồng hồ), luôn tính $p_{\\text{abs}} = p_{\\text{gauge}} + 1{,}013 \\times 10^5\\,\\text{Pa}$ (riêng hiệu áp suất $\\Delta p$ thì $p_{\\text{atm}}$ tự triệt tiêu)." },
+        { "label": "2", "text": "<strong>Quên đổi đơn vị khối lượng mol $M$:</strong> Trong công thức $v_{\\text{rms}} = \\sqrt{3RT/M}$, phải đổi $M$ từ $\\text{g/mol}$ sang <strong>$\\text{kg/mol}$</strong> (nhân $10^{-3}$)." },
+        { "label": "3", "text": "<strong>Nhầm $v_{\\text{rms}}$ với $(v_x)_{\\text{rms}}$:</strong> Tốc độ toàn phần là $\\sqrt{3RT/M}$, còn một thành phần trục $x$ nhỏ hơn $\\sqrt{3}$ lần." }
+      ]
+    }
+  ],
+  "workedExamples": [
+    {
+      "id": "ch18-self-1",
+      "badge": "Ví dụ tự soạn",
+      "title": "Tính tốc độ căn quân phương của phân tử Oxy ở 27 °C",
+      "problem": "Tính $v_{\\text{rms}}$ của phân tử khí $\\text{O}_2$ ($M = 32{,}0\\,\\text{g/mol}$) ở nhiệt độ $27{,}0^\\circ\\text{C}$.",
+      "steps": [
+        "Đổi $T = 27{,}0 + 273{,}15 = 300{,}15\\,\\text{K}$ và $M = 32{,}0 \\times 10^{-3}\\,\\text{kg/mol}$.",
+        "$v_{\\text{rms}} = \\sqrt{\\frac{3(8{,}314)(300{,}15)}{32{,}0\\times 10^{-3}}} \\approx 484\\,\\text{m/s}$."
+      ],
+      "result": "$v_{\\text{rms}} \\approx 484\\,\\text{m/s}$."
+    }
+  ],
+  "visualizations": {
+    "twoD": {
+      "module": "ch18-2d",
+      "title": "Đồ thị thế năng Lennard-Jones U(r), F(r) & Phân bố tốc độ Maxwell–Boltzmann",
+      "description": "Quan sát điểm U=0, điểm cân bằng F=0 (bài 18.69) hoặc đổi nhiệt độ T và khối lượng mol M xem đường cong Maxwell–Boltzmann dịch chuyển."
+    },
+    "threeD": {
+      "supported": true,
+      "module": "ch18-3d",
+      "title": "Hộp khí lý tưởng 3D — Chuyển động nhiệt phân tử & Piston di động",
+      "description": "Trượt thanh nhiệt độ T và thể tích V (piston lên xuống) để quan sát tốc độ va chạm phân tử 3D, tốc độ v_rms và áp suất p = nRT/V."
+    }
+  },
+  "related": [
+    { "chapterId": "ch19", "anchor": "", "relation": "Học tiếp theo • Tiên quyết", "title": "Chương 19: Nguyên lý I Nhiệt động lực học", "description": "Sử dụng phương trình trạng thái pV = nRT và nội năng khí lý tưởng để phân tích các quá trình." },
+    { "chapterId": "ch20", "anchor": "", "relation": "Học tiếp theo", "title": "Chương 20: Nguyên lý II Nhiệt động lực học", "description": "Áp dụng cho khí lý tưởng làm chất công tác trong chu trình Carnot, Otto, Diesel, Stirling." },
+    { "chapterId": "ch23", "anchor": "", "relation": "Mở rộng tương tự", "title": "Chương 23: Điện thế", "description": "Cùng mối liên hệ giữa lực bảo toàn và đạo hàm thế năng F = -dU/dr." }
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "chapterId": "ch19",
+  "sourceFile": "Assignments of Physics II - PH1026 - All - for printing.pdf",
+  "exercises": [
+    {
+      "id": "19.43",
+      "code": "19.43(41)",
+      "type": "problem",
+      "source": "PH1026 PDF • Ch.19",
+      "difficulty": "co-ban",
+      "tags": ["nguyen-ly-1-ndlh"],
+      "title": "Hàm trạng thái nội năng U và so sánh đường đi trên đồ thị p–V",
+      "statementVi": "Đưa hệ từ $a$ đến $b$ theo đường $acb$, hệ nhận $Q_{acb} = 90{,}0\\,\\text{J}$ và sinh công $W_{acb} = 60{,}0\\,\\text{J}$. <strong>(a)</strong> Tính $Q_{adb}$ nếu $W_{adb} = 15{,}0\\,\\text{J}$. <strong>(b)</strong> Đưa hệ từ $b$ về $a$ theo đường cong với $|W| = 35{,}0\\,\\text{J}$ (nén): hệ nhận hay tỏa nhiệt, bao nhiêu? <strong>(c)</strong> Nếu $U_a = 0$ và $U_d = 330\\,\\text{J}$ (lưu ý: nếu đề chuẩn là $U_d = 8{,}0\\,\\text{J}$), tính $Q_{ad}$ và $Q_{db}$.",
+      "statementEn": "System goes a->c->b with Q = 90 J, W = 60 J. (a) Q along adb if W = 15 J. (b) Return b->a with |W| = 35 J. (c) Heat in ad and db if Ua = 0, Ud = 330 J.",
+      "pdfNote": "Trong trang 26 PDF in Ud = 330 J (khác với một số bản gốc Ud = 8 J); lời giải dưới đây tính trực tiếp theo đúng số liệu Ud = 330 J của PDF.",
+      "answer": "(a) $Q_{adb} = 45{,}0\\,\\text{J}$; (b) Hệ <strong>tỏa</strong> $65{,}0\\,\\text{J}$ ($Q_{ba} = -65{,}0\\,\\text{J}$); (c) Với $U_d = 330\\,\\text{J}$: $Q_{ad} = 345\\,\\text{J}$, $Q_{db} = -300\\,\\text{J}$.",
+      "verified": true,
+      "relatedConcepts": ["ch19#first-law"],
+      "steps": [
+        "<strong>(a)</strong> $\\Delta U_{ab} = U_b - U_a = Q_{acb} - W_{acb} = 90{,}0 - 60{,}0 = +30{,}0\\,\\text{J}$. Theo đường $adb$: $Q_{adb} = \\Delta U_{ab} + W_{adb} = 30{,}0 + 15{,}0 = 45{,}0\\,\\text{J}$.",
+        "<strong>(b)</strong> Đường về $b\\to a$ là nén nên $W_{ba} = -35{,}0\\,\\text{J}$ và $\\Delta U_{ba} = -30{,}0\\,\\text{J} \\Rightarrow Q_{ba} = -30{,}0 + (-35{,}0) = -65{,}0\\,\\text{J}$ (tỏa nhiệt).",
+        "<strong>(c)</strong> Quá trình $db$ đẳng tích ($W_{db} = 0$) nên $W_{ad} = W_{adb} = 15{,}0\\,\\text{J}$. Với $U_a = 0, U_b = 30\\,\\text{J}, U_d = 330\\,\\text{J}$: $Q_{ad} = (U_d - U_a) + W_{ad} = 345\\,\\text{J}$ và $Q_{db} = U_b - U_d = -300\\,\\text{J}$."
+      ]
+    },
+    {
+      "id": "19.44",
+      "code": "19.44(42)",
+      "type": "problem",
+      "source": "PH1026 PDF • Ch.19",
+      "difficulty": "co-ban",
+      "tags": ["nguyen-ly-1-ndlh"],
+      "title": "Tính nhiệt lượng trên bốn cạnh ab, bc, ad, dc của chu trình chữ nhật",
+      "statementVi": "Hệ đi từ $a$ tới $c$ theo $abc$ ($W_{abc} = 450\\,\\text{J}$) hoặc $adc$ ($W_{adc} = 120\\,\\text{J}$), với $U_a = 150\\,\\text{J}, U_b = 240\\,\\text{J}, U_c = 680\\,\\text{J}, U_d = 330\\,\\text{J}$. Tính $Q$ cho 4 quá trình $ab, bc, ad, dc$ và cho biết hệ nhận hay tỏa nhiệt.",
+      "statementEn": "Paths abc (W=450 J) and adc (W=120 J) with Ua=150, Ub=240, Uc=680, Ud=330 J. Find Q for ab, bc, ad, dc.",
+      "answer": "$Q_{ab} = +90\\,\\text{J}$, $Q_{bc} = +890\\,\\text{J}$, $Q_{ad} = +300\\,\\text{J}$, $Q_{dc} = +350\\,\\text{J}$ (cả 4 quá trình đều <strong>nhận nhiệt</strong>).",
+      "verified": true,
+      "relatedConcepts": ["ch19#first-law"],
+      "steps": [
+        "Hai cạnh đứng $ab$ và $dc$ đẳng tích nên $W_{ab} = W_{dc} = 0 \\Rightarrow W_{bc} = 450\\,\\text{J}$, $W_{ad} = 120\\,\\text{J}$.",
+        "Áp dụng $Q = \\Delta U + W$: $Q_{ab} = 240 - 150 = 90\\,\\text{J}$; $Q_{bc} = (680 - 240) + 450 = 890\\,\\text{J}$; $Q_{ad} = (330 - 150) + 120 = 300\\,\\text{J}$; $Q_{dc} = 680 - 330 = 350\\,\\text{J}$."
+      ]
+    },
+    {
+      "id": "19.48",
+      "code": "19.48(46)",
+      "type": "problem",
+      "source": "PH1026 PDF • Ch.19",
+      "difficulty": "trung-binh",
+      "tags": ["nguyen-ly-1-ndlh", "dang-qua-trinh"],
+      "title": "Tổng công thực hiện trong chu trình acba (đẳng áp – đoạn nhiệt – đẳng tích)",
+      "statementVi": "$n = 3{,}00\\,\\text{mol}$ khí lý tưởng ($C_P = 29{,}1\\,\\text{J/mol}\\cdot\\text{K}$) thực hiện chu trình $a\\to c\\to b\\to a$: $ac$ đẳng áp, $cb$ đoạn nhiệt, $ba$ đẳng tích, với $T_a = 300\\,\\text{K}$, $T_c = 492\\,\\text{K}$, $T_b = 600\\,\\text{K}$. Tính tổng công $W$ của chu trình.",
+      "statementEn": "3 mol ideal gas (Cp = 29.1 J/mol.K) around cycle a->c (isobaric) ->b (adiabatic) ->a (isochoric), Ta=300 K, Tc=492 K, Tb=600 K. Find total work W.",
+      "answer": "$W = -1945\\,\\text{J}$ (chu trình ngược chiều kim đồng hồ → nhận công $1945\\,\\text{J}$).",
+      "verified": true,
+      "relatedConcepts": ["ch19#first-law", "ch19#four-processes"],
+      "steps": [
+        "Cả chu trình có $\\Delta U = 0 \\Rightarrow W = Q_{\\text{tổng}} = Q_{ac} + Q_{cb} + Q_{ba}$. Biết $Q_{cb} = 0$ (đoạn nhiệt) và $C_V = C_P - R = 20{,}79\\,\\text{J/(mol}\\cdot\\text{K)}$.",
+        "$W = n C_P (T_c - T_a) + n C_V (T_a - T_b) = 3(29{,}1)(192) + 3(20{,}79)(-300) \\approx 16762 - 18707 = -1945\\,\\text{J}$."
+      ]
+    },
+    {
+      "id": "19.55",
+      "code": "19.55(57)",
+      "type": "problem",
+      "source": "PH1026 PDF • Ch.19",
+      "difficulty": "co-ban",
+      "tags": ["nguyen-ly-1-ndlh"],
+      "title": "Nhiệt phản ứng của bọ cánh cứng pháo thủ châu Phi",
+      "statementVi": "Bọ pháo thủ trộn hai hóa chất làm nóng dung dịch từ $20^\\circ\\text{C}$ lên $100^\\circ\\text{C}$ ($c = 4{,}19\\times 10^3\\,\\text{J/kg}\\cdot\\text{K}$) và phun ra với tốc độ $19\\,\\text{m/s}$. Tính nhiệt phản ứng trên mỗi kg hóa chất.",
+      "statementEn": "Bombardier beetle heats chemical spray from 20 C to 100 C (c = 4.19e3 J/kg.K) and ejects it at 19 m/s. Find heat of reaction per kg.",
+      "answer": "$q = 3{,}35 \\times 10^5\\,\\text{J/kg}$ (động năng phun $181\\,\\text{J/kg}$ rất nhỏ so với nhiệt làm nóng!).",
+      "verified": true,
+      "relatedConcepts": ["ch19#first-law"],
+      "steps": [
+        "Nhiệt phản ứng trên $1\\,\\text{kg}$ cấp cho cả nhiệt làm nóng và động năng tia phun: $q = c\\Delta T + \\frac{1}{2}v^2 = (4190)(80) + \\frac{1}{2}(19)^2 = 335200 + 180{,}5 \\approx 3{,}35 \\times 10^5\\,\\text{J/kg}$."
+      ]
+    },
+    {
+      "id": "19.61",
+      "code": "19.61(63)",
+      "type": "problem",
+      "source": "PH1026 PDF • Ch.19",
+      "difficulty": "co-ban",
+      "tags": ["dang-qua-trinh", "nguyen-ly-1-ndlh"],
+      "title": "Tìm Q và ΔU khi khí đơn nguyên tử giãn nở sinh công 300 J theo 3 đẳng quá trình",
+      "statementVi": "Một khí lý tưởng đơn nguyên tử giãn nở chậm tăng gấp đôi thể tích và sinh công $W = 300\\,\\text{J}$. Tìm $Q$ và $\\Delta U$ nếu quá trình là: <strong>(a)</strong> đẳng nhiệt; <strong>(b)</strong> đoạn nhiệt; <strong>(c)</strong> đẳng áp.",
+      "statementEn": "Monatomic ideal gas expands to 2V doing 300 J work. Find Q and dU if (a) isothermal, (b) adiabatic, (c) isobaric.",
+      "answer": "(a) $\\Delta U = 0, Q = 300\\,\\text{J}$; (b) $Q = 0, \\Delta U = -300\\,\\text{J}$; (c) $\\Delta U = 450\\,\\text{J}, Q = 750\\,\\text{J}$.",
+      "verified": true,
+      "relatedConcepts": ["ch19#four-processes"],
+      "steps": [
+        "<strong>(a) Đẳng nhiệt:</strong> $\\Delta U = 0 \\Rightarrow Q = W = 300\\,\\text{J}$.",
+        "<strong>(b) Đoạn nhiệt:</strong> $Q = 0 \\Rightarrow \\Delta U = -W = -300\\,\\text{J}$.",
+        "<strong>(c) Đẳng áp (đơn nguyên tử $C_V = \\frac{3}{2}R$):</strong> $\\Delta U = \\frac{3}{2}nR\\Delta T = \\frac{3}{2}W = 450\\,\\text{J} \\Rightarrow Q = \\Delta U + W = 750\\,\\text{J}$."
+      ]
+    },
+    {
+      "id": "19.63",
+      "code": "19.63(65)",
+      "type": "problem",
+      "source": "PH1026 PDF • Ch.19",
+      "difficulty": "trung-binh",
+      "tags": ["dang-qua-trinh", "nguyen-ly-1-ndlh"],
+      "title": "Chu trình 3 bước của 0,250 mol khí O₂ (đẳng áp → nén đẳng nhiệt → làm lạnh đẳng tích)",
+      "statementVi": "$0{,}250\\,\\text{mol}$ khí $\\text{O}_2$ ($C_V = \\frac{5}{2}R$) ở $2{,}40\\times 10^5\\,\\text{Pa}, 355\\,\\text{K}$ thực hiện: (1) giãn đẳng áp lên $2V_1$; (2) nén đẳng nhiệt về $V_1$; (3) làm lạnh đẳng tích về $p_1$. Tính $W, Q, \\Delta U$ cho <strong>(a)</strong> bước 1, <strong>(b)</strong> bước 3 và <strong>(c)</strong> $\\Delta U$ của bước 2.",
+      "statementEn": "0.250 mol O2 at 2.40e5 Pa, 355 K: (1) isobaric expansion to 2V1, (2) isothermal compression to V1, (3) isochoric cooling to p1. Find W, Q, dU.",
+      "answer": "(a) $W_1 = 738\\,\\text{J}$, $Q_1 = 2583\\,\\text{J}$, $\\Delta U_1 = 1845\\,\\text{J}$; (b) $W_3 = 0$, $Q_3 = \\Delta U_3 = -1845\\,\\text{J}$; (c) $\\Delta U_2 = 0$.",
+      "verified": true,
+      "relatedConcepts": ["ch19#four-processes"],
+      "steps": [
+        "<strong>(a)</strong> Giãn đẳng áp lên $2V_1 \\Rightarrow T_2 = 2T_1 = 710\\,\\text{K}$. $W_1 = nR\\Delta T = 738\\,\\text{J}$; $\\Delta U_1 = \\frac{5}{2}nR\\Delta T = 1845\\,\\text{J}$; $Q_1 = \\frac{7}{2}nR\\Delta T = 2583\\,\\text{J}$.",
+        "<strong>(b)–(c)</strong> Bước 2 đẳng nhiệt nên $\\Delta U_2 = 0$ ($T_3 = 710\\,\\text{K}$). Bước 3 đẳng tích từ $710\\,\\text{K}$ về $355\\,\\text{K}$: $W_3 = 0$, $Q_3 = \\Delta U_3 = -1845\\,\\text{J}$."
+      ]
+    },
+    {
+      "id": "19.64",
+      "code": "19.64(66)",
+      "type": "problem",
+      "source": "PH1026 PDF • Ch.19",
+      "difficulty": "trung-binh",
+      "tags": ["dang-qua-trinh"],
+      "title": "Chu trình 3 bước của 0,150 mol khí N₂ (nén đẳng áp → giãn đoạn nhiệt → đun đẳng tích)",
+      "statementVi": "$0{,}150\\,\\text{mol}$ khí $\\text{N}_2$ ($\\gamma = 1{,}40$) ở $p_1 = 1{,}80\\times 10^5\\,\\text{Pa}, T_1 = 300\\,\\text{K}$: (1) nén đẳng áp còn $V_1/2$; (2) giãn đoạn nhiệt về $V_1$; (3) đun đẳng tích về $p_1$. <strong>(a)</strong> Vẽ sơ đồ $p$–$V$. <strong>(b)</strong> Tính nhiệt độ đầu và cuối quá trình giãn đoạn nhiệt. <strong>(c)</strong> Tính áp suất cực tiểu.",
+      "statementEn": "0.150 mol N2 at 1.80e5 Pa, 300 K: isobaric compression to V1/2, adiabatic expansion to V1, isochoric heating to p1. Find temperatures and minimum pressure.",
+      "answer": "(b) $T_2 = 150\\,\\text{K}$, $T_3 = 114\\,\\text{K}$; (c) $p_{\\min} = p_3 = 6{,}82 \\times 10^4\\,\\text{Pa}$.",
+      "verified": true,
+      "relatedConcepts": ["ch19#four-processes"],
+      "steps": [
+        "Nén đẳng áp xuống $V_1/2 \\Rightarrow T_2 = T_1/2 = 150\\,\\text{K}$.",
+        "Giãn đoạn nhiệt từ $V_1/2$ lên $V_1$: $T_3 = T_2(1/2)^{\\gamma-1} = 150(0{,}5)^{0{,}40} \\approx 113{,}7\\,\\text{K}$; $p_3 = p_2(1/2)^\\gamma = (1{,}80\\times 10^5)(0{,}5)^{1{,}40} \\approx 6{,}82 \\times 10^4\\,\\text{Pa}$."
+      ]
+    },
+    {
+      "id": "19.65",
+      "code": "19.65(67)",
+      "type": "problem",
+      "source": "PH1026 PDF • Ch.19",
+      "difficulty": "trung-binh",
+      "tags": ["dang-qua-trinh", "nguyen-ly-1-ndlh"],
+      "title": "Tính W, Q, ΔU cho cả ba quá trình của bài 19.64",
+      "statementVi": "Dùng số liệu và chu trình của bài 19.64(66), tính $W, Q, \\Delta U$ cho: <strong>(a)</strong> nén đẳng áp; <strong>(b)</strong> giãn đoạn nhiệt; <strong>(c)</strong> đun nóng đẳng tích.",
+      "statementEn": "Using 19.64(66), compute W, Q, dU for each of the three processes.",
+      "answer": "(a) $W = -187\\,\\text{J}, \\Delta U = -468\\,\\text{J}, Q = -655\\,\\text{J}$; (b) $Q = 0, \\Delta U = -113\\,\\text{J}, W = +113\\,\\text{J}$; (c) $W = 0, Q = \\Delta U = +581\\,\\text{J}$.",
+      "verified": true,
+      "relatedConcepts": ["ch19#four-processes"],
+      "steps": [
+        "Dùng $nR = 0{,}150(8{,}314) = 1{,}247\\,\\text{J/K}$ và $nC_V = 2{,}5 nR = 3{,}118\\,\\text{J/K}$:",
+        "(a) $W_1 = nR(150-300) = -187\\,\\text{J}$; $\\Delta U_1 = -468\\,\\text{J}$; $Q_1 = -655\\,\\text{J}$.",
+        "(b) $Q_2 = 0$; $\\Delta U_2 = nC_V(113{,}7 - 150) = -113\\,\\text{J}$; $W_2 = +113\\,\\text{J}$.",
+        "(c) $W_3 = 0$; $Q_3 = \\Delta U_3 = nC_V(300 - 113{,}7) = +581\\,\\text{J}$ (kiểm tra khép kín: $-468 - 113 + 581 = 0$)."
+      ]
+    },
+    {
+      "id": "19.69",
+      "code": "19.69(69)",
+      "type": "problem",
+      "source": "PH1026 PDF • Ch.19",
+      "difficulty": "nang-cao",
+      "tags": ["nguyen-ly-1-ndlh", "khi-ly-tuong"],
+      "title": "Công giãn nở đẳng nhiệt của khí thực Van der Waals (Etan C₂H₆)",
+      "statementVi": "Phương trình khí thực Van der Waals: $\\left(p + \\frac{an^2}{V^2}\\right)(V - nb) = nRT$. <strong>(a)</strong> Tính công giãn nở đẳng nhiệt từ $V_1$ đến $V_2$. <strong>(b)</strong> Tính công cho $1{,}80\\,\\text{mol}$ khí etan ($a = 0{,}554\\,\\text{J}\\cdot\\text{m}^3/\\text{mol}^2$, $b = 6{,}38\\times 10^{-5}\\,\\text{m}^3/\\text{mol}$) giãn từ $2{,}00\\times 10^{-3}\\,\\text{m}^3$ đến $4{,}00\\times 10^{-3}\\,\\text{m}^3$ ở $300\\,\\text{K}$ theo (i) Van der Waals và (ii) khí lý tưởng. <strong>(c)</strong> Giải thích sự chênh lệch.",
+      "statementEn": "Van der Waals gas isothermal expansion work from V1 to V2; compare with ideal gas for 1.80 mol ethane at 300 K.",
+      "answer": "(a) $W = nRT\\ln\\left(\\frac{V_2 - nb}{V_1 - nb}\\right) + a n^2\\left(\\frac{1}{V_2} - \\frac{1}{V_1}\\right)$; (b) $W_{\\text{VdW}} = 2798\\,\\text{J}$, $W_{\\text{lý tưởng}} = 3112\\,\\text{J}$ (chênh $314\\,\\text{J} \\approx 10\\%$); (c) $W_{\\text{lý tưởng}}$ lớn hơn do lực hút phân tử $a$ cản trở giãn nở.",
+      "verified": true,
+      "relatedConcepts": ["ch19#first-law"],
+      "steps": [
+        "Rút $p = \\frac{nRT}{V-nb} - \\frac{an^2}{V^2}$ rồi tích phân $W = \\int_{V_1}^{V_2} p\\,dV = nRT\\ln\\left(\\frac{V_2 - nb}{V_1 - nb}\\right) + an^2\\left(\\frac{1}{V_2} - \\frac{1}{V_1}\\right)$.",
+        "Thay số: $W_{\\text{lý tưởng}} = 3112\\,\\text{J}$, còn $W_{\\text{VdW}} = 3247 - 449 = 2798\\,\\text{J}$ (chênh lệch ~10%, khá đáng kể ở mật độ cao)."
+      ]
+    }
+  ]
+}

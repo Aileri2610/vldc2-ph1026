@@ -1,0 +1,115 @@
+{
+  "id": "ch29",
+  "number": "29",
+  "part": "em",
+  "title": "Cảm ứng Điện từ",
+  "titleEn": "Electromagnetic Induction",
+  "accent": "#C026D3",
+  "overview": "Từ trường biến thiên theo thời gian sinh ra suất điện động cảm ứng và điện trường xoáy. Chương này trình bày Định luật Faraday, Quy tắc Lenz, suất điện động chuyển động của thanh/khung dẫn và dòng điện dịch hoàn thiện hệ phương trình Maxwell.",
+  "concepts": [
+    {
+      "id": "faraday-lenz",
+      "title": "Từ thông, Định luật Faraday & Quy tắc Lenz",
+      "badge": "Phương trình Maxwell thứ ba",
+      "summary": "Suất điện động cảm ứng trong một mạch kín tỷ lệ với tốc độ biến thiên từ thông qua mạch; chiều dòng cảm ứng luôn chống lại sự biến thiên từ thông sinh ra nó (bảo toàn năng lượng).",
+      "formulas": [
+        {
+          "id": "formula-faraday",
+          "label": "Từ thông & Định luật cảm ứng Faraday (N vòng dây)",
+          "unit": "Φ_B: Wb | ε: V",
+          "latex": "\\Phi_B = \\iint_S \\vec{B}\\cdot d\\vec{A}, \\qquad \\mathcal{E} = -N\\frac{d\\Phi_B}{dt}",
+          "notes": "Nếu mạch có điện trở tổng $R$, dòng cảm ứng tức thời là $i(t) = |\\mathcal{E}|/R$.",
+          "appearsIn": [
+            { "chapterId": "ch30", "anchor": "", "label": "Tự cảm ε_L = -L di/dt (Ch.30)" },
+            { "chapterId": "ch31-32", "anchor": "", "label": "Lan truyền sóng điện từ (Ch.31–32)" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "motional-emf",
+      "title": "Suất điện động chuyển động & Lực hãm từ",
+      "badge": "Ứng dụng cơ – điện",
+      "summary": "Thanh dẫn dài $L$ chuyển động vuông góc với từ trường đều $\\vec{B}$ sinh ra suất điện động $\\mathcal{E} = BLv$. Khi mạch kín, dòng cảm ứng chịu lực từ ngược chiều chuyển động (phanh từ), dẫn đến vận tốc giới hạn.",
+      "formulas": [
+        {
+          "id": "formula-motional",
+          "label": "Thanh tịnh tiến, thanh quay quanh đầu & lực hãm từ",
+          "unit": "ε: V | F: N",
+          "latex": "\\mathcal{E}_{\\text{tịnh tiến}} = B L v, \\qquad \\mathcal{E}_{\\text{quay quanh đầu}} = \\frac{1}{2} B \\omega L^2, \\qquad F_{\\text{hãm}} = \\frac{B^2 L^2 v}{R}",
+          "notes": "Với thanh trượt chịu ngoại lực không đổi $F$ (bài 29.55): vận tốc giới hạn $v_t = \\frac{FR}{B^2 L^2}$.",
+          "appearsIn": [
+            { "chapterId": "ch27", "anchor": "lorentz-force", "label": "Giải thích vi mô bằng lực Lorentz (Ch.27)" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "induced-efield-displacement",
+      "title": "Điện trường cảm ứng (xoáy) & Dòng điện dịch Maxwell",
+      "badge": "Hoàn thiện hệ Maxwell",
+      "summary": "Từ trường biến thiên tạo ra điện trường xoáy không thế ($\\oint \\vec{E}\\cdot d\\vec{l} = -d\\Phi_B/dt \\neq 0$, đường sức khép kín). Tương xứng lại, điện trường biến thiên trong tụ điện tương đương với dòng điện dịch $i_D$.",
+      "formulas": [
+        {
+          "id": "formula-induced-e-disp",
+          "label": "Điện trường xoáy & Mật độ dòng điện dịch",
+          "unit": "E: V/m | j_D: A/m²",
+          "latex": "\\oint \\vec{E}\\cdot d\\vec{l} = -\\frac{d\\Phi_B}{dt}, \\qquad j_D = \\varepsilon \\frac{\\partial E}{\\partial t} = K\\varepsilon_0\\frac{\\partial E}{\\partial t}",
+          "notes": "Trong vùng trụ từ trường đều $B(t)$ bán kính $R$ (bài 29.67): bên trong ($r\\lt R$), $E = \\frac{r}{2}\\left|\\frac{dB}{dt}\\right|$ tiếp tuyến đường tròn.",
+          "appearsIn": [
+            { "chapterId": "ch31-32", "anchor": "", "label": "Phương trình sóng điện từ Maxwell (Ch.31–32)" }
+          ]
+        }
+      ]
+    }
+  ],
+  "explanation": [
+    {
+      "title": "3 bước xác định chiều dòng cảm ứng bằng Quy tắc Lenz",
+      "points": [
+        { "label": "1", "text": "Xác định chiều của từ trường ngoài $\\vec{B}$ và xem từ thông $\\Phi_B$ đang <strong>tăng</strong> hay <strong>giảm</strong>." },
+        { "label": "2", "text": "Chọn chiều từ trường cảm ứng $\\vec{B}_{\\text{ind}}$: <strong>ngược chiều $\\vec{B}$</strong> nếu $\\Phi_B$ tăng; <strong>cùng chiều $\\vec{B}$</strong> nếu $\\Phi_B$ giảm." },
+        { "label": "3", "text": "Dùng quy tắc nắm tay phải (ngón cái chỉ theo $\\vec{B}_{\\text{ind}}$) → bốn ngón khum chỉ chiều dòng cảm ứng $i_{\\text{ind}}$." }
+      ]
+    },
+    {
+      "title": "Phân biệt Điện trường tĩnh (Ch.21) và Điện trường cảm ứng xoáy (Ch.29)",
+      "points": [
+        { "label": "Điện trường tĩnh", "text": "Sinh ra bởi điện tích đứng yên; đường sức hở (từ $+$ đến $-$); lực thế ($\\oint \\vec{E}\\cdot d\\vec{l} = 0$); định nghĩa được điện thế $V$." },
+        { "label": "Điện trường xoáy", "text": "Sinh ra bởi từ trường biến thiên $dB/dt$; đường sức <strong>khép kín</strong>; không phải trường thế ($\\oint \\vec{E}\\cdot d\\vec{l} = -d\\Phi_B/dt \\neq 0$)." }
+      ]
+    }
+  ],
+  "workedExamples": [
+    {
+      "id": "ch29-self-1",
+      "badge": "Ví dụ tự soạn",
+      "title": "Suất điện động và dòng cảm ứng trong vòng dây đặt trong từ trường giảm đều",
+      "problem": "Một cuộn dây $N = 100$ vòng, diện tích $A = 0{,}020\\,\\text{m}^2$, điện trở $R = 5{,}0\\,\\Omega$ đặt vuông góc từ trường $B$ giảm đều từ $0{,}60\\,\\text{T}$ xuống $0$ trong $0{,}20\\,\\text{s}$. Tính $|\\mathcal{E}|$ và $I$.",
+      "steps": [
+        "Tốc độ biến thiên cảm ứng từ: $\\left|\\frac{dB}{dt}\\right| = \\frac{0{,}60}{0{,}20} = 3{,}0\\,\\text{T/s}$.",
+        "Suất điện động cảm ứng: $|\\mathcal{E}| = N A \\left|\\frac{dB}{dt}\\right| = 100(0{,}020)(3{,}0) = 6{,}0\\,\\text{V}$.",
+        "Cường độ dòng cảm ứng: $I = |\\mathcal{E}|/R = 6{,}0 / 5{,}0 = 1{,}2\\,\\text{A}$."
+      ],
+      "result": "$|\\mathcal{E}| = 6{,}0\\,\\text{V}$, $I = 1{,}2\\,\\text{A}$."
+    }
+  ],
+  "visualizations": {
+    "twoD": {
+      "module": "ch29-2d",
+      "title": "Mô phỏng thanh dẫn trượt trên ray & Đồ thị vận tốc giới hạn v(t)",
+      "description": "Chỉnh ngoại lực F, cảm ứng từ B và điện trở R (mô phỏng trực tiếp bài 29.55) để quan sát dòng cảm ứng Lenz, lực hãm và đường cong v(t) tiệm cận v_t."
+    },
+    "threeD": {
+      "supported": true,
+      "module": "ch29-3d",
+      "title": "Khung dây quay 3D trong từ trường đều — Máy phát điện xoay chiều",
+      "description": "Quan sát góc quay θ giữa vectơ diện tích A và từ trường B trong 3D, đồng thời theo dõi sự biến thiên tức thời của Φ_B(t) và suất điện động ε(t)."
+    }
+  },
+  "related": [
+    { "chapterId": "ch28", "anchor": "", "relation": "Kiến thức tiên quyết", "title": "Chương 28: Nguồn gốc Từ trường", "description": "Từ trường của dây dẫn thẳng dài tạo từ thông biến thiên khi kéo khung dây (bài 29.49, 29.61)." },
+    { "chapterId": "ch30", "anchor": "", "relation": "Mở rộng trực tiếp", "title": "Chương 30: Độ tự cảm", "description": "Khi từ thông biến thiên do chính dòng điện trong cuộn dây thay đổi → hiện tượng tự cảm." },
+    { "chapterId": "ch31-32", "anchor": "", "relation": "Học tiếp theo", "title": "Chương 31 & 32: Dao động & Sóng ĐT", "description": "Kết hợp định luật Faraday và dòng dịch Maxwell dẫn ra phương trình sóng điện từ." }
+  ]
+}

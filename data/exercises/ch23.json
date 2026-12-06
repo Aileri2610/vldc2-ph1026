@@ -1,0 +1,246 @@
+{
+  "chapterId": "ch23",
+  "sourceFile": "Assignments of Physics II - PH1026 - All - for printing.pdf",
+  "exercises": [
+    {
+      "id": "23.49",
+      "code": "23.49(53)",
+      "type": "problem",
+      "source": "PH1026 PDF • Ch.23",
+      "difficulty": "co-ban",
+      "tags": ["dien-the", "cong-luc-dien"],
+      "title": "Công của lực điện và hiệu điện thế khi có thêm lực ngoài",
+      "statementVi": "Một hạt mang điện $q = +7{,}60\\,\\text{nC}$ đặt trong điện trường đều hướng sang trái. Một lực khác tác dụng thêm làm hạt đi từ nghỉ sang phải đoạn $d = 8{,}00\\,\\text{cm}$, thực hiện công $W_{\\text{khác}} = 6{,}50 \\times 10^{-5}\\,\\text{J}$ và hạt đạt động năng $K = 4{,}35 \\times 10^{-5}\\,\\text{J}$. <strong>(a)</strong> Công của lực điện bằng bao nhiêu? <strong>(b)</strong> Hiệu điện thế điểm đầu so với điểm cuối ($V_a - V_b$)? <strong>(c)</strong> Độ lớn điện trường $E$?",
+      "statementEn": "A +7.60 nC particle in a uniform leftward electric field moves 8.00 cm to the right under an additional force doing 6.50e-5 J of work, reaching 4.35e-5 J kinetic energy. Find (a) work by electric force, (b) V_a - V_b, (c) E.",
+      "answer": "(a) $W_e = -2{,}15 \\times 10^{-5}\\,\\text{J}$; (b) $V_a - V_b = -2{,}83 \\times 10^3\\,\\text{V}$; (c) $E = 3{,}54 \\times 10^4\\,\\text{V/m}$.",
+      "verified": true,
+      "relatedConcepts": ["ch23#potential-energy", "ch23#electric-potential"],
+      "steps": [
+        "<strong>(a)</strong> Định lý động năng: $W_e + W_{\\text{khác}} = \\Delta K \\Rightarrow W_e = 4{,}35\\times 10^{-5} - 6{,}50\\times 10^{-5} = -2{,}15 \\times 10^{-5}\\,\\text{J}$.",
+        "<strong>(b)</strong> Từ $W_e = q(V_a - V_b) \\Rightarrow V_a - V_b = \\frac{-2{,}15\\times 10^{-5}}{7{,}60\\times 10^{-9}} \\approx -2829\\,\\text{V} \\approx -2{,}83\\,\\text{kV}$.",
+        "<strong>(c)</strong> Vì điện trường đều hướng ngược chiều dịch chuyển: $E = \\frac{|V_a - V_b|}{d} = \\frac{2829}{0{,}0800} \\approx 3{,}54 \\times 10^4\\,\\text{V/m}$."
+      ]
+    },
+    {
+      "id": "23.51",
+      "code": "23.51(55)",
+      "type": "problem",
+      "source": "PH1026 PDF • Ch.23",
+      "difficulty": "co-ban",
+      "tags": ["dien-the", "dien-truong"],
+      "title": "Điện thế phi tuyến V(x) = Cx^(4/3) trong đèn điôt chân không",
+      "statementVi": "Trong một đèn điôt chân không, điện thế giữa catôt ($x=0$) và anôt ($x=13{,}0\\,\\text{mm}$) tuân theo $V(x) = C x^{4/3}$ với hiệu điện thế giữa hai cực là $240\\,\\text{V}$. <strong>(a)</strong> Tìm hằng số $C$. <strong>(b)</strong> Tìm biểu thức cường độ điện trường $E_x(x)$. <strong>(c)</strong> Tính lực tác dụng lên electron tại điểm chính giữa hai điện cực.",
+      "statementEn": "In a vacuum tube diode, V(x) = C x^(4/3) between cathode and anode separated by 13.0 mm with V = 240 V. (a) Find C. (b) Formula for E(x). (c) Force on an electron halfway between electrodes.",
+      "answer": "(a) $C = 7{,}85 \\times 10^4\\,\\text{V/m}^{4/3}$; (b) $E_x(x) = -\\frac{4}{3}C x^{1/3}$; (c) $F = 3{,}13 \\times 10^{-15}\\,\\text{N}$ hướng về anôt ($+x$).",
+      "verified": true,
+      "relatedConcepts": ["ch23#gradient-equipotential"],
+      "steps": [
+        "<strong>(a)</strong> Tại $x = d = 0{,}0130\\,\\text{m}$: $C = \\frac{240}{(0{,}0130)^{4/3}} \\approx 7{,}85 \\times 10^4\\,\\text{V/m}^{4/3}$.",
+        "<strong>(b)</strong> $E_x(x) = -\\frac{dV}{dx} = -\\frac{4}{3}C x^{1/3}$ (hướng về catôt).",
+        "<strong>(c)</strong> Tại $x = 6{,}50 \\times 10^{-3}\\,\\text{m}$: $|E| = \\frac{4}{3}(7{,}852\\times 10^4)(0{,}0065)^{1/3} \\approx 1{,}954 \\times 10^4\\,\\text{V/m}$. Lực lên electron ($-e$): $F = e|E| \\approx 3{,}13 \\times 10^{-15}\\,\\text{N}$ hướng về anôt."
+      ]
+    },
+    {
+      "id": "23.81",
+      "code": "23.81(81)",
+      "type": "problem",
+      "source": "PH1026 PDF • Ch.23",
+      "difficulty": "co-ban",
+      "tags": ["dien-the", "can-bang-tinh-dien"],
+      "title": "Hai quả cầu kim loại khác bán kính có cùng điện thế bề mặt",
+      "statementVi": "Hai quả cầu kim loại được tích điện sao cho điện thế bề mặt của chúng bằng nhau. Quả cầu A có bán kính gấp 3 lần quả cầu B ($R_A = 3R_B$). Tính tỷ số <strong>(a)</strong> $Q_B / Q_A$ và <strong>(b)</strong> $E_B / E_A$ tại bề mặt mỗi quả cầu.",
+      "statementEn": "Two metal spheres are charged to the same surface potential. Sphere A has 3x radius of B. Find (a) Q_B/Q_A and (b) E_B/E_A.",
+      "answer": "(a) $Q_B / Q_A = 1/3$; (b) $E_B / E_A = 3$.",
+      "verified": true,
+      "relatedConcepts": ["ch23#electric-potential"],
+      "steps": [
+        "<strong>(a)</strong> $V_A = V_B \\Rightarrow \\frac{k_e Q_A}{R_A} = \\frac{k_e Q_B}{R_B} \\Rightarrow \\frac{Q_B}{Q_A} = \\frac{R_B}{R_A} = \\frac{1}{3}$.",
+        "<strong>(b)</strong> Tại bề mặt quả cầu dẫn, $E = V/R$, nên $\\frac{E_B}{E_A} = \\frac{R_A}{R_B} = 3$."
+      ]
+    },
+    {
+      "id": "23.55",
+      "code": "23.55(59)",
+      "type": "problem",
+      "source": "PH1026 PDF • Ch.23",
+      "difficulty": "trung-binh",
+      "tags": ["dien-the", "cong-luc-dien"],
+      "title": "Ion phân tử H₂⁺: thế năng và khoảng cách cực đại của electron",
+      "statementVi": "Ion $\\text{H}_2^+$ gồm hai proton ($+e$) cách nhau $1{,}07 \\times 10^{-10}\\,\\text{m}$ và một electron ($-e$, $m_e = 9{,}11\\times 10^{-31}\\,\\text{kg}$). <strong>(a)</strong> Khi electron ở trung điểm đoạn nối hai proton, tính thế năng tương tác giữa electron và hai proton. <strong>(b)</strong> Nếu electron có tốc độ $1{,}50 \\times 10^6\\,\\text{m/s}$ dọc đường trung trực, nó đi xa trung điểm tối đa bao nhiêu (coi hai proton đứng yên)?",
+      "statementEn": "H2+ ion has two protons separated by 1.07e-10 m and an electron. (a) Potential energy of electron with the two protons at midpoint. (b) Max distance along perpendicular bisector for v0 = 1.50e6 m/s.",
+      "answer": "(a) $U_0 = -8{,}62 \\times 10^{-18}\\,\\text{J}$ ($-53{,}8\\,\\text{eV}$); (b) $y_{\\max} = 2{,}87 \\times 10^{-11}\\,\\text{m}$.",
+      "verified": true,
+      "relatedConcepts": ["ch23#potential-energy"],
+      "steps": [
+        "<strong>(a)</strong> Khoảng cách ban đầu từ electron tới mỗi proton là $r_0 = 0{,}535 \\times 10^{-10}\\,\\text{m}$: $$U_0 = 2\\frac{k_e (+e)(-e)}{r_0} = -\\frac{2(8{,}988\\times 10^9)(1{,}602\\times 10^{-19})^2}{0{,}535\\times 10^{-10}} \\approx -8{,}625 \\times 10^{-18}\\,\\text{J}$$",
+        "<strong>(b)</strong> Động năng đầu $K_0 = \\frac{1}{2}m_e v_0^2 = 1{,}025 \\times 10^{-18}\\,\\text{J}$. Tại điểm dừng ($K_f = 0$), bảo toàn cơ năng $U_f = K_0 + U_0 = -7{,}600 \\times 10^{-18}\\,\\text{J}$.",
+        "Khoảng cách mới tới mỗi proton $r_f = \\frac{-2k_e e^2}{U_f} = 0{,}607 \\times 10^{-10}\\,\\text{m} \\Rightarrow y_{\\max} = \\sqrt{r_f^2 - r_0^2} \\approx 2{,}87 \\times 10^{-11}\\,\\text{m}$."
+      ]
+    },
+    {
+      "id": "23.57",
+      "code": "23.57(61)",
+      "type": "problem",
+      "source": "PH1026 PDF • Ch.23",
+      "difficulty": "trung-binh",
+      "tags": ["dien-the", "dinh-luat-gauss"],
+      "title": "Hai ống trụ kim loại đồng trục (V(r) và E theo V_ab)",
+      "statementVi": "Một trụ kim loại dài bán kính $a$ đặt đồng trục bên trong ống kim loại rỗng bán kính $b$. Trụ trong mang mật độ dài $+\\lambda$, ống ngoài mang $-\\lambda$. Chọn $V = 0$ tại $r = b$. <strong>(a)</strong> Tính $V(r)$ cho $r\\lt a$, $a\\lt r\\lt b$, $r>b$. <strong>(b)</strong> Chứng minh $V_{ab} = \\frac{\\lambda}{2\\pi\\varepsilon_0}\\ln(b/a)$. <strong>(c)</strong> Chứng minh $E = \\frac{V_{ab}}{\\ln(b/a)}\\frac{1}{r}$ giữa hai trụ. <strong>(d)</strong> Hiệu điện thế đổi thế nào nếu ống ngoài trung hòa điện?",
+      "statementEn": "Coaxial metal cylinders of radii a (+lambda) and b (-lambda), V=0 at r=b. (a) Find V(r) for r<a, a<r<b, r>b. (b) Show V_ab = (lambda/2pi eps0) ln(b/a). (c) Show E = V_ab / (r ln(b/a)). (d) What if outer cylinder has no net charge?",
+      "answer": "(a) $r>b: V=0$; $a\\lt r\\lt b: V(r) = \\frac{\\lambda}{2\\pi\\varepsilon_0}\\ln(b/r)$; $r\\lt a: V = \\frac{\\lambda}{2\\pi\\varepsilon_0}\\ln(b/a)$; (d) Không đổi.",
+      "verified": true,
+      "relatedConcepts": ["ch23#gradient-equipotential", "ch22#symmetric-fields"],
+      "steps": [
+        "<strong>(a)</strong> Theo Gauss: ngoài ống ($r>b$) có $E=0 \\Rightarrow V(r) = V(b) = 0$. Giữa hai trụ ($a\\lt r\\lt b$): $E = \\frac{\\lambda}{2\\pi\\varepsilon_0 r} \\Rightarrow V(r) - V(b) = \\int_r^b E\\,dr = \\frac{\\lambda}{2\\pi\\varepsilon_0}\\ln(b/r)$. Trong trụ ($r\\lt a$): $E=0 \\Rightarrow V(r) = V(a) = \\frac{\\lambda}{2\\pi\\varepsilon_0}\\ln(b/a)$.",
+        "<strong>(b)–(c)</strong> $V_{ab} = V(a) - V(b) = \\frac{\\lambda}{2\\pi\\varepsilon_0}\\ln(b/a)$. Từ đó $E(r) = -\\frac{dV}{dr} = \\frac{\\lambda}{2\\pi\\varepsilon_0 r} = \\frac{V_{ab}}{\\ln(b/a)}\\frac{1}{r}$.",
+        "<strong>(d)</strong> Nếu ống ngoài trung hòa, điện trường ở miền $a\\lt r\\lt b$ vẫn chỉ phụ thuộc điện tích lõi $+\\lambda$ nên $V_{ab}$ <strong>không đổi</strong>."
+      ]
+    },
+    {
+      "id": "23.59",
+      "code": "23.59(63)",
+      "type": "problem",
+      "source": "PH1026 PDF • Ch.23",
+      "difficulty": "trung-binh",
+      "tags": ["chuyen-dong-hat-tich-dien", "dien-truong"],
+      "title": "Độ lệch của chùm electron trong ống tia âm cực (CRT)",
+      "statementVi": "Một electron bay ngang với tốc độ ban đầu $v_0 = 6{,}50 \\times 10^6\\,\\text{m/s}$ vào chính giữa hai bản lái tia dài $L = 6{,}0\\,\\text{cm}$ có điện trường đều $E = 1{,}10 \\times 10^3\\,\\text{V/m}$ hướng lên trên. Màn huỳnh quang S cách mép ra của hai bản đoạn $D = 12{,}0\\,\\text{cm}$. Tính: <strong>(a)</strong> Lực điện; <strong>(b)</strong> Gia tốc; <strong>(c)</strong> Độ lệch xuống dưới khi rời hai bản; <strong>(d)</strong> Góc lệch vận tốc khi rời bản; <strong>(e)</strong> Tổng độ lệch khi đập vào màn S.",
+      "statementEn": "An electron (v0 = 6.50e6 m/s) enters deflection plates (L = 6.0 cm, E = 1.10e3 V/m upward), screen at D = 12.0 cm past plates. Find (a) force, (b) acceleration, (c) deflection at plate exit, (d) exit angle, (e) total deflection on screen S.",
+      "pdfNote": "Trong trang 5 PDF, số hiệu bài bị in nhầm thành 21.59(63) thay vì 23.59(63).",
+      "answer": "(a) $1{,}76 \\times 10^{-16}\\,\\text{N}$ (xuống); (b) $1{,}94 \\times 10^{14}\\,\\text{m/s}^2$ (xuống); (c) $0{,}82\\,\\text{cm}$; (d) $15{,}4^\\circ$; (e) $4{,}12\\,\\text{cm}$.",
+      "verified": true,
+      "relatedConcepts": ["ch21#electric-field"],
+      "steps": [
+        "<strong>(a)–(b)</strong> Electron mang điện âm nên lực hướng xuống: $F = eE = 1{,}76 \\times 10^{-16}\\,\\text{N}$, gia tốc $a = F/m_e = 1{,}935 \\times 10^{14}\\,\\text{m/s}^2$.",
+        "<strong>(c)–(d)</strong> Thời gian bay trong khe bản: $t_1 = L/v_0 = 9{,}23 \\times 10^{-9}\\,\\text{s}$. Độ lệch $y_1 = \\frac{1}{2}a t_1^2 = 8{,}24 \\times 10^{-3}\\,\\text{m} = 0{,}824\\,\\text{cm}$. Vận tốc đứng $v_y = a t_1 = 1{,}786 \\times 10^6\\,\\text{m/s} \\Rightarrow \\tan\\theta = v_y/v_0 = 0{,}2748 \\Rightarrow \\theta = 15{,}4^\\circ$.",
+        "<strong>(e)</strong> Ngoài hai bản, electron bay thẳng đều: $y_S = y_1 + D\\tan\\theta = 0{,}824 + 12{,}0(0{,}2748) \\approx 4{,}12\\,\\text{cm}$."
+      ]
+    },
+    {
+      "id": "23.61",
+      "code": "23.61(65)",
+      "type": "problem",
+      "source": "PH1026 PDF • Ch.23",
+      "difficulty": "trung-binh",
+      "tags": ["dien-the", "dinh-luat-gauss"],
+      "title": "Thiết bị lọc bụi tĩnh điện hình trụ trong ống khói nhà máy",
+      "statementVi": "Một thiết bị lọc bụi tĩnh điện gồm ống trụ kim loại rỗng bán kính $b = 14{,}0\\,\\text{cm}$ và dây dẫn mảnh đồng trục bán kính $a = 90{,}0\\,\\mu\\text{m}$, đặt hiệu điện thế $V = 50{,}0\\,\\text{kV}$. <strong>(a)</strong> Tính cường độ điện trường tại điểm chính giữa dây và thành ống ($r = 7{,}0\\,\\text{cm}$). <strong>(b)</strong> Một hạt tro khối lượng $30{,}0\\,\\mu\\text{g}$ cần mang điện tích bao nhiêu để lực điện tại đó gấp 10 lần trọng lượng của nó?",
+      "statementEn": "Electrostatic precipitator: wire radius a = 90.0 um, cylinder radius b = 14.0 cm, V = 50.0 kV. (a) E midway between wire and wall. (b) Charge on a 30.0-ug ash particle for electric force = 10x weight.",
+      "pdfNote": "Trang 6 PDF bị lỗi OCR/in: ghi '90.0 m' thay vì '90.0 μm' và '30.0-/Lg' thay vì '30.0 μg'. Lời giải dùng đúng giá trị chuẩn của giáo trình Young & Freedman.",
+      "answer": "(a) $E = 9{,}72 \\times 10^4\\,\\text{V/m}$; (b) $|q| = 3{,}03 \\times 10^{-11}\\,\\text{C} = 30{,}3\\,\\text{pC}$.",
+      "verified": true,
+      "relatedConcepts": ["ch23#gradient-equipotential"],
+      "steps": [
+        "<strong>(a)</strong> Áp dụng kết quả bài 23.57 tại $r = 0{,}0700\\,\\text{m}$: $$E = \\frac{V}{\\ln(b/a)\\,r} = \\frac{50{,}0\\times 10^3}{\\ln(0{,}140 / 90{,}0\\times 10^{-6}) \\times 0{,}0700} \\approx 9{,}72 \\times 10^4\\,\\text{V/m}$$",
+        "<strong>(b)</strong> Từ $|q|E = 10mg \\Rightarrow |q| = \\frac{10(30{,}0\\times 10^{-9})(9{,}80)}{9{,}719\\times 10^4} \\approx 3{,}03 \\times 10^{-11}\\,\\text{C}$."
+      ]
+    },
+    {
+      "id": "23.63",
+      "code": "23.63(66)",
+      "type": "problem",
+      "source": "PH1026 PDF • Ch.23",
+      "difficulty": "nang-cao",
+      "tags": ["dien-the", "phan-bo-lien-tuc"],
+      "title": "Điện thế và điện trường trên trục của đĩa tròn tích điện đều",
+      "statementVi": "Một đĩa tròn bán kính $R$ mang mật độ điện tích mặt đều $\\sigma$. <strong>(a)</strong> Chia đĩa thành các vòng đồng tâm mảnh để tính điện thế $V(x)$ trên trục đĩa (mốc $V(\\infty) = 0$). <strong>(b)</strong> Tính $-\\partial V/\\partial x$ và đối chiếu với $E_x$ đã biết ở Chương 21.",
+      "statementEn": "A disk of radius R has uniform surface charge density sigma. (a) Find V(x) on its axis. (b) Compute -dV/dx and compare with E_x.",
+      "answer": "(a) $V(x) = \\frac{\\sigma}{2\\varepsilon_0}\\left(\\sqrt{x^2 + R^2} - |x|\\right)$; (b) $E_x = \\frac{\\sigma}{2\\varepsilon_0}\\left(1 - \\frac{x}{\\sqrt{x^2+R^2}}\\right)$ (với $x > 0$).",
+      "verified": true,
+      "relatedConcepts": ["ch23#electric-potential", "ch23#gradient-equipotential"],
+      "steps": [
+        "<strong>(a)</strong> Vòng mỏng bán kính $r$, bề rộng $dr$ mang điện tích $dq = \\sigma(2\\pi r\\,dr)$ cách điểm $(x,0)$ đoạn $\\sqrt{x^2+r^2}$: $$V(x) = \\frac{1}{4\\pi\\varepsilon_0}\\int_0^R \\frac{2\\pi\\sigma r\\,dr}{\\sqrt{x^2+r^2}} = \\frac{\\sigma}{2\\varepsilon_0}\\Big[\\sqrt{x^2+r^2}\\Big]_0^R = \\frac{\\sigma}{2\\varepsilon_0}\\left(\\sqrt{x^2+R^2} - |x|\\right)$$",
+        "<strong>(b)</strong> Với $x > 0$: $E_x = -\\frac{\\partial V}{\\partial x} = \\frac{\\sigma}{2\\varepsilon_0}\\left(1 - \\frac{x}{\\sqrt{x^2+R^2}}\\right)$, hoàn toàn khớp với kết quả Chương 21 (khi $R \\to \\infty$, $E_x \\to \\sigma/2\\varepsilon_0$)."
+      ]
+    },
+    {
+      "id": "23.79",
+      "code": "23.79(79)",
+      "type": "problem",
+      "source": "PH1026 PDF • Ch.23",
+      "difficulty": "nang-cao",
+      "tags": ["dien-the", "phan-bo-lien-tuc"],
+      "title": "Điện thế do thanh mảnh tích điện đều tại hai điểm P và R",
+      "statementVi": "Điện tích $+Q$ phân bố đều trên thanh mảnh dài $a$ (mốc $V(\\infty)=0$). Tính điện thế tại: <strong>(a)</strong> điểm P nằm trên đường thẳng chứa thanh, cách đầu phải một đoạn $x$; <strong>(b)</strong> điểm R nằm vuông góc phía trên đầu phải một đoạn $y$. <strong>(c)</strong> Kiểm tra giới hạn khi $x, y \\gg a$.",
+      "statementEn": "Charge Q uniformly on thin rod of length a. Find V at (a) P at distance x to right of rod, (b) R at distance y above right end. (c) Check x, y >> a.",
+      "answer": "(a) $V_P = \\frac{Q}{4\\pi\\varepsilon_0 a}\\ln\\left(1 + \\frac{a}{x}\\right)$; (b) $V_R = \\frac{Q}{4\\pi\\varepsilon_0 a}\\ln\\left(\\frac{a + \\sqrt{a^2+y^2}}{y}\\right)$; (c) Đều tiến về $\\frac{Q}{4\\pi\\varepsilon_0 r}$.",
+      "verified": true,
+      "relatedConcepts": ["ch23#electric-potential"],
+      "steps": [
+        "<strong>(a)</strong> Chọn trục dọc thanh từ $0$ đến $a$ (đầu phải ở $a$, điểm P ở $a+x$). Tích phân $V_P = \\frac{Q}{4\\pi\\varepsilon_0 a}\\int_0^a \\frac{dl}{x + l} = \\frac{Q}{4\\pi\\varepsilon_0 a}\\ln\\left(\\frac{x+a}{x}\\right)$.",
+        "<strong>(b)</strong> Với điểm R ở $(0, y)$ trên đầu phải: $V_R = \\frac{Q}{4\\pi\\varepsilon_0 a}\\int_0^a \\frac{dl}{\\sqrt{l^2 + y^2}} = \\frac{Q}{4\\pi\\varepsilon_0 a}\\ln\\left(\\frac{a + \\sqrt{a^2+y^2}}{y}\\right)$.",
+        "<strong>(c)</strong> Dùng $\\ln(1 + u) \\approx u$ khi $u \\ll 1$: cả $V_P$ và $V_R$ đều rút gọn về điện thế của điện tích điểm $\\frac{Q}{4\\pi\\varepsilon_0 x}$ và $\\frac{Q}{4\\pi\\varepsilon_0 y}$."
+      ]
+    },
+    {
+      "id": "23.83",
+      "code": "23.83(83)",
+      "type": "problem",
+      "source": "PH1026 PDF • Ch.23",
+      "difficulty": "trung-binh",
+      "tags": ["dien-the", "can-bang-tinh-dien"],
+      "title": "Nối hai quả cầu kim loại cách xa nhau bằng dây dẫn mảnh",
+      "statementVi": "Quả cầu kim loại bán kính $R_1$ mang điện tích $Q_1$ ($V(\\infty)=0$). <strong>(a)</strong> Tính $E$ và $V$ tại bề mặt. Sau đó nối quả cầu này bằng dây dẫn mảnh dài với quả cầu thứ hai bán kính $R_2$ ban đầu không tích điện. Khi đạt cân bằng tĩnh điện, tìm: <strong>(b)</strong> điện tích trên mỗi quả cầu; <strong>(c)</strong> điện thế mỗi quả cầu; <strong>(d)</strong> điện trường bề mặt mỗi quả cầu.",
+      "statementEn": "Metal sphere R1 with charge Q1 is connected by long thin wire to uncharged sphere R2. Find (a) initial E, V; after equilibrium: (b) q1, q2; (c) V; (d) E1, E2.",
+      "answer": "(b) $q_1 = Q_1\\frac{R_1}{R_1+R_2}$, $q_2 = Q_1\\frac{R_2}{R_1+R_2}$; (c) $V = \\frac{Q_1}{4\\pi\\varepsilon_0(R_1+R_2)}$; (d) $E_1 = \\frac{Q_1}{4\\pi\\varepsilon_0 R_1(R_1+R_2)}$, $E_2 = \\frac{Q_1}{4\\pi\\varepsilon_0 R_2(R_1+R_2)}$.",
+      "verified": true,
+      "relatedConcepts": ["ch23#electric-potential"],
+      "steps": [
+        "<strong>(a)</strong> Ban đầu: $E = \\frac{Q_1}{4\\pi\\varepsilon_0 R_1^2}$ và $V = \\frac{Q_1}{4\\pi\\varepsilon_0 R_1}$.",
+        "<strong>(b)</strong> Khi nối dây: $q_1 + q_2 = Q_1$ và $V_1 = V_2 \\Rightarrow \\frac{q_1}{R_1} = \\frac{q_2}{R_2}$. Giải hệ được $q_1 = Q_1\\frac{R_1}{R_1+R_2}$ và $q_2 = Q_1\\frac{R_2}{R_1+R_2}$.",
+        "<strong>(c)–(d)</strong> Điện thế chung $V = \\frac{q_1}{4\\pi\\varepsilon_0 R_1} = \\frac{Q_1}{4\\pi\\varepsilon_0(R_1+R_2)}$, từ đó $E_1 = V/R_1$ và $E_2 = V/R_2$."
+      ]
+    },
+    {
+      "id": "23.Q1",
+      "code": "Q1",
+      "type": "question",
+      "source": "PH1026 PDF • Ch.23 Questions",
+      "difficulty": "ly-thuyet",
+      "tags": ["dien-the", "ly-thuyet-co-ban"],
+      "title": "Hình dạng các mặt đẳng thế cơ bản",
+      "statementVi": "Mặt đẳng thế của các hệ sau có dạng hình gì: (a) điện trường đều; (b) phân bố điện tích đối xứng cầu; (c) thanh dài vô hạn tích điện đều?",
+      "statementEn": "What are equipotential surfaces of (a) uniform electric field, (b) spherical charge distribution, (c) infinite charged rod?",
+      "answer": "(a) Các mặt phẳng song song vuông góc $\\vec{E}$; (b) Các mặt cầu đồng tâm; (c) Các mặt trụ tròn đồng trục với thanh.",
+      "verified": true,
+      "relatedConcepts": ["ch23#gradient-equipotential"],
+      "steps": [
+        "Mặt đẳng thế luôn vuông góc với các đường sức điện $\\vec{E}$ nên thừa hưởng trực tiếp tính đối xứng hình học của nguồn điện tích."
+      ]
+    },
+    {
+      "id": "23.Q2",
+      "code": "Q2",
+      "type": "question",
+      "source": "PH1026 PDF • Ch.23 Questions",
+      "difficulty": "ly-thuyet",
+      "tags": ["dien-the", "can-bang-tinh-dien", "ly-thuyet-co-ban"],
+      "title": "Điện thế bên trong vật dẫn cân bằng tĩnh điện",
+      "statementVi": "Điện thế bên trong một vật dẫn ở trạng thái cân bằng tĩnh điện có đặc điểm gì?",
+      "statementEn": "What is electric potential inside a conductor?",
+      "answer": "Không đổi tại mọi điểm bên trong vật dẫn và bằng đúng điện thế trên bề mặt vật dẫn (nhưng không nhất thiết bằng 0).",
+      "verified": true,
+      "relatedConcepts": ["ch23#electric-potential"],
+      "steps": [
+        "Vì $\\vec{E} = \\vec{0}$ tại mọi điểm bên trong vật dẫn, tích phân $V_a - V_b = \\int_a^b \\vec{E}\\cdot d\\vec{l} = 0 \\Rightarrow V_a = V_b = \\text{const}$."
+      ]
+    },
+    {
+      "id": "23.Q3",
+      "code": "Q3",
+      "type": "question",
+      "source": "PH1026 PDF • Ch.23 Questions",
+      "difficulty": "ly-thuyet",
+      "tags": ["dien-the", "duong-suc-dien", "ly-thuyet-co-ban"],
+      "title": "Đặc điểm của vectơ điện trường tại lân cận mặt đẳng thế",
+      "statementVi": "Vectơ cường độ điện trường và đường sức điện có đặc điểm gì tại vùng lân cận một mặt đẳng thế?",
+      "statementEn": "How does electric field look like in a vicinity of an equipotential surface?",
+      "answer": "Luôn vuông góc với mặt đẳng thế, hướng từ mặt đẳng thế cao sang mặt đẳng thế thấp; nơi các mặt đẳng thế sít nhau (cùng bước $\\Delta V$) thì cường độ điện trường $E$ càng mạnh.",
+      "verified": true,
+      "relatedConcepts": ["ch23#gradient-equipotential"],
+      "steps": [
+        "Từ $\\vec{E} = -\\nabla V$: không có thành phần tiếp tuyến dọc mặt đẳng thế (vì $dV = 0$ dọc mặt), và $E = |\\Delta V / \\Delta n|$ tỷ lệ nghịch với khoảng cách giữa các mặt đẳng thế liên tiếp."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "id": "ch25",
+  "number": "25",
+  "part": "em",
+  "title": "Dòng điện, Điện trở và Suất điện động",
+  "titleEn": "Current, Resistance, and Electromotive Force",
+  "accent": "#0891B2",
+  "overview": "Chuyển từ tĩnh điện sang điện tích chuyển động: dòng điện I, vận tốc trôi vi mô v_d, định luật Ohm, điện trở suất theo hình học & nhiệt độ, suất điện động nguồn điện và cân bằng công suất trong mạch kín.",
+  "concepts": [
+    {
+      "id": "current-drift",
+      "title": "Cường độ dòng điện, Mật độ dòng & Vận tốc trôi",
+      "badge": "Mô hình vi mô",
+      "summary": "Dòng điện $I = dQ/dt$ là lượng điện tích qua tiết diện dây trong một đơn vị thời gian. Dù tín hiệu điện truyền gần bằng tốc độ ánh sáng, vận tốc trôi trung bình $v_d$ của electron tự do rất nhỏ (cỡ $10^{-4}\\,\\text{m/s}$).",
+      "formulas": [
+        {
+          "id": "formula-current",
+          "label": "Cường độ dòng điện & Mật độ dòng điện J",
+          "unit": "I: A (Ampere) | J: A/m²",
+          "latex": "I = \\frac{dQ}{dt} = n|q|v_d A, \\qquad \\vec{J} = n q \\vec{v}_d, \\qquad I = \\iint_A \\vec{J}\\cdot d\\vec{A}",
+          "notes": "Với $n$ là mật độ hạt tải điện tự do ($\\text{m}^{-3}$) và $A$ là diện tích tiết diện ngang.",
+          "appearsIn": [
+            { "chapterId": "ch27", "anchor": "", "label": "Lực từ trên dây dẫn mang dòng I (Ch.27)" },
+            { "chapterId": "ch28", "anchor": "", "label": "Mật độ dòng J(r) trong định luật Ampère (Ch.28)" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ohm-resistance",
+      "title": "Định luật Ohm & Điện trở dây dẫn",
+      "badge": "Định luật thực nghiệm",
+      "summary": "Với vật liệu tuân theo định luật Ohm, mật độ dòng tỷ lệ thuận với điện trường ($E = \\rho J$). Điện trở $R$ phụ thuộc bản chất vật liệu ($\\rho$) và kích thước hình học.",
+      "formulas": [
+        {
+          "id": "formula-resistance",
+          "label": "Định luật Ohm vi mô, điện trở dây đều & dây tiết diện thay đổi",
+          "unit": "R: Ω (Ohm) | ρ: Ω·m",
+          "latex": "\\vec{E} = \\rho\\vec{J}, \\qquad R = \\frac{\\rho L}{A} = \\int \\frac{\\rho\\,dx}{A(x)}, \\qquad \\rho(T) = \\rho_0\\big[1 + \\alpha(T - T_0)\\big]",
+          "notes": "Với vật dẫn hình nón cụt cao $h$, hai bán kính $r_1, r_2$ (bài 25.59): $R = \\frac{\\rho h}{\\pi r_1 r_2}$.",
+          "appearsIn": [
+            { "chapterId": "ch29", "anchor": "", "label": "Dòng cảm ứng trong khung dây có điện trở R (Ch.29)" },
+            { "chapterId": "ch30", "anchor": "", "label": "Hằng số thời gian mạch RL τ = L/R (Ch.30)" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "emf-power",
+      "title": "Suất điện động (EMF) & Công suất mạch điện",
+      "badge": "Năng lượng mạch kín",
+      "summary": "Nguồn điện thực hiện công lực lạ để đẩy điện tích ngược chiều điện trường bên trong nguồn. Hiệu điện thế hai cực nguồn phụ thuộc chiều dòng điện qua điện trở trong $r$.",
+      "formulas": [
+        {
+          "id": "formula-emf-power",
+          "label": "Hiệu điện thế hai cực nguồn & Công suất điện",
+          "unit": "ε: V | P: W (Watt)",
+          "latex": "V_{ab} = \\mathcal{E} - I r \\; (\\text{phát điện}), \\qquad V_{ab} = \\mathcal{E} + I r \\; (\\text{nạp điện}), \\qquad P = V I = I^2 R = \\frac{V^2}{R}",
+          "notes": "Trong mạch kín, tổng công suất nguồn phát ra ($\\mathcal{E} I$) luôn bằng tổng công suất tỏa nhiệt trên các điện trở ($I^2 R_{\\text{tổng}}$) cộng công suất nạp hóa năng cho nguồn bị nạp.",
+          "appearsIn": [
+            { "chapterId": "ch19", "anchor": "", "label": "Nhiệt lượng Joule & Bảo toàn năng lượng (Ch.19)" },
+            { "chapterId": "ch31-32", "anchor": "", "label": "Công suất trung bình mạch xoay chiều (Ch.31–32)" }
+          ]
+        }
+      ]
+    }
+  ],
+  "explanation": [
+    {
+      "title": "Giải quyết nghịch lý P = I²R và P = U²/R (Câu hỏi Q3)",
+      "points": [
+        { "label": "I không đổi", "text": "Khi hai điện trở mắc <strong>nối tiếp</strong> (cùng dòng $I$), dùng $P = I^2 R$ → điện trở lớn hơn tỏa nhiệt nhiều hơn." },
+        { "label": "U không đổi", "text": "Khi hai điện trở mắc <strong>song song</strong> (cùng hiệu điện thế $U$), dùng $P = U^2/R$ → điện trở nhỏ hơn tỏa nhiệt nhiều hơn." },
+        { "label": "Kết luận", "text": "Hai công thức không mâu thuẫn vì $I$ và $U$ bị ràng buộc qua $U = IR$." }
+      ]
+    },
+    {
+      "title": "Nhận diện nguồn đang phát điện hay đang được nạp (Bài 25.65, 25.75)",
+      "points": [
+        { "label": "Phát điện", "text": "Dòng $I$ đi <strong>từ cực âm sang cực dương</strong> bên trong nguồn → hóa năng chuyển thành điện năng ($P = \\mathcal{E}I$), và $V_{ab} = \\mathcal{E} - Ir \\lt  \\mathcal{E}$." },
+        { "label": "Nạp điện", "text": "Dòng $I$ bị ép đi ngược <strong>từ cực dương sang cực âm</strong> bên trong nguồn → điện năng chuyển thành hóa năng ($P = \\mathcal{E}I$), và $V_{ab} = \\mathcal{E} + Ir > \\mathcal{E}$." }
+      ]
+    }
+  ],
+  "workedExamples": [
+    {
+      "id": "ch25-self-1",
+      "badge": "Ví dụ tự soạn",
+      "title": "Tính vận tốc trôi của electron trong dây đồng tải dòng 10 A",
+      "problem": "Một dây đồng tiết diện $A = 2{,}0\\,\\text{mm}^2$ mang dòng điện $I = 10\\,\\text{A}$. Biết mật độ electron tự do của đồng là $n = 8{,}5 \\times 10^{28}\\,\\text{m}^{-3}$. Tính vận tốc trôi $v_d$.",
+      "steps": [
+        "Đổi đơn vị $A = 2{,}0 \\times 10^{-6}\\,\\text{m}^2$.",
+        "Từ $I = n e v_d A \\Rightarrow v_d = \\frac{I}{n e A} = \\frac{10}{(8{,}5\\times 10^{28})(1{,}602\\times 10^{-19})(2{,}0\\times 10^{-6})} \\approx 3{,}67 \\times 10^{-4}\\,\\text{m/s}$."
+      ],
+      "result": "$v_d \\approx 0{,}37\\,\\text{mm/s}$ (chậm hơn tốc độ bò của ốc sên!)."
+    }
+  ],
+  "visualizations": {
+    "twoD": {
+      "module": "ch25-2d",
+      "title": "Mô phỏng chuyển động trôi electron & Đặc tuyến I–V (Ohm vs Thermistor)",
+      "description": "Điều chỉnh cường độ điện trường E và nhiệt độ T để quan sát va chạm electron trong mạng tinh thể hoặc so sánh đồ thị I–V tuyến tính với nhiệt điện trở phi tuyến (bài 25.69)."
+    },
+    "threeD": {
+      "supported": true,
+      "module": "ch25-3d",
+      "title": "Dây dẫn hình nón cụt 3D & Mật độ dòng điện J(x)",
+      "description": "Thay đổi bán kính hai đầu r₁, r₂ và chiều dài h (mô phỏng trực tiếp bài 25.59) để thấy mật độ dòng J và tốc độ trôi hạt tăng vọt tại đầu tiết diện nhỏ."
+    }
+  },
+  "related": [
+    { "chapterId": "ch21", "anchor": "", "relation": "Kiến thức tiên quyết", "title": "Chương 21: Điện tích & Điện trường", "description": "Điện trường bên trong dây dẫn là lực thúc đẩy các hạt tải điện chuyển động trôi." },
+    { "chapterId": "ch24", "anchor": "", "relation": "Ứng dụng chung", "title": "Chương 24: Điện dung & Điện môi", "description": "Tính dòng điện rò qua chất điện môi của tụ điện (bài 25.61)." },
+    { "chapterId": "ch27", "anchor": "", "relation": "Học tiếp theo", "title": "Chương 27: Từ trường & Lực từ", "description": "Dây dẫn mang dòng điện I đặt trong từ trường chịu lực từ F = I L × B." },
+    { "chapterId": "ch30", "anchor": "", "relation": "Học tiếp theo", "title": "Chương 30: Độ tự cảm", "description": "Mạch R–L quá độ kết hợp điện trở R với cuộn cảm L." }
+  ]
+}

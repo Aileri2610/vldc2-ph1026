@@ -1,0 +1,115 @@
+{
+  "id": "ch23",
+  "number": "23",
+  "part": "em",
+  "title": "Điện thế",
+  "titleEn": "Electric Potential",
+  "accent": "#4F46E5",
+  "overview": "Vì lực tĩnh điện là lực thế (bảo toàn), ta có thể mô tả điện trường bằng một đại lượng vô hướng gọi là điện thế V. Tính đại lượng vô hướng V đơn giản hơn nhiều so với cộng vectơ E, rồi suy ngược lại điện trường qua gradient E = -∇V.",
+  "concepts": [
+    {
+      "id": "potential-energy",
+      "title": "Công lực tĩnh điện & Thế năng tĩnh điện",
+      "badge": "Bảo toàn năng lượng",
+      "summary": "Công của lực tĩnh điện khi dịch chuyển điện tích $q_0$ từ $a$ đến $b$ không phụ thuộc dạng đường đi mà chỉ phụ thuộc độ giảm thế năng: $W_{a\\to b} = U_a - U_b = -\\Delta U$.",
+      "formulas": [
+        {
+          "id": "formula-potential-energy",
+          "label": "Thế năng tương tác hai điện tích điểm & Định lý động năng",
+          "unit": "J hoặc eV (1 eV = 1,602×10⁻¹⁹ J)",
+          "latex": "U = \\frac{1}{4\\pi\\varepsilon_0}\\frac{q_1 q_2}{r}, \\qquad K_a + U_a = K_b + U_b",
+          "notes": "Chọn mốc thế năng $U = 0$ tại $r = \\infty$. Khi có lực ngoài $F_{\\text{khác}}$: $W_{\\text{điện}} + W_{\\text{khác}} = \\Delta K$.",
+          "appearsIn": [
+            { "chapterId": "ch21", "anchor": "coulomb-law", "label": "Tích phân lực Coulomb (Ch.21)" },
+            { "chapterId": "ch18", "anchor": "", "label": "So sánh thế năng tương tác phân tử (Ch.18)" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "electric-potential",
+      "title": "Điện thế V & Hiệu điện thế V_ab",
+      "badge": "Đại lượng vô hướng",
+      "summary": "Điện thế $V = U/q_0$ là thế năng trên một đơn vị điện tích thử. Điện thế của nhiều điện tích hoặc phân bố liên tục được cộng đại số trực tiếp (không cần chiếu trục!).",
+      "formulas": [
+        {
+          "id": "formula-potential",
+          "label": "Điện thế điện tích điểm, phân bố liên tục & Hiệu điện thế",
+          "unit": "V (Volt = J/C)",
+          "latex": "V = \\frac{1}{4\\pi\\varepsilon_0}\\sum_i \\frac{q_i}{r_i} = \\frac{1}{4\\pi\\varepsilon_0}\\int \\frac{dq}{r}, \\qquad V_a - V_b = \\int_a^b \\vec{E}\\cdot d\\vec{l}",
+          "notes": "Đi theo chiều đường sức điện $\\vec{E}$, điện thế luôn <strong>giảm</strong>. Toàn bộ thể tích và bề mặt của một vật dẫn cân bằng tĩnh điện là một miền đẳng thế ($V = \\text{const}$).",
+          "appearsIn": [
+            { "chapterId": "ch24", "anchor": "", "label": "Định nghĩa điện dung C = Q/V_ab (Ch.24)" },
+            { "chapterId": "ch25", "anchor": "", "label": "Hiệu điện thế mạch điện & Suất điện động (Ch.25)" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gradient-equipotential",
+      "title": "Mặt đẳng thế & Quan hệ giữa E và V",
+      "badge": "Liên hệ trường – thế",
+      "summary": "Mặt đẳng thế là tập hợp các điểm có cùng điện thế $V$. Đường sức điện luôn vuông góc với mặt đẳng thế tại mọi giao điểm và hướng từ nơi điện thế cao sang nơi điện thế thấp.",
+      "formulas": [
+        {
+          "id": "formula-gradient",
+          "label": "Cường độ điện trường là đối của gradient điện thế",
+          "unit": "V/m = N/C",
+          "latex": "\\vec{E} = -\\nabla V = -\\left(\\frac{\\partial V}{\\partial x}\\hat{i} + \\frac{\\partial V}{\\partial y}\\hat{j} + \\frac{\\partial V}{\\partial z}\\hat{k}\\right)",
+          "notes": "Trong trường đối xứng trụ/cầu: $E_r = -\\frac{dV}{dr}$. Với hai ống trụ đồng trục bán kính $a, b$: $V_{ab} = \\frac{\\lambda}{2\\pi\\varepsilon_0}\\ln(b/a)$ và $E(r) = \\frac{V_{ab}}{r\\ln(b/a)}$.",
+          "appearsIn": [
+            { "chapterId": "ch22", "anchor": "symmetric-fields", "label": "Kết hợp E(r) từ Định luật Gauss (Ch.22)" }
+          ]
+        }
+      ]
+    }
+  ],
+  "explanation": [
+    {
+      "title": "Tại sao nên tính V trước rồi mới lấy đạo hàm ra E?",
+      "points": [
+        { "label": "1", "text": "$V$ là <strong>đại lượng vô hướng</strong> nên khi tích phân phân bố liên tục (đĩa tròn bài 23.63, thanh thẳng bài 23.79), ta không phải chiếu $\\cos\\theta, \\sin\\theta$." },
+        { "label": "2", "text": "Sau khi có hàm $V(x)$ hoặc $V(r)$, chỉ cần lấy đạo hàm $E_x = -\\partial V/\\partial x$ là thu ngay cường độ điện trường." }
+      ]
+    },
+    {
+      "title": "Chia sẻ điện tích giữa hai quả cầu dẫn nối dây (Bài 23.81, 23.83)",
+      "points": [
+        { "label": "Điều kiện cân bằng", "text": "Khi nối hai quả cầu bán kính $R_1, R_2$ bằng dây dẫn mảnh rất dài, chúng trở thành một vật dẫn chung nên có <strong>cùng điện thế bề mặt</strong>: $V_1 = V_2 \\Rightarrow \\frac{q_1}{R_1} = \\frac{q_2}{R_2}$." },
+        { "label": "Hệ quả thú vị", "text": "Quả cầu <strong>nhỏ hơn</strong> mang ít điện tích hơn ($q \\propto R$) nhưng lại có điện trường bề mặt <strong>mạnh hơn</strong> ($E = V/R \\propto 1/R$) — giải thích hiệu ứng mũi nhọn chống sét!" }
+      ]
+    }
+  ],
+  "workedExamples": [
+    {
+      "id": "ch23-self-1",
+      "badge": "Ví dụ tự soạn",
+      "title": "Tính tốc độ electron tăng tốc qua hiệu điện thế U = 500 V",
+      "problem": "Một electron bắt đầu từ trạng thái nghỉ tại bản âm và được tăng tốc đến bản dương qua hiệu điện thế $\\Delta V = 500\\,\\text{V}$. Tìm tốc độ của electron khi chạm bản dương.",
+      "steps": [
+        "Áp dụng bảo toàn năng lượng: độ tăng động năng bằng độ giảm thế năng $\\frac{1}{2}m_e v^2 = |q|\\Delta V = e\\Delta V$.",
+        "Suy ra $v = \\sqrt{\\frac{2e\\Delta V}{m_e}} = \\sqrt{\\frac{2(1{,}602\\times 10^{-19})(500)}{9{,}109\\times 10^{-31}}} \\approx 1{,}33 \\times 10^7\\,\\text{m/s}$."
+      ],
+      "result": "$v \\approx 1{,}33 \\times 10^7\\,\\text{m/s}$ (khoảng $4{,}4\\%$ tốc độ ánh sáng, nên cơ học cổ điển vẫn chính xác)."
+    }
+  ],
+  "visualizations": {
+    "twoD": {
+      "module": "ch23-2d",
+      "title": "Bản đồ đường đẳng thế & Mô phỏng độ lệch chùm electron trong ống CRT",
+      "description": "Quan sát các đường đẳng thế vuông góc đường sức điện hoặc chuyển sang chế độ ống CRT (bài 23.59) chỉnh hiệu điện thế lái tia và tốc độ ban đầu v₀."
+    },
+    "threeD": {
+      "supported": true,
+      "module": "ch23-3d",
+      "title": "Địa hình mặt điện thế V(x, y) trong không gian 3D",
+      "description": "Trực quan hóa điện thế dương (đỉnh núi đỏ) và điện thế âm (hố sâu xanh) cho lưỡng cực hoặc hai điện tích cùng dấu; độ dốc bề mặt chính là cường độ điện trường E = -∇V."
+    }
+  },
+  "related": [
+    { "chapterId": "ch21", "anchor": "", "relation": "Kiến thức tiên quyết", "title": "Chương 21: Điện tích & Điện trường", "description": "Điện thế sinh ra từ công của lực Coulomb và liên hệ trực tiếp qua E = -∇V." },
+    { "chapterId": "ch22", "anchor": "", "relation": "Ứng dụng chung", "title": "Chương 22: Định luật Gauss", "description": "Kết hợp E(r) từ Gauss để tính nhanh điện thế vỏ cầu và cáp đồng trục (bài 23.57, 23.61)." },
+    { "chapterId": "ch24", "anchor": "", "relation": "Học tiếp theo", "title": "Chương 24: Điện dung & Điện môi", "description": "Hiệu điện thế V_ab giữa hai vật dẫn là mẫu số định nghĩa điện dung C = Q/V_ab." },
+    { "chapterId": "ch25", "anchor": "", "relation": "Học tiếp theo", "title": "Chương 25: Dòng điện & Điện trở", "description": "Hiệu điện thế duy trì dòng điện chạy qua điện trở và định nghĩa suất điện động nguồn." }
+  ]
+}

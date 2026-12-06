@@ -1,0 +1,115 @@
+{
+  "id": "ch28",
+  "number": "28",
+  "part": "em",
+  "title": "Nguồn gốc Từ trường",
+  "titleEn": "Sources of Magnetic Field",
+  "accent": "#9333EA",
+  "overview": "Khảo sát cách điện tích chuyển động và dòng điện sinh ra từ trường: Định luật Biot–Savart, từ trường dây dẫn thẳng & vòng tròn, lực giữa hai dây song song, Định luật Ampère cho các cấu trúc đối xứng cao (trụ, solenoid, mặt dòng) và vật liệu từ.",
+  "concepts": [
+    {
+      "id": "biot-savart",
+      "title": "Định luật Biot–Savart & Từ trường dây thẳng, vòng tròn",
+      "badge": "Định luật vi phân",
+      "summary": "Mỗi phần tử dòng điện $I\\,d\\vec{l}$ sinh ra phần tử cảm ứng từ $d\\vec{B}$ vuông góc với cả $d\\vec{l}$ và vectơ đơn vị $\\hat{r}$, có độ lớn giảm theo $1/r^2$.",
+      "formulas": [
+        {
+          "id": "formula-biot-savart",
+          "label": "Biot–Savart, dây thẳng dài vô hạn & tâm vòng tròn N vòng",
+          "unit": "T (μ₀ = 4π×10⁻⁷ T·m/A)",
+          "latex": "d\\vec{B} = \\frac{\\mu_0}{4\\pi}\\frac{I\\,d\\vec{l}\\times\\hat{r}}{r^2}, \\qquad B_{\\text{dây thẳng}} = \\frac{\\mu_0 I}{2\\pi r}, \\qquad B_{\\text{tâm vòng}} = \\frac{\\mu_0 N I}{2R}",
+          "notes": "Lực tương tác trên một đơn vị chiều dài giữa hai dây thẳng song song cách nhau $d$: $\\frac{F}{L} = \\frac{\\mu_0 I_1 I_2}{2\\pi d}$ (cùng chiều <strong>hút nhau</strong>, ngược chiều <strong>đẩy nhau</strong>).",
+          "appearsIn": [
+            { "chapterId": "ch27", "anchor": "magnetic-force-wire", "label": "Lực từ lên dây dẫn song song (Ch.27)" },
+            { "chapterId": "ch29", "anchor": "", "label": "Từ thông qua khung dây cạnh dây dẫn (Ch.29)" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ampere-law",
+      "title": "Định luật Ampère & Ứng dụng đối xứng",
+      "badge": "Phương trình Maxwell (từ tĩnh)",
+      "summary": "Lưu số của vectơ cảm ứng từ dọc theo một đường cong kín bất kỳ (vòng Ampère) bằng $\\mu_0$ nhân với tổng đại số cường độ dòng điện xuyên qua mặt giới hạn bởi vòng đó.",
+      "formulas": [
+        {
+          "id": "formula-ampere",
+          "label": "Định luật Ampère, ống solenoid dài & mặt dòng vô hạn",
+          "unit": "T",
+          "latex": "\\oint \\vec{B}\\cdot d\\vec{l} = \\mu_0 I_{\\text{enc}}, \\qquad B_{\\text{solenoid}} = \\mu_0 n I, \\qquad B_{\\text{mặt dòng}} = \\frac{1}{2}\\mu_0 n I",
+          "notes": "Với dây trụ đặc mật độ dòng không đều $J(r)$ (bài 28.69, 28.75): tính $I_{\\text{enc}}(r) = \\int_0^r J(r')\\,2\\pi r'\\,dr'$ rồi chia cho $2\\pi r$.",
+          "appearsIn": [
+            { "chapterId": "ch22", "anchor": "gauss-law", "label": "Tương tự tư duy đối xứng của Gauss (Ch.22)" },
+            { "chapterId": "ch30", "anchor": "", "label": "Tính độ tự cảm solenoid & cáp đồng trục (Ch.30)" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "magnetization",
+      "title": "Vật liệu từ & Vectơ từ hóa M",
+      "badge": "Từ tính vật chất",
+      "summary": "Độ từ hóa $M$ là tổng mômen từ trên một đơn vị thể tích vật liệu: $M = n_{\\text{nguyên tử}} \\cdot \\mu_{\\text{tb}}$.",
+      "formulas": [
+        {
+          "id": "formula-magnetization",
+          "label": "Từ hóa M & Magneton Bohr",
+          "unit": "M: A/m | μ_B = 9,274×10⁻²⁴ A·m²",
+          "latex": "M = \\frac{\\sum \\mu}{V} = \\frac{\\rho N_A}{M_{\\text{mol}}}\\mu_{\\text{atom}}, \\qquad B = K_m B_0 = \\mu n I",
+          "notes": "Vật liệu chia 3 nhóm: thuận từ ($K_m > 1$ nhẹ), nghịch từ ($K_m \\lt  1$ nhẹ) và sắt từ ($K_m \\gg 1$, như sắt Fe).",
+          "appearsIn": [
+            { "chapterId": "ch29", "anchor": "", "label": "Thí nghiệm con ếch bay nhờ tính nghịch từ (Ch.29 Q4)" }
+          ]
+        }
+      ]
+    }
+  ],
+  "explanation": [
+    {
+      "title": "Cách chọn vòng Ampère nhanh và chính xác",
+      "points": [
+        { "label": "Dây/ống trụ", "text": "Chọn vòng tròn đồng tâm bán kính $r$ vuông góc trục dây → $B(2\\pi r) = \\mu_0 I_{\\text{enc}}(r)$." },
+        { "label": "Solenoid", "text": "Chọn hình chữ nhật có một cạnh dài $L$ nằm trong ống song song trục và cạnh đối diện ở ngoài (nơi $B \\approx 0$) → $BL = \\mu_0 (nL) I$." },
+        { "label": "Mặt dòng", "text": "Chọn hình chữ nhật cắt xuyên qua tấm dòng song song mặt dòng hai bên (bài 28.79) → $2BL = \\mu_0 (nL) I \\Rightarrow B = \\frac{1}{2}\\mu_0 n I$." }
+      ]
+    },
+    {
+      "title": "Dấu của dòng điện khi cộng chồng chất từ trường hai dây song song",
+      "points": [
+        { "label": "Quy tắc nắm tay phải", "text": "Ngón cái chỉ chiều dòng $I$, bốn ngón khum chỉ chiều đường sức tròn của $\\vec{B}$ quanh dây." },
+        { "label": "Điểm triệt tiêu B=0", "text": "Hai dòng <strong>cùng chiều</strong> triệt tiêu ở miền giữa; hai dòng <strong>ngược chiều</strong> triệt tiêu ở miền ngoài gần dây có dòng nhỏ hơn (bài 28.55)." }
+      ]
+    }
+  ],
+  "workedExamples": [
+    {
+      "id": "ch28-self-1",
+      "badge": "Ví dụ tự soạn",
+      "title": "Từ trường bên trong và bên ngoài dây dẫn trụ đặc mang dòng đều I",
+      "problem": "Một dây dẫn trụ thẳng dài bán kính $R$ mang dòng điện $I$ phân bố đều trên tiết diện. Tìm $B(r)$ với $r \\lt  R$ và $r > R$.",
+      "steps": [
+        "Mật độ dòng đều $J = I / (\\pi R^2)$. Với $r \\lt  R$: $I_{\\text{enc}} = J(\\pi r^2) = I(r^2/R^2)$. Định luật Ampère: $B(2\\pi r) = \\mu_0 I r^2/R^2 \\Rightarrow B = \\frac{\\mu_0 I r}{2\\pi R^2}$ (tăng tuyến tính theo $r$).",
+        "Với $r \\ge R$: $I_{\\text{enc}} = I \\Rightarrow B = \\frac{\\mu_0 I}{2\\pi r}$ (giảm theo $1/r$)."
+      ],
+      "result": "$B(r\\lt R) = \\frac{\\mu_0 I r}{2\\pi R^2}$; $B(r\\ge R) = \\frac{\\mu_0 I}{2\\pi r}$ (đạt cực đại tại bề mặt $r=R$)."
+    }
+  ],
+  "visualizations": {
+    "twoD": {
+      "module": "ch28-2d",
+      "title": "Thiết diện 2 dây dẫn song song & Đồ thị B(r) theo Định luật Ampère",
+      "description": "Chuyển đổi giữa mô phỏng 2 dây song song (chỉnh I₁, I₂, tìm điểm B = 0) và đồ thị B(r) cho dây đặc / ống rỗng (bài 28.69, 28.73)."
+    },
+    "threeD": {
+      "supported": true,
+      "module": "ch28-3d",
+      "title": "Đường sức từ 3D quanh Dây thẳng, Vòng dây và Ống Solenoid",
+      "description": "Xoay 360° quan sát hình học đường sức từ khép kín quanh dây dẫn thẳng, vòng dòng tròn và từ trường đều bên trong ống dây solenoid."
+    }
+  },
+  "related": [
+    { "chapterId": "ch27", "anchor": "", "relation": "Kiến thức tiên quyết", "title": "Chương 27: Từ trường & Lực từ", "description": "Cần lực Lorentz và lực từ trên dây để tính lực giữa hai dòng điện song song." },
+    { "chapterId": "ch29", "anchor": "", "relation": "Học tiếp theo", "title": "Chương 29: Cảm ứng Điện từ", "description": "Từ trường của dây dẫn thẳng và solenoid là nguồn tạo từ thông biến thiên." },
+    { "chapterId": "ch30", "anchor": "", "relation": "Học tiếp theo", "title": "Chương 30: Độ tự cảm", "description": "Dùng từ trường solenoid và cáp đồng trục để tính hệ số tự cảm L." }
+  ]
+}

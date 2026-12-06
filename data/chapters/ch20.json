@@ -1,0 +1,110 @@
+{
+  "id": "ch20",
+  "number": "20",
+  "part": "th",
+  "title": "Nguyên lý Thứ hai Nhiệt động lực học",
+  "titleEn": "The Second Law of Thermodynamics",
+  "accent": "#DC2626",
+  "overview": "Nguyên lý I cho biết năng lượng được bảo toàn, còn Nguyên lý II quy định chiều diễn biến tự nhiên của các quá trình nhiệt. Chương này trình bày động cơ nhiệt, máy lạnh/bơm nhiệt, 4 chu trình kinh điển (Carnot, Otto, Diesel, Stirling), khái niệm Entropy và giản đồ T–S.",
+  "concepts": [
+    {
+      "id": "heat-engines-cop",
+      "title": "Động cơ nhiệt, Máy lạnh & Bơm nhiệt",
+      "badge": "Hiệu suất & Hệ số COP",
+      "summary": "Không thể chế tạo động cơ nhiệt hoạt động tuần hoàn biến đổi 100% nhiệt lượng nhận được thành công (Kelvin–Planck), và nhiệt không thể tự truyền từ vật lạnh sang vật nóng nếu không tốn công ngoài (Clausius).",
+      "formulas": [
+        {
+          "id": "formula-engine-cop",
+          "label": "Hiệu suất động cơ nhiệt η, Hệ số làm lạnh K & Bơm nhiệt COP",
+          "unit": "Không thứ nguyên (hoặc %)",
+          "latex": "\\eta = \\frac{W}{Q_H} = 1 - \\frac{|Q_C|}{Q_H}, \\qquad K_{\\text{máy lạnh}} = \\frac{|Q_C|}{|W|}, \\qquad \\text{COP}_{\\text{bơm nhiệt}} = \\frac{|Q_H|}{|W|} = K + 1",
+          "notes": "Với mọi chu trình khép kín: $|W| = |Q_H| - |Q_C|$.",
+          "appearsIn": [
+            { "chapterId": "ch19", "anchor": "first-law", "label": "Suy từ Nguyên lý I cho chu trình (Ch.19)" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cycles-carnot-otto",
+      "title": "Các chu trình nhiệt động kinh điển (Carnot, Otto, Diesel, Stirling)",
+      "badge": "Trọng tâm thi PH1026",
+      "summary": "Giữa hai nguồn nhiệt cố định $T_H$ và $T_C$, chu trình Carnot thuận nghịch (2 đẳng nhiệt + 2 đoạn nhiệt) đạt hiệu suất cực đại không động cơ nào vượt qua được.",
+      "formulas": [
+        {
+          "id": "formula-cycles",
+          "label": "Hiệu suất Carnot, Otto & Stirling (có tái sinh nhiệt lý tưởng)",
+          "unit": "T tính theo Kelvin (K)",
+          "latex": "\\eta_{\\text{Carnot}} = 1 - \\frac{T_C}{T_H}, \\qquad \\eta_{\\text{Otto}} = 1 - \\frac{1}{r^{\\gamma - 1}}, \\qquad \\text{COP}_{\\text{Carnot, bơm nhiệt}} = \\frac{T_H}{T_H - T_C}",
+          "notes": "Với $r = V_{\\max}/V_{\\min}$ là tỷ số nén. Chu trình Stirling lý tưởng có bộ tái sinh hoàn hảo đạt đúng $\\eta = 1 - T_C/T_H$ (không vi phạm Nguyên lý II vì thuận nghịch). Chu trình Diesel có $r_c = T_c/T_b$: $\\eta_{\\text{Diesel}} = 1 - \\frac{1}{\\gamma r^{\\gamma-1}}\\frac{r_c^\\gamma - 1}{r_c - 1}$.",
+          "appearsIn": [
+            { "chapterId": "ch19", "anchor": "four-processes", "label": "Ghép từ 4 đẳng quá trình (Ch.19)" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "entropy-ts",
+      "title": "Entropy S & Giản đồ Nhiệt độ – Entropy (T–S)",
+      "badge": "Hàm trạng thái",
+      "summary": "Entropy đo mức độ hỗn loạn vi mô của hệ. Với mọi quá trình tự nhiên (bất thuận nghịch) trong hệ cô lập, tổng entropy luôn tăng: $\\Delta S_{\\text{tổng}} \\ge 0$.",
+      "formulas": [
+        {
+          "id": "formula-entropy",
+          "label": "Biến thiên Entropy (tổng quát, đẳng nhiệt & nung nóng vật rắn/lỏng)",
+          "unit": "J/K",
+          "latex": "\\Delta S = \\int_1^2 \\frac{dQ_{\\text{thuận nghịch}}}{T}, \\qquad \\Delta S_{\\text{nguồn } T} = \\frac{Q}{T}, \\qquad \\Delta S_{\\text{nước}} = m c \\ln\\left(\\frac{T_2}{T_1}\\right)",
+          "notes": "Trên giản đồ $T$–$S$, diện tích dưới đường quá trình thuận nghịch bằng đúng nhiệt lượng $Q = \\int T\\,dS$; chu trình Carnot trên giản đồ $T$–$S$ là một <strong>hình chữ nhật</strong> rất dễ tính diện tích!",
+          "appearsIn": [
+            { "chapterId": "ch18", "anchor": "kinetic-theory", "label": "Liên hệ thống kê S = k_B ln Ω (Ch.18)" }
+          ]
+        }
+      ]
+    }
+  ],
+  "explanation": [
+    {
+      "title": "Tại sao bơm nhiệt kém hiệu quả hơn khi trời càng lạnh, ngược với động cơ nhiệt?",
+      "points": [
+        { "label": "Động cơ", "text": "$\\eta_{\\text{Carnot}} = 1 - T_C/T_H = \\frac{T_H - T_C}{T_H}$: chênh lệch nhiệt độ $(T_H - T_C)$ càng lớn → hiệu suất động cơ càng <strong>tăng</strong>." },
+        { "label": "Bơm nhiệt", "text": "$\\text{COP} = \\frac{T_H}{T_H - T_C}$: khi trời ngoài càng lạnh ($T_C$ giảm, $T_H - T_C$ tăng) → phải bơm nhiệt 'ngược dốc' cao hơn → COP càng <strong>giảm</strong> (bài 20.41)." }
+      ]
+    },
+    {
+      "title": "Cách tính ΔS cho quá trình bất thuận nghịch (Bài 20.61)",
+      "points": [
+        { "label": "1", "text": "Vì $S$ là <strong>hàm trạng thái</strong>, ta thay quá trình thực bất thuận nghịch bằng một quá trình thuận nghịch tưởng tượng có cùng trạng thái đầu–cuối." },
+        { "label": "2", "text": "Tính riêng $\\Delta S_{\\text{vật 1}}$ và $\\Delta S_{\\text{vật 2}}$ rồi cộng lại: nếu $\\Delta S_{\\text{tổng}} > 0$ thì quá trình là bất thuận nghịch." }
+      ]
+    }
+  ],
+  "workedExamples": [
+    {
+      "id": "ch20-self-1",
+      "badge": "Ví dụ tự soạn",
+      "title": "Hiệu suất cực đại của nhà máy nhiệt điện hơi nước",
+      "problem": "Một nhà máy nhiệt điện nhận nhiệt từ lò hơi ở $527^\\circ\\text{C}$ và thải nhiệt ra sông ở $27^\\circ\\text{C}$. Tính hiệu suất Carnot cực đại và công suất thải nhiệt nếu nhà máy phát công suất điện $300\\,\\text{MW}$ ở hiệu suất lý tưởng.",
+      "steps": [
+        "Đổi nhiệt độ sang Kelvin: $T_H = 527 + 273 = 800\\,\\text{K}$, $T_C = 27 + 273 = 300\\,\\text{K}$.",
+        "Hiệu suất Carnot: $\\eta = 1 - 300/800 = 0{,}625 = 62{,}5\\%$.",
+        "Công suất nhận nhiệt $P_H = P_W / \\eta = 300 / 0{,}625 = 480\\,\\text{MW} \\Rightarrow$ công suất thải nhiệt ra sông $P_C = P_H - P_W = 180\\,\\text{MW}$."
+      ],
+      "result": "$\\eta_{\\max} = 62{,}5\\%$; thải nhiệt $180\\,\\text{MW}$."
+    }
+  ],
+  "visualizations": {
+    "twoD": {
+      "module": "ch20-2d",
+      "title": "Mô phỏng song song Giản đồ p–V và Giản đồ T–S cho 4 Chu trình (Carnot, Otto, Diesel, Stirling)",
+      "description": "Chuyển đổi 4 chu trình trọng tâm của PDF PH1026, kéo thanh nhiệt độ T_H, T_C và tỷ số nén r để so sánh trực tiếp hiệu suất η và diện tích trên cả p–V lẫn T–S."
+    },
+    "threeD": {
+      "supported": false,
+      "reason": "Chương 20 tập trung vào diện tích chu trình khép kín (công W = ∮p dV trên mặt phẳng p–V và nhiệt lượng Q = ∫T dS trên mặt phẳng T–S), hiệu suất nhiệt η và biến thiên Entropy ΔS. Biểu diễn bằng cặp giản đồ phẳng 2D song song p–V & T–S cho độ chính xác hình học cao nhất khi ôn thi; ép sang 3D sẽ làm biến dạng diện tích và khó đọc giá trị."
+    }
+  },
+  "related": [
+    { "chapterId": "ch19", "anchor": "", "relation": "Kiến thức tiên quyết", "title": "Chương 19: Nguyên lý I Nhiệt động lực học", "description": "Cung cấp các quá trình đẳng nhiệt, đẳng tích, đẳng áp, đoạn nhiệt để lắp ghép thành chu trình." },
+    { "chapterId": "ch18", "anchor": "", "relation": "Kiến thức nền", "title": "Chương 18: Tính chất Nhiệt của Vật chất", "description": "Bậc tự do phân tử quyết định hệ số đoạn nhiệt γ trong hiệu suất Otto và Diesel." }
+  ]
+}

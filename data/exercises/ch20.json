@@ -1,0 +1,173 @@
+{
+  "chapterId": "ch20",
+  "sourceFile": "Assignments of Physics II - PH1026 - All - for printing.pdf",
+  "exercises": [
+    {
+      "id": "20.41",
+      "code": "20.41(42)",
+      "type": "problem",
+      "source": "PH1026 PDF • Ch.20",
+      "difficulty": "co-ban",
+      "tags": ["nguyen-ly-2-ndlh", "chu-trinh-carnot"],
+      "title": "Hiệu quả của Bơm nhiệt Carnot sưởi ấm mùa đông so với sưởi điện trở",
+      "statementVi": "Một bơm nhiệt Carnot sưởi ấm nhà ($17^\\circ\\text{C}$) từ không khí ngoài trời ($-5{,}0^\\circ\\text{C}$). <strong>(a)</strong> Với mỗi $1\\,\\text{J}$ điện năng tiêu thụ, bơm nhiệt cấp bao nhiêu J nhiệt vào nhà? <strong>(b)</strong> Nếu dùng sưởi điện trở cần bao nhiêu điện năng để cấp cùng nhiệt lượng đó? Giải thích vì sao bơm nhiệt kém hiệu quả hơn khi trời ngoài càng lạnh.",
+      "statementEn": "Carnot heat pump between -5.0 C outside and 17 C inside. (a) Heat delivered per 1 J electrical energy. (b) Electrical energy needed by resistance heater. Explain temperature dependence.",
+      "answer": "(a) $13{,}2\\,\\text{J}$ nhiệt / $1\\,\\text{J}$ điện; (b) Sưởi điện trở tốn $13{,}2\\,\\text{J}$ điện (gấp 13 lần!). Khi $T_C$ giảm, $\\text{COP} = T_H/(T_H - T_C)$ giảm.",
+      "verified": true,
+      "relatedConcepts": ["ch20#heat-engines-cop", "ch20#cycles-carnot-otto"],
+      "steps": [
+        "<strong>(a)</strong> $T_C = 268{,}15\\,\\text{K}$, $T_H = 290{,}15\\,\\text{K} \\Rightarrow \\frac{Q_H}{W} = \\frac{T_H}{T_H - T_C} = \\frac{290{,}15}{22{,}0} \\approx 13{,}2$.",
+        "<strong>(b)</strong> Sưởi điện trở chuyển 1 J điện thành tối đa 1 J nhiệt nên cần $13{,}2\\,\\text{J}$ điện. Khác với động cơ ($\\eta$ tăng khi $T_H - T_C$ tăng), bơm nhiệt có $\\text{COP} \\propto 1/(T_H - T_C)$ nên giảm khi trời càng rét."
+      ]
+    },
+    {
+      "id": "20.43",
+      "code": "20.43(44)",
+      "type": "problem",
+      "source": "PH1026 PDF • Ch.20",
+      "difficulty": "trung-binh",
+      "tags": ["chu-trinh-carnot"],
+      "title": "Thiết kế động cơ Carnot nâng vật 15 kg lên cao 2,00 m mỗi chu trình",
+      "statementVi": "Động cơ Carnot dùng $2{,}00\\,\\text{mol}$ khí đơn nguyên tử, nguồn nóng $500^\\circ\\text{C}$, nhận $Q_H = 500\\,\\text{J}$ để nâng vật $15{,}0\\,\\text{kg}$ lên $2{,}00\\,\\text{m}$ mỗi chu trình ($V_{\\min} = 5{,}00\\,\\text{L}$). Tìm: <strong>(b)</strong> $T_C$; <strong>(c)</strong> hiệu suất $\\eta$; <strong>(d)</strong> nhiệt thải $|Q_C|$; <strong>(e)</strong> áp suất cực đại $p_{\\max}$.",
+      "statementEn": "Carnot engine (2.00 mol monatomic gas, Th=500 C, Vmin=5.00 L) lifts 15.0 kg by 2.00 m using 500 J heat. Find Tc, efficiency, wasted heat, max pressure.",
+      "answer": "(b) $T_C = 319\\,\\text{K}$ ($45{,}4^\\circ\\text{C}$); (c) $\\eta = 58{,}8\\%$; (d) $|Q_C| = 206\\,\\text{J}$; (e) $p_{\\max} = 2{,}57 \\times 10^6\\,\\text{Pa}$.",
+      "verified": true,
+      "relatedConcepts": ["ch20#cycles-carnot-otto"],
+      "steps": [
+        "Công có ích $W = mgh = (15{,}0)(9{,}80)(2{,}00) = 294\\,\\text{J} \\Rightarrow \\eta = 294/500 = 58{,}8\\%$ và $|Q_C| = 500 - 294 = 206\\,\\text{J}$.",
+        "$T_C = T_H(1 - \\eta) = (773{,}15)(0{,}412) \\approx 318{,}5\\,\\text{K}$. Áp suất cực đại đạt tại $(T_H, V_{\\min})$: $p_{\\max} = \\frac{nRT_H}{V_{\\min}} = \\frac{2(8{,}314)(773{,}15)}{5{,}00\\times 10^{-3}} \\approx 2{,}57 \\times 10^6\\,\\text{Pa}$."
+      ]
+    },
+    {
+      "id": "20.45",
+      "code": "20.45(46)",
+      "type": "problem",
+      "source": "PH1026 PDF • Ch.20",
+      "difficulty": "co-ban",
+      "tags": ["nguyen-ly-2-ndlh", "nguyen-ly-1-ndlh"],
+      "title": "Hiệu suất nhiệt của chu trình hình chữ nhật 1→2→3→4→1 (khí lưỡng nguyên tử)",
+      "statementVi": "Tính hiệu suất nhiệt của động cơ dùng $n$ mol khí lý tưởng lưỡng nguyên tử ($C_V = \\frac{5}{2}R, C_P = \\frac{7}{2}R$) đi theo chu trình chữ nhật $1(p_0,V_0) \\to 2(2p_0,V_0) \\to 3(2p_0,2V_0) \\to 4(p_0,2V_0) \\to 1$.",
+      "statementEn": "Thermal efficiency of diatomic ideal gas through rectangular cycle (p0,V0)->(2p0,V0)->(2p0,2V0)->(p0,2V0)->(p0,V0).",
+      "answer": "$\\eta = \\frac{2}{19} \\approx 10{,}5\\%$.",
+      "verified": true,
+      "relatedConcepts": ["ch20#heat-engines-cop"],
+      "steps": [
+        "Công chu trình bằng diện tích hình chữ nhật: $W = (2p_0 - p_0)(2V_0 - V_0) = p_0 V_0$.",
+        "Hệ chỉ <strong>nhận nhiệt</strong> ở hai nhánh $1\\to 2$ (đẳng tích) và $2\\to 3$ (đẳng áp): $Q_{12} = \\frac{5}{2}(2p_0 - p_0)V_0 = 2{,}5 p_0 V_0$; $Q_{23} = \\frac{7}{2}(2p_0)(2V_0 - V_0) = 7{,}0 p_0 V_0 \\Rightarrow Q_H = 9{,}5 p_0 V_0$.",
+        "Hiệu suất: $\\eta = \\frac{p_0 V_0}{9{,}5 p_0 V_0} = \\frac{2}{19} \\approx 10{,}5\\%$."
+      ]
+    },
+    {
+      "id": "20.47",
+      "code": "20.47(48)",
+      "type": "problem",
+      "source": "PH1026 PDF • Ch.20",
+      "difficulty": "trung-binh",
+      "tags": ["nguyen-ly-2-ndlh"],
+      "title": "Phân tích chu trình thực của tủ lạnh từ bảng trạng thái (a, b, c, d)",
+      "statementVi": "Dựa vào bảng số liệu trang 28 PDF của tủ lạnh ($d\\to a$ nén đoạn nhiệt, $b\\to c$ giãn đoạn nhiệt; $a\\to b$ ngưng tụ đẳng áp $2305\\,\\text{kPa}$; $c\\to d$ bay hơi đẳng áp $363\\,\\text{kPa}$), tính: <strong>(a)</strong> nhiệt lấy từ ngăn lạnh $Q_C$ ($c\\to d$); <strong>(b)</strong> nhiệt thải ra ngoài $|Q_H|$ ($a\\to b$); <strong>(c)</strong> công máy nén $|W|$; <strong>(d)</strong> hệ số làm lạnh $K$.",
+      "statementEn": "Refrigerator cycle from state table (a, b, c, d). Find (a) heat taken in evaporator, (b) heat exhausted in condenser, (c) compressor work, (d) COP K.",
+      "answer": "(a) $Q_C = 736\\,\\text{kJ}$; (b) $|Q_H| = 933\\,\\text{kJ}$; (c) $|W| = 197\\,\\text{kJ}$; (d) $K = 3{,}74$.",
+      "verified": true,
+      "relatedConcepts": ["ch20#heat-engines-cop"],
+      "steps": [
+        "<strong>(a)</strong> Ở dàn bay hơi $c\\to d$ (đẳng áp $363\\,\\text{kPa}$): $Q_C = (U_d - U_c) + p(V_d - V_c) = (1657 - 1005) + 363(0{,}4513 - 0{,}2202) = 652 + 83{,}9 \\approx 736\\,\\text{kJ}$.",
+        "<strong>(b)</strong> Ở dàn ngưng tụ $a\\to b$ (đẳng áp $2305\\,\\text{kPa}$): $Q_H = (1171 - 1969) + 2305(0{,}00946 - 0{,}0682) = -798 - 135{,}4 \\approx -933\\,\\text{kJ}$.",
+        "<strong>(c)–(d)</strong> Công máy nén $|W| = |Q_H| - Q_C = 197\\,\\text{kJ} \\Rightarrow K = Q_C / |W| = 736 / 197 \\approx 3{,}74$."
+      ]
+    },
+    {
+      "id": "20.49",
+      "code": "20.49(52)",
+      "type": "problem",
+      "source": "PH1026 PDF • Ch.20",
+      "difficulty": "trung-binh",
+      "tags": ["chu-trinh-stirling", "nguyen-ly-2-ndlh"],
+      "title": "Chu trình Stirling (2 đẳng nhiệt + 2 đẳng tích) và hiệu ứng tái sinh nhiệt",
+      "statementVi": "Chu trình Stirling gồm: ($a\\to b$) nén đẳng nhiệt ở $T_1$ với tỷ số nén $r$; ($b\\to c$) đun đẳng tích lên $T_2$; ($c\\to d$) giãn đẳng nhiệt ở $T_2$; ($d\\to a$) làm lạnh đẳng tích về $T_1$. <strong>(a)</strong> Tính $Q, W, \\Delta U$ cho 4 quá trình. <strong>(b)</strong> Giải thích vì sao với bộ tái sinh lý tưởng, $Q_{bc}$ và $Q_{da}$ tự bù trừ nhau. <strong>(c)</strong> Tính hiệu suất và so sánh với Carnot.",
+      "statementEn": "Stirling cycle between T1 and T2 with compression ratio r. (a) Q, W, dU for all 4 steps. (b) Explain regeneration. (c) Efficiency vs Carnot.",
+      "answer": "(b) $Q_{bc} = +nC_V(T_2 - T_1) = -Q_{da}$; (c) $\\eta_{\\text{Stirling lý tưởng}} = 1 - \\frac{T_1}{T_2} = \\eta_{\\text{Carnot}}$ (không vi phạm Nguyên lý II vì cả hai đều thuận nghịch).",
+      "verified": true,
+      "relatedConcepts": ["ch20#cycles-carnot-otto"],
+      "steps": [
+        "<strong>(a)</strong> $a\\to b$: $\\Delta U=0$, $Q_{ab}=W_{ab}=-nRT_1\\ln r$. $b\\to c$: $W=0$, $Q_{bc}=\\Delta U_{bc}=nC_V(T_2-T_1)$. $c\\to d$: $\\Delta U=0$, $Q_{cd}=W_{cd}=+nRT_2\\ln r$. $d\\to a$: $W=0$, $Q_{da}=\\Delta U_{da}=-nC_V(T_2-T_1)$.",
+        "<strong>(b)–(c)</strong> Nhiệt tỏa ra ở $d\\to a$ đúng bằng nhiệt cần cho $b\\to c$ nên nguồn ngoài chỉ cấp $Q_H = Q_{cd} = nRT_2\\ln r$; công tổng $W = nR(T_2 - T_1)\\ln r \\Rightarrow \\eta = 1 - T_1/T_2$."
+      ]
+    },
+    {
+      "id": "20.53",
+      "code": "20.53(55)",
+      "type": "problem",
+      "source": "PH1026 PDF • Ch.20",
+      "difficulty": "nang-cao",
+      "tags": ["chu-trinh-otto", "nguyen-ly-2-ndlh"],
+      "title": "Động cơ xăng chu trình Otto (Volkswagen Passat, tỷ số nén r = 10,6)",
+      "statementVi": "Động cơ chu trình Otto có $r = 10{,}6$, đường kính xi-lanh $82{,}5\\,\\text{mm}$, hành trình $86{,}4\\,\\text{mm}$, trạng thái đầu $a$: $p_a = 8{,}50\\times 10^4\\,\\text{Pa}, T_a = 300\\,\\text{K}$, nhiệt nạp $Q_H = 200\\,\\text{J}$/xi-lanh, $C_V = 20{,}5\\,\\text{J/(mol}\\cdot\\text{K)}, \\gamma = 1{,}40$. <strong>(a)</strong> Tính công $W$ và nhiệt thải $|Q_C|$. <strong>(b)–(d)</strong> Tính $V_a$, các thông số tại $b, c, d$ và so sánh hiệu suất với Carnot.",
+      "statementEn": "Otto cycle r=10.6, bore 82.5 mm, stroke 86.4 mm, pa=8.50e4 Pa, Ta=300 K, QH=200 J, Cv=20.5, gamma=1.40. Find W, |Qc|, Va, states b, c, d and compare with Carnot.",
+      "answer": "(a) $\\eta_{\\text{Otto}} = 61{,}1\\%$, $W = 122\\,\\text{J}$, $|Q_C| = 77{,}8\\,\\text{J}$; (b) $V_a = 5{,}10\\times 10^{-4}\\,\\text{m}^3$; (d) $\\eta_{\\text{Carnot}}(T_{\\min}, T_{\\max}) \\approx 81\\% > 61{,}1\\%$.",
+      "verified": true,
+      "relatedConcepts": ["ch20#cycles-carnot-otto"],
+      "steps": [
+        "<strong>(a)</strong> $\\eta_{\\text{Otto}} = 1 - r^{1-\\gamma} = 1 - (10{,}6)^{-0{,}40} = 0{,}611 = 61{,}1\\% \\Rightarrow W = 122{,}2\\,\\text{J}$, $|Q_C| = 77{,}8\\,\\text{J}$.",
+        "<strong>(b)</strong> Thể tích quét $\\Delta V = \\frac{\\pi}{4}d^2 s = 4{,}62\\times 10^{-4}\\,\\text{m}^3 = V_a(1 - 1/r) \\Rightarrow V_a = 5{,}10\\times 10^{-4}\\,\\text{m}^3$, $V_b = V_a/10{,}6 = 4{,}81\\times 10^{-5}\\,\\text{m}^3$.",
+        "<strong>(c)–(d)</strong> Từ $T_b = T_a r^{0{,}4} = 771\\,\\text{K}$, cộng $\\Delta T = Q_H/(nC_V)$ tìm $T_c \\approx 1330\\,\\text{K}$ → $\\eta_{\\text{Carnot}} = 1 - T_a/T_c$ luôn cao hơn $\\eta_{\\text{Otto}}$."
+      ]
+    },
+    {
+      "id": "20.59",
+      "code": "20.59(60)",
+      "type": "problem",
+      "source": "PH1026 PDF • Ch.20",
+      "difficulty": "trung-binh",
+      "tags": ["entropy", "chu-trinh-carnot"],
+      "title": "Giản đồ T–S của chu trình Carnot và chu trình Stirling",
+      "statementVi": "<strong>(a)</strong> Vẽ chu trình Carnot trên giản đồ $T$–$S$. <strong>(b)</strong> Chứng minh diện tích dưới đường thuận nghịch bằng nhiệt lượng hấp thụ. <strong>(c)</strong> Suy ra hiệu suất Carnot từ diện tích hình chữ nhật $T$–$S$. <strong>(d)</strong> So sánh giản đồ $T$–$S$ của Stirling và Carnot.",
+      "statementEn": "TS-diagram for Carnot and Stirling cycles: show area represents heat, derive Carnot efficiency, compare with Stirling.",
+      "answer": "(a) Hình chữ nhật giữa $T_C, T_H$ và $S_1, S_2$; (c) $\\eta = \\frac{(T_H - T_C)\\Delta S}{T_H\\Delta S} = 1 - \\frac{T_C}{T_H}$.",
+      "verified": true,
+      "relatedConcepts": ["ch20#entropy-ts"],
+      "steps": [
+        "Từ $dS = dQ_{\\text{rev}}/T \\Rightarrow Q = \\int T\\,dS$ chính là diện tích dưới đường cong trên giản đồ $T$–$S$.",
+        "Chu trình Carnot gồm 2 đường đẳng nhiệt nằm ngang ($T_H, T_C$) và 2 đường đoạn nhiệt thuận nghịch thẳng đứng ($\\Delta S = 0$) tạo thành hình chữ nhật: $Q_H = T_H\\Delta S$, $W = (T_H - T_C)\\Delta S \\Rightarrow \\eta = 1 - T_C/T_H$."
+      ]
+    },
+    {
+      "id": "20.61",
+      "code": "20.61(62)",
+      "type": "problem",
+      "source": "PH1026 PDF • Ch.20",
+      "difficulty": "co-ban",
+      "tags": ["entropy"],
+      "title": "Biến thiên Entropy khi đun nóng 1 cốc nước pha cà phê bằng thanh nhiệt 120 °C",
+      "statementVi": "Đun nóng $250\\,\\text{cm}^3$ nước ($m = 0{,}250\\,\\text{kg}, c = 4190\\,\\text{J/kg}\\cdot\\text{K}$) từ $20^\\circ\\text{C}$ lên $78^\\circ\\text{C}$ bằng thanh nhiệt giữ ở nhiệt độ không đổi $120^\\circ\\text{C}$. Tính $\\Delta S$ của: <strong>(a)</strong> nước; <strong>(b)</strong> thanh nhiệt; <strong>(c)</strong> toàn hệ; <strong>(d)</strong> quá trình thuận nghịch hay bất thuận nghịch?",
+      "statementEn": "Heat 250 cm^3 water from 20 C to 78 C with heater at constant 120 C. Find dS of water, heater, total system, and reversibility.",
+      "answer": "(a) $+189\\,\\text{J/K}$; (b) $-155\\,\\text{J/K}$; (c) $+34{,}6\\,\\text{J/K}$; (d) <strong>Bất thuận nghịch</strong> (vì $\\Delta S_{\\text{tổng}} > 0$).",
+      "verified": true,
+      "relatedConcepts": ["ch20#entropy-ts"],
+      "steps": [
+        "<strong>(a)</strong> $\\Delta S_{\\text{nước}} = mc\\ln\\left(\\frac{351{,}15}{293{,}15}\\right) = (0{,}250)(4190)(0{,}1805) \\approx +189{,}1\\,\\text{J/K}$.",
+        "<strong>(b)–(d)</strong> Nhiệt lượng thanh nhiệt truyền đi $Q = -mc\\Delta T = -60755\\,\\text{J}$ ở $T = 393{,}15\\,\\text{K} \\Rightarrow \\Delta S_{\\text{thanh}} = -60755/393{,}15 = -154{,}5\\,\\text{J/K}$. Tổng $\\Delta S = +34{,}6\\,\\text{J/K} > 0 \\Rightarrow$ bất thuận nghịch."
+      ]
+    },
+    {
+      "id": "20.63",
+      "code": "20.63(64)",
+      "type": "problem",
+      "source": "PH1026 PDF • Ch.20",
+      "difficulty": "nang-cao",
+      "tags": ["chu-trinh-diesel", "nguyen-ly-2-ndlh"],
+      "title": "Thiết lập và tính hiệu suất của chu trình động cơ Diesel",
+      "statementVi": "Xét chu trình Diesel bắt đầu tại $a$ (nhiệt độ $T_a$, tỷ số nén $r$, cháy đẳng áp từ $b$ đến $c$ ở nhiệt độ $T_c$, giãn đoạn nhiệt $c\\to d$, làm lạnh đẳng tích $d\\to a$). <strong>(a)</strong> Thiết lập biểu thức hiệu suất theo $r$ và tỷ số cắt nhiên liệu $r_c = T_c / T_b$. <strong>(b)</strong> Tính hiệu suất với $T_a = 300\\,\\text{K}, \\gamma = 1{,}40, r = 21{,}0$ (và lưu ý giá trị $T_c$).",
+      "statementEn": "Diesel cycle starting at Ta with compression ratio r and temperature Tc after isobaric combustion. (a) Derive efficiency. (b) Compute for Ta=300 K, Tc=950 K (PDF), gamma=1.40, r=21.0.",
+      "pdfNote": "Trang 30 PDF ghi $T_c = 950\\,\\text{K}$ trong khi nhiệt độ cuối kỳ nén đoạn nhiệt đã là $T_b = T_a r^{\\gamma-1} = 300(21)^{0{,}4} \\approx 1014\\,\\text{K} > 950\\,\\text{K}$ (lỗi in thiếu số '1' của bản gốc $T_c = 1950\\,\\text{K}$). Lời giải trình bày công thức tổng quát chính xác và tính kèm trường hợp chuẩn $T_c = 1950\\,\\text{K}$.",
+      "answer": "(a) $\\eta_{\\text{Diesel}} = 1 - \\frac{1}{\\gamma r^{\\gamma-1}}\\frac{r_c^\\gamma - 1}{r_c - 1}$ với $r_c = \\frac{T_c}{T_a r^{\\gamma-1}}$; (b) Với $T_c = 1950\\,\\text{K}$ ($r_c = 1{,}92$): $\\eta \\approx 65{,}8\\%$.",
+      "verified": true,
+      "relatedConcepts": ["ch20#cycles-carnot-otto"],
+      "steps": [
+        "<strong>(a)</strong> Nhiệt nhận đẳng áp $Q_H = nC_P(T_c - T_b)$; nhiệt thải đẳng tích $|Q_C| = nC_V(T_d - T_a)$. Suy ra $\\eta = 1 - \\frac{T_d - T_a}{\\gamma(T_c - T_b)}$.",
+        "Dùng $T_b = T_a r^{\\gamma-1}$, $T_c = r_c T_b$ và $T_d = T_c (r_c / r)^{\\gamma-1} = T_a r_c^\\gamma$ rút gọn thành $\\eta = 1 - \\frac{1}{\\gamma r^{\\gamma-1}}\\frac{r_c^\\gamma - 1}{r_c - 1}$.",
+        "<strong>(b)</strong> Với $T_a = 300\\,\\text{K}, r = 21{,}0, \\gamma = 1{,}40 \\Rightarrow T_b = 1014\\,\\text{K}$. Với giá trị hợp lý $T_c = 1950\\,\\text{K}$ ($r_c = 1{,}923$): $\\eta \\approx 65{,}8\\%$."
+      ]
+    }
+  ]
+}

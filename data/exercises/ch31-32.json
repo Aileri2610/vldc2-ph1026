@@ -1,0 +1,203 @@
+{
+  "chapterId": "ch31-32",
+  "sourceFile": "Assignments of Physics II - PH1026 - All - for printing.pdf",
+  "exercises": [
+    {
+      "id": "31.45",
+      "code": "31.45(49)",
+      "type": "problem",
+      "source": "PH1026 PDF • Ch.31",
+      "difficulty": "trung-binh",
+      "tags": ["mach-rlc"],
+      "title": "Mạch lọc thông cao (High-Pass Filter) dùng mạch R–L–C nối tiếp",
+      "statementVi": "Trong mạch $R$–$L$–$C$ nối tiếp trang 22 PDF, điện áp ra $V_{\\text{out}}$ lấy trên cụm $R$–$L$. Thiết lập biểu thức tỷ số biên độ $V_{\\text{out}}/V_s$ theo tần số góc $\\omega$. Chứng minh khi $\\omega$ nhỏ tỷ số tỷ lệ với $\\omega$ (rất nhỏ), còn khi $\\omega$ rất lớn tỷ số tiến tới $1$.",
+      "statementEn": "High-pass filter taking V_out across series L-R in an L-R-C circuit. Derive V_out/V_s as a function of omega and check low/high frequency limits.",
+      "answer": "$\\frac{V_{\\text{out}}}{V_s} = \\frac{\\sqrt{R^2 + (\\omega L)^2}}{\\sqrt{R^2 + (\\omega L - 1/(\\omega C))^2}}$. Khi $\\omega \\to 0$: $\\approx \\omega RC$; khi $\\omega \\to \\infty$: $\\to 1$.",
+      "verified": true,
+      "relatedConcepts": ["ch31-32#ac-rlc"],
+      "steps": [
+        "Biên độ dòng điện $I = V_s / Z$ với $Z = \\sqrt{R^2 + (\\omega L - 1/(\\omega C))^2}$. Điện áp ra trên cụm $R$–$L$ là $V_{\\text{out}} = I\\sqrt{R^2 + (\\omega L)^2}$.",
+        "Chia hai biểu thức thu được $\\frac{V_{\\text{out}}}{V_s}$. Khi $\\omega \\ll 1/\\sqrt{LC}$, mẫu số xấp xỉ $1/(\\omega C)$ và tử số xấp xỉ $R \\Rightarrow V_{\\text{out}}/V_s \\approx \\omega R C \\propto \\omega$. Khi $\\omega \\to \\infty$, cả tử và mẫu đều xấp xỉ $\\omega L \\Rightarrow$ tỷ số $\\to 1$."
+      ]
+    },
+    {
+      "id": "31.57",
+      "code": "31.57(59)",
+      "type": "problem",
+      "source": "PH1026 PDF • Ch.31",
+      "difficulty": "co-ban",
+      "tags": ["mach-rlc"],
+      "title": "Tính cảm kháng, dòng hiệu dụng và điện áp nguồn trong mạch R–L–C",
+      "statementVi": "Trong mạch $R$–$L$–$C$ nối tiếp, góc lệch pha có độ lớn $54{,}0^\\circ$ với điện áp nguồn <strong>trễ pha</strong> hơn dòng điện. Biết $X_C = 350\\,\\Omega$, $R = 180\\,\\Omega$ và công suất trung bình $P = 140\\,\\text{W}$. Tìm <strong>(a)</strong> $X_L$; <strong>(b)</strong> $I_{\\text{rms}}$; <strong>(c)</strong> $V_{\\text{rms}}$.",
+      "statementEn": "Series LRC circuit: phase angle 54.0 deg with voltage lagging current, X_C = 350 ohm, R = 180 ohm, P = 140 W. Find (a) X_L, (b) I_rms, (c) V_rms.",
+      "answer": "(a) $X_L = 102\\,\\Omega$; (b) $I_{\\text{rms}} = 0{,}882\\,\\text{A}$; (c) $V_{\\text{rms}} = 270\\,\\text{V}$.",
+      "verified": true,
+      "relatedConcepts": ["ch31-32#ac-rlc"],
+      "steps": [
+        "<strong>(a)</strong> Điện áp trễ pha hơn dòng → $\\phi = -54{,}0^\\circ \\Rightarrow \\tan(-54^\\circ) = \\frac{X_L - X_C}{R} \\Rightarrow X_L = 350 - 180\\tan 54^\\circ \\approx 102\\,\\Omega$.",
+        "<strong>(b)–(c)</strong> Từ $P = I_{\\text{rms}}^2 R \\Rightarrow I_{\\text{rms}} = \\sqrt{140/180} = 0{,}882\\,\\text{A}$. Tổng trở $Z = R/\\cos 54^\\circ = 306{,}2\\,\\Omega \\Rightarrow V_{\\text{rms}} = I_{\\text{rms}} Z \\approx 270\\,\\text{V}$."
+      ]
+    },
+    {
+      "id": "31.59",
+      "code": "31.59(61)",
+      "type": "problem",
+      "source": "PH1026 PDF • Ch.31",
+      "difficulty": "trung-binh",
+      "tags": ["mach-rlc"],
+      "title": "Hai giá trị cảm kháng khả dĩ của mạch R–L–C có cùng điện áp tụ",
+      "statementVi": "Mạch $R$–$L$–$C$ nối tiếp có biên độ điện áp nguồn $120\\,\\text{V}$, $R = 80{,}0\\,\\Omega$, $X_C = 480\\,\\Omega$ và biên độ điện áp trên tụ $V_C = 360\\,\\text{V}$. Tìm: <strong>(a)</strong> biên độ dòng $I$; <strong>(b)</strong> tổng trở $Z$; <strong>(c)</strong> hai giá trị có thể của $X_L$; <strong>(d)</strong> giá trị nào ứng với $\\omega \\lt  \\omega_0$?",
+      "statementEn": "Series LRC: V = 120 V, R = 80.0 ohm, X_C = 480 ohm, V_C = 360 V. Find (a) I, (b) Z, (c) two values of X_L, (d) which corresponds to omega < omega_0?",
+      "answer": "(a) $I = 0{,}750\\,\\text{A}$; (b) $Z = 160\\,\\Omega$; (c) $X_L = 619\\,\\Omega$ hoặc $341\\,\\Omega$; (d) $X_L = 341\\,\\Omega$ (vì $X_L \\lt  X_C$).",
+      "verified": true,
+      "relatedConcepts": ["ch31-32#ac-rlc"],
+      "steps": [
+        "<strong>(a)–(b)</strong> $I = V_C/X_C = 360/480 = 0{,}750\\,\\text{A}$; $Z = V/I = 120/0{,}750 = 160\\,\\Omega$.",
+        "<strong>(c)–(d)</strong> $|X_L - X_C| = \\sqrt{Z^2 - R^2} = \\sqrt{160^2 - 80^2} = 138{,}6\\,\\Omega \\Rightarrow X_L = 480 \\pm 138{,}6 \\in \\{619\\,\\Omega; 341\\,\\Omega\\}$. Khi $\\omega \\lt  \\omega_0$ thì $X_L \\lt  X_C$, ứng với $X_L = 341\\,\\Omega$."
+      ]
+    },
+    {
+      "id": "31.61",
+      "code": "31.61(63)",
+      "type": "problem",
+      "source": "PH1026 PDF • Ch.31",
+      "difficulty": "co-ban",
+      "tags": ["mach-rlc"],
+      "title": "Dòng trung bình và dòng hiệu dụng (rms) của sóng răng cưa đối xứng",
+      "statementVi": "Dòng điện biến thiên tuần hoàn dạng răng cưa tuyến tính từ $-I_0$ đến $+I_0$ trong mỗi chu kỳ $T$ (hình trang 22 PDF). Tính giá trị trung bình $I_{\\text{av}}$ và giá trị hiệu dụng $I_{\\text{rms}}$ theo $I_0$.",
+      "statementEn": "Sawtooth current varying linearly from -I0 to +I0 each period T. Find I_av and I_rms.",
+      "answer": "$I_{\\text{av}} = 0$; $I_{\\text{rms}} = \\frac{I_0}{\\sqrt{3}} \\approx 0{,}577 I_0$.",
+      "verified": true,
+      "relatedConcepts": ["ch31-32#ac-rlc"],
+      "steps": [
+        "Trong một chu kỳ, $i(t) = I_0\\left(\\frac{2t}{T} - 1\\right)$ đối xứng âm–dương nên $I_{\\text{av}} = 0$.",
+        "$I_{\\text{rms}}^2 = \\frac{1}{T}\\int_0^T I_0^2\\left(\\frac{2t}{T}-1\\right)^2 dt = \\frac{I_0^2}{3} \\Rightarrow I_{\\text{rms}} = \\frac{I_0}{\\sqrt{3}}$."
+      ]
+    },
+    {
+      "id": "32.39",
+      "code": "32.39(41)",
+      "type": "problem",
+      "source": "PH1026 PDF • Ch.32",
+      "difficulty": "co-ban",
+      "tags": ["song-dien-tu", "poynting"],
+      "title": "Biên độ trường điện từ và năng lượng trong 1 m chùm tia laser He-Ne",
+      "statementVi": "Laser He-Ne phát công suất $P = 3{,}20\\,\\text{mW}$ với đường kính chùm $2{,}50\\,\\text{mm}$. Tính: <strong>(a)</strong> $E_{\\max}$ và $B_{\\max}$; <strong>(b)</strong> mật độ năng lượng trung bình $u_{E,\\text{av}}$ và $u_{B,\\text{av}}$; <strong>(c)</strong> tổng năng lượng chứa trong đoạn chùm tia dài $1{,}00\\,\\text{m}$.",
+      "statementEn": "He-Ne laser P = 3.20 mW, beam diameter 2.50 mm. Find (a) E_max and B_max, (b) average electric and magnetic energy densities, (c) total energy in 1.00 m length.",
+      "answer": "(a) $E_{\\max} = 701\\,\\text{V/m}$, $B_{\\max} = 2{,}34\\,\\mu\\text{T}$; (b) $u_{E,\\text{av}} = u_{B,\\text{av}} = 1{,}09\\times 10^{-6}\\,\\text{J/m}^3$; (c) $U = 1{,}07\\times 10^{-11}\\,\\text{J}$.",
+      "verified": true,
+      "relatedConcepts": ["ch31-32#poynting-radiation"],
+      "steps": [
+        "<strong>(a)</strong> $A = \\pi(1{,}25\\times 10^{-3})^2 = 4{,}909\\times 10^{-6}\\,\\text{m}^2 \\Rightarrow I = P/A = 651{,}9\\,\\text{W/m}^2$. $E_{\\max} = \\sqrt{2\\mu_0 c I} = 701\\,\\text{V/m}$, $B_{\\max} = E_{\\max}/c = 2{,}34\\,\\mu\\text{T}$.",
+        "<strong>(b)–(c)</strong> $u_{E,\\text{av}} = u_{B,\\text{av}} = \\frac{1}{4}\\varepsilon_0 E_{\\max}^2 = 1{,}09\\times 10^{-6}\\,\\text{J/m}^3$. Tổng năng lượng trong $1{,}00\\,\\text{m}$ là $U = P\\cdot(1{,}00/c) = 1{,}07\\times 10^{-11}\\,\\text{J}$."
+      ]
+    },
+    {
+      "id": "32.45",
+      "code": "32.45(47)",
+      "type": "problem",
+      "source": "PH1026 PDF • Ch.32",
+      "difficulty": "trung-binh",
+      "tags": ["poynting", "cong-suat-dien"],
+      "title": "Vectơ Poynting đi vào thành dây dẫn trụ bằng đúng công suất tỏa nhiệt I²R",
+      "statementVi": "Dây dẫn trụ bán kính $a$, điện trở suất $\\rho$, mang dòng đều $I$. Tại bề mặt dây ($r = a$): <strong>(a)</strong> tìm $\\vec{E}$; <strong>(b)</strong> tìm $\\vec{B}$; <strong>(c)</strong> tìm vectơ Poynting $\\vec{S}$; <strong>(d)</strong> tích phân $\\vec{S}$ qua mặt trụ dài $l$ và so sánh với công suất tỏa nhiệt Joule.",
+      "statementEn": "Cylindrical conductor radius a, resistivity rho, current I. Find (a) E, (b) B, (c) Poynting vector S at surface, (d) integrate S over length l and compare to Joule heating.",
+      "answer": "(a) $E = \\frac{\\rho I}{\\pi a^2}$ (cùng chiều $I$); (b) $B = \\frac{\\mu_0 I}{2\\pi a}$; (c) $S = \\frac{\\rho I^2}{2\\pi^2 a^3}$ hướng <strong>xuyên tâm vào trong dây</strong>; (d) $P = S(2\\pi a l) = I^2\\frac{\\rho l}{\\pi a^2} = I^2 R$.",
+      "verified": true,
+      "relatedConcepts": ["ch31-32#poynting-radiation", "ch25#emf-power"],
+      "steps": [
+        "Từ $E = \\rho J = \\frac{\\rho I}{\\pi a^2}$ dọc dây và $B = \\frac{\\mu_0 I}{2\\pi a}$ tiếp tuyến quanh dây → $\\vec{S} = \\frac{1}{\\mu_0}\\vec{E}\\times\\vec{B}$ hướng xuyên tâm vào trong trục dây.",
+        "Thông lượng năng lượng vào đoạn dây dài $l$: $P = S(2\\pi a l) = \\frac{\\rho I^2}{2\\pi^2 a^3}(2\\pi a l) = I^2\\left(\\frac{\\rho l}{\\pi a^2}\\right) = I^2 R$."
+      ]
+    },
+    {
+      "id": "32.47",
+      "code": "32.47(49)",
+      "type": "problem",
+      "source": "PH1026 PDF • Ch.32",
+      "difficulty": "trung-binh",
+      "tags": ["song-dien-tu", "cam-ung-dien-tu"],
+      "title": "Suất điện động cảm ứng cực đại trên ăng-ten vòng thu sóng radio 95 MHz",
+      "statementVi": "Một ăng-ten vòng đường kính $18{,}0\\,\\text{cm}$ đặt cách đài phát vô hướng công suất $55{,}0\\,\\text{kW}$, tần số $95{,}0\\,\\text{MHz}$ một khoảng $2{,}50\\,\\text{km}$ (mặt phẳng vòng vuông góc $\\vec{B}$). Tính suất điện động cảm ứng cực đại $\\mathcal{E}_{\\max}$.",
+      "statementEn": "Circular loop antenna diameter 18.0 cm at 2.50 km from 95.0-MHz 55.0-kW isotropic source. Find max induced emf.",
+      "answer": "$\\mathcal{E}_{\\max} = 36{,}8\\,\\text{mV}$.",
+      "verified": true,
+      "relatedConcepts": ["ch31-32#poynting-radiation", "ch29#faraday-lenz"],
+      "steps": [
+        "Cường độ sóng tại $r = 2500\\,\\text{m}$: $I = \\frac{P}{4\\pi r^2} = 7{,}00\\times 10^{-4}\\,\\text{W/m}^2 \\Rightarrow B_{\\max} = \\sqrt{\\frac{2\\mu_0 I}{c}} = 2{,}42\\times 10^{-9}\\,\\text{T}$.",
+        "Từ định luật Faraday: $\\mathcal{E}_{\\max} = \\omega A B_{\\max} = (2\\pi\\times 95\\times 10^6)(\\pi\\times 0{,}09^2)(2{,}42\\times 10^{-9}) \\approx 3{,}68 \\times 10^{-2}\\,\\text{V} = 36{,}8\\,\\text{mV}$."
+      ]
+    },
+    {
+      "id": "32.49",
+      "code": "32.49(51)",
+      "type": "problem",
+      "source": "PH1026 PDF • Ch.32",
+      "difficulty": "co-ban",
+      "tags": ["song-dien-tu", "poynting"],
+      "title": "Dùng đèn pin 200 W làm 'tên lửa ánh sáng' đẩy phi hành gia về tàu",
+      "statementVi": "Một phi hành gia (tổng khối lượng $150\\,\\text{kg}$) đứng yên ngoài không gian cách tàu $16{,}0\\,\\text{m}$, bật đèn pin công suất $200\\,\\text{W}$ chiếu ngược hướng về tàu để tạo phản lực bức xạ. <strong>(a)</strong> Mất bao lâu để về tới tàu? <strong>(b)</strong> Còn cách nào nhanh hơn dùng chính chiếc đèn pin đó không?",
+      "statementEn": "Astronaut (150 kg) floating 16.0 m from ship uses a 200-W flashlight as a light rocket. (a) Time to reach ship? (b) Another way?",
+      "answer": "(a) $t = 8{,}48 \\times 10^4\\,\\text{s} \\approx 23{,}6\\,\\text{giờ}$; (b) Ném chiếc đèn pin ra xa ngược hướng tàu (bảo toàn động lượng cơ học sẽ nhanh hơn hàng nghìn lần!).",
+      "verified": true,
+      "relatedConcepts": ["ch31-32#poynting-radiation"],
+      "steps": [
+        "<strong>(a)</strong> Lực đẩy bức xạ $F = P/c = 200/(3{,}00\\times 10^8) = 6{,}67\\times 10^{-7}\\,\\text{N}$, gia tốc $a = F/m = 4{,}45\\times 10^{-9}\\,\\text{m/s}^2$. Thời gian $t = \\sqrt{2d/a} \\approx 8{,}48\\times 10^4\\,\\text{s} \\approx 23{,}6\\,\\text{giờ}$.",
+        "<strong>(b)</strong> Ném mạnh chiếc đèn pin ra xa theo chiều ngược lại sẽ cho vận tốc giật lùi cỡ vài cm/s → về tàu trong vài phút."
+      ]
+    },
+    {
+      "id": "32.51",
+      "code": "32.51(55)",
+      "type": "problem",
+      "source": "PH1026 PDF • Ch.32",
+      "difficulty": "nang-cao",
+      "tags": ["song-dien-tu", "poynting"],
+      "title": "Giới hạn kích thước bụi liên hành tinh do áp suất bức xạ Mặt Trời",
+      "statementVi": "Xét hạt bụi hình cầu bán kính $R$, khối lượng riêng $\\rho = 3000\\,\\text{kg/m}^3$ cách Mặt Trời (khối lượng $M_\\odot$, độ sáng $L_\\odot = 3{,}9\\times 10^{26}\\,\\text{W}$) một khoảng $r$. <strong>(a)</strong> Viết lực hấp dẫn. <strong>(b)</strong> Viết lực áp suất bức xạ (hấp thụ toàn phần). <strong>(c)</strong> Tìm bán kính $R$ để hai lực cân bằng. <strong>(d)</strong> Giải thích vì sao bụi nhỏ hơn $R$ hiếm gặp trong Hệ Mặt Trời.",
+      "statementEn": "Spherical dust particle (radius R, density 3000 kg/m^3) near Sun (luminosity 3.9e26 W). (a) Gravity force. (b) Radiation force. (c) Radius R where forces are equal. (d) Why smaller dust is absent.",
+      "pdfNote": "Trang 23 PDF in thiếu số mũ độ sáng Mặt Trời là '3.9x10^6 W'; giá trị vật lý chuẩn là $L_\\odot = 3{,}9 \\times 10^{26}\\,\\text{W}$.",
+      "answer": "(c) $R = \\frac{3 L_\\odot}{16\\pi G M_\\odot \\rho c} \\approx 1{,}9 \\times 10^{-7}\\,\\text{m} = 0{,}19\\,\\mu\\text{m}$ (không phụ thuộc khoảng cách $r$!). (d) Với hạt nhỏ hơn $R$, lực bức xạ lớn hơn hấp dẫn nên bị thổi bay khỏi Hệ Mặt Trời.",
+      "verified": true,
+      "relatedConcepts": ["ch31-32#poynting-radiation"],
+      "steps": [
+        "<strong>(a)–(b)</strong> $F_g = \\frac{G M_\\odot (\\frac{4}{3}\\pi R^3\\rho)}{r^2}$. Diện tích hứng sáng là tiết diện tròn $\\pi R^2$: $F_{\\text{rad}} = \\frac{I}{c}(\\pi R^2) = \\frac{L_\\odot R^2}{4 c r^2}$.",
+        "<strong>(c)–(d)</strong> Tỷ số $\\frac{F_{\\text{rad}}}{F_g} = \\frac{3L_\\odot}{16\\pi G M_\\odot \\rho c R}$ hoàn toàn độc lập với $r$! Cho bằng 1 rút ra $R \\approx 0{,}19\\,\\mu\\text{m}$. Hạt nhỏ hơn có $F_{\\text{rad}} > F_g$ nên bị bức xạ Mặt Trời đẩy ra ngoài."
+      ]
+    },
+    {
+      "id": "32.Q1",
+      "code": "Q1",
+      "type": "question",
+      "source": "PH1026 PDF • Ch.31–32 Questions",
+      "difficulty": "ly-thuyet",
+      "tags": ["mach-lc", "ly-thuyet-co-ban"],
+      "title": "Khó khăn kỹ thuật khi chế tạo mạch L–C ở tần số cực thấp 0,01 Hz hoặc cực cao 10¹⁰ Hz",
+      "statementVi": "Những khó khăn kỹ thuật nào gặp phải khi muốn chế tạo mạch $L$–$C$ ở tần số $0{,}01\\,\\text{Hz}$ hoặc $10^{10}\\,\\text{Hz}$?",
+      "statementEn": "Engineering difficulties constructing LC circuit at 0.01 Hz or 10^10 Hz?",
+      "answer": "Ở $0{,}01\\,\\text{Hz}$ cần $LC \\approx 253\\,\\text{H}\\cdot\\text{F}$ (cuộn cảm và tụ cực kỳ cồng kềnh, điện trở dây lớn làm tắt dao động); ở $10^{10}\\,\\text{Hz}$ cần $LC \\approx 2{,}5\\times 10^{-22}$ nhỏ hơn cả điện dung/tự cảm ký sinh của dây nối và bức xạ sóng rất mạnh.",
+      "verified": true,
+      "relatedConcepts": ["ch31-32#ac-rlc"],
+      "steps": [
+        "Công thức $f = \\frac{1}{2\\pi\\sqrt{LC}}$ cho thấy hai thái cực này vượt quá phạm vi linh kiện tập trung $L, C$ thực tế."
+      ]
+    },
+    {
+      "id": "32.Q2",
+      "code": "Q2",
+      "type": "question",
+      "source": "PH1026 PDF • Ch.31–32 Questions",
+      "difficulty": "ly-thuyet",
+      "tags": ["song-dien-tu", "ly-thuyet-co-ban"],
+      "title": "Tỷ số bước sóng trong chân không và trong cáp đồng trục",
+      "statementVi": "Tìm tỷ số bước sóng trong chân không $\\lambda_0$ và bước sóng trong cáp đồng trục $\\lambda$ khi biết hằng số điện môi $K$ và từ thẩm tương đối $K_m$ của lớp cách điện cáp.",
+      "statementEn": "Ratio of wavelength in vacuum to wavelength in coaxial cable given dielectric and magnetic permittivities.",
+      "answer": "$\\frac{\\lambda_0}{\\lambda} = \\frac{c}{v} = \\sqrt{K K_m} = \\sqrt{\\frac{\\varepsilon\\mu}{\\varepsilon_0\\mu_0}}$.",
+      "verified": true,
+      "relatedConcepts": ["ch31-32#em-waves"],
+      "steps": [
+        "Khi sóng truyền vào môi trường, tần số $f$ không đổi, còn tốc độ giảm $\\sqrt{KK_m}$ lần → bước sóng $\\lambda = v/f$ cũng giảm $\\sqrt{KK_m}$ lần."
+      ]
+    }
+  ]
+}

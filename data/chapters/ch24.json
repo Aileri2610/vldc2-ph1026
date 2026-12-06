@@ -1,0 +1,134 @@
+{
+  "id": "ch24",
+  "number": "24",
+  "part": "em",
+  "title": "Điện dung và Điện môi",
+  "titleEn": "Capacitance and Dielectrics",
+  "accent": "#0D9488",
+  "overview": "Tụ điện là linh kiện lưu trữ điện tích và năng lượng điện trường. Chương này khảo sát cách tính điện dung theo hình học, ghép mạch tụ, mật độ năng lượng điện trường và vai trò tăng điện dung của chất điện môi có hằng số K.",
+  "concepts": [
+    {
+      "id": "capacitance-def",
+      "title": "Định nghĩa điện dung & Các loại tụ hình học",
+      "badge": "Công thức nền tảng",
+      "summary": "Điện dung $C$ đặc trưng cho khả năng tích điện của hệ hai vật dẫn ở một hiệu điện thế xác định, chỉ phụ thuộc vào hình học và chất điện môi giữa hai bản cực.",
+      "formulas": [
+        {
+          "id": "formula-cap",
+          "label": "Điện dung tổng quát, tụ phẳng & quả cầu dẫn cô lập",
+          "unit": "F (Farad = C/V)",
+          "latex": "C = \\frac{Q}{V_{ab}}, \\qquad C_{\\text{phẳng}} = \\frac{\\varepsilon_0 A}{d}, \\qquad C_{\\text{cầu cô lập}} = 4\\pi\\varepsilon_0 R",
+          "notes": "Với tụ trụ đồng trục dài $L$ (bán kính $a, b$): $C = \\frac{2\\pi\\varepsilon_0 L}{\\ln(b/a)}$. Với tụ cầu đồng tâm: $C = 4\\pi\\varepsilon_0 \\frac{ab}{b-a}$.",
+          "appearsIn": [
+            { "chapterId": "ch22", "anchor": "gauss-law", "label": "Tính E giữa hai bản bằng Gauss (Ch.22)" },
+            { "chapterId": "ch30", "anchor": "", "label": "Dao động năng lượng mạch L-C (Ch.30)" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cap-network",
+      "title": "Ghép tụ nối tiếp và song song",
+      "badge": "Phân tích mạch tụ",
+      "summary": "Tụ ghép nối tiếp có cùng điện tích $Q$ và cộng hiệu điện thế; tụ ghép song song có cùng hiệu điện thế $V$ và cộng điện tích.",
+      "formulas": [
+        {
+          "id": "formula-cap-combo",
+          "label": "Điện dung tương đương",
+          "unit": "F",
+          "latex": "\\frac{1}{C_{\\text{nt}}} = \\sum_i \\frac{1}{C_i}, \\qquad C_{\\text{ss}} = \\sum_i C_i",
+          "notes": "Chú ý quy tắc ghép tụ <strong>ngược lại</strong> so với quy tắc ghép điện trở ở Chương 25.",
+          "appearsIn": [
+            { "chapterId": "ch25", "anchor": "", "label": "So sánh ghép điện trở (Ch.25)" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "electric-energy",
+      "title": "Năng lượng tụ điện & Mật độ năng lượng điện trường",
+      "badge": "Năng lượng trường",
+      "summary": "Năng lượng tích trữ trong tụ điện thực chất nằm phân bố trong không gian điện trường giữa hai bản tụ với mật độ năng lượng $u_E$ tỷ lệ với $E^2$.",
+      "formulas": [
+        {
+          "id": "formula-cap-energy",
+          "label": "Năng lượng tụ & Mật độ năng lượng điện trường",
+          "unit": "U: J | u_E: J/m³",
+          "latex": "U = \\frac{1}{2}CV^2 = \\frac{Q^2}{2C} = \\frac{1}{2}QV, \\qquad u_E = \\frac{1}{2}\\varepsilon_0 E^2 \\; (\\text{điện môi: } \\frac{1}{2}K\\varepsilon_0 E^2)",
+          "notes": "Tổng năng lượng điện trường của mọi hệ tích điện (như quả cầu đặc bài 24.69): $U = \\int u_E\\,dV$.",
+          "appearsIn": [
+            { "chapterId": "ch30", "anchor": "", "label": "So sánh mật độ năng lượng từ trường u_B (Ch.30)" },
+            { "chapterId": "ch31-32", "anchor": "", "label": "Năng lượng sóng điện từ (Ch.31–32)" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dielectrics",
+      "title": "Chất điện môi & Hằng số điện môi K",
+      "badge": "Phân cực vật liệu",
+      "summary": "Khi chèn chất điện môi hằng số $K > 1$ vào giữa hai bản tụ, các lưỡng cực phân tử định hướng ngược điện trường ngoài, làm giảm điện trường thực $E = E_0/K$ và tăng điện dung lên $K$ lần: $C = K C_0$.",
+      "formulas": [
+        {
+          "id": "formula-dielectric",
+          "label": "Điện dung có điện môi & Ghép 2 lớp điện môi",
+          "unit": "F",
+          "latex": "C = K C_0 = \\frac{K\\varepsilon_0 A}{d}, \\qquad C_{\\text{2 lớp dày } d/2} = \\frac{2\\varepsilon_0 A}{d}\\left(\\frac{K_1 K_2}{K_1 + K_2}\\right)",
+          "notes": "Hai lớp điện môi xếp chồng theo phương $d$ tương đương <strong>2 tụ ghép nối tiếp</strong>; hai miền điện môi chia theo diện tích $A$ tương đương <strong>2 tụ ghép song song</strong>.",
+          "appearsIn": [
+            { "chapterId": "ch25", "anchor": "", "label": "Dòng rò qua điện môi thực (Ch.25)" }
+          ]
+        }
+      ]
+    }
+  ],
+  "explanation": [
+    {
+      "title": "Phân biệt 2 trường hợp khi chèn điện môi hoặc đổi khoảng cách bản tụ",
+      "points": [
+        { "label": "Ngắt nguồn", "text": "Điện tích <strong>$Q = \\text{const}$</strong> không đổi → khi chèn điện môi $K$: $C$ tăng $K$ lần, hiệu điện thế $V = Q/C$ <strong>giảm $K$ lần</strong>, năng lượng $U = Q^2/2C$ <strong>giảm $K$ lần</strong>." },
+        { "label": "Nối nguồn", "text": "Hiệu điện thế <strong>$V = \\text{const}$</strong> không đổi → khi chèn điện môi $K$: $C$ tăng $K$ lần, điện tích $Q = CV$ <strong>tăng $K$ lần</strong>, năng lượng $U = \\frac{1}{2}CV^2$ <strong>tăng $K$ lần</strong>." }
+      ]
+    },
+    {
+      "title": "Khi đấu lại hai tụ đã tích điện (Bài 24.57, 24.61)",
+      "points": [
+        { "label": "Bảo toàn Q", "text": "Tổng đại số điện tích trên các bản nối với nhau được bảo toàn: $Q_{\\text{sau}} = Q_1 \\pm Q_2$ (dấu $+$ nếu nối cùng cực, dấu $-$ nếu nối trái cực)." },
+        { "label": "Năng lượng giảm", "text": "Tổng năng lượng tĩnh điện sau khi đấu nối lại luôn <strong>nhỏ hơn hoặc bằng</strong> ban đầu (phần chênh lệch tỏa nhiệt trên dây dẫn và bức xạ điện từ)." }
+      ]
+    }
+  ],
+  "workedExamples": [
+    {
+      "id": "ch24-self-1",
+      "badge": "Ví dụ tự soạn",
+      "title": "Chèn tấm điện môi K = 4 vào tụ phẳng đã ngắt khỏi nguồn",
+      "problem": "Một tụ phẳng không khí $C_0 = 2{,}0\\,\\mu\\text{F}$ được nạp đến $V_0 = 100\\,\\text{V}$ rồi ngắt khỏi nguồn. Chèn đầy tấm điện môi có $K = 4{,}0$ vào giữa hai bản. Tính hiệu điện thế $V$ mới và độ giảm năng lượng $\\Delta U$.",
+      "steps": [
+        "Vì đã ngắt nguồn nên $Q = C_0 V_0 = (2{,}0\\times 10^{-6})(100) = 2{,}0\\times 10^{-4}\\,\\text{C}$ không đổi.",
+        "Điện dung mới $C = K C_0 = 8{,}0\\,\\mu\\text{F} \\Rightarrow V = V_0 / K = 100 / 4{,}0 = 25{,}0\\,\\text{V}$.",
+        "Năng lượng ban đầu $U_0 = \\frac{1}{2}C_0 V_0^2 = 0{,}010\\,\\text{J}$; năng lượng lúc sau $U = U_0 / K = 0{,}0025\\,\\text{J} \\Rightarrow$ năng lượng giảm $0{,}0075\\,\\text{J}$ (tấm điện môi bị lực điện hút vào trong khe tụ)."
+      ],
+      "result": "$V = 25{,}0\\,\\text{V}$; năng lượng giảm $7{,}5\\,\\text{mJ}$."
+    }
+  ],
+  "visualizations": {
+    "twoD": {
+      "module": "ch24-2d",
+      "title": "Trình phân tích mạch tụ nối tiếp / song song & biểu đồ năng lượng",
+      "description": "Chỉnh điện dung C₁, C₂, nguồn V và kiểu ghép để xem điện dung tương đương, phân bố điện tích Q và năng lượng tích trữ trên từng tụ."
+    },
+    "threeD": {
+      "supported": true,
+      "module": "ch24-3d",
+      "title": "Tụ điện phẳng 3D có bản điện môi trượt ra / vào",
+      "description": "Trượt tấm điện môi vào khe tụ (giống bài 24.65), chuyển đổi chế độ Nối nguồn / Ngắt nguồn và quan sát các lưỡng cực phân cực cùng biến thiên C, V, E, U."
+    }
+  },
+  "related": [
+    { "chapterId": "ch22", "anchor": "", "relation": "Kiến thức tiên quyết", "title": "Chương 22: Định luật Gauss", "description": "Cung cấp công thức điện trường giữa hai bản tụ phẳng, trụ và cầu." },
+    { "chapterId": "ch23", "anchor": "", "relation": "Kiến thức tiên quyết", "title": "Chương 23: Điện thế", "description": "Cung cấp hiệu điện thế V_ab để xác định C = Q/V_ab." },
+    { "chapterId": "ch25", "anchor": "", "relation": "Ứng dụng chung", "title": "Chương 25: Dòng điện & Điện trở", "description": "Khảo sát dòng rò qua chất điện môi thực có điện trở suất ρ (bài 25.61)." },
+    { "chapterId": "ch30", "anchor": "", "relation": "Ứng dụng chung", "title": "Chương 30: Độ tự cảm", "description": "Tụ điện kết hợp cuộn cảm tạo mạch dao động LC trao đổi năng lượng U_E ↔ U_B." }
+  ]
+}

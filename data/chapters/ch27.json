@@ -1,0 +1,115 @@
+{
+  "id": "ch27",
+  "number": "27",
+  "part": "em",
+  "title": "Từ trường và Lực từ",
+  "titleEn": "Magnetic Field and Magnetic Forces",
+  "accent": "#7C3AED",
+  "overview": "Khảo sát cảm ứng từ B, lực Lorentz tác dụng lên hạt mang điện chuyển động (quỹ đạo tròn, xoắn ốc và cyclotron), định luật Gauss cho từ trường, lực từ lên dây dẫn mang dòng và mômen ngẫu lực lên khung dây có dòng điện.",
+  "concepts": [
+    {
+      "id": "lorentz-force",
+      "title": "Lực từ Lorentz & Chuyển động hạt mang điện trong từ trường đều",
+      "badge": "Lực không sinh công",
+      "summary": "Lực từ $\\vec{F}_B = q\\vec{v}\\times\\vec{B}$ luôn vuông góc với cả vận tốc $\\vec{v}$ lẫn cảm ứng từ $\\vec{B}$, nên <strong>không làm thay đổi tốc độ hay động năng</strong> của hạt mà chỉ bẻ cong quỹ đạo.",
+      "formulas": [
+        {
+          "id": "formula-lorentz",
+          "label": "Lực Lorentz, bán kính quỹ đạo tròn & tần số cyclotron",
+          "unit": "B: T (Tesla) | R: m | f: Hz",
+          "latex": "\\vec{F}_B = q\\vec{v}\\times\\vec{B}, \\qquad R = \\frac{m v_\\perp}{|q|B}, \\qquad f_c = \\frac{|q|B}{2\\pi m}",
+          "notes": "Khi $\\vec{v}$ hợp góc bất kỳ với $\\vec{B}$, thành phần $v_\\parallel$ giữ không đổi còn $v_\\perp$ quay tròn đều → quỹ đạo là <strong>đường xoắn ốc (helix)</strong>. Tần số cyclotron $f_c$ độc lập với tốc độ $v$.",
+          "appearsIn": [
+            { "chapterId": "ch21", "anchor": "electric-field", "label": "Kết hợp với lực điện qE (Ch.21)" },
+            { "chapterId": "ch29", "anchor": "", "label": "Giải thích suất điện động chuyển động (Ch.29)" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gauss-magnetism",
+      "title": "Định luật Gauss cho từ trường",
+      "badge": "Phương trình Maxwell thứ hai",
+      "summary": "Không tồn tại đơn cực từ cô lập; mọi đường sức từ đều là đường cong khép kín, nên tổng từ thông qua bất kỳ mặt kín nào luôn bằng không.",
+      "formulas": [
+        {
+          "id": "formula-gauss-b",
+          "label": "Định luật Gauss cho từ trường",
+          "unit": "Wb (Weber = T·m²)",
+          "latex": "\\Phi_B = \\oint_S \\vec{B}\\cdot d\\vec{A} = 0",
+          "notes": "Bẻ đôi một thanh nam châm luôn tạo ra hai thanh nam châm mới có đủ hai cực Bắc–Nam.",
+          "appearsIn": [
+            { "chapterId": "ch22", "anchor": "gauss-law", "label": "So sánh với Định luật Gauss điện trường (Ch.22)" },
+            { "chapterId": "ch28", "anchor": "", "label": "Kiểm tra tính khả thi của trường B (Ch.28)" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "magnetic-force-wire",
+      "title": "Lực từ trên dây dẫn mang dòng & Mômen ngẫu lực khung dây",
+      "badge": "Định luật Ampère–Laplace",
+      "summary": "Lực từ trên dây dẫn mang dòng $I$ là tổng lực Lorentz trên các hạt tải điện. Một khung dây kín trong từ trường đều chịu tổng lực bằng 0 nhưng chịu mômen ngẫu lực làm quay khung.",
+      "formulas": [
+        {
+          "id": "formula-wire-torque",
+          "label": "Lực trên đoạn dây & Mômen từ của khung dây N vòng",
+          "unit": "F: N | μ: A·m² | τ: N·m",
+          "latex": "\\vec{F} = I\\vec{L}\\times\\vec{B}, \\qquad \\vec{\\mu} = N I \\vec{A}, \\qquad \\vec{\\tau} = \\vec{\\mu}\\times\\vec{B}, \\qquad U = -\\vec{\\mu}\\cdot\\vec{B}",
+          "notes": "Trong từ trường đều, lực từ lên dây dẫn cong bất kỳ từ $a$ đến $b$ bằng đúng lực lên đoạn thẳng nối $a\\to b$ (nên lực tổng trên vòng kín bằng 0).",
+          "appearsIn": [
+            { "chapterId": "ch21", "anchor": "dipole-quadrupole", "label": "Tương tự lưỡng cực điện τ = p × E (Ch.21)" },
+            { "chapterId": "ch28", "anchor": "", "label": "Lực tương tác giữa hai dây song song (Ch.28)" }
+          ]
+        }
+      ]
+    }
+  ],
+  "explanation": [
+    {
+      "title": "Quy tắc bàn tay phải cho tích có hướng v × B và I L × B",
+      "points": [
+        { "label": "1", "text": "Đặt các ngón tay phải theo hướng vectơ thứ nhất ($\\vec{v}$ hoặc $\\vec{L}$), khép cong sang hướng $\\vec{B}$ → ngón cái chỉ chiều tích có hướng." },
+        { "label": "2", "text": "<strong>Lưu ý dấu điện tích:</strong> Nếu $q > 0$, $\\vec{F}_B$ cùng chiều ngón cái; nếu $q \\lt  0$ (electron), phải <strong>đảo ngược</strong> chiều ngón cái!" }
+      ]
+    },
+    {
+      "title": "Tại sao trong cyclotron năng lượng cực đại không phụ thuộc điện áp khe?",
+      "points": [
+        { "label": "Công thức", "text": "Khi hạt đạt bán kính cực đại $R$ của cực từ: $v_{\\max} = \\frac{|q|BR}{m} \\Rightarrow K_{\\max} = \\frac{q^2 B^2 R^2}{2m}$." },
+        { "label": "Ý nghĩa", "text": "Điện áp khe chỉ quyết định số vòng quay để đạt bán kính $R$, còn năng lượng cực đại chỉ phụ thuộc $B$, $R$ và tỷ số $q^2/m$." }
+      ]
+    }
+  ],
+  "workedExamples": [
+    {
+      "id": "ch27-self-1",
+      "badge": "Ví dụ tự soạn",
+      "title": "Bán kính quỹ đạo của electron bay vuông góc từ trường đều",
+      "problem": "Một electron bay với tốc độ $v = 2{,}0 \\times 10^7\\,\\text{m/s}$ vuông góc với từ trường đều $B = 5{,}0\\,\\text{mT}$. Tính bán kính quỹ đạo tròn $R$ và chu kỳ quay $T$.",
+      "steps": [
+        "Bán kính quỹ đạo: $R = \\frac{m_e v}{eB} = \\frac{(9{,}109\\times 10^{-31})(2{,}0\\times 10^7)}{(1{,}602\\times 10^{-19})(5{,}0\\times 10^{-3})} \\approx 2{,}27 \\times 10^{-2}\\,\\text{m} = 2{,}27\\,\\text{cm}$.",
+        "Chu kỳ quay: $T = \\frac{2\\pi m_e}{eB} \\approx 7{,}14 \\times 10^{-9}\\,\\text{s} = 7{,}14\\,\\text{ns}$."
+      ],
+      "result": "$R = 2{,}27\\,\\text{cm}$, $T = 7{,}14\\,\\text{ns}$."
+    }
+  ],
+  "visualizations": {
+    "twoD": {
+      "module": "ch27-2d",
+      "title": "Mô phỏng quỹ đạo Cyclotron 2D & Tác dụng lực Lorentz",
+      "description": "Chỉnh cảm ứng từ B, vận tốc v và dấu điện tích q để quan sát bán kính quỹ đạo tròn R = mv/(|q|B) và lực hướng tâm F_B."
+    },
+    "threeD": {
+      "supported": true,
+      "module": "ch27-3d",
+      "title": "Quỹ đạo xoắn ốc 3D của hạt mang điện trong từ trường đều",
+      "description": "Xoay 360° quan sát đồng thời chuyển động tròn trong mặt phẳng xy và chuyển động đều dọc trục B (mô phỏng trực tiếp bài 27.61)."
+    }
+  },
+  "related": [
+    { "chapterId": "ch25", "anchor": "", "relation": "Kiến thức tiên quyết", "title": "Chương 25: Dòng điện & Điện trở", "description": "Dòng điện I là nguồn trực tiếp chịu lực từ trong từ trường." },
+    { "chapterId": "ch28", "anchor": "", "relation": "Học tiếp theo", "title": "Chương 28: Nguồn gốc Từ trường", "description": "Cách tính cảm ứng từ B do dòng điện tạo ra (Biot–Savart và Ampère)." },
+    { "chapterId": "ch29", "anchor": "", "relation": "Học tiếp theo", "title": "Chương 29: Cảm ứng Điện từ", "description": "Lực từ Lorentz trên electron trong thanh kim loại chuyển động sinh ra suất điện động cảm ứng." }
+  ]
+}

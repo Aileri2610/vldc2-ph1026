@@ -1,0 +1,114 @@
+{
+  "id": "ch31-32",
+  "number": "31–32",
+  "part": "em",
+  "title": "Dao động và Sóng Điện từ",
+  "titleEn": "Electromagnetic Oscillations & Waves",
+  "accent": "#E11D48",
+  "overview": "Tổng hợp đỉnh cao của Điện từ học: phân tích mạch xoay chiều R–L–C nối tiếp (cộng hưởng, bộ lọc tần số, giá trị hiệu dụng rms), hệ phương trình Maxwell, bản chất sóng điện từ ngang, vectơ Poynting truyền năng lượng và áp suất bức xạ.",
+  "concepts": [
+    {
+      "id": "ac-rlc",
+      "title": "Mạch xoay chiều R–L–C nối tiếp, Tổng trở & Công suất",
+      "badge": "Chương 31 • Dòng xoay chiều",
+      "summary": "Trong mạch $R$–$L$–$C$ nối tiếp chịu điện áp điều hòa tần số góc $\\omega$, điện áp trên $L$ sớm pha $\\pi/2$ và trên $C$ trễ pha $\\pi/2$ so với dòng điện $i$.",
+      "formulas": [
+        {
+          "id": "formula-rlc",
+          "label": "Tổng trở Z, góc lệch pha φ & Công suất trung bình",
+          "unit": "Z: Ω | P_av: W",
+          "latex": "Z = \\sqrt{R^2 + (X_L - X_C)^2}, \\qquad \\tan\\phi = \\frac{X_L - X_C}{R}, \\qquad P_{\\text{av}} = V_{\\text{rms}} I_{\\text{rms}}\\cos\\phi = I_{\\text{rms}}^2 R",
+          "notes": "Với $X_L = \\omega L$, $X_C = \\frac{1}{\\omega C}$. Khi $\\omega = \\omega_0 = 1/\\sqrt{LC}$ ($X_L = X_C$), mạch đạt <strong>cộng hưởng</strong> ($Z = R$, $\\phi = 0$, $I$ cực đại). Giá trị hiệu dụng: $I_{\\text{rms}} = \\sqrt{\\frac{1}{T}\\int_0^T i^2(t)\\,dt}$.",
+          "appearsIn": [
+            { "chapterId": "ch30", "anchor": "rl-lc-circuits", "label": "Tần số riêng mạch LC ω₀ = 1/√(LC) (Ch.30)" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "em-waves",
+      "title": "Sóng Điện từ phẳng & Tốc độ ánh sáng",
+      "badge": "Chương 32 • Hệ Maxwell",
+      "summary": "Sóng điện từ là sóng ngang trong đó $\\vec{E}$, $\\vec{B}$ và phương truyền sóng $\\vec{k}$ đôi một vuông góc theo quy tắc tam diện thuận ($\\vec{E}\\times\\vec{B}$ chỉ chiều truyền sóng), dao động cùng pha.",
+      "formulas": [
+        {
+          "id": "formula-em-wave",
+          "label": "Tốc độ truyền sóng trong chân không & môi trường; quan hệ E/B",
+          "unit": "c ≈ 3,00×10⁸ m/s",
+          "latex": "c = \\frac{1}{\\sqrt{\\varepsilon_0\\mu_0}}, \\qquad v = \\frac{c}{\\sqrt{K K_m}}, \\qquad E = c B \\; (\\text{chân không})",
+          "notes": "Bước sóng trong cáp/môi trường có hằng số điện môi $K$ và từ thẩm tương đối $K_m$: $\\lambda = \\lambda_0 / \\sqrt{K K_m}$.",
+          "appearsIn": [
+            { "chapterId": "ch29", "anchor": "induced-efield-displacement", "label": "Từ định luật Faraday & Dòng dịch Maxwell (Ch.29)" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "poynting-radiation",
+      "title": "Vectơ Poynting, Cường độ sóng & Áp suất bức xạ",
+      "badge": "Năng lượng & Động lượng sóng",
+      "summary": "Sóng điện từ mang theo cả năng lượng (đặc trưng bởi vectơ Poynting $\\vec{S}$) lẫn động lượng (gây ra áp suất bức xạ lên bề mặt hấp thụ hoặc phản xạ).",
+      "formulas": [
+        {
+          "id": "formula-poynting",
+          "label": "Vectơ Poynting, Cường độ trung bình I & Áp suất bức xạ",
+          "unit": "S, I: W/m² | p_rad: Pa",
+          "latex": "\\vec{S} = \\frac{1}{\\mu_0}\\vec{E}\\times\\vec{B}, \\qquad I = S_{\\text{av}} = \\frac{E_{\\max} B_{\\max}}{2\\mu_0} = \\frac{E_{\\max}^2}{2\\mu_0 c}, \\qquad p_{\\text{hấp thụ}} = \\frac{I}{c}, \\quad p_{\\text{phản xạ}} = \\frac{2I}{c}",
+          "notes": "Mật độ năng lượng điện và từ trung bình bằng nhau: $u_{E,\\text{av}} = u_{B,\\text{av}} = \\frac{1}{4}\\varepsilon_0 E_{\\max}^2$, tổng $u_{\\text{av}} = \\frac{I}{c}$. Lực bức xạ của chùm công suất $P$ (hấp thụ toàn phần): $F = P/c$.",
+          "appearsIn": [
+            { "chapterId": "ch24", "anchor": "electric-energy", "label": "Mật độ năng lượng điện u_E (Ch.24)" },
+            { "chapterId": "ch30", "anchor": "magnetic-energy", "label": "Mật độ năng lượng từ u_B (Ch.30)" }
+          ]
+        }
+      ]
+    }
+  ],
+  "explanation": [
+    {
+      "title": "Cách xác định dấu góc pha φ trong mạch RLC xoay chiều (Bài 31.57, 31.59)",
+      "points": [
+        { "label": "φ > 0", "text": "Điện áp nguồn <strong>sớm pha</strong> hơn dòng điện → tính cảm kháng chiếm ưu thế ($X_L > X_C$, tần số $\\omega > \\omega_0$)." },
+        { "label": "φ < 0", "text": "Điện áp nguồn <strong>trễ pha</strong> hơn dòng điện → tính dung kháng chiếm ưu thế ($X_L \\lt  X_C$, tần số $\\omega \\lt  \\omega_0$)." }
+      ]
+    },
+    {
+      "title": "Dòng năng lượng Poynting đi vào dây dẫn tỏa nhiệt (Bài 32.45)",
+      "points": [
+        { "label": "Góc nhìn trường", "text": "Trong dây dẫn trụ mang dòng $I$, $\\vec{E}$ dọc theo dây còn $\\vec{B}$ xoay tròn quanh dây → vectơ Poynting $\\vec{S} = \\frac{1}{\\mu_0}\\vec{E}\\times\\vec{B}$ hướng <strong>xuyên tâm từ ngoài vào trong thành trụ</strong>!" },
+        { "label": "Khớp hoàn toàn", "text": "Tích phân $\\iint \\vec{S}\\cdot d\\vec{A}$ qua mặt xung quanh đoạn dây dài $l$ ra đúng công suất tỏa nhiệt Joule $I^2 R$." }
+      ]
+    }
+  ],
+  "workedExamples": [
+    {
+      "id": "ch31-self-1",
+      "badge": "Ví dụ tự soạn",
+      "title": "Tính biên độ trường điện từ của tia laser công suất 5,0 mW",
+      "problem": "Một chùm laser có công suất $P = 5{,}0\\,\\text{mW}$ và tiết diện tròn diện tích $A = 2{,}0\\,\\text{mm}^2$. Tính cường độ sóng $I$, biên độ $E_{\\max}$ và $B_{\\max}$.",
+      "steps": [
+        "Cường độ sóng: $I = P/A = (5{,}0\\times 10^{-3}) / (2{,}0\\times 10^{-6}) = 2500\\,\\text{W/m}^2$.",
+        "Từ $I = \\frac{E_{\\max}^2}{2\\mu_0 c} \\Rightarrow E_{\\max} = \\sqrt{2\\mu_0 c I} = \\sqrt{2(4\\pi\\times 10^{-7})(3{,}00\\times 10^8)(2500)} \\approx 1{,}37 \\times 10^3\\,\\text{V/m}$.",
+        "Biên độ cảm ứng từ: $B_{\\max} = E_{\\max}/c \\approx 4{,}58 \\times 10^{-6}\\,\\text{T} = 4{,}58\\,\\mu\\text{T}$."
+      ],
+      "result": "$I = 2500\\,\\text{W/m}^2$, $E_{\\max} = 1{,}37\\,\\text{kV/m}$, $B_{\\max} = 4{,}58\\,\\mu\\text{T}$."
+    }
+  ],
+  "visualizations": {
+    "twoD": {
+      "module": "ch31-2d",
+      "title": "Giản đồ vectơ quay RLC & Đường cong cộng hưởng / Bộ lọc thông cao",
+      "description": "Thay đổi tần số góc ω, R, L, C để quan sát góc lệch pha φ, tổng trở Z và đáp ứng lọc thông cao V_out/V_s(ω) (bài 31.45)."
+    },
+    "threeD": {
+      "supported": true,
+      "module": "ch31-3d",
+      "title": "Sóng Điện từ phẳng 3D lan truyền (E ⊥ B ⊥ S)",
+      "description": "Xoay 360° quan sát hai sóng hình sin vuông góc E(x,t) và B(x,t) dao động cùng pha truyền theo trục Ox, chỉnh bước sóng λ, tốc độ và biên độ."
+    }
+  },
+  "related": [
+    { "chapterId": "ch29", "anchor": "", "relation": "Kiến thức tiên quyết", "title": "Chương 29: Cảm ứng Điện từ", "description": "Định luật Faraday và dòng điện dịch Maxwell là cơ chế tự duy trì sóng điện từ." },
+    { "chapterId": "ch30", "anchor": "", "relation": "Kiến thức tiên quyết", "title": "Chương 30: Độ tự cảm", "description": "Mạch dao động LC là nền tảng cho cộng hưởng mạch RLC xoay chiều." },
+    { "chapterId": "ch25", "anchor": "", "relation": "Ứng dụng chung", "title": "Chương 25: Dòng điện & Điện trở", "description": "Vectơ Poynting giải thích dòng năng lượng đi vào dây dẫn tỏa nhiệt Joule (bài 32.45)." }
+  ]
+}
