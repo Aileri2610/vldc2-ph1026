@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 260" width="440" height="260">
+  <defs>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0F172A"/>
+    </marker>
+    <marker id="arr-axis" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563EB"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#DC2626"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#059669"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#D97706"/>
+    </marker>
+    <marker id="arr-violet" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#7C3AED"/>
+    </marker>
+    
+  </defs>
+  <style>
+    text { font-family: Inter, system-ui, -apple-system, sans-serif; fill: #0F172A; }
+    .lbl { font-size: 13px; font-weight: 600; }
+    .sub { font-size: 11.5px; fill: #334155; }
+    .math { font-size: 13px; font-style: italic; font-weight: 600; }
+  </style>
+  
+  <!-- Axes -->
+  <line x1="210" y1="135" x2="375" y2="135" stroke="#334155" stroke-width="1.5" marker-end="url(#arr-axis)"/>
+  <text x="382" y="139" class="lbl">+y</text>
+  <line x1="210" y1="135" x2="210" y2="22" stroke="#334155" stroke-width="1.5" marker-end="url(#arr-axis)"/>
+  <text x="218" y="30" class="lbl">+z</text>
+  <line x1="210" y1="135" x2="95" y2="205" stroke="#334155" stroke-width="1.5" marker-end="url(#arr-axis)"/>
+  <text x="74" y="212" class="lbl">+x</text>
+
+  <!-- Circular loop in xy plane (ellipse) -->
+  <ellipse cx="210" cy="135" rx="95" ry="34" fill="#D97706" fill-opacity="0.12" stroke="#D97706" stroke-width="2.6"/>
+  <!-- Clockwise current arrow viewed from +z -->
+  <path d="M 275 156 A 95 34 0 0 1 200 169" fill="none" stroke="#D97706" stroke-width="2.8" marker-end="url(#arr-amber)"/>
+  <text x="280" y="170" class="lbl" fill="#D97706">I (cùng chiều KĐH)</text>
+
+  <!-- Magnetic moment mu along -z -->
+  <line x1="210" y1="135" x2="210" y2="232" stroke="#7C3AED" stroke-width="2.8" marker-end="url(#arr-violet)"/>
+  <text x="220" y="226" class="lbl" fill="#7C3AED">μ = −IA k̂</text>
+
+  <!-- External B (Bx>0, By>0, Bz<0) -->
+  <line x1="210" y1="135" x2="295" y2="205" stroke="#2563EB" stroke-width="2.6" marker-end="url(#arr-blue)"/>
+  <text x="302" y="210" class="lbl" fill="#2563EB">B (U = −μ·B &lt; 0)</text>
+
+  <!-- Torque tau = D(4i - 3j) -->
+  <line x1="210" y1="135" x2="125" y2="152" stroke="#DC2626" stroke-width="2.6" marker-end="url(#arr-red)"/>
+  <text x="24" y="146" class="lbl" fill="#DC2626">τ = μ × B</text>
+  <text x="24" y="163" class="sub" fill="#DC2626">= D(4î − 3ĵ)</text>
+
+</svg>

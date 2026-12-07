@@ -8,17 +8,29 @@
       "type": "problem",
       "source": "PH1026 PDF • Ch.29",
       "difficulty": "trung-binh",
-      "tags": ["cam-ung-dien-tu", "quy-tac-lenz"],
+      "tags": [
+        "cam-ung-dien-tu",
+        "quy-tac-lenz"
+      ],
       "title": "Dòng điện cảm ứng theo thời gian trong cuộn dây đặt nghiêng 30°",
       "statementVi": "Cuộn dây đồng $500$ vòng bán kính $4{,}00\\,\\text{cm}$ (đường kính dây $0{,}0300\\,\\text{mm}$, $\\rho = 1{,}72\\times 10^{-8}\\,\\Omega\\cdot\\text{m}$) nối tiếp điện trở $600\\,\\Omega$, đặt nghiêng $30{,}0^\\circ$ so với phương ngang trong từ trường hướng lên $B(t) = (0{,}120\\,\\text{T})(1 - \\cos\\pi t)$ với $0 \\le t \\le 1{,}00\\,\\text{s}$ ($B=0$ khi $t\\lt 0$, $B=0{,}240\\,\\text{T}$ khi $t>1{,}00\\,\\text{s}$). <strong>(a)</strong> Tìm biểu thức $i(t)$ và vẽ đồ thị. <strong>(b)</strong> Xác định chiều dòng cảm ứng khi nhìn từ trên xuống.",
       "statementEn": "500-turn copper coil (r=4.00 cm, wire diam 0.0300 mm) in series with 600 ohm, tilted 30 deg, vertical upward B(t) = 0.120(1 - cos pi t) for 0<=t<=1s. (a) Graph i(t). (b) Direction viewed from above.",
-      "answer": "(a) $i(t) = I_{\\max}\\sin(\\pi t)$ với $0\\le t\\le 1\\,\\text{s}$ ($I_{\\max} \\approx 2{,}1\\times 10^{-4}\\,\\text{A}$ vì $R_{\\text{cuộn}} \\approx 3055\\,\\Omega$, $R_{\\text{tổng}} \\approx 3655\\,\\Omega$), bằng $0$ ngoài đoạn đó; (b) <strong>Cùng chiều kim đồng hồ</strong> nhìn từ trên xuống.",
+      "answer": "(a) $i(t) = (2{,}24 \\times 10^{-4}\\,\\text{A})\\sin(\\pi t)$ với $0 \\le t \\le 1{,}00\\,\\text{s}$ ($R_{\\text{cuộn}} \\approx 3058\\,\\Omega$, $R_{\\text{tổng}} \\approx 3658\\,\\Omega$), và $i(t) = 0$ ngoài đoạn đó; (b) <strong>Cùng chiều kim đồng hồ</strong> nhìn từ trên xuống.",
       "verified": true,
-      "relatedConcepts": ["ch29#faraday-lenz"],
+      "relatedConcepts": [
+        "ch29#faraday-lenz"
+      ],
       "steps": [
-        "<strong>(a)</strong> Chiều dài dây $l = 500(2\\pi\\times 0{,}04) = 125{,}7\\,\\text{m}$, $A_{\\text{dây}} = \\pi(1{,}5\\times 10^{-5})^2 = 7{,}07\\times 10^{-10}\\,\\text{m}^2 \\Rightarrow R_{\\text{cuộn}} = \\rho l/A_{\\text{dây}} \\approx 3058\\,\\Omega \\Rightarrow R_{\\text{tổng}} \\approx 3658\\,\\Omega$.",
-        "$|\\mathcal{E}(t)| = N A \\cos 30^\\circ \\frac{dB}{dt} = 500(\\pi\\cdot 0{,}04^2)(\\cos 30^\\circ)(0{,}120\\pi\\sin\\pi t) = 0{,}820\\sin(\\pi t)\\,\\text{V} \\Rightarrow i(t) \\approx 0{,}224\\sin(\\pi t)\\,\\text{mA}$.",
-        "<strong>(b)</strong> Từ thông hướng lên đang tăng → theo quy tắc Lenz, $\\vec{B}_{\\text{ind}}$ hướng xuống → dòng chạy <strong>cùng chiều kim đồng hồ</strong> nhìn từ trên xuống."
+        "<strong>Bước 1 — Tóm tắt dữ kiện & đổi đơn vị SI:</strong> Số vòng $N = 500$; bán kính cuộn dây $r = 4{,}00\\,\\text{cm} = 0{,}0400\\,\\text{m}$; đường kính dây đồng $d = 0{,}0300\\,\\text{mm} = 3{,}00 \\times 10^{-5}\\,\\text{m}$ (bán kính dây $r_w = 1{,}50 \\times 10^{-5}\\,\\text{m}$); điện trở suất đồng $\\rho = 1{,}72 \\times 10^{-8}\\,\\Omega\\cdot\\text{m}$; điện trở mắc nối tiếp $R_{\\text{ngoài}} = 600\\,\\Omega$; mặt phẳng cuộn nghiêng $\\theta = 30{,}0^\\circ$ so với phương ngang (nên pháp tuyến $\\hat{n}$ hợp góc $30{,}0^\\circ$ với $\\vec{B}$ thẳng đứng hướng lên); $B(t) = (0{,}120\\,\\text{T})(1 - \\cos\\pi t)$ trên $[0; 1{,}00\\,\\text{s}]$.",
+        "<strong>Bước 2 — Công thức gốc & lý do chọn:</strong> Tổng điện trở mạch là $R_{\\text{tổng}} = R_{\\text{cuộn}} + R_{\\text{ngoài}}$ với $R_{\\text{cuộn}} = \\rho l / A_{\\text{dây}}$. Từ thông qua $N$ vòng dây là $\\Phi_{\\text{tổng}} = N B(t) A \\cos 30^\\circ$. Áp dụng định luật Faraday $|\\mathcal{E}(t)| = \\left|\\frac{d\\Phi_{\\text{tổng}}}{dt}\\right|$ và định luật Ohm $i(t) = |\\mathcal{E}(t)|/R_{\\text{tổng}}$, kết hợp quy tắc Lenz xác định chiều dòng.",
+        "<strong>Bước 3 — Biến đổi đại số & tính điện trở cuộn dây:</strong><br/>Chiều dài dây đồng: $l = N(2\\pi r) = 500(2\\pi \\times 0{,}0400\\,\\text{m}) = 125{,}66\\,\\text{m}$.<br/>Tiết diện dây đồng: $A_{\\text{dây}} = \\pi r_w^2 = \\pi(1{,}50 \\times 10^{-5}\\,\\text{m})^2 = 7{,}069 \\times 10^{-10}\\,\\text{m}^2$.<br/>Điện trở cuộn dây: $R_{\\text{cuộn}} = \\frac{(1{,}72 \\times 10^{-8}\\,\\Omega\\cdot\\text{m})(125{,}66\\,\\text{m})}{7{,}069 \\times 10^{-10}\\,\\text{m}^2} = 3057{,}8\\,\\Omega \\approx 3058\\,\\Omega \\Rightarrow R_{\\text{tổng}} = 3058 + 600 = 3658\\,\\Omega$.<br/>Đạo hàm từ trường trên $[0; 1{,}00\\,\\text{s}]$: $\\frac{dB}{dt} = 0{,}120\\pi \\sin(\\pi t)\\,\\text{T/s}$; ngoài khoảng này $\\frac{dB}{dt} = 0$.",
+        "<strong>Bước 4 — Thay số tìm $i(t)$ (a) & xác định chiều (b):</strong><br/><strong>(a)</strong> Diện tích mặt cuộn $A = \\pi(0{,}0400\\,\\text{m})^2 = 5{,}027 \\times 10^{-3}\\,\\text{m}^2$.<br/>Suất điện động cảm ứng cực đại: $\\mathcal{E}_{\\max} = N A \\cos 30{,}0^\\circ (0{,}120\\pi) = 500(5{,}027 \\times 10^{-3})(0{,}8660)(0{,}3770) = 0{,}8205\\,\\text{V}$.<br/>Biên độ dòng cảm ứng: $I_{\\max} = \\frac{0{,}8205\\,\\text{V}}{3658\\,\\Omega} = 2{,}24 \\times 10^{-4}\\,\\text{A} = 0{,}224\\,\\text{mA}$.<br/>Vậy $i(t) = (2{,}24 \\times 10^{-4}\\,\\text{A})\\sin(\\pi t)$ trên $0 \\le t \\le 1{,}00\\,\\text{s}$ và $i(t) = 0$ khi $t \\lt 0$ hoặc $t > 1{,}00\\,\\text{s}$.<br/><strong>(b)</strong> Trên $0 \\le t \\le 1{,}00\\,\\text{s}$, $B(t)$ hướng lên và đang tăng ($dB/dt \\ge 0$) → theo quy tắc Lenz, từ trường cảm ứng $\\vec{B}_{\\text{ind}}$ hướng xuống để chống lại sự tăng từ thông → theo quy tắc nắm tay phải, dòng cảm ứng chạy <strong>cùng chiều kim đồng hồ</strong> khi nhìn từ trên xuống."
+      ],
+      "figures": [
+        {
+          "src": "assets/figures/ch29-43.svg",
+          "caption": "Cuộn dây 500 vòng đặt nghiêng 30° trong từ trường thẳng đứng B(t) và đồ thị dòng điện cảm ứng i(t) = I_max sin(πt) trong khoảng 0 ≤ t ≤ 1,00 s."
+        }
       ]
     },
     {
@@ -27,17 +39,30 @@
       "type": "problem",
       "source": "PH1026 PDF • Ch.29",
       "difficulty": "co-ban",
-      "tags": ["cam-ung-dien-tu", "quy-tac-lenz"],
+      "tags": [
+        "cam-ung-dien-tu",
+        "quy-tac-lenz"
+      ],
       "title": "Đồ thị B(t), dòng cảm ứng I(t) và điện trường cảm ứng cực đại trong cuộn dây",
       "statementVi": "Cuộn dây tròn bán kính $r = 0{,}500\\,\\text{m}$, $20$ vòng, $R = 1{,}57\\,\\Omega$ trong mặt phẳng $xy$, từ trường hướng $-z$ biến thiên: tăng đều $0 \\to 0{,}800\\,\\text{T}$ ($0$–$0{,}5\\,\\text{s}$), không đổi ($0{,}5$–$1{,}0\\,\\text{s}$), giảm đều $0{,}800 \\to 0$ ($1{,}0$–$2{,}0\\,\\text{s}$). Tính $I(t)$ trong 3 đoạn (quy ước ngược chiều kim đồng hồ dương) và <strong>(c)</strong> điện trường cảm ứng cực đại $E_{\\max}$.",
       "statementEn": "Circular coil r=0.500 m, 20 turns, R=1.57 ohm in B along -z ramping 0->0.8T (0-0.5s), const (0.5-1s), 0.8->0 (1-2s). Find I(t) and max induced E.",
       "answer": "(b) $0$–$0{,}5\\,\\text{s}: I = +16{,}0\\,\\text{A}$ (ngược chiều KĐH); $0{,}5$–$1{,}0\\,\\text{s}: I = 0$; $1{,}0$–$2{,}0\\,\\text{s}: I = -8{,}0\\,\\text{A}$ (cùng chiều KĐH); (c) $E_{\\max} = 0{,}400\\,\\text{V/m}$.",
       "verified": true,
-      "relatedConcepts": ["ch29#faraday-lenz", "ch29#induced-efield-displacement"],
+      "relatedConcepts": [
+        "ch29#faraday-lenz",
+        "ch29#induced-efield-displacement"
+      ],
       "steps": [
-        "Diện tích $A = \\pi(0{,}5)^2 = 0{,}7854\\,\\text{m}^2$. Đoạn 1: $dB/dt = +1{,}60\\,\\text{T/s} \\Rightarrow |\\mathcal{E}| = 20(0{,}7854)(1{,}60) = 25{,}13\\,\\text{V} \\Rightarrow I = 25{,}13/1{,}57 = +16{,}0\\,\\text{A}$.",
-        "Đoạn 2: $dB/dt = 0 \\Rightarrow I = 0$. Đoạn 3: $dB/dt = -0{,}80\\,\\text{T/s} \\Rightarrow I = -8{,}0\\,\\text{A}$.",
-        "<strong>(c)</strong> Điện trường xoáy $E = \\frac{r}{2}\\left|\\frac{dB}{dt}\\right|_{\\max} = \\frac{0{,}500}{2}(1{,}60) = 0{,}400\\,\\text{V/m}$."
+        "<strong>Bước 1 — Tóm tắt dữ kiện & đổi đơn vị SI:</strong> Cuộn dây tròn bán kính $r = 0{,}500\\,\\text{m}$, số vòng $N = 20$, điện trở $R = 1{,}57\\,\\Omega$, nằm trong mặt phẳng $xy$. Từ trường $\\vec{B}$ hướng dọc $-z$ (vuông góc mặt cuộn) biến thiên 3 giai đoạn: đoạn 1 ($0$–$0{,}50\\,\\text{s}$): $0 \\to 0{,}800\\,\\text{T}$; đoạn 2 ($0{,}50$–$1{,}00\\,\\text{s}$): không đổi $0{,}800\\,\\text{T}$; đoạn 3 ($1{,}00$–$2{,}00\\,\\text{s}$): $0{,}800 \\to 0\\,\\text{T}$. Quy ước chiều dòng ngược chiều kim đồng hồ (nhìn từ $+z$) là dương.",
+        "<strong>Bước 2 — Công thức gốc & lý do chọn:</strong> Áp dụng định luật Faraday $\\mathcal{E} = -N A \\frac{dB}{dt}$ với $A = \\pi r^2$, dòng cảm ứng $I = \\mathcal{E}/R$. Để tìm điện trường xoáy cảm ứng $E$ tại vành tròn bán kính $r$, áp dụng dạng tích phân Faraday $\\oint \\vec{E}\\cdot d\\vec{l} = E(2\\pi r) = \\pi r^2 \\left|\\frac{dB}{dt}\\right| \\Rightarrow E = \\frac{r}{2}\\left|\\frac{dB}{dt}\\right|$.",
+        "<strong>Bước 3 — Tính dòng điện cảm ứng $I(t)$ trong 3 giai đoạn:</strong><br/>Diện tích mỗi vòng: $A = \\pi(0{,}500\\,\\text{m})^2 = 0{,}7854\\,\\text{m}^2$.<br/>• <strong>Đoạn 1 ($0 \\le t \\le 0{,}50\\,\\text{s}$):</strong> $\\frac{dB}{dt} = \\frac{0{,}800 - 0}{0{,}50} = +1{,}60\\,\\text{T/s}$. Vì $B$ hướng $-z$ đang tăng, theo quy tắc Lenz $\\vec{B}_{\\text{ind}}$ hướng $+z$ → dòng chạy <strong>ngược chiều kim đồng hồ</strong> (dấu $+$).<br/>$|\\mathcal{E}_1| = 20(0{,}7854)(1{,}60) = 25{,}13\\,\\text{V} \\Rightarrow I_1 = +\\frac{25{,}13\\,\\text{V}}{1{,}57\\,\\Omega} = +16{,}0\\,\\text{A}$.<br/>• <strong>Đoạn 2 ($0{,}50 \\le t \\le 1{,}00\\,\\text{s}$):</strong> $\\frac{dB}{dt} = 0 \\Rightarrow \\mathcal{E}_2 = 0 \\Rightarrow I_2 = 0$.<br/>• <strong>Đoạn 3 ($1{,}00 \\le t \\le 2{,}00\\,\\text{s}$):</strong> $\\frac{dB}{dt} = \\frac{0 - 0{,}800}{1{,}00} = -0{,}800\\,\\text{T/s}$. Từ thông hướng $-z$ đang giảm → $\\vec{B}_{\\text{ind}}$ hướng $-z$ → dòng chạy <strong>cùng chiều kim đồng hồ</strong> (dấu $-$).<br/>$|\\mathcal{E}_3| = 20(0{,}7854)(0{,}800) = 12{,}57\\,\\text{V} \\Rightarrow I_3 = -\\frac{12{,}57\\,\\text{V}}{1{,}57\\,\\Omega} = -8{,}0\\,\\text{A}$.",
+        "<strong>Bước 4 — Tính điện trường cảm ứng cực đại cho (c) & đối chiếu đáp án:</strong><br/><strong>(c)</strong> Điện trường cảm ứng đạt cực đại khi $\\left|\\frac{dB}{dt}\\right|$ lớn nhất (trong đoạn 1, $\\left|\\frac{dB}{dt}\\right|_{\\max} = 1{,}60\\,\\text{T/s}$): $$E_{\\max} = \\frac{r}{2}\\left|\\frac{dB}{dt}\\right|_{\\max} = \\frac{0{,}500\\,\\text{m}}{2}(1{,}60\\,\\text{T/s}) = 0{,}400\\,\\text{V/m}$$"
+      ],
+      "figures": [
+        {
+          "src": "assets/figures/ch29-45.svg",
+          "caption": "Đồ thị cảm ứng từ B(t) biến thiên tuyến tính từng đoạn và đồ thị dòng điện cảm ứng I(t) tương ứng trong khoảng 0 đến 2,0 s."
+        }
       ]
     },
     {
@@ -46,16 +71,30 @@
       "type": "problem",
       "source": "PH1026 PDF • Ch.29",
       "difficulty": "trung-binh",
-      "tags": ["cam-ung-dien-tu", "suat-dien-dong-chuyen-dong"],
+      "tags": [
+        "cam-ung-dien-tu",
+        "suat-dien-dong-chuyen-dong"
+      ],
       "title": "Kéo khung dây chữ nhật ra xa dây dẫn thẳng dài mang dòng I",
       "statementVi": "Khung chữ nhật kích thước $a \\times b$ được kéo sang phải với vận tốc không đổi $v$ ra xa dây thẳng dài mang dòng $I$ hướng lên (cạnh gần cách dây đoạn $r$). <strong>(a)</strong> Tính suất điện động cảm ứng theo 2 cách (Faraday & thanh chuyển động). <strong>(b)</strong> Xác định chiều dòng cảm ứng. <strong>(c)</strong> Kiểm tra các giới hạn $v=0$, $a\\to 0$, $r\\to\\infty$.",
       "statementEn": "Rectangular loop (a x b) pulled away at speed v from long wire carrying current I. (a) Find emf two ways. (b) Direction. (c) Special cases.",
       "answer": "(a) $\\mathcal{E} = \\frac{\\mu_0 I b v a}{2\\pi r(r + a)}$; (b) <strong>Cùng chiều kim đồng hồ</strong>; (c) Đều tiến về $0$.",
       "verified": true,
-      "relatedConcepts": ["ch29#faraday-lenz", "ch29#motional-emf"],
+      "relatedConcepts": [
+        "ch29#faraday-lenz",
+        "ch29#motional-emf"
+      ],
       "steps": [
-        "<strong>Cách 1 (Faraday):</strong> Từ thông $\\Phi_B = \\int_r^{r+a} \\frac{\\mu_0 I}{2\\pi x} b\\,dx = \\frac{\\mu_0 I b}{2\\pi}\\ln\\left(1 + \\frac{a}{r}\\right)$. Lấy đạo hàm theo $t$ (với $dr/dt = v$): $$|\\mathcal{E}| = \\frac{\\mu_0 I b v}{2\\pi}\\left(\\frac{1}{r} - \\frac{1}{r+a}\\right) = \\frac{\\mu_0 I b v a}{2\\pi r(r+a)}$$",
-        "<strong>Cách 2 (Thanh chuyển động):</strong> Hai cạnh dài $b$ tại $r$ và $r+a$ sinh hai suất điện động ngược chiều nhau trong vòng: $\\mathcal{E} = B(r)bv - B(r+a)bv = \\frac{\\mu_0 I b v a}{2\\pi r(r+a)}$. Vì từ thông hướng vào trang đang giảm, dòng cảm ứng chạy <strong>cùng chiều kim đồng hồ</strong>."
+        "<strong>Bước 1 — Tóm tắt dữ kiện & thiết lập tọa độ:</strong> Dây thẳng dài mang dòng $I$ hướng lên, tạo từ trường $B(x) = \\frac{\\mu_0 I}{2\\pi x}$ hướng <strong>vào trang giấy</strong> tại vùng bên phải dây. Khung chữ nhật rộng $a$ (theo phương ngang $x$), cao $b$ (song song dây), cạnh gần cách dây đoạn $r$ và đang dịch chuyển sang phải với vận tốc $v = dr/dt$.",
+        "<strong>Bước 2 — Công thức gốc & lý do chọn:</strong> Ta tính suất điện động cảm ứng bằng hai phương pháp độc lập để kiểm chứng: (1) Định luật Faraday $|\\mathcal{E}| = \\left|\\frac{d\\Phi_B}{dt}\\right|$ với $\\Phi_B = \\int B\\,dA$; và (2) Suất điện động chuyển động $\\mathcal{E} = B v b$ trên hai cạnh đứng cắt đường sức từ.",
+        "<strong>Bước 3 — Biến đổi đại số theo hai cách cho (a):</strong><br/><strong>Cách 1 (Định luật Faraday):</strong> Chia khung thành các dải đứng bề rộng $dx$, diện tích $dA = b\\,dx$ ở khoảng cách $x \\in [r, r+a]$: $$\\Phi_B(r) = \\int_r^{r+a} \\frac{\\mu_0 I}{2\\pi x} b\\,dx = \\frac{\\mu_0 I b}{2\\pi}\\ln\\left(\\frac{r + a}{r}\\right) = \\frac{\\mu_0 I b}{2\\pi}\\left[\\ln(r+a) - \\ln r\\right]$$Lấy đạo hàm theo thời gian $t$ (với $\\frac{dr}{dt} = v$): $$|\\mathcal{E}| = \\left|\\frac{d\\Phi_B}{dt}\\right| = \\frac{\\mu_0 I b}{2\\pi}\\left|\\frac{1}{r+a} - \\frac{1}{r}\\right|\\frac{dr}{dt} = \\frac{\\mu_0 I b v}{2\\pi}\\cdot\\frac{a}{r(r+a)} = \\frac{\\mu_0 I b v a}{2\\pi r(r+a)}$$<br/><strong>Cách 2 (Thanh chuyển động):</strong> Hai cạnh ngang song song $\\vec{v}$ không sinh suất điện động. Cạnh đứng trái tại $r$ sinh $\\mathcal{E}_1 = B(r) b v$ (đầu trên cực dương) và cạnh đứng phải tại $r+a$ sinh $\\mathcal{E}_2 = B(r+a) b v$ (đầu trên cực dương, đấu xung đối với $\\mathcal{E}_1$ trong vòng). Hiệu hai suất điện động là: $$\\mathcal{E} = \\mathcal{E}_1 - \\mathcal{E}_2 = \\left(\\frac{\\mu_0 I}{2\\pi r} - \\frac{\\mu_0 I}{2\\pi(r+a)}\\right) b v = \\frac{\\mu_0 I b v a}{2\\pi r(r+a)}$$",
+        "<strong>Bước 4 — Xác định chiều dòng (b) & kiểm tra các giới hạn (c):</strong><br/><strong>(b)</strong> Khi khung dịch ra xa dây, từ thông hướng vào trang đang <strong>giảm</strong> → theo quy tắc Lenz, $\\vec{B}_{\\text{ind}}$ hướng vào trang để bù lại → dòng cảm ứng chạy <strong>cùng chiều kim đồng hồ</strong> (cũng khớp Cách 2 vì $\\mathcal{E}_1 > \\mathcal{E}_2$ đẩy dòng lên trên ở cạnh trái).<br/><strong>(c)</strong> Kiểm tra giới hạn: khi $v = 0$ (khung đứng yên), $a \\to 0$ (diện tích khung bằng $0$), hoặc $r \\to \\infty$ (từ trường triệt tiêu), cả tử số tiến về $0$ hoặc mẫu số tiến ra $\\infty$ nên $\\mathcal{E} \\to 0$ trong cả ba trường hợp."
+      ],
+      "figures": [
+        {
+          "src": "assets/figures/ch29-49-pdf.png",
+          "caption": "Hình gốc từ PDF (Ch.29): Khung chữ nhật kích thước a × b được kéo sang phải với vận tốc v ra xa dây dẫn thẳng dài mang dòng I hướng lên."
+        }
       ]
     },
     {
@@ -64,16 +103,29 @@
       "type": "problem",
       "source": "PH1026 PDF • Ch.29",
       "difficulty": "trung-binh",
-      "tags": ["suat-dien-dong-chuyen-dong", "cam-ung-dien-tu"],
+      "tags": [
+        "suat-dien-dong-chuyen-dong",
+        "cam-ung-dien-tu"
+      ],
       "title": "Vận tốc giới hạn của thanh dẫn trượt trên ray dưới ngoại lực không đổi F",
       "statementVi": "Thanh dẫn dài $L$, khối lượng $m$, điện trở $R$ trượt không ma sát từ trạng thái nghỉ trên hai ray song song không điện trở dưới ngoại lực không đổi $F$ hướng sang phải trong từ trường đều $B$ vuông góc mặt phẳng ray. <strong>(a)</strong> Mô tả đồ thị $v(t)$. <strong>(b)</strong> Tìm biểu thức vận tốc giới hạn $v_t$.",
       "statementEn": "Conducting rod (L, m, R) slides without friction on rails under constant force F in uniform B. (a) Graph v(t). (b) Find terminal speed.",
       "answer": "(a) $v(t) = v_t\\left(1 - e^{-t/\\tau}\\right)$ với $\\tau = \\frac{mR}{B^2 L^2}$; (b) $v_t = \\frac{F R}{B^2 L^2}$.",
       "verified": true,
-      "relatedConcepts": ["ch29#motional-emf"],
+      "relatedConcepts": [
+        "ch29#motional-emf"
+      ],
       "steps": [
-        "Khi thanh có vận tốc $v$: $\\mathcal{E} = BLv \\Rightarrow i = BLv/R$, lực hãm từ ngược chiều chuyển động $F_B = iLB = \\frac{B^2 L^2 v}{R}$.",
-        "Phương trình Newton: $m\\frac{dv}{dt} = F - \\frac{B^2 L^2}{R}v$. Khi đạt vận tốc giới hạn ($dv/dt = 0$): $v_t = \\frac{FR}{B^2 L^2}$, và $v(t)$ tăng tiệm cận hàm mũ về $v_t$."
+        "<strong>Bước 1 — Tóm tắt dữ kiện & phân tích lực:</strong> Thanh dẫn dài $L$, khối lượng $m$, điện trở $R$, bắt đầu trượt từ trạng thái nghỉ ($v(0) = 0$) không ma sát trên hai ray song song không điện trở dưới ngoại lực không đổi $F$ hướng sang phải trong từ trường đều $B$ vuông góc mặt phẳng ray.",
+        "<strong>Bước 2 — Công thức gốc & lý do chọn:</strong> Khi thanh chuyển động với vận tốc $v$, suất điện động chuyển động là $\\mathcal{E} = B L v$, sinh dòng cảm ứng $i = \\mathcal{E}/R = B L v / R$. Theo quy tắc Lenz, dòng này chịu lực từ hãm ngược chiều chuyển động $F_B = i L B$. Áp dụng định luật II Newton: $m\\frac{dv}{dt} = F - F_B$.",
+        "<strong>Bước 3 — Biến đổi đại số tìm vận tốc giới hạn $v_t$ (b) và phương trình $v(t)$ (a):</strong><br/>Biểu thức lực hãm từ: $F_B = \\left(\\frac{B L v}{R}\\right) L B = \\frac{B^2 L^2}{R} v$.<br/>Phương trình vi phân chuyển động: $$m\\frac{dv}{dt} = F - \\frac{B^2 L^2}{R} v$$<strong>(b)</strong> Khi đạt vận tốc giới hạn $v_t$, gia tốc triệt tiêu ($\\frac{dv}{dt} = 0$), tức lực kéo cân bằng lực hãm từ: $$F = \\frac{B^2 L^2}{R} v_t \\Rightarrow v_t = \\frac{F R}{B^2 L^2}$$",
+        "<strong>Bước 4 — Giải tích phân tìm $v(t)$ & mô tả đồ thị cho (a):</strong><br/>Đặt hằng số thời gian $\\tau = \\frac{m R}{B^2 L^2}$, phương trình viết lại là $\\frac{dv}{v_t - v} = \\frac{dt}{\\tau}$. Tích phân từ $v(0) = 0$ đến $v(t)$: $$-\\ln\\left(1 - \\frac{v}{v_t}\\right) = \\frac{t}{\\tau} \\Rightarrow v(t) = v_t\\left(1 - e^{-t/\\tau}\\right)$$<strong>(a)</strong> Đồ thị $v(t)$ bắt đầu từ gốc $(0, 0)$ với độ dốc ban đầu $a_0 = F/m$, tăng cong lồi dần lên và tiệm cận ngang về giá trị giới hạn $v_t = \\frac{F R}{B^2 L^2}$ khi $t \\gg \\tau$."
+      ],
+      "figures": [
+        {
+          "src": "assets/figures/ch29-55-pdf.png",
+          "caption": "Hình gốc từ PDF (Ch.29): Thanh dẫn chiều dài L trượt trên hai ray song song trong từ trường đều B hướng vào trang dưới ngoại lực không đổi F."
+        }
       ]
     },
     {
@@ -82,16 +134,28 @@
       "type": "problem",
       "source": "PH1026 PDF • Ch.29",
       "difficulty": "trung-binh",
-      "tags": ["suat-dien-dong-chuyen-dong"],
+      "tags": [
+        "suat-dien-dong-chuyen-dong"
+      ],
       "title": "Thanh kim loại chuyển động song song với dây thẳng mang dòng I",
       "statementVi": "Thanh kim loại dài $L$ vuông góc với dây thẳng dài mang dòng $I$ (đầu gần $a$ cách dây đoạn $d$, đầu xa $b$ cách $d+L$), chuyển động song song với dây ở vận tốc không đổi $v$ cùng chiều dòng $I$. <strong>(a)</strong> Tính suất điện động cảm ứng trên thanh. <strong>(b)</strong> Đầu nào ($a$ hay $b$) có điện thế cao hơn? <strong>(c)</strong> Nếu thay bằng khung chữ nhật rộng $W$, điện trở $R$, dòng cảm ứng bằng bao nhiêu?",
       "statementEn": "Metal bar of length L perpendicular to wire carrying I moves parallel to wire at speed v (near end a at distance d). (a) Induced emf. (b) Higher potential end? (c) Current if replaced by rectangular loop?",
       "answer": "(a) $\\mathcal{E} = \\frac{\\mu_0 I v}{2\\pi}\\ln\\left(1 + \\frac{L}{d}\\right)$; (b) Đầu <strong>$a$</strong> có điện thế cao hơn; (c) $i = 0$ (vì từ thông qua khung không đổi).",
       "verified": true,
-      "relatedConcepts": ["ch29#motional-emf"],
+      "relatedConcepts": [
+        "ch29#motional-emf"
+      ],
       "steps": [
-        "<strong>(a)</strong> Phần tử $dr$ cách dây đoạn $r$ tạo $d\\mathcal{E} = B(r)v\\,dr = \\frac{\\mu_0 I v}{2\\pi r}dr$. Tích phân từ $d$ đến $d+L$: $\\mathcal{E} = \\frac{\\mu_0 I v}{2\\pi}\\ln\\left(\\frac{d+L}{d}\\right)$.",
-        "<strong>(b)–(c)</strong> Lực Lorentz lên điện tích dương $q\\vec{v}\\times\\vec{B}$ hướng về phía dây (đầu $a$) → đầu $a$ có điện thế cao hơn. Nếu thay bằng khung kín tịnh tiến song song dây, $d\\Phi_B/dt = 0 \\Rightarrow i = 0$."
+        "<strong>Bước 1 — Tóm tắt dữ kiện & thiết lập tọa độ:</strong> Dây thẳng dài nằm ngang mang dòng $I$ hướng sang phải. Thanh kim loại dài $L$ đặt vuông góc với dây (đầu gần $a$ cách dây đoạn $d$, đầu xa $b$ cách dây $d + L$), chuyển động song song dây với vận tốc không đổi $v$ cùng chiều dòng $I$. Phần (c): thay thanh bằng khung chữ nhật kích thước $L \\times W$, điện trở $R$.",
+        "<strong>Bước 2 — Công thức gốc & lý do chọn:</strong> Do từ trường của dây thẳng dài không đều theo khoảng cách $r$ ($B(r) = \\frac{\\mu_0 I}{2\\pi r}$, hướng vào trang giấy ở phía dưới dây theo hình PDF), ta chia thanh thành các phần tử vi phân $dr$ cách dây đoạn $r$. Mỗi phần tử sinh suất điện động chuyển động $d\\mathcal{E} = B(r) v\\,dr$, và tổng suất điện động trên thanh là $\\mathcal{E} = \\int_d^{d+L} d\\mathcal{E}$.",
+        "<strong>Bước 3 — Tích phân tính suất điện động cho (a):</strong><br/>$$\\mathcal{E} = \\int_d^{d+L} \\frac{\\mu_0 I}{2\\pi r} v\\,dr = \\frac{\\mu_0 I v}{2\\pi}\\int_d^{d+L} \\frac{dr}{r} = \\frac{\\mu_0 I v}{2\\pi}\\left[\\ln r\\right]_d^{d+L} = \\frac{\\mu_0 I v}{2\\pi}\\ln\\left(\\frac{d + L}{d}\\right) = \\frac{\\mu_0 I v}{2\\pi}\\ln\\left(1 + \\frac{L}{d}\\right)$$",
+        "<strong>Bước 4 — Xác định cực điện thế (b) & phân tích khung kín (c):</strong><br/><strong>(b)</strong> Xét điện tích dương giả định $+q$ trong thanh đang chuyển động sang phải ($\\vec{v}$ cùng chiều $I$) trong từ trường $\\vec{B}$ hướng vào trang (phía dưới dây). Theo quy tắc bàn tay phải, lực Lorentz $\\vec{F}_B = q\\vec{v}\\times\\vec{B}$ hướng <strong>lên trên</strong> (về phía dây dẫn, tức về phía đầu $a$). Do đó các điện tích dương bị đẩy về đầu $a$ (electron tự do bị đẩy xuống đầu $b$) → đầu <strong>$a$</strong> có điện thế cao hơn.<br/><strong>(c)</strong> Nếu thay bằng khung chữ nhật $L \\times W$ tịnh tiến song song dây dẫn, từ trường chỉ phụ thuộc khoảng cách tới dây nên từ thông $\\Phi_B$ xuyên qua khung hoàn toàn <strong>không đổi theo thời gian</strong> ($\\frac{d\\Phi_B}{dt} = 0$). (Tương đương: hai cạnh đứng tạo hai suất điện động bằng nhau và đấu xung đối nhau trong vòng.) Vậy dòng điện cảm ứng $i = 0$."
+      ],
+      "figures": [
+        {
+          "src": "assets/figures/ch29-61-pdf.png",
+          "caption": "Hình gốc từ PDF (Ch.29): (a) Thanh kim loại dài L và (b) khung chữ nhật L × W chuyển động song song dây thẳng dài mang dòng I ở vận tốc v."
+        }
       ]
     },
     {
@@ -100,16 +164,28 @@
       "type": "problem",
       "source": "PH1026 PDF • Ch.29",
       "difficulty": "co-ban",
-      "tags": ["suat-dien-dong-chuyen-dong"],
+      "tags": [
+        "suat-dien-dong-chuyen-dong"
+      ],
       "title": "Thanh kim loại quay đều trong từ trường vuông góc",
       "statementVi": "Thanh mảnh dài $L = 0{,}240\\,\\text{m}$ quay với tốc độ góc $\\omega = 8{,}80\\,\\text{rad/s}$ trong mặt phẳng vuông góc từ trường đều $B = 0{,}650\\,\\text{T}$. <strong>(a)–(b)</strong> Tính suất điện động và hiệu điện thế giữa hai đầu khi quay quanh một đầu. <strong>(c)</strong> Nếu quay quanh trung điểm thanh, hiệu điện thế giữa hai đầu và giữa tâm với một đầu là bao nhiêu?",
       "statementEn": "Slender rod 0.240 m rotates at 8.80 rad/s in B = 0.650 T. (a)-(b) Emf and potential difference when pivoted at one end. (c) When pivoted at center.",
       "answer": "(a)–(b) $0{,}165\\,\\text{V}$; (c) Giữa hai đầu: $0\\,\\text{V}$; giữa tâm và một đầu: $0{,}0412\\,\\text{V}$.",
       "verified": true,
-      "relatedConcepts": ["ch29#motional-emf"],
+      "relatedConcepts": [
+        "ch29#motional-emf"
+      ],
       "steps": [
-        "<strong>(a)–(b)</strong> $\\mathcal{E} = \\int_0^L B(\\omega r)\\,dr = \\frac{1}{2}B\\omega L^2 = \\frac{1}{2}(0{,}650)(8{,}80)(0{,}240)^2 \\approx 0{,}165\\,\\text{V}$.",
-        "<strong>(c)</strong> Khi quay quanh tâm, hai nửa dài $L/2 = 0{,}120\\,\\text{m}$ đối xứng nên hai đầu có cùng điện thế ($\\Delta V_{\\text{2 đầu}} = 0$), còn giữa tâm và một đầu là $\\frac{1}{2}B\\omega(L/2)^2 \\approx 0{,}0412\\,\\text{V}$."
+        "<strong>Bước 1 — Tóm tắt dữ kiện & đổi đơn vị SI:</strong> Chiều dài thanh $L = 0{,}240\\,\\text{m}$; tốc độ góc $\\omega = 8{,}80\\,\\text{rad/s}$; cảm ứng từ đều $B = 0{,}650\\,\\text{T}$ vuông góc mặt phẳng quay.",
+        "<strong>Bước 2 — Công thức gốc & lý do chọn:</strong> Vì vận tốc dài của phần tử $dr$ cách trục quay đoạn $r$ tăng tuyến tính theo bán kính ($v(r) = \\omega r$) và luôn vuông góc với cả thanh lẫn $\\vec{B}$, suất điện động vi phân trên đoạn $dr$ là $d\\mathcal{E} = B v(r)\\,dr = B\\omega r\\,dr$. Khi thanh quay tự do (mạch hở, không có dòng), hiệu điện thế giữa hai đầu bằng đúng suất điện động cảm ứng.",
+        "<strong>Bước 3 — Biến đổi đại số & thay số cho (a)–(b):</strong><br/>Tích phân từ đầu trục quay ($r = 0$) đến đầu tự do ($r = L$): $$\\mathcal{E} = \\int_0^L B\\omega r\\,dr = \\frac{1}{2} B \\omega L^2$$Thay số có đơn vị: $$\\mathcal{E} = \\Delta V = \\frac{1}{2}(0{,}650\\,\\text{T})(8{,}80\\,\\text{rad/s})(0{,}240\\,\\text{m})^2 = 0{,}1647\\,\\text{V} \\approx 0{,}165\\,\\text{V}$$",
+        "<strong>Bước 4 — Phân tích trường hợp quay quanh trung điểm (c) & đối chiếu đáp án:</strong><br/><strong>(c)</strong> Khi quay quanh trung điểm, thanh gồm hai nửa đối xứng mỗi nửa dài $L' = L/2 = 0{,}120\\,\\text{m}$. Lực từ Lorentz đẩy điện tích theo cùng hướng xuyên tâm (cùng ra ngoài hoặc cùng vào tâm) trên cả hai nửa:<br/>• Hiệu điện thế giữa tâm và một đầu thanh: $\\Delta V_{\\text{tâm–đầu}} = \\frac{1}{2} B \\omega (L/2)^2 = \\frac{1}{4}(0{,}1647\\,\\text{V}) = 0{,}0412\\,\\text{V}$.<br/>• Do tính đối xứng, hai đầu mút thanh có cùng điện thế → hiệu điện thế giữa hai đầu thanh bằng $0\\,\\text{V}$."
+      ],
+      "figures": [
+        {
+          "src": "assets/figures/ch29-63.svg",
+          "caption": "Thanh dẫn dài L = 0,240 m quay đều với tốc độ góc ω = 8,80 rad/s trong mặt phẳng vuông góc từ trường đều B = 0,650 T."
+        }
       ]
     },
     {
@@ -118,17 +194,29 @@
       "type": "problem",
       "source": "PH1026 PDF • Ch.29",
       "difficulty": "trung-binh",
-      "tags": ["suat-dien-dong-chuyen-dong"],
+      "tags": [
+        "suat-dien-dong-chuyen-dong"
+      ],
       "title": "Quãng đường dừng của thanh trượt không ngoại lực trong từ trường",
       "statementVi": "Thanh trượt khối lượng $m$, điện trở $R$ trên khung chữ U rộng $L$ đặt trong từ trường đều $B$ được truyền vận tốc ban đầu $v_0$ rồi thả tự do. <strong>(a)</strong> Biểu diễn lực hãm $F(v)$. <strong>(b)</strong> Chứng minh quãng đường thanh đi được trước khi dừng lại là $x = \\frac{m v_0 R}{L^2 B^2}$.",
       "statementEn": "Slide wire mass m, resistance R on loop width L in uniform B given initial speed v0. (a) Force F(v). (b) Stopping distance x = m v0 R / (L^2 B^2).",
       "pdfNote": "Trang 17 PDF in ký hiệu $a^2$ ở mẫu số ($x = mv_0 R / a^2 B^2$) trong khi đề bài ký hiệu chiều rộng là $L$.",
       "answer": "(a) $F = \\frac{B^2 L^2 v}{R}$; (b) $x = \\frac{m v_0 R}{L^2 B^2}$.",
       "verified": true,
-      "relatedConcepts": ["ch29#motional-emf"],
+      "relatedConcepts": [
+        "ch29#motional-emf"
+      ],
       "steps": [
-        "<strong>(a)</strong> $F = iLB = \\frac{B^2 L^2 v}{R}$ ngược chiều $\\vec{v}$.",
-        "<strong>(b)</strong> Từ $m\\frac{dv}{dt} = -\\frac{B^2 L^2}{R}\\frac{dx}{dt} \\Rightarrow m\\int_{v_0}^0 dv = -\\frac{B^2 L^2}{R}\\int_0^x dx' \\Rightarrow x = \\frac{m v_0 R}{L^2 B^2}$."
+        "<strong>Bước 1 — Tóm tắt dữ kiện & ký hiệu:</strong> Thanh trượt khối lượng $m$, điện trở $R$ nằm trên khung ray chữ U không điện trở rộng $L$, đặt trong từ trường đều $B$ vuông góc mặt phẳng khung. Tại $t = 0$, thanh có vị trí $x = 0$ và vận tốc $v = v_0$, sau đó trượt tự do không ma sát (không có ngoại lực kéo).",
+        "<strong>Bước 2 — Công thức gốc & lý do chọn:</strong> Khi thanh chuyển động với vận tốc $v$, suất điện động cảm ứng là $\\mathcal{E} = B L v$, dòng cảm ứng $i = B L v / R$. Theo quy tắc Lenz, lực từ $F = i L B$ tác dụng ngược chiều chuyển động làm thanh chậm dần. Áp dụng định luật II Newton $m\\frac{dv}{dt} = -F(v)$ và lưu ý $v = \\frac{dx}{dt}$ để rút trực tiếp quãng đường $x$ mà không cần tìm $v(t)$.",
+        "<strong>Bước 3 — Biến đổi đại số cho (a) và (b):</strong><br/><strong>(a)</strong> Độ lớn lực hãm từ theo vận tốc $v$: $$F(v) = i L B = \\left(\\frac{B L v}{R}\\right) L B = \\frac{B^2 L^2 v}{R}$$<br/><strong>(b)</strong> Thay $F(v)$ và $v = \\frac{dx}{dt}$ vào định luật II Newton: $$m\\frac{dv}{dt} = -\\frac{B^2 L^2}{R}\\frac{dx}{dt} \\Rightarrow m\\,dv = -\\frac{B^2 L^2}{R}\\,dx$$",
+        "<strong>Bước 4 — Tích phân từ lúc đầu đến lúc dừng & đối chiếu đáp án:</strong><br/>Tích phân hai vế từ trạng thái đầu ($x = 0, v = v_0$) đến khi thanh dừng hẳn ($x = x_{\\text{dừng}}, v = 0$): $$m\\int_{v_0}^{0} dv = -\\frac{B^2 L^2}{R}\\int_{0}^{x} dx' \\Rightarrow -m v_0 = -\\frac{B^2 L^2}{R} x \\Rightarrow x = \\frac{m v_0 R}{L^2 B^2}$$Kiểm tra thứ nguyên: $\\frac{\\text{kg}\\cdot(\\text{m/s})\\cdot\\Omega}{\\text{m}^2\\cdot\\text{T}^2} = \\text{m}$, hoàn toàn khớp đáp án."
+      ],
+      "figures": [
+        {
+          "src": "assets/figures/ch29-65-pdf.png",
+          "caption": "Hình gốc từ PDF (Ch.29): Thanh trượt khối lượng m, điện trở R trên khung chữ U rộng L trong từ trường đều B với vận tốc ban đầu v₀."
+        }
       ]
     },
     {
@@ -137,16 +225,29 @@
       "type": "problem",
       "source": "PH1026 PDF • Ch.29",
       "difficulty": "trung-binh",
-      "tags": ["dien-truong-xoay", "cam-ung-dien-tu"],
+      "tags": [
+        "dien-truong-xoay",
+        "cam-ung-dien-tu"
+      ],
       "title": "Lực điện trường xoáy lên điện tích đứng yên trong vùng từ trường đang tăng",
       "statementVi": "Từ trường đều $\\vec{B}$ trong miền tròn bán kính $R$ hướng vào trang giấy và đang tăng với tốc độ $dB/dt > 0$. Tính độ lớn và hướng lực tác dụng lên điện tích dương $+q$ đứng yên tại: điểm $a$ (cách tâm đoạn $r$ phía trên), điểm $b$ (cách tâm $r$ bên phải), và điểm $c$ (tại tâm).",
       "statementEn": "Uniform B into page within circle radius R increases at dB/dt. Find force on stationary +q at a (r above center), b (r right of center), c (at center).",
       "answer": "Tại $a$: $F = \\frac{qr}{2}\\frac{dB}{dt}$ hướng <strong>sang trái</strong>; tại $b$: $F = \\frac{qr}{2}\\frac{dB}{dt}$ hướng <strong>lên trên</strong>; tại $c$: $F = 0$.",
       "verified": true,
-      "relatedConcepts": ["ch29#induced-efield-displacement"],
+      "relatedConcepts": [
+        "ch29#induced-efield-displacement"
+      ],
       "steps": [
-        "Định luật Faraday cho đường tròn đồng tâm bán kính $r \\lt  R$: $E(2\\pi r) = \\pi r^2 \\frac{dB}{dt} \\Rightarrow E = \\frac{r}{2}\\frac{dB}{dt}$.",
-        "Vì $B$ hướng vào và tăng, điện trường xoáy $\\vec{E}$ tiếp tuyến đường tròn theo chiều <strong>ngược chiều kim đồng hồ</strong> → tại đỉnh $a$ hướng trái, tại điểm phải $b$ hướng lên, tại tâm $c$ ($r=0$) bằng $0$."
+        "<strong>Bước 1 — Tóm tắt dữ kiện & tính đối xứng:</strong> Miền hình tròn bán kính $R$ có từ trường đều $\\vec{B}$ hướng vào trang giấy ($\\otimes$) và đang tăng với tốc độ $\\frac{dB}{dt} > 0$. Điện tích điểm dương $+q$ đứng yên (nên không chịu lực từ, chỉ chịu lực điện trường xoáy $\\vec{F} = q\\vec{E}$). Ba điểm xét: $a$ (cách tâm $r \\lt R$ phía trên), $b$ (cách tâm $r \\lt R$ bên phải), và $c$ (tại tâm, $r = 0$).",
+        "<strong>Bước 2 — Công thức gốc & lý do chọn:</strong> Từ trường biến thiên sinh ra điện trường cảm ứng xoáy $\\vec{E}$ có đường sức là các đường tròn đồng tâm với tâm $c$. Áp dụng định luật Faraday dạng tổng quát cho đường cong kín tròn đồng tâm bán kính $r \\le R$: $$\\oint \\vec{E}\\cdot d\\vec{l} = -\\frac{d\\Phi_B}{dt}$$",
+        "<strong>Bước 3 — Biến đổi đại số tính độ lớn $E(r)$ và xác định chiều $\\vec{E}$:</strong><br/>Từ thông qua hình tròn bán kính $r$: $\\Phi_B = \\pi r^2 B \\Rightarrow \\left|\\frac{d\\Phi_B}{dt}\\right| = \\pi r^2 \\frac{dB}{dt}$.<br/>Do đối xứng tròn, $\\oint \\vec{E}\\cdot d\\vec{l} = E(2\\pi r)$, suy ra: $$E(2\\pi r) = \\pi r^2 \\frac{dB}{dt} \\Rightarrow E(r) = \\frac{r}{2}\\frac{dB}{dt}$$Về chiều: vì $\\vec{B}$ hướng vào trang và đang <strong>tăng</strong>, nếu có một vòng dây tròn đồng tâm thì dòng cảm ứng phải chạy <strong>ngược chiều kim đồng hồ</strong> để tạo $\\vec{B}_{\\text{ind}}$ hướng ra ngoài chống lại sự tăng từ thông. Do đó đường sức điện trường xoáy $\\vec{E}$ cũng hướng tiếp tuyến theo chiều <strong>ngược chiều kim đồng hồ</strong>.",
+        "<strong>Bước 4 — Suy ra lực $\\vec{F} = q\\vec{E}$ tại $a, b, c$ & đối chiếu đáp án:</strong><br/>Vì điện tích $+q > 0$ nên $\\vec{F}$ cùng chiều với $\\vec{E}$ và có độ lớn $F = q E = \\frac{q r}{2}\\frac{dB}{dt}$:<br/>• <strong>Tại điểm $a$</strong> (phía trên tâm): tiếp tuyến ngược chiều KĐH hướng <strong>sang trái</strong>, $F_a = \\frac{q r}{2}\\frac{dB}{dt}$.<br/>• <strong>Tại điểm $b$</strong> (bên phải tâm): tiếp tuyến ngược chiều KĐH hướng <strong>lên trên</strong>, $F_b = \\frac{q r}{2}\\frac{dB}{dt}$.<br/>• <strong>Tại điểm $c$</strong> (tại tâm, $r = 0$): $E_c = 0 \\Rightarrow F_c = 0$."
+      ],
+      "figures": [
+        {
+          "src": "assets/figures/ch29-67-pdf.png",
+          "caption": "Hình gốc từ PDF (Ch.29): Miền tròn bán kính R chứa từ trường đều B hướng vào trang đang tăng với tốc độ dB/dt, và ba điểm khảo sát a, b, c."
+        }
       ]
     },
     {
@@ -155,16 +256,28 @@
       "type": "problem",
       "source": "PH1026 PDF • Ch.29",
       "difficulty": "nang-cao",
-      "tags": ["suat-dien-dong-chuyen-dong"],
+      "tags": [
+        "suat-dien-dong-chuyen-dong"
+      ],
       "title": "Vận tốc giới hạn của khung dây vuông rơi ra khỏi vùng từ trường",
       "statementVi": "Một khung dây đồng hình vuông cạnh $s$, đường kính tiết diện dây $d$, điện trở suất $\\rho_R$, khối lượng riêng $\\rho_m$ rơi thẳng đứng từ vùng từ trường ngang đều $B$ vào vùng $B=0$. Tìm vận tốc giới hạn $v_t$ nếu khung đạt $v_t$ khi cạnh trên vẫn còn trong từ trường.",
       "statementEn": "Square copper loop (side s, wire diam d, resistivity rho_R, mass density rho_m) falls out of uniform horizontal B. Find terminal speed.",
       "answer": "$v_t = \\frac{16 \\rho_m \\rho_R g}{B^2}$ (đáng ngạc nhiên: <strong>độc lập với cạnh $s$ và đường kính dây $d$</strong>!).",
       "verified": true,
-      "relatedConcepts": ["ch29#motional-emf"],
+      "relatedConcepts": [
+        "ch29#motional-emf"
+      ],
       "steps": [
-        "Chiều dài dây $l = 4s$, tiết diện dây $A_w = \\pi d^2/4$. Khối lượng $m = \\rho_m (4s) A_w$; điện trở $R = \\rho_R (4s)/A_w$.",
-        "Khi cạnh trên (dài $s$) cắt từ trường ở tốc độ $v_t$, cân bằng lực từ bằng trọng lực: $\\frac{B^2 s^2 v_t}{R} = mg \\Rightarrow v_t = \\frac{m g R}{B^2 s^2} = \\frac{16 \\rho_m \\rho_R g}{B^2}$."
+        "<strong>Bước 1 — Tóm tắt dữ kiện & biểu diễn khối lượng, điện trở:</strong> Khung dây đồng hình vuông cạnh $s$ (tổng chiều dài dây $l = 4s$), dây tiết diện tròn đường kính $d$ (diện tích tiết diện dây $A_w = \\frac{\\pi d^2}{4}$), điện trở suất $\\rho_R$, khối lượng riêng $\\rho_m$. Khung rơi thẳng đứng ra khỏi vùng từ trường ngang đều $B$ (cạnh dưới đã ra vùng $B=0$, cạnh trên vẫn còn trong vùng $B$).",
+        "<strong>Bước 2 — Công thức gốc & lý do chọn:</strong> Khi cạnh trên (dài $s$) chuyển động xuống dưới với vận tốc $v_t$ cắt ngang đường sức từ $B$, suất điện động cảm ứng trên khung là $\\mathcal{E} = B s v_t$, dòng cảm ứng $i = \\mathcal{E}/R = B s v_t / R$. Lực từ hãm tác dụng lên cạnh trên hướng thẳng đứng lên trên (chống lại sự rơi) có độ lớn $F_B = i s B = \\frac{B^2 s^2 v_t}{R}$. Khi đạt vận tốc giới hạn $v_t$, lực hãm từ cân bằng đúng trọng lực: $F_B = m g$.",
+        "<strong>Bước 3 — Biến đổi đại số thay $m$ và $R$:</strong><br/>Khối lượng khung dây: $m = \\rho_m V = \\rho_m l A_w = \\rho_m (4s) A_w$.<br/>Điện trở khung dây: $R = \\rho_R \\frac{l}{A_w} = \\rho_R \\frac{4s}{A_w}$.<br/>Tích $m R = [\\rho_m (4s) A_w]\\left[\\rho_R \\frac{4s}{A_w}\\right] = 16 \\rho_m \\rho_R s^2$ (tiết diện dây $A_w$ tự triệt tiêu!).",
+        "<strong>Bước 4 — Rút ra $v_t$ & nhận xét vật lý:</strong><br/>Từ điều kiện cân bằng $\\frac{B^2 s^2 v_t}{R} = m g$, suy ra: $$v_t = \\frac{m R g}{B^2 s^2} = \\frac{(16 \\rho_m \\rho_R s^2) g}{B^2 s^2} = \\frac{16 \\rho_m \\rho_R g}{B^2}$$Đáng chú ý: cả kích thước cạnh khung $s$ lẫn đường kính dây $d$ đều triệt tiêu hoàn toàn — vận tốc giới hạn chỉ phụ thuộc bản chất vật liệu ($\\rho_m, \\rho_R$), gia tốc trọng trường $g$ và cảm ứng từ $B$."
+      ],
+      "figures": [
+        {
+          "src": "assets/figures/ch29-69.svg",
+          "caption": "Khung dây đồng vuông cạnh s rơi ra khỏi vùng từ trường ngang đều B: khi đạt vận tốc giới hạn v_t, lực hãm từ F_B hướng lên cân bằng trọng lực mg."
+        }
       ]
     },
     {
@@ -173,16 +286,24 @@
       "type": "problem",
       "source": "PH1026 PDF • Ch.29",
       "difficulty": "nang-cao",
-      "tags": ["dong-dien-dich", "dien-moi"],
+      "tags": [
+        "dong-dien-dich",
+        "dien-moi"
+      ],
       "title": "Chứng minh mật độ dòng dịch triệt tiêu dòng dẫn khi tụ tự phóng qua điện môi",
       "statementVi": "Tụ phẳng diện tích $A$, khoảng cách $d$, chứa điện môi hằng số $K$ và điện trở suất $\\rho$, ban đầu tích điện $Q_0$ rồi tự phóng điện qua điện môi. <strong>(a)</strong> Tính mật độ dòng dẫn $j_C(t)$. <strong>(b)</strong> Chứng minh mật độ dòng dịch $j_D(t)$ luôn bằng về độ lớn và ngược chiều với $j_C(t)$ nên tổng mật độ dòng bằng 0 tại mọi thời điểm.",
       "statementEn": "Parallel-plate capacitor filled with leaky dielectric (K, rho) discharges from Q0. (a) Conduction current density j_C(t). (b) Show j_D(t) = -j_C(t) at all times.",
       "answer": "(a) $j_C(t) = \\frac{Q_0}{K\\varepsilon_0\\rho A}e^{-t/(K\\varepsilon_0\\rho)}$; (b) $j_D(t) = K\\varepsilon_0\\frac{dE}{dt} = -j_C(t) \\Rightarrow j_C + j_D = 0$.",
       "verified": true,
-      "relatedConcepts": ["ch29#induced-efield-displacement", "ch24#dielectrics"],
+      "relatedConcepts": [
+        "ch29#induced-efield-displacement",
+        "ch24#dielectrics"
+      ],
       "steps": [
-        "<strong>(a)</strong> Từ bài 25.61, $I = -\\frac{dQ}{dt} = \\frac{Q}{K\\varepsilon_0\\rho} \\Rightarrow Q(t) = Q_0 e^{-t/\\tau}$ với $\\tau = K\\varepsilon_0\\rho$. Vậy $j_C(t) = \\frac{I}{A} = \\frac{Q_0}{K\\varepsilon_0\\rho A}e^{-t/\\tau}$.",
-        "<strong>(b)</strong> Điện trường trong điện môi $E(t) = \\frac{Q(t)}{K\\varepsilon_0 A} \\Rightarrow j_D(t) = K\\varepsilon_0\\frac{dE}{dt} = \\frac{1}{A}\\frac{dQ}{dt} = -j_C(t)$."
+        "<strong>Bước 1 — Tóm tắt dữ kiện & ký hiệu:</strong> Tụ điện phẳng diện tích bản $A$, khoảng cách $d$, lấp đầy chất điện môi có hằng số điện môi $K$ và điện trở suất $\\rho$. Tại $t = 0$, điện tích trên bản tụ là $Q(0) = Q_0$, sau đó tụ tự phóng điện nội bộ qua điện môi (không nối mạch ngoài).",
+        "<strong>Bước 2 — Công thức gốc & lý do chọn:</strong> Từ kết quả bài 25.61, dòng điện rò chạy qua điện môi tỷ lệ thuận với điện tích tức thời $Q(t)$: $I_C(t) = \\frac{Q(t)}{K\\varepsilon_0 \\rho}$. Do điện tích trên bản dương giảm dần, ta có $I_C = -\\frac{dQ}{dt}$. Trong chất điện môi hằng số $K$, điện trường là $E(t) = \\frac{Q(t)}{K\\varepsilon_0 A}$ và mật độ dòng dịch được định nghĩa là $j_D = \\varepsilon \\frac{dE}{dt} = K\\varepsilon_0 \\frac{dE}{dt}$.",
+        "<strong>Bước 3 — Giải phương trình vi phân tìm $j_C(t)$ cho (a):</strong><br/>Ta có $-\\frac{dQ}{dt} = \\frac{Q}{K\\varepsilon_0 \\rho}$. Đặt hằng số thời gian phóng điện $\\tau = K\\varepsilon_0 \\rho$, suy ra $\\frac{dQ}{Q} = -\\frac{dt}{\\tau}$.<br/>Tích phân từ $t = 0$ ($Q = Q_0$) đến $t$: $Q(t) = Q_0 e^{-t/\\tau} = Q_0 e^{-t/(K\\varepsilon_0 \\rho)}$.<br/>Dòng dẫn qua điện môi: $I_C(t) = \\frac{Q(t)}{K\\varepsilon_0 \\rho} = \\frac{Q_0}{K\\varepsilon_0 \\rho} e^{-t/(K\\varepsilon_0 \\rho)}$.<br/>Chia cho diện tích bản $A$ thu được mật độ dòng dẫn (hướng từ bản dương sang bản âm, cùng chiều $\\vec{E}$): $$j_C(t) = \\frac{I_C(t)}{A} = \\frac{Q_0}{K\\varepsilon_0 \\rho A} e^{-t/(K\\varepsilon_0 \\rho)}$$",
+        "<strong>Bước 4 — Tính $j_D(t)$ cho (b) & chứng minh triệt tiêu tổng dòng:</strong><br/>Điện trường trong điện môi: $E(t) = \\frac{Q(t)}{K\\varepsilon_0 A} = \\frac{Q_0}{K\\varepsilon_0 A} e^{-t/(K\\varepsilon_0 \\rho)}$.<br/>Lấy đạo hàm theo thời gian để tìm mật độ dòng dịch: $$j_D(t) = K\\varepsilon_0 \\frac{dE}{dt} = \\frac{1}{A}\\frac{dQ}{dt} = -\\frac{Q_0}{K\\varepsilon_0 \\rho A} e^{-t/(K\\varepsilon_0 \\rho)} = -j_C(t)$$Do đó $j_C(t) + j_D(t) = 0$ tại mọi thời điểm! (Hệ quả thú vị: theo định luật Ampère–Maxwell, không hề có từ trường sinh ra xung quanh tụ đang tự phóng điện nội bộ.)"
       ]
     },
     {
@@ -191,15 +312,22 @@
       "type": "question",
       "source": "PH1026 PDF • Ch.29 Questions",
       "difficulty": "ly-thuyet",
-      "tags": ["quy-tac-lenz", "ly-thuyet-co-ban"],
+      "tags": [
+        "quy-tac-lenz",
+        "ly-thuyet-co-ban"
+      ],
       "title": "Nguồn gốc lực cản khi kéo hoặc đẩy tấm kim loại trong từ trường",
       "statementVi": "Một tấm kim loại đặt trong từ trường; khi kéo ra hoặc đẩy sâu vào đều xuất hiện lực cản chống lại chuyển động. Nguồn gốc lực này là gì?",
       "statementEn": "Origin of opposing force when pulling/pushing a conducting sheet in a magnetic field.",
       "answer": "Do <strong>dòng điện xoáy (dòng Foucault / eddy currents)</strong> cảm ứng trong tấm kim loại chịu tác dụng của lực từ chống lại chuyển động (phanh từ theo định luật Lenz).",
       "verified": true,
-      "relatedConcepts": ["ch29#faraday-lenz"],
+      "relatedConcepts": [
+        "ch29#faraday-lenz"
+      ],
       "steps": [
-        "Chuyển động làm biến thiên từ thông qua tấm → sinh dòng Foucault khép kín → tương tác với $\\vec{B}$ tạo lực cản chuyển hóa cơ năng thành nhiệt năng."
+        "<strong>Bước 1 — Cơ chế cảm ứng điện từ trong khối kim loại:</strong> Khi kéo tấm kim loại ra khỏi từ trường hoặc đẩy sâu vào từ trường, từ thông xuyên qua các phần khác nhau của tấm kim loại biến thiên theo thời gian. Theo định luật Faraday, bên trong tấm kim loại xuất hiện các vòng dòng điện khép kín gọi là <strong>dòng điện xoáy (dòng Foucault / eddy currents)</strong>.",
+        "<strong>Bước 2 — Tương tác với từ trường (Quy tắc Lenz):</strong> Các dòng điện xoáy này chạy trong chính từ trường ngoài nên chịu tác dụng của lực từ Lorentz. Theo quy tắc Lenz, chiều dòng xoáy luôn tạo ra lực từ <strong>chống lại nguyên nhân sinh ra nó</strong> — tức luôn ngược chiều với vận tốc chuyển động của tấm kim loại (cả khi kéo ra lẫn khi đẩy vào).",
+        "<strong>Bước 3 — Chuyển hóa năng lượng & kết luận:</strong> Công do ngoại lực thực hiện để thắng lực cản từ này chuyển hóa toàn bộ thành nhiệt năng Joule ($P = I_{\\text{xoáy}}^2 R$) làm nóng tấm kim loại. Đây chính là nguyên lý của <strong>phanh từ (magnetic braking)</strong> trên tàu cao tốc và tàu lượn siêu tốc."
       ]
     },
     {
@@ -208,15 +336,22 @@
       "type": "question",
       "source": "PH1026 PDF • Ch.29 Questions",
       "difficulty": "ly-thuyet",
-      "tags": ["quy-tac-lenz", "ly-thuyet-co-ban"],
+      "tags": [
+        "quy-tac-lenz",
+        "ly-thuyet-co-ban"
+      ],
       "title": "Nguyên lý nào trong Hóa học tương đương với Quy tắc Lenz?",
       "statementVi": "Nguyên lý nào trong Hóa học có ý nghĩa tương đương với quy tắc Lenz trong Vật lý?",
       "statementEn": "What principle in chemistry is equivalent to Lenz's law?",
       "answer": "<strong>Nguyên lý chuyển dịch cân bằng Le Chatelier</strong> (khi một hệ cân bằng chịu tác động từ ngoài, hệ tự dịch chuyển theo chiều chống lại tác động đó).",
       "verified": true,
-      "relatedConcepts": ["ch29#faraday-lenz"],
+      "relatedConcepts": [
+        "ch29#faraday-lenz"
+      ],
       "steps": [
-        "Cả hai đều phản ánh tính ổn định (phản hồi âm) và bảo toàn năng lượng của tự nhiên."
+        "<strong>Bước 1 — Phát biểu nguyên lý tương đương trong Hóa học:</strong> Nguyên lý có ý nghĩa tương đương trực tiếp với quy tắc Lenz là <strong>Nguyên lý chuyển dịch cân bằng Le Chatelier</strong>.",
+        "<strong>Bước 2 — So sánh hai nguyên lý:</strong><br/>• <strong>Quy tắc Lenz (Vật lý):</strong> Khi từ thông qua mạch kín biến thiên, dòng điện cảm ứng xuất hiện có chiều sao cho từ trường của nó chống lại sự biến thiên từ thông ban đầu.<br/>• <strong>Nguyên lý Le Chatelier (Hóa học):</strong> Khi một hệ hóa học đang ở trạng thái cân bằng chịu tác động từ bên ngoài (thay đổi nồng độ, áp suất, nhiệt độ), cân bằng sẽ tự dịch chuyển theo chiều làm giảm tác động đó.",
+        "<strong>Bước 3 — Kết luận:</strong> Cả hai nguyên lý đều thể hiện cơ chế <strong>phản hồi âm (negative feedback)</strong> giúp duy trì sự ổn định của các hệ tự nhiên và gắn liền với định luật bảo toàn năng lượng."
       ]
     },
     {
@@ -225,15 +360,22 @@
       "type": "question",
       "source": "PH1026 PDF • Ch.29 Questions",
       "difficulty": "ly-thuyet",
-      "tags": ["dien-truong-xoay", "ly-thuyet-co-ban"],
+      "tags": [
+        "dien-truong-xoay",
+        "ly-thuyet-co-ban"
+      ],
       "title": "Phân biệt điện trường cảm ứng xoáy và điện trường tĩnh",
       "statementVi": "Điện trường sinh ra bởi từ trường biến thiên khác gì với điện trường của hệ điện tích đứng yên?",
       "statementEn": "Distinctions between induced electric field and electrostatic field.",
       "answer": "Điện trường cảm ứng là <strong>trường xoáy không thế</strong>: đường sức khép kín (không đầu không cuối), lưu số dọc đường cong kín $\\oint \\vec{E}\\cdot d\\vec{l} = -d\\Phi_B/dt \\neq 0$ nên không định nghĩa được điện thế $V$.",
       "verified": true,
-      "relatedConcepts": ["ch29#induced-efield-displacement"],
+      "relatedConcepts": [
+        "ch29#induced-efield-displacement"
+      ],
       "steps": [
-        "Ngược lại, điện trường tĩnh có đường sức hở (từ $+$ đến $-$) và lưu số kín luôn bằng $0$."
+        "<strong>Bước 1 — Khác biệt về nguồn sinh và cấu trúc đường sức:</strong><br/>• <strong>Điện trường tĩnh</strong> do các điện tích đứng yên tạo ra; đường sức là các đường cong <strong>hở</strong>, bắt đầu từ điện tích dương và kết thúc ở điện tích âm ($\\oint \\vec{E}\\cdot d\\vec{A} = Q/\\varepsilon_0$).<br/>• <strong>Điện trường cảm ứng (xoáy)</strong> do từ trường biến thiên theo thời gian tạo ra ($\\partial\\vec{B}/\\partial t \\neq 0$); đường sức là các đường cong <strong>khép kín</strong> (không có điểm đầu hay điểm cuối).",
+        "<strong>Bước 2 — Khác biệt về tính chất thế và lưu số:</strong><br/>• Điện trường tĩnh là <strong>trường thế (bảo toàn)</strong>: lưu số dọc mọi đường cong kín luôn bằng không ($\\oint \\vec{E}_{\\text{tĩnh}}\\cdot d\\vec{l} = 0$), công di chuyển điện tích không phụ thuộc đường đi và tồn tại hàm điện thế vô hướng $V$.<br/>• Điện trường cảm ứng là <strong>trường xoáy (không thế)</strong>: lưu số dọc đường cong kín khác không theo định luật Faraday ($\\oint \\vec{E}_{\\text{cảm ứng}}\\cdot d\\vec{l} = -\\frac{d\\Phi_B}{dt} \\neq 0$), nên <strong>không thể định nghĩa điện thế $V$</strong> cho điện trường xoáy.",
+        "<strong>Bước 3 — Kết luận:</strong> Tuy khác nhau về nguồn sinh và tính bảo toàn, cả hai loại điện trường đều tác dụng lực $\\vec{F} = q\\vec{E}$ lên điện tích giống hệt nhau."
       ]
     },
     {
@@ -242,15 +384,22 @@
       "type": "question",
       "source": "PH1026 PDF • Ch.29 Questions",
       "difficulty": "ly-thuyet",
-      "tags": ["tu-truong", "ly-thuyet-co-ban"],
+      "tags": [
+        "tu-truong",
+        "ly-thuyet-co-ban"
+      ],
       "title": "Thí nghiệm con ếch bay lơ lửng trong từ trường của Andre Geim",
       "statementVi": "Mô tả thí nghiệm 'con ếch bay lơ lửng' của nhà vật lý đoạt giải Nobel A. Geim.",
       "statementEn": "Describe Andre Geim's levitating-frog experiment.",
       "answer": "Nước (chiếm phần lớn cơ thể sinh vật) là chất <strong>nghịch từ yếu</strong>. Khi đặt chú ếch sống vào ống nam châm điện Bitter có từ trường cực mạnh (~16 T) và gradient từ trường lớn, lực đẩy nghịch từ cân bằng đúng với trọng lực $mg$, giúp chú ếch lơ lửng an toàn giữa không trung.",
       "verified": true,
-      "relatedConcepts": ["ch28#magnetization"],
+      "relatedConcepts": [
+        "ch28#magnetization"
+      ],
       "steps": [
-        "Thí nghiệm chứng minh tính nghịch từ phổ quát của vật chất hữu cơ và mang lại giải Ig Nobel Vật lý năm 2000 cho Andre Geim (người sau này đoạt giải Nobel Vật lý 2010 về graphene)."
+        "<strong>Bước 1 — Bản chất nghịch từ của sinh vật sống:</strong> Nước chiếm khoảng $70$–$80\\%$ khối lượng cơ thể sinh vật (kể cả con ếch) và là chất <strong>nghịch từ yếu</strong> ($\\chi_m \\approx -9 \\times 10^{-6} \\lt 0$). Khi đặt vào từ trường ngoài, các phân tử nước bị từ hóa ngược chiều từ trường ngoài nên bị đẩy về phía vùng từ trường yếu hơn.",
+        "<strong>Bước 2 — Điều kiện cân bằng lơ lửng trong thí nghiệm:</strong> Nhà vật lý Andre Geim (1997) đặt một chú ếch sống nhỏ vào lòng ống nam châm điện Bitter siêu mạnh tại Hà Lan ($B \\approx 16\\,\\text{T}$, gradient từ trường dọc trục đứng rất lớn). Lực đẩy nghịch từ hướng lên trên $F_{\\text{nghịch từ}} \\propto |\\chi_m| B \\left|\\frac{dB}{dz}\\right|$ tác dụng đồng đều lên từng phân tử nước trong cơ thể chú ếch và cân bằng đúng với trọng lực $mg$, giúp chú ếch bay lơ lửng êm ái giữa không trung mà không hề bị thương.",
+        "<strong>Bước 3 — Ý nghĩa khoa học:</strong> Thí nghiệm minh họa sinh động tính nghịch từ phổ quát của vật chất hữu cơ và mang lại cho Andre Geim giải Ig Nobel Vật lý năm 2000 (trước khi ông đoạt giải Nobel Vật lý năm 2010 nhờ phát minh graphene)."
       ]
     }
   ]

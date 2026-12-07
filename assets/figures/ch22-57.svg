@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 255">
+<defs>
+  <marker id="arr-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#334155"/>
+  </marker>
+  <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#2563EB"/>
+  </marker>
+  <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#DC2626"/>
+  </marker>
+  <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#059669"/>
+  </marker>
+  <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#D97706"/>
+  </marker>
+  <marker id="arr-violet" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#7C3AED"/>
+  </marker>
+</defs>
+<style>
+  text { font-family: Inter, system-ui, -apple-system, sans-serif; fill: #0F172A; }
+  .ax { stroke: #334155; stroke-width: 1.8; fill: none; }
+  .dash { stroke: #64748B; stroke-width: 1.3; stroke-dasharray: 4 3; fill: none; }
+  .lbl { font-size: 13px; font-weight: 600; }
+  .sub { font-size: 12px; fill: #334155; }
+  .ital { font-style: italic; }
+</style>
+
+  <line x1="65" y1="225" x2="65" y2="22" class="ax" marker-end="url(#arr-ink)"/>
+  <line x1="55" y1="210" x2="430" y2="210" class="ax" marker-end="url(#arr-ink)"/>
+  <text x="74" y="32" class="lbl">E(r), ρ(r)</text>
+  <text x="428" y="226" class="lbl ital">r</text>
+  <!-- rho(r) linear decrease from R=0 to R -->
+  <line x1="65" y1="90" x2="224.1" y2="210" stroke="#D97706" stroke-width="2" stroke-dasharray="6 3"/>
+  <text x="74" y="88" class="sub" fill="#D97706">ρ(r) = ρ₀(1 − r/R)</text>
+  <!-- E(r) curve -->
+  <polyline points="65.0,210.0 67.9,202.3 70.9,194.9 73.8,187.7 76.8,180.7 79.7,173.9 82.6,167.3 85.6,160.9 88.5,154.8 91.5,148.8 94.4,143.1 97.4,137.6 100.3,132.3 103.2,127.3 106.2,122.4 109.1,117.8 112.1,113.3 115.0,109.1 117.9,105.1 120.9,101.3 123.8,97.8 126.8,94.4 129.7,91.3 132.6,88.4 135.6,85.7 138.5,83.2 141.5,80.9 144.4,78.8 147.4,77.0 150.3,75.4 153.2,74.0 156.2,72.8 159.1,71.8 162.1,71.0 165.0,70.5 167.9,70.1 170.9,70.0 173.8,70.1 176.8,70.4 179.7,70.9 182.6,71.7 185.6,72.6 188.5,73.8 191.5,75.2 194.4,76.8 197.4,78.6 200.3,80.6 203.2,82.9 206.2,85.3 209.1,88.0 212.1,90.9 215.0,94.0 217.9,97.4 220.9,100.9 223.8,104.6 226.8,108.4 229.7,112.0 232.6,115.4 235.6,118.7 238.5,121.7 241.5,124.7 244.4,127.4 247.4,130.1 250.3,132.6 253.2,135.0 256.2,137.3 259.1,139.5 262.1,141.6 265.0,143.6 267.9,145.5 270.9,147.3 273.8,149.1 276.8,150.7 279.7,152.4 282.6,153.9 285.6,155.4 288.5,156.8 291.5,158.2 294.4,159.5 297.4,160.8 300.3,162.0 303.2,163.2 306.2,164.3 309.1,165.4 312.1,166.5 315.0,167.5 317.9,168.5 320.9,169.4 323.8,170.3 326.8,171.2 329.7,172.1 332.6,172.9 335.6,173.7 338.5,174.5 341.5,175.2 344.4,176.0 347.4,176.7 350.3,177.3 353.2,178.0 356.2,178.7 359.1,179.3 362.1,179.9 365.0,180.5 367.9,181.0 370.9,181.6 373.8,182.1 376.8,182.7 379.7,183.2 382.6,183.7 385.6,184.1 388.5,184.6 391.5,185.1 394.4,185.5 397.4,185.9 400.3,186.4 403.2,186.8 406.2,187.2 409.1,187.6 412.1,187.9 415.0,188.3" fill="none" stroke="#2563EB" stroke-width="2.8"/>
+  <!-- Peak at 2R/3 -->
+  <line x1="171.1" y1="210" x2="171.1" y2="70" class="dash"/>
+  <line x1="65" y1="70" x2="171.1" y2="70" class="dash"/>
+  <circle cx="171.1" cy="70" r="4.5" fill="#DC2626"/>
+  <text x="155.1" y="228" class="lbl" fill="#DC2626">2R/3</text>
+  <text x="181.1" y="64" class="lbl" fill="#DC2626">E_max = Q / (3πε₀R²)</text>
+  <!-- R marker -->
+  <line x1="224.1" y1="210" x2="224.1" y2="105" class="dash"/>
+  <text x="219.1" y="228" class="lbl">R</text>
+  <text x="275" y="138" class="sub" fill="#2563EB">r ≥ R: E = Q / (4πε₀r²)</text>
+
+</svg>

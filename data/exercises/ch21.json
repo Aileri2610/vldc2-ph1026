@@ -8,19 +8,31 @@
       "type": "problem",
       "source": "PH1026 PDF • Ch.21",
       "difficulty": "co-ban",
-      "tags": ["dien-truong", "nguyen-ly-chong-chat"],
+      "tags": [
+        "dien-truong",
+        "nguyen-ly-chong-chat"
+      ],
       "title": "Tìm điện tích chưa biết từ cường độ điện trường tổng hợp trên trục Ox",
       "statementVi": "Một điện tích $q_1 = +12{,}0\\,\\text{nC}$ đặt tại gốc tọa độ $x = 0$; một điện tích thứ hai chưa biết $q_2$ đặt tại $x = 3{,}00\\,\\text{m}, y = 0$; và một điện tích thứ ba $q_3 = -16{,}0\\,\\text{nC}$ đặt tại $x = 5{,}00\\,\\text{m}, y = 0$. Xác định dấu và độ lớn của điện tích $q_2$ nếu cường độ điện trường tổng hợp tại điểm $(x = 8{,}00\\,\\text{m}, y = 0)$ có độ lớn $12{,}0\\,\\text{N/C}$ và hướng theo chiều $+x$.",
       "statementEn": "A charge of 12.0 nC is at the origin; a second, unknown charge is at x = 3.00 m, y = 0; and a third charge of -16.0 nC is at x = 5.00 m, y = 0. What are the sign and magnitude of the unknown charge if the net field at x = 8.00 m, y = 0 has magnitude 12.0 N/C and is in the +x-direction?",
       "answer": "$q_2 = +73{,}1\\,\\text{nC}$ (điện tích dương).",
       "verified": true,
-      "relatedConcepts": ["ch21#electric-field", "ch21#coulomb-law"],
+      "relatedConcepts": [
+        "ch21#electric-field",
+        "ch21#coulomb-law"
+      ],
       "steps": [
-        "Cả ba điện tích và điểm khảo sát $P(8{,}00\\,\\text{m}, 0)$ đều nằm trên trục $Ox$, và điểm $P$ ở bên phải cả ba điện tích nên khoảng cách lần lượt là: $r_1 = 8{,}00\\,\\text{m}$, $r_2 = 8{,}00 - 3{,}00 = 5{,}00\\,\\text{m}$, $r_3 = 8{,}00 - 5{,}00 = 3{,}00\\,\\text{m}$.",
-        "Áp dụng nguyên lý chồng chất cho thành phần $E_x$ tại $P$: $$E_x = k_e\\left(\\frac{q_1}{r_1^2} + \\frac{q_2}{r_2^2} + \\frac{q_3}{r_3^2}\\right) = +12{,}0\\,\\text{N/C}$$",
-        "Tính đóng góp của $q_1$ và $q_3$ (với $k_e = 8{,}988 \\times 10^9\\,\\text{N}\\cdot\\text{m}^2/\\text{C}^2$): $$E_{1x} = k_e\\frac{12{,}0 \\times 10^{-9}}{8{,}00^2} = +1{,}685\\,\\text{N/C}, \\qquad E_{3x} = k_e\\frac{-16{,}0 \\times 10^{-9}}{3{,}00^2} = -15{,}978\\,\\text{N/C}$$",
-        "Suy ra điện trường do $q_2$ gây ra phải là: $$E_{2x} = E_x - E_{1x} - E_{3x} = 12{,}0 - 1{,}685 - (-15{,}978) = +26{,}29\\,\\text{N/C}$$",
-        "Từ $E_{2x} = k_e \\frac{q_2}{r_2^2}$ suy ra: $$q_2 = \\frac{E_{2x} r_2^2}{k_e} = \\frac{26{,}29 \\times 5{,}00^2}{8{,}988 \\times 10^9} \\approx +7{,}31 \\times 10^{-8}\\,\\text{C} = +73{,}1\\,\\text{nC}$$"
+        "<strong>Tóm tắt dữ kiện & đổi đơn vị SI:</strong> Điện tích $q_1 = +12{,}0\\,\\text{nC} = +12{,}0 \\times 10^{-9}\\,\\text{C}$ tại $x_1 = 0$; $q_2$ (chưa biết) tại $x_2 = 3{,}00\\,\\text{m}$; $q_3 = -16{,}0\\,\\text{nC} = -16{,}0 \\times 10^{-9}\\,\\text{C}$ tại $x_3 = 5{,}00\\,\\text{m}$; điểm khảo sát $P$ tại $x_P = 8{,}00\\,\\text{m}$ có điện trường tổng hợp $E_x = +12{,}0\\,\\text{N/C}$; hằng số Coulomb $k_e = 8{,}988 \\times 10^9\\,\\text{N}\\cdot\\text{m}^2/\\text{C}^2$.",
+        "<strong>Công thức gốc & lý do chọn:</strong> Áp dụng nguyên lý chồng chất điện trường $\\vec{E} = \\vec{E}_1 + \\vec{E}_2 + \\vec{E}_3$. Vì cả ba điện tích và điểm $P$ cùng nằm trên trục $Ox$, đồng thời $P$ ở bên phải cả ba điện tích ($x_P > x_i$), nên thành phần $E_x$ của mỗi điện tích điểm mang đúng dấu của $q_i$: $E_{ix} = k_e \\frac{q_i}{(x_P - x_i)^2}$.",
+        "<strong>Tính khoảng cách và đóng góp của $q_1, q_3$:</strong> Khoảng cách tới $P$: $r_1 = 8{,}00\\,\\text{m}$, $r_2 = 8{,}00 - 3{,}00 = 5{,}00\\,\\text{m}$, $r_3 = 8{,}00 - 5{,}00 = 3{,}00\\,\\text{m}$. Thay số:<br>• $E_{1x} = (8{,}988 \\times 10^9)\\frac{+12{,}0 \\times 10^{-9}}{(8{,}00)^2} = +1{,}685\\,\\text{N/C}$;<br>• $E_{3x} = (8{,}988 \\times 10^9)\\frac{-16{,}0 \\times 10^{-9}}{(3{,}00)^2} = -15{,}979\\,\\text{N/C}$.",
+        "<strong>Tìm $E_{2x}$ và rút ra $q_2$:</strong> Từ $E_x = E_{1x} + E_{2x} + E_{3x} \\Rightarrow E_{2x} = E_x - E_{1x} - E_{3x} = 12{,}0 - 1{,}685 - (-15{,}979) = +26{,}29\\,\\text{N/C}$. Vì $E_{2x} > 0$, điện tích $q_2$ phải là <strong>điện tích dương</strong>.",
+        "<strong>Thay số tính $q_2$ & đối chiếu đáp án:</strong> $q_2 = \\frac{E_{2x} r_2^2}{k_e} = \\frac{(+26{,}29\\,\\text{N/C})(5{,}00\\,\\text{m})^2}{8{,}988 \\times 10^9\\,\\text{N}\\cdot\\text{m}^2/\\text{C}^2} = +7{,}31 \\times 10^{-8}\\,\\text{C} = +73{,}1\\,\\text{nC}$."
+      ],
+      "figures": [
+        {
+          "src": "assets/figures/ch21-85.svg",
+          "caption": "Bố trí ba điện tích trên trục $Ox$ và các vectơ cường độ điện trường tại điểm $P(8{,}00\\,\\text{m}, 0)$."
+        }
       ]
     },
     {
@@ -29,18 +41,25 @@
       "type": "problem",
       "source": "PH1026 PDF • Ch.21",
       "difficulty": "co-ban",
-      "tags": ["dinh-luat-coulomb", "cau-truc-nguyen-tu"],
+      "tags": [
+        "dinh-luat-coulomb",
+        "cau-truc-nguyen-tu"
+      ],
       "title": "Lực hút tĩnh điện khổng lồ giữa các ion Na⁺ và Cl⁻ trong 0,100 mol muối ăn",
       "statementVi": "Muối ăn ($\\text{NaCl}$) gồm các ion natri dương ($\\text{Na}^+$) và ion clorua âm ($\\text{Cl}^-$). <strong>(a)</strong> Nếu gom toàn bộ điện tích và khối lượng của các ion $\\text{Na}^+$ trong $0{,}100\\,\\text{mol}$ $\\text{NaCl}$ thành một điện tích điểm, đặt cách điện tích điểm chứa toàn bộ các ion $\\text{Cl}^-$ một khoảng $2{,}00\\,\\text{cm}$, thì độ lớn lực hút giữa chúng bằng bao nhiêu? <strong>(b)</strong> Nếu giữ cố định điện tích dương và thả nhẹ điện tích âm từ trạng thái nghỉ, gia tốc ban đầu của nó là bao nhiêu? Cho khối lượng mol nguyên tử Cl là $M = 35{,}45 \\times 10^{-3}\\,\\text{kg/mol}$. <strong>(c)</strong> Việc tách riêng các ion trong $\\text{NaCl}$ theo cách này có khả thi không? Tại sao?",
       "statementEn": "Sodium chloride (NaCl, ordinary table salt) is made up of positive sodium ions (Na+) and negative chloride ions (Cl-). (a) If a point charge with the same charge and mass as all the Na+ ions in 0.100 mol of NaCl is 2.00 cm from a point charge with the same charge and mass as all the Cl- ions, what is the magnitude of the attractive force between these two point charges? (b) If the positive point charge in part (a) is held in place and the negative point charge is released from rest, what is its initial acceleration? (c) Does it seem reasonable that the ions in NaCl could be separated in this way? Why or why not? For Cl, atom mass M = 35.45x10^-3 kg/mol.",
       "answer": "(a) $F = 2{,}09 \\times 10^{21}\\,\\text{N}$; (b) $a = 5{,}90 \\times 10^{23}\\,\\text{m/s}^2$; (c) Không khả thi vì lực hút tĩnh điện lớn phi thực tế.",
       "verified": true,
-      "relatedConcepts": ["ch21#electric-charge", "ch21#coulomb-law"],
+      "relatedConcepts": [
+        "ch21#electric-charge",
+        "ch21#coulomb-law"
+      ],
       "steps": [
-        "<strong>(a)</strong> Số ion $\\text{Na}^+$ (và cũng bằng số ion $\\text{Cl}^-$) trong $n = 0{,}100\\,\\text{mol}$ là $N = n N_A = 0{,}100 \\times 6{,}022 \\times 10^{23} = 6{,}022 \\times 10^{22}$ ion. Độ lớn tổng điện tích mỗi bên: $$q = N e = 6{,}022 \\times 10^{22} \\times 1{,}602 \\times 10^{-19} = 9{,}648 \\times 10^3\\,\\text{C}$$",
-        "Độ lớn lực hút tĩnh điện ở khoảng cách $r = 0{,}0200\\,\\text{m}$: $$F = k_e\\frac{q^2}{r^2} = (8{,}988 \\times 10^9)\\frac{(9{,}648 \\times 10^3)^2}{(0{,}0200)^2} \\approx 2{,}09 \\times 10^{21}\\,\\text{N}$$",
-        "<strong>(b)</strong> Khối lượng của $0{,}100\\,\\text{mol}$ ion $\\text{Cl}^-$ là $m_{\\text{Cl}} = n M = 0{,}100 \\times 35{,}45 \\times 10^{-3} = 3{,}545 \\times 10^{-3}\\,\\text{kg}$. Theo định luật II Newton: $$a = \\frac{F}{m_{\\text{Cl}}} = \\frac{2{,}092 \\times 10^{21}}{3{,}545 \\times 10^{-3}} \\approx 5{,}90 \\times 10^{23}\\,\\text{m/s}^2$$",
-        "<strong>(c)</strong> Hoàn toàn <strong>không khả thi</strong> để tách vĩ mô toàn bộ ion dương và âm ra cách nhau $2\\,\\text{cm}$ vì lực hút $2{,}09 \\times 10^{21}\\,\\text{N}$ lớn hơn lực hấp dẫn giữa Trái Đất và Mặt Trăng! Khi muối tan trong nước, các phân tử nước phân cực bao bọc từng ion ở cấp độ vi mô (hidrat hóa) nên dung dịch vẫn trung hòa điện ở mọi vùng vĩ mô."
+        "<strong>Tóm tắt dữ kiện & đổi đơn vị SI:</strong> Số mol muối ăn $n = 0{,}100\\,\\text{mol}$ $\\text{NaCl}$; khoảng cách hai điện tích điểm $r = 2{,}00\\,\\text{cm} = 0{,}0200\\,\\text{m}$; khối lượng mol nguyên tử Cl: $M_{\\text{Cl}} = 35{,}45 \\times 10^{-3}\\,\\text{kg/mol}$; các hằng số: $N_A = 6{,}022 \\times 10^{23}\\,\\text{mol}^{-1}$, $e = 1{,}602 \\times 10^{-19}\\,\\text{C}$, $k_e = 8{,}988 \\times 10^9\\,\\text{N}\\cdot\\text{m}^2/\\text{C}^2$.",
+        "<strong>Công thức gốc & lý do chọn:</strong> Mỗi phân tử $\\text{NaCl}$ phân ly thành 1 ion $\\text{Na}^+$ ($+e$) và 1 ion $\\text{Cl}^-$ ($-e$), nên số ion mỗi loại là $N = n N_A$ và tổng điện tích có độ lớn $q = N e = n N_A e$. Áp dụng định luật Coulomb $F = k_e \\frac{q^2}{r^2}$ và định luật II Newton $a = F / m_{\\text{Cl}}$.",
+        "<strong>(a) Tính tổng điện tích và lực hút tĩnh điện:</strong> $N = (0{,}100\\,\\text{mol})(6{,}022 \\times 10^{23}\\,\\text{mol}^{-1}) = 6{,}022 \\times 10^{22}$ ion. Độ lớn tổng điện tích mỗi bên: $q = (6{,}022 \\times 10^{22})(1{,}602 \\times 10^{-19}\\,\\text{C}) = 9{,}647 \\times 10^3\\,\\text{C}$. Lực hút ở khoảng cách $r = 0{,}0200\\,\\text{m}$: $F = (8{,}988 \\times 10^9)\\frac{(9{,}647 \\times 10^3)^2}{(0{,}0200)^2} = 2{,}091 \\times 10^{21}\\,\\text{N} \\approx 2{,}09 \\times 10^{21}\\,\\text{N}$.",
+        "<strong>(b) Tính gia tốc ban đầu của khối ion $\\text{Cl}^-$:</strong> Tổng khối lượng của $0{,}100\\,\\text{mol}$ ion $\\text{Cl}^-$ là $m_{\\text{Cl}} = n M_{\\text{Cl}} = (0{,}100\\,\\text{mol})(35{,}45 \\times 10^{-3}\\,\\text{kg/mol}) = 3{,}545 \\times 10^{-3}\\,\\text{kg}$. Suy ra gia tốc ban đầu: $a = \\frac{F}{m_{\\text{Cl}}} = \\frac{2{,}091 \\times 10^{21}\\,\\text{N}}{3{,}545 \\times 10^{-3}\\,\\text{kg}} \\approx 5{,}90 \\times 10^{23}\\,\\text{m/s}^2$.",
+        "<strong>(c) Đánh giá tính khả thi:</strong> Việc tách riêng vĩ mô toàn bộ ion $\\text{Na}^+$ và $\\text{Cl}^-$ cách nhau $2\\,\\text{cm}$ là <strong>hoàn toàn không khả thi</strong> vì lực hút $2{,}09 \\times 10^{21}\\,\\text{N}$ lớn hơn cả lực hấp dẫn giữa Trái Đất và Mặt Trăng ($\\sim 2 \\times 10^{20}\\,\\text{N}$)! Trong thực tế khi hòa tan muối vào nước, các ion dương và âm phân tán đan xen ở cấp độ nguyên tử nên mọi vùng vĩ mô đều trung hòa điện."
       ]
     },
     {
@@ -49,17 +68,24 @@
       "type": "problem",
       "source": "PH1026 PDF • Ch.21",
       "difficulty": "co-ban",
-      "tags": ["dinh-luat-coulomb", "cau-truc-nguyen-tu"],
+      "tags": [
+        "dinh-luat-coulomb",
+        "cau-truc-nguyen-tu"
+      ],
       "title": "Hệ quả nếu độ lớn điện tích electron nhỏ hơn proton 0,100%",
       "statementVi": "Hai quả cầu đồng nhỏ mỗi quả có bán kính $r = 1{,}00\\,\\text{mm}$. <strong>(a)</strong> Mỗi quả cầu chứa bao nhiêu nguyên tử đồng? <strong>(b)</strong> Giả sử mỗi nguyên tử đồng có $29$ proton và $29$ electron. Nếu điện tích proton là $+e$ nhưng độ lớn điện tích electron nhỏ hơn $0{,}100\\%$ (tức $0{,}999e$), thì điện tích tổng cộng của mỗi quả cầu là bao nhiêu và lực đẩy giữa hai quả cầu khi đặt cách nhau $1{,}00\\,\\text{m}$ bằng bao nhiêu?",
       "statementEn": "Two small, copper spheres each have radius 1.00 mm. (a) How many atoms does each sphere contain? (b) Assume that each copper atom contains 29 protons and 29 electrons. If the charge of a proton is +e and the magnitude of the charge of an electron is 0.100% smaller, what is the net charge of each sphere and what force would one sphere exert on the other if they were separated by 1.00 m?",
       "answer": "(a) $N \\approx 3{,}56 \\times 10^{20}$ nguyên tử; (b) $Q \\approx +1{,}65\\,\\text{C}$, $F \\approx 2{,}46 \\times 10^{10}\\,\\text{N}$ (dùng $\\rho_{\\text{Cu}} = 8{,}96 \\times 10^3\\,\\text{kg/m}^3$, $M_{\\text{Cu}} = 63{,}546\\,\\text{g/mol}$).",
       "verified": true,
-      "relatedConcepts": ["ch21#electric-charge", "ch21#coulomb-law"],
+      "relatedConcepts": [
+        "ch21#electric-charge",
+        "ch21#coulomb-law"
+      ],
       "steps": [
-        "<strong>(a)</strong> Thể tích mỗi quả cầu: $V = \\frac{4}{3}\\pi r^3 = \\frac{4}{3}\\pi (1{,}00 \\times 10^{-3}\\,\\text{m})^3 = 4{,}189 \\times 10^{-9}\\,\\text{m}^3$. Lấy khối lượng riêng đồng $\\rho_{\\text{Cu}} = 8{,}96 \\times 10^3\\,\\text{kg/m}^3$ và khối lượng mol $M_{\\text{Cu}} = 63{,}546 \\times 10^{-3}\\,\\text{kg/mol}$: $$m = \\rho_{\\text{Cu}} V = 3{,}753 \\times 10^{-5}\\,\\text{kg}, \\quad N = \\frac{m}{M_{\\text{Cu}}} N_A \\approx 3{,}56 \\times 10^{20}\\,\\text{nguyên tử}$$ <em>(Ghi chú: nếu dùng bảng Young &amp; Freedman $\\rho = 8{,}9 \\times 10^3\\,\\text{kg/m}^3$ thì $N \\approx 3{,}53 \\times 10^{20}$, $Q \\approx 1{,}64\\,\\text{C}$, $F \\approx 2{,}42 \\times 10^{10}\\,\\text{N}$.)</em>",
-        "<strong>(b)</strong> Điện tích dư trên mỗi nguyên tử: $\\Delta q_{\\text{atom}} = 29(e - 0{,}999e) = 0{,}029 e$. Tổng điện tích dư của mỗi quả cầu: $$Q = N \\cdot 0{,}029 e = (3{,}557 \\times 10^{20})(0{,}029)(1{,}602 \\times 10^{-19}) \\approx +1{,}65\\,\\text{C}$$",
-        "Lực đẩy tĩnh điện giữa hai quả cầu ở khoảng cách $R = 1{,}00\\,\\text{m}$: $$F = k_e \\frac{Q^2}{R^2} = (8{,}988 \\times 10^9) \\frac{1{,}653^2}{1{,}00^2} \\approx 2{,}46 \\times 10^{10}\\,\\text{N}$$ (lớn gấp hàng triệu lần trọng lượng bản thân quả cầu — chứng tỏ độ lớn điện tích proton và electron bằng nhau với độ chính xác cực cao)."
+        "<strong>Tóm tắt dữ kiện & đổi đơn vị SI:</strong> Bán kính mỗi quả cầu đồng $r = 1{,}00\\,\\text{mm} = 1{,}00 \\times 10^{-3}\\,\\text{m}$; khoảng cách hai quả cầu $R = 1{,}00\\,\\text{m}$; số proton/electron mỗi nguyên tử Cu là $Z = 29$; độ lệch điện tích giả định $\\Delta e = e - 0{,}999e = 1{,}00 \\times 10^{-3} e$; lấy $\\rho_{\\text{Cu}} = 8{,}96 \\times 10^3\\,\\text{kg/m}^3$, $M_{\\text{Cu}} = 63{,}546 \\times 10^{-3}\\,\\text{kg/mol}$, $N_A = 6{,}022 \\times 10^{23}\\,\\text{mol}^{-1}$, $e = 1{,}602 \\times 10^{-19}\\,\\text{C}$, $k_e = 8{,}988 \\times 10^9\\,\\text{N}\\cdot\\text{m}^2/\\text{C}^2$.",
+        "<strong>Công thức gốc & lý do chọn:</strong> Thể tích quả cầu $V = \\frac{4}{3}\\pi r^3$, khối lượng $m = \\rho_{\\text{Cu}} V$, số nguyên tử $N = \\frac{m}{M_{\\text{Cu}}}N_A$. Điện tích dư tổng cộng trên mỗi quả cầu là $Q = N \\cdot Z \\cdot (0{,}001 e)$, và lực đẩy tĩnh điện ở khoảng cách $R \\gg r$ tuân theo định luật Coulomb $F = k_e \\frac{Q^2}{R^2}$.",
+        "<strong>(a) Tính số nguyên tử đồng trong mỗi quả cầu:</strong> $V = \\frac{4}{3}\\pi (1{,}00 \\times 10^{-3}\\,\\text{m})^3 = 4{,}189 \\times 10^{-9}\\,\\text{m}^3$. Khối lượng quả cầu: $m = (8{,}96 \\times 10^3\\,\\text{kg/m}^3)(4{,}189 \\times 10^{-9}\\,\\text{m}^3) = 3{,}753 \\times 10^{-5}\\,\\text{kg}$. Số nguyên tử: $N = \\frac{3{,}753 \\times 10^{-5}\\,\\text{kg}}{63{,}546 \\times 10^{-3}\\,\\text{kg/mol}}(6{,}022 \\times 10^{23}\\,\\text{mol}^{-1}) \\approx 3{,}56 \\times 10^{20}$ nguyên tử.",
+        "<strong>(b) Tính điện tích dư $Q$ và lực đẩy $F$:</strong> Điện tích dư mỗi nguyên tử: $\\Delta q = 29(0{,}001 e) = 0{,}029 e$. Tổng điện tích dư mỗi quả cầu: $Q = (3{,}557 \\times 10^{20})(0{,}029)(1{,}602 \\times 10^{-19}\\,\\text{C}) \\approx +1{,}653\\,\\text{C} \\approx +1{,}65\\,\\text{C}$. Lực đẩy giữa hai quả cầu ở $R = 1{,}00\\,\\text{m}$: $F = (8{,}988 \\times 10^9)\\frac{(1{,}653)^2}{(1{,}00)^2} \\approx 2{,}46 \\times 10^{10}\\,\\text{N}$ (cực kỳ khổng lồ — chứng tỏ độ lớn điện tích proton và electron bằng nhau tuyệt đối trong thực nghiệm)."
       ]
     },
     {
@@ -68,19 +94,30 @@
       "type": "problem",
       "source": "PH1026 PDF • Ch.21",
       "difficulty": "trung-binh",
-      "tags": ["dinh-luat-coulomb", "nguyen-ly-chong-chat"],
+      "tags": [
+        "dinh-luat-coulomb",
+        "nguyen-ly-chong-chat"
+      ],
       "title": "Lực tổng hợp lên điện tích -3q đặt tại tâm và đỉnh trống của hình vuông",
       "statementVi": "Ba điện tích điểm giống hệt nhau bằng $+q$ đặt tại ba đỉnh của một hình vuông cạnh $L$. Tìm độ lớn và hướng của lực tĩnh điện tổng hợp tác dụng lên điện tích điểm $-3q$ đặt tại: <strong>(a)</strong> tâm hình vuông; <strong>(b)</strong> đỉnh còn trống của hình vuông. Vẽ sơ đồ phân tích lực trong mỗi trường hợp.",
       "statementEn": "Three identical point charges q are placed at each of three corners of a square of side L. Find the magnitude and direction of the net force on a point charge -3q placed (a) at the center of the square and (b) at the vacant corner of the square. In each case, draw a free-body diagram showing the forces exerted on the -3q charge by each of the other three charges.",
       "answer": "(a) $F = \\frac{3q^2}{2\\pi\\varepsilon_0 L^2}$ hướng về đỉnh đối diện với đỉnh trống; (b) $F = \\left(\\sqrt{2} + \\frac{1}{2}\\right)\\frac{3q^2}{4\\pi\\varepsilon_0 L^2} \\approx \\frac{5{,}74 q^2}{4\\pi\\varepsilon_0 L^2}$ hướng dọc đường chéo vào tâm hình vuông.",
       "verified": true,
-      "relatedConcepts": ["ch21#coulomb-law"],
+      "relatedConcepts": [
+        "ch21#coulomb-law"
+      ],
       "steps": [
-        "<strong>(a) Khi $-3q$ đặt tại tâm hình vuông:</strong> Khoảng cách từ tâm đến mỗi đỉnh là $r = L/\\sqrt{2}$. Hai điện tích $+q$ nằm ở hai đỉnh đối diện qua tâm gây ra hai lực hút cùng độ lớn, ngược chiều nên <strong>triệt tiêu nhau</strong>.",
-        "Chỉ còn lại lực hút từ điện tích $+q$ ở đỉnh đối diện với đỉnh trống: $$F = \\frac{1}{4\\pi\\varepsilon_0}\\frac{|q(-3q)|}{(L/\\sqrt{2})^2} = \\frac{6q^2}{4\\pi\\varepsilon_0 L^2} = \\frac{3q^2}{2\\pi\\varepsilon_0 L^2}$$ hướng dọc đường chéo về phía đỉnh đối diện với đỉnh trống.",
-        "<strong>(b) Khi $-3q$ đặt tại đỉnh trống:</strong> Hai điện tích $+q$ ở hai đỉnh kề (cách một đoạn $L$) gây ra hai lực hút vuông góc nhau có độ lớn bằng nhau: $$F_1 = \\frac{3q^2}{4\\pi\\varepsilon_0 L^2}$$ Hợp lực của hai lực này hướng dọc đường chéo vào tâm hình vuông và có độ lớn $F_{12} = \\sqrt{2} F_1$.",
-        "Điện tích $+q$ ở đỉnh đối diện (cách $\\sqrt{2}L$) gây lực hút <strong>cùng hướng</strong> dọc đường chéo vào tâm: $$F_3 = \\frac{3q^2}{4\\pi\\varepsilon_0 (\\sqrt{2}L)^2} = \\frac{1}{2} F_1$$",
-        "Vì $F_{12}$ và $F_3$ cùng chiều dọc đường chéo hướng vào tâm: $$F_{\\text{net}} = \\left(\\sqrt{2} + \\frac{1}{2}\\right)\\frac{3q^2}{4\\pi\\varepsilon_0 L^2} \\approx 1{,}914\\frac{3q^2}{4\\pi\\varepsilon_0 L^2} \\approx \\frac{5{,}74 q^2}{4\\pi\\varepsilon_0 L^2}$$"
+        "<strong>Tóm tắt dữ kiện & hệ tọa độ:</strong> Hình vuông cạnh $L$ có ba điện tích $+q$ đặt tại ba đỉnh $A(0, L)$, $B(L, L)$, $C(0, 0)$ và đỉnh trống là $D(L, 0)$. Điện tích khảo sát $q_0 = -3q$ (trái dấu nên bị cả ba điện tích $+q$ hút về phía chúng).",
+        "<strong>Công thức gốc & lý do chọn:</strong> Áp dụng định luật Coulomb $F = \\frac{1}{4\\pi\\varepsilon_0}\\frac{|q_1 q_2|}{r^2}$ kết hợp nguyên lý chồng chất vectơ $\\vec{F}_{\\text{net}} = \\vec{F}_A + \\vec{F}_B + \\vec{F}_C$ và tính đối xứng đường chéo của hình vuông.",
+        "<strong>(a) Khi $-3q$ đặt tại tâm hình vuông:</strong> Khoảng cách từ tâm đến cả 4 đỉnh đều bằng $r = \\frac{L}{\\sqrt{2}}$. Hai điện tích $+q$ tại $B$ và $C$ nằm đối xứng qua tâm nên gây hai lực hút cùng độ lớn, ngược chiều, <strong>triệt tiêu hoàn toàn nhau</strong> ($\\vec{F}_B + \\vec{F}_C = \\vec{0}$). Hợp lực chỉ còn lực hút từ đỉnh $A$ (đối diện đỉnh trống $D$): $F = \\frac{1}{4\\pi\\varepsilon_0}\\frac{|q(-3q)|}{(L/\\sqrt{2})^2} = \\frac{3q^2}{4\\pi\\varepsilon_0 (L^2/2)} = \\frac{3q^2}{2\\pi\\varepsilon_0 L^2}$, hướng dọc đường chéo về phía đỉnh $A$ (đối diện với đỉnh trống).",
+        "<strong>(b) Khi $-3q$ đặt tại đỉnh trống $D$:</strong> Hai điện tích kề tại $B$ và $C$ cách $D$ một đoạn $L$ gây hai lực hút vuông góc nhau có cùng độ lớn $F_B = F_C = F_1 = \\frac{3q^2}{4\\pi\\varepsilon_0 L^2}$. Tổng vectơ của hai lực này hướng dọc đường chéo vào tâm (về phía $A$) và có độ lớn $F_{BC} = \\sqrt{F_1^2 + F_1^2} = \\sqrt{2}\\,F_1$.",
+        "<strong>Cộng hợp lực cho câu (b):</strong> Điện tích $+q$ tại đỉnh đối diện $A$ cách $D$ một đoạn $L\\sqrt{2}$ gây lực hút <strong>cùng chiều</strong> dọc đường chéo vào tâm với độ lớn $F_A = \\frac{3q^2}{4\\pi\\varepsilon_0 (\\sqrt{2}L)^2} = \\frac{1}{2}F_1$. Cộng đại số hai vectơ cùng hướng: $F_{\\text{net}} = F_{BC} + F_A = \\left(\\sqrt{2} + \\frac{1}{2}\\right)\\frac{3q^2}{4\\pi\\varepsilon_0 L^2} \\approx (1{,}914)\\frac{3q^2}{4\\pi\\varepsilon_0 L^2} \\approx \\frac{5{,}74\\,q^2}{4\\pi\\varepsilon_0 L^2}$, hướng dọc đường chéo vào tâm hình vuông."
+      ],
+      "figures": [
+        {
+          "src": "assets/figures/ch21-75.svg",
+          "caption": "Sơ đồ phân tích lực tác dụng lên điện tích $-3q$ đặt tại (a) tâm hình vuông và (b) đỉnh còn trống."
+        }
       ]
     },
     {
@@ -89,19 +126,30 @@
       "type": "problem",
       "source": "PH1026 PDF • Ch.21",
       "difficulty": "trung-binh",
-      "tags": ["dien-truong", "chuyen-dong-hat-tich-dien"],
+      "tags": [
+        "dien-truong",
+        "chuyen-dong-hat-tich-dien"
+      ],
       "title": "Chuyển động ném xiên của proton trong điện trường đều hướng lên",
       "statementVi": "Một proton được bắn vào vùng điện trường đều hướng thẳng đứng lên trên có độ lớn $E$. Vận tốc ban đầu có độ lớn $v_0$ và hợp với phương ngang một góc $\\alpha$ hướng xuống dưới. Bỏ qua trọng lực. <strong>(a)</strong> Tìm độ sâu cực đại $h_{\\max}$ mà proton đi xuống dưới mức ban đầu. <strong>(b)</strong> Sau quãng đường ngang $d$ bằng bao nhiêu thì proton quay lại đúng độ cao ban đầu? <strong>(c)</strong> Mô tả quỹ đạo proton. <strong>(d)</strong> Tính giá trị số của $h_{\\max}$ và $d$ khi $E = 500\\,\\text{N/C}$, $v_0 = 4{,}00 \\times 10^5\\,\\text{m/s}$ và $\\alpha = 30{,}0^\\circ$.",
       "statementEn": "A proton is projected into a uniform electric field that points vertically upward and has magnitude E. The initial velocity of the proton has a magnitude v0 and is directed at an angle alpha below the horizontal. (a) Find the maximum distance h_max that the proton descends vertically below its initial elevation. You can ignore gravitational forces. (b) After what horizontal distance d does the proton return to its original elevation? (c) Sketch the trajectory of the proton. (d) Find the numerical values of h_max and d if E = 500 N/C, v0 = 4.00 x 10^5 m/s, and alpha = 30.0 deg.",
       "answer": "(a) $h_{\\max} = \\frac{m_p v_0^2 \\sin^2\\alpha}{2eE}$; (b) $d = \\frac{m_p v_0^2 \\sin(2\\alpha)}{eE}$; (c) Parabol bề lõm hướng lên; (d) $h_{\\max} = 0{,}418\\,\\text{m}$, $d = 2{,}89\\,\\text{m}$.",
       "verified": true,
-      "relatedConcepts": ["ch21#electric-field"],
+      "relatedConcepts": [
+        "ch21#electric-field"
+      ],
       "steps": [
-        "Chọn trục $Ox$ nằm ngang theo chiều vận tốc đầu, trục $Oy$ hướng thẳng đứng lên trên (cùng chiều $\\vec{E}$). Proton mang điện tích $+e$ nên chịu gia tốc không đổi hướng lên: $$a_x = 0, \\qquad a_y = +\\frac{eE}{m_p}$$ Thành phần vận tốc đầu: $v_{0x} = v_0\\cos\\alpha$, $v_{0y} = -v_0\\sin\\alpha$.",
-        "<strong>(a)</strong> Tại điểm thấp nhất, $v_y = 0$. Từ $v_y^2 - v_{0y}^2 = 2 a_y (-h_{\\max})$ suy ra: $$h_{\\max} = \\frac{v_{0y}^2}{2a_y} = \\frac{m_p v_0^2 \\sin^2\\alpha}{2eE}$$",
-        "<strong>(b)</strong> Proton trở về $y = 0$ sau thời gian $t = \\frac{2v_0\\sin\\alpha}{a_y}$. Tầm xa ngang: $$d = v_{0x} t = \\frac{2v_0^2\\sin\\alpha\\cos\\alpha}{a_y} = \\frac{m_p v_0^2 \\sin(2\\alpha)}{eE}$$",
-        "<strong>(c)</strong> Phương trình quỹ đạo $y(x) = -x\\tan\\alpha + \\frac{eE}{2m_p v_0^2\\cos^2\\alpha}x^2$ là một nhánh <strong>parabol bề lõm hướng lên</strong>, đối xứng qua đỉnh thấp nhất $(d/2, -h_{\\max})$.",
-        "<strong>(d)</strong> Thay $m_p = 1{,}673 \\times 10^{-27}\\,\\text{kg}$, $e = 1{,}602 \\times 10^{-19}\\,\\text{C}$, $E = 500\\,\\text{N/C}$, $v_0 = 4{,}00 \\times 10^5\\,\\text{m/s}$, $\\alpha = 30{,}0^\\circ$: $$h_{\\max} = \\frac{(1{,}673 \\times 10^{-27})(4{,}00 \\times 10^5)^2 (0{,}5)^2}{2(1{,}602 \\times 10^{-19})(500)} \\approx 0{,}418\\,\\text{m}$$ $$d = \\frac{(1{,}673 \\times 10^{-27})(4{,}00 \\times 10^5)^2 \\sin 60^\\circ}{(1{,}602 \\times 10^{-19})(500)} \\approx 2{,}89\\,\\text{m}$$"
+        "<strong>Tóm tắt dữ kiện & đổi đơn vị SI:</strong> Proton có điện tích $q = +e = 1{,}602 \\times 10^{-19}\\,\\text{C}$, khối lượng $m_p = 1{,}673 \\times 10^{-27}\\,\\text{kg}$; điện trường đều hướng lên $E = 500\\,\\text{N/C}$; vận tốc đầu $v_0 = 4{,}00 \\times 10^5\\,\\text{m/s}$, hợp góc $\\alpha = 30{,}0^\\circ$ hướng xuống dưới phương ngang. Bỏ qua trọng lực.",
+        "<strong>Công thức gốc & hệ tọa độ:</strong> Chọn trục $Ox$ nằm ngang theo chiều bắn, trục $Oy$ hướng thẳng đứng lên trên (cùng chiều $\\vec{E}$), gốc $O$ tại vị trí bắn. Lực điện $\\vec{F} = +e\\vec{E}$ hướng lên nên gia tốc không đổi: $a_x = 0$, $a_y = +\\frac{eE}{m_p}$. Vận tốc đầu: $v_{0x} = v_0\\cos\\alpha$, $v_{0y} = -v_0\\sin\\alpha$.",
+        "<strong>(a) Độ sâu cực đại $h_{\\max}$:</strong> Tại điểm thấp nhất của quỹ đạo, thành phần vận tốc đứng triệt tiêu ($v_y = 0$). Dùng công thức độc lập thời gian $v_y^2 - v_{0y}^2 = 2 a_y (y - 0)$ với $y = -h_{\\max}$: $0 - (-v_0\\sin\\alpha)^2 = 2\\left(\\frac{eE}{m_p}\\right)(-h_{\\max}) \\Rightarrow h_{\\max} = \\frac{m_p v_0^2 \\sin^2\\alpha}{2eE}$.",
+        "<strong>(b)–(c) Quãng đường ngang $d$ và dạng quỹ đạo:</strong> Phương trình chuyển động: $x = (v_0\\cos\\alpha)t$ và $y = -(v_0\\sin\\alpha)t + \\frac{1}{2}\\frac{eE}{m_p}t^2$. Proton trở về độ cao ban đầu ($y = 0, t > 0$) sau thời gian $t = \\frac{2 m_p v_0 \\sin\\alpha}{eE}$. Tầm xa ngang: $d = v_{0x} t = \\frac{2 m_p v_0^2 \\sin\\alpha\\cos\\alpha}{eE} = \\frac{m_p v_0^2 \\sin(2\\alpha)}{eE}$. Khử $t$ thu phương trình quỹ đạo $y(x) = -x\\tan\\alpha + \\frac{eE}{2m_p v_0^2\\cos^2\\alpha}x^2$ là một <strong>nhánh parabol bề lõm hướng lên</strong>.",
+        "<strong>(d) Thay số có đơn vị & đối chiếu đáp án:</strong><br>• $h_{\\max} = \\frac{(1{,}673 \\times 10^{-27}\\,\\text{kg})(4{,}00 \\times 10^5\\,\\text{m/s})^2 (\\sin 30{,}0^\\circ)^2}{2(1{,}602 \\times 10^{-19}\\,\\text{C})(500\\,\\text{N/C})} = \\frac{6{,}692 \\times 10^{-17}}{1{,}602 \\times 10^{-16}} \\approx 0{,}418\\,\\text{m}$.<br>• $d = \\frac{(1{,}673 \\times 10^{-27}\\,\\text{kg})(4{,}00 \\times 10^5\\,\\text{m/s})^2 \\sin 60{,}0^\\circ}{(1{,}602 \\times 10^{-19}\\,\\text{C})(500\\,\\text{N/C})} = \\frac{2{,}318 \\times 10^{-16}}{8{,}010 \\times 10^{-17}} \\approx 2{,}89\\,\\text{m}$."
+      ],
+      "figures": [
+        {
+          "src": "assets/figures/ch21-83.svg",
+          "caption": "Quỹ đạo parabol bề lõm hướng lên của proton chuyển động trong điện trường đều $\\vec{E}$ hướng thẳng đứng lên trên."
+        }
       ]
     },
     {
@@ -110,23 +158,34 @@
       "type": "problem",
       "source": "PH1026 PDF • Ch.21",
       "difficulty": "trung-binh",
-      "tags": ["dinh-luat-coulomb", "can-bang-tinh-dien"],
+      "tags": [
+        "dinh-luat-coulomb",
+        "can-bang-tinh-dien"
+      ],
       "title": "Hai quả cầu tích điện treo bằng dây tơ cân bằng ở góc θ",
       "statementVi": "Hai quả cầu nhỏ có khối lượng $m = 15{,}0\\,\\text{g}$ được treo từ cùng một điểm bằng hai sợi dây tơ dài $L = 1{,}20\\,\\text{m}$ (xem hình). Khi tích cho hai quả cầu các điện tích âm bằng nhau $q_1 = q_2 = q$, mỗi dây hợp với phương thẳng đứng góc $\\theta = 25{,}0^\\circ$. <strong>(a)</strong> Vẽ sơ đồ phân tích lực tác dụng lên mỗi quả cầu (coi như điện tích điểm). <strong>(b)</strong> Tìm độ lớn của $q$. <strong>(c)</strong> Rút ngắn cả hai dây xuống còn $L' = 0{,}600\\,\\text{m}$ trong khi giữ nguyên điện tích $q_1, q_2$. Tìm góc lệch mới $\\theta'$ so với phương thẳng đứng.",
       "statementEn": "Two small spheres with mass m = 15.0 g are hung by silk threads of length L = 1.20 m from a common point. When the spheres are given equal quantities of negative charge, so that q1 = q2 = q, each thread hangs at theta = 25.0 deg from the vertical. (a) Draw a diagram showing the forces on each sphere. (b) Find the magnitude of q. (c) Both threads are now shortened to length L = 0.600 m, while the charges q1 and q2 remain unchanged. What new angle will each thread make with the vertical?",
-      "figure": {
-        "caption": "Hình minh họa bài 21.71(75): Hai quả cầu tích điện treo cùng điểm và lực tác dụng tại trạng thái cân bằng.",
-        "svg": "<svg width='300' height='215' viewBox='0 0 300 215' xmlns='http://www.w3.org/2000/svg'><line x1='90' y1='18' x2='210' y2='18' stroke='currentColor' stroke-width='3'/><line x1='150' y1='18' x2='150' y2='185' stroke='#94A3B8' stroke-width='1.4' stroke-dasharray='5 4'/><line x1='150' y1='18' x2='86' y2='152' stroke='currentColor' stroke-width='2'/><line x1='150' y1='18' x2='214' y2='152' stroke='currentColor' stroke-width='2'/><path d='M 150 66 A 48 48 0 0 1 129 61' fill='none' stroke='#2563EB' stroke-width='2'/><path d='M 150 66 A 48 48 0 0 0 171 61' fill='none' stroke='#2563EB' stroke-width='2'/><text x='131' y='82' font-size='12' fill='#2563EB' font-weight='700'>θ</text><text x='161' y='82' font-size='12' fill='#2563EB' font-weight='700'>θ</text><text x='102' y='86' font-size='12' fill='currentColor' font-style='italic'>L</text><text x='188' y='86' font-size='12' fill='currentColor' font-style='italic'>L</text><circle cx='86' cy='152' r='10' fill='#2563EB'/><circle cx='214' cy='152' r='10' fill='#2563EB'/><text x='82' y='156' font-size='12' fill='#fff' font-weight='700'>-</text><text x='210' y='156' font-size='12' fill='#fff' font-weight='700'>-</text><line x1='86' y1='152' x2='40' y2='152' stroke='#DC2626' stroke-width='2.2'/><polygon points='34,152 44,147 44,157' fill='#DC2626'/><text x='26' y='143' font-size='12' fill='#DC2626' font-weight='700'>Fe</text><line x1='86' y1='152' x2='86' y2='198' stroke='#059669' stroke-width='2.2'/><polygon points='86,204 81,194 91,194' fill='#059669'/><text x='92' y='198' font-size='12' fill='#059669' font-weight='700'>mg</text><line x1='214' y1='152' x2='260' y2='152' stroke='#DC2626' stroke-width='2.2'/><polygon points='266,152 256,147 256,157' fill='#DC2626'/><text x='254' y='143' font-size='12' fill='#DC2626' font-weight='700'>Fe</text><line x1='214' y1='152' x2='214' y2='198' stroke='#059669' stroke-width='2.2'/><polygon points='214,204 209,194 219,194' fill='#059669'/><text x='220' y='198' font-size='12' fill='#059669' font-weight='700'>mg</text><text x='186' y='125' font-size='12' fill='#D97706' font-weight='700'>T</text></svg>"
-      },
       "answer": "(b) $|q| = 2{,}80\\,\\mu\\text{C}$ ($q = -2{,}80\\,\\mu\\text{C}$); (c) $\\theta' \\approx 39{,}5^\\circ$.",
       "verified": true,
-      "relatedConcepts": ["ch21#coulomb-law"],
+      "relatedConcepts": [
+        "ch21#coulomb-law"
+      ],
       "steps": [
-        "<strong>(a)</strong> Mỗi quả cầu chịu 3 lực đồng quy: trọng lực $m\\vec{g}$ hướng thẳng đứng xuống, lực căng dây $\\vec{T}$ dọc dây hướng về điểm treo, và lực đẩy tĩnh điện $\\vec{F}_e$ nằm ngang hướng ra ngoài.",
-        "<strong>(b)</strong> Điều kiện cân bằng lực: $T\\cos\\theta = mg$ và $T\\sin\\theta = F_e \\Rightarrow F_e = mg\\tan\\theta$. Khoảng cách giữa hai quả cầu là $r = 2L\\sin\\theta$.",
-        "Thay định luật Coulomb $F_e = \\frac{1}{4\\pi\\varepsilon_0}\\frac{q^2}{(2L\\sin\\theta)^2}$: $$|q| = 2L\\sin\\theta\\sqrt{4\\pi\\varepsilon_0 m g \\tan\\theta}$$ Với $L = 1{,}20\\,\\text{m}$, $m = 0{,}0150\\,\\text{kg}$, $g = 9{,}80\\,\\text{m/s}^2$, $\\theta = 25{,}0^\\circ$: $$|q| = 2(1{,}20)\\sin 25{,}0^\\circ \\sqrt{\\frac{0{,}0150 \\times 9{,}80 \\times \\tan 25{,}0^\\circ}{8{,}988 \\times 10^9}} \\approx 2{,}80 \\times 10^{-6}\\,\\text{C} = 2{,}80\\,\\mu\\text{C}$$",
-        "<strong>(c)</strong> Vì $q, m, g$ không đổi nên $L^2 \\sin^2\\theta \\tan\\theta = \\text{const}$. Khi $L' = L/2$, ta có: $$\\sin^2\\theta' \\tan\\theta' = 4\\sin^2(25{,}0^\\circ)\\tan(25{,}0^\\circ) \\approx 0{,}3331$$",
-        "Giải phương trình số (thử dần / chia đôi): tại $\\theta' = 39{,}0^\\circ$ vế trái $= 0{,}3208$; tại $\\theta' = 39{,}5^\\circ$ vế trái $= 0{,}3334 \\approx 0{,}3331$. Vậy góc mới là $\\theta' \\approx 39{,}5^\\circ$."
+        "<strong>Tóm tắt dữ kiện & đổi đơn vị SI:</strong> Khối lượng mỗi quả cầu $m = 15{,}0\\,\\text{g} = 0{,}0150\\,\\text{kg}$; chiều dài dây ban đầu $L = 1{,}20\\,\\text{m}$, góc lệch $\\theta = 25{,}0^\\circ$; chiều dài dây lúc sau $L' = 0{,}600\\,\\text{m}$; điện tích hai quả cầu âm và bằng nhau $q_1 = q_2 = q < 0$; $g = 9{,}80\\,\\text{m/s}^2$, $k_e = 8{,}988 \\times 10^9\\,\\text{N}\\cdot\\text{m}^2/\\text{C}^2$.",
+        "<strong>(a) Sơ đồ phân tích lực & điều kiện cân bằng:</strong> Mỗi quả cầu chịu tác dụng của 3 lực đồng quy: trọng lực $m\\vec{g}$ hướng thẳng đứng xuống, lực căng dây $\\vec{T}$ hướng dọc theo dây lên điểm treo, và lực đẩy tĩnh điện $\\vec{F}_e$ nằm ngang hướng ra ngoài (xem hình SVG). Chiếu phương trình cân bằng $\\vec{T} + m\\vec{g} + \\vec{F}_e = \\vec{0}$ lên phương ngang và thẳng đứng: $T\\sin\\theta = F_e$ và $T\\cos\\theta = mg \\Rightarrow F_e = mg\\tan\\theta$.",
+        "<strong>(b) Biến đổi đại số & thay số tính $|q|$:</strong> Khoảng cách giữa hai tâm quả cầu là $r = 2L\\sin\\theta$. Thay định luật Coulomb $F_e = k_e \\frac{q^2}{(2L\\sin\\theta)^2} = mg\\tan\\theta \\Rightarrow |q| = 2L\\sin\\theta\\sqrt{\\frac{mg\\tan\\theta}{k_e}}$. Thay số SI: $2L\\sin\\theta = 2(1{,}20\\,\\text{m})\\sin 25{,}0^\\circ = 1{,}0143\\,\\text{m}$; $|q| = 1{,}0143\\sqrt{\\frac{(0{,}0150\\,\\text{kg})(9{,}80\\,\\text{m/s}^2)\\tan 25{,}0^\\circ}{8{,}988 \\times 10^9\\,\\text{N}\\cdot\\text{m}^2/\\text{C}^2}} = 1{,}0143\\sqrt{7{,}626 \\times 10^{-12}} \\approx 2{,}80 \\times 10^{-6}\\,\\text{C} = 2{,}80\\,\\mu\\text{C}$ (do tích điện âm nên $q = -2{,}80\\,\\mu\\text{C}$).",
+        "<strong>(c) Tìm góc lệch mới $\\theta'$ khi rút ngắn dây còn $L' = 0{,}600\\,\\text{m} = L/2$:</strong> Từ biểu thức cân bằng $q^2 = \\frac{4 mg}{k_e} L^2 \\sin^2\\theta \\tan\\theta$, vì $q, m, g$ không đổi nên $L'^2 \\sin^2\\theta'\\tan\\theta' = L^2 \\sin^2\\theta \\tan\\theta$. Suy ra $\\sin^2\\theta'\\tan\\theta' = \\left(\\frac{L}{L'}\\right)^2 \\sin^2(25{,}0^\\circ)\\tan(25{,}0^\\circ) = 4(0{,}1786)(0{,}4663) \\approx 0{,}3331$.",
+        "<strong>Giải phương trình siêu việt tìm $\\theta'$:</strong> Đặt $f(\\theta') = \\sin^2\\theta'\\tan\\theta'$ (đồng biến trên $(0^\\circ, 90^\\circ)$). Thử dần: tại $\\theta' = 39{,}0^\\circ$, $f(39{,}0^\\circ) = 0{,}3208 < 0{,}3331$; tại $\\theta' = 39{,}5^\\circ$, $f(39{,}5^\\circ) = 0{,}3334 \\approx 0{,}3331$. Vậy góc lệch mới là $\\theta' \\approx 39{,}5^\\circ$."
+      ],
+      "figures": [
+        {
+          "src": "assets/figures/ch21-71-pdf.png",
+          "caption": "Hình gốc từ đề bài PDF: hai quả cầu khối lượng $m$, điện tích $q_1, q_2$ treo bằng dây dài $L$ lệch góc $\\theta$."
+        },
+        {
+          "src": "assets/figures/ch21-71-fbd.svg",
+          "caption": "Sơ đồ phân tích ba lực đồng quy ($\\vec{T}$, $m\\vec{g}$, $\\vec{F}_e$) tác dụng lên mỗi quả cầu ở trạng thái cân bằng."
+        }
       ]
     },
     {
@@ -135,17 +194,30 @@
       "type": "problem",
       "source": "PH1026 PDF • Ch.21",
       "difficulty": "trung-binh",
-      "tags": ["dien-truong", "phan-bo-lien-tuc"],
+      "tags": [
+        "dien-truong",
+        "phan-bo-lien-tuc"
+      ],
       "title": "Điện trường tại tâm của cung một phần tư đường tròn tích điện âm",
       "statementVi": "Điện tích âm $-Q$ phân bố đều trên một cung phần tư đường tròn bán kính $a$ nằm trong góc phần tư thứ nhất, có tâm cong tại gốc tọa độ $O$. Tìm thành phần $E_x$ và $E_y$ của cường độ điện trường tổng hợp tại gốc tọa độ.",
       "statementEn": "Negative charge -Q is distributed uniformly around a quarter-circle of radius a that lies in the first quadrant, with the center of curvature at the origin. Find the x- and y-components of the net electric field at the origin.",
       "answer": "$E_x = +\\frac{Q}{2\\pi^2\\varepsilon_0 a^2}$, $E_y = +\\frac{Q}{2\\pi^2\\varepsilon_0 a^2}$.",
       "verified": true,
-      "relatedConcepts": ["ch21#continuous-distribution", "ch21#electric-field"],
+      "relatedConcepts": [
+        "ch21#continuous-distribution",
+        "ch21#electric-field"
+      ],
       "steps": [
-        "Chiều dài cung là $s = \\frac{\\pi a}{2}$, nên mật độ điện tích dài là $\\lambda = \\frac{-Q}{\\pi a / 2} = -\\frac{2Q}{\\pi a}$. Xét phần tử cung $dl = a\\,d\\theta$ ở góc $\\theta \\in [0, \\pi/2]$ mang điện tích $|dq| = |\\lambda| a\\,d\\theta = \\frac{2Q}{\\pi}d\\theta$.",
-        "Vì phần tử mang điện tích <strong>âm</strong> nên vectơ $d\\vec{E}$ tại gốc tọa độ hướng <strong>về phía phần tử cung</strong> (tức vào góc phần tư thứ nhất, hợp góc $\\theta$ với $+Ox$). Độ lớn: $$dE = \\frac{1}{4\\pi\\varepsilon_0}\\frac{|dq|}{a^2} = \\frac{Q}{2\\pi^2\\varepsilon_0 a^2}d\\theta$$",
-        "Chiếu lên hai trục tọa độ và lấy tích phân từ $0$ đến $\\pi/2$: $$E_x = \\int_0^{\\pi/2} dE\\cos\\theta = \\frac{Q}{2\\pi^2\\varepsilon_0 a^2}\\Big[\\sin\\theta\\Big]_0^{\\pi/2} = +\\frac{Q}{2\\pi^2\\varepsilon_0 a^2}$$ $$E_y = \\int_0^{\\pi/2} dE\\sin\\theta = \\frac{Q}{2\\pi^2\\varepsilon_0 a^2}\\Big[-\\cos\\theta\\Big]_0^{\\pi/2} = +\\frac{Q}{2\\pi^2\\varepsilon_0 a^2}$$"
+        "<strong>Tóm tắt dữ kiện & thiết lập tọa độ cực:</strong> Cung phần tư đường tròn bán kính $a$ nằm trong góc phần tư thứ nhất ($\\theta \\in [0, \\pi/2]$), tâm tại $O(0,0)$, tổng điện tích $-Q$ phân bố đều. Chiều dài cung $s = \\frac{\\pi a}{2} \\Rightarrow$ mật độ điện tích dài $\\lambda = \\frac{-Q}{\\pi a / 2} = -\\frac{2Q}{\\pi a}$.",
+        "<strong>Công thức gốc & hướng vectơ $d\\vec{E}$:</strong> Chia cung thành các phần tử dài $dl = a\\,d\\theta$ ở góc $\\theta$ so với $+Ox$, mang điện tích độ lớn $|dq| = |\\lambda|a\\,d\\theta = \\frac{2Q}{\\pi}\\,d\\theta$. Vì $dq < 0$ (điện tích âm), vectơ điện trường $d\\vec{E}$ tại $O$ hướng <strong>từ $O$ về phía phần tử $dq$</strong> (tức vào góc phần tư thứ nhất, có cả hai thành phần dương $dE_x > 0, dE_y > 0$).",
+        "<strong>Biểu thức vi phân từng thành phần:</strong> Độ lớn $dE = \\frac{1}{4\\pi\\varepsilon_0}\\frac{|dq|}{a^2} = \\frac{1}{4\\pi\\varepsilon_0 a^2}\\left(\\frac{2Q}{\\pi}\\,d\\theta\\right) = \\frac{Q}{2\\pi^2\\varepsilon_0 a^2}\\,d\\theta$. Chiếu lên $Ox$ và $Oy$: $dE_x = +dE\\cos\\theta$ và $dE_y = +dE\\sin\\theta$.",
+        "<strong>Lấy tích phân & đối chiếu đáp án:</strong><br>• $E_x = \\int_0^{\\pi/2}\\frac{Q}{2\\pi^2\\varepsilon_0 a^2}\\cos\\theta\\,d\\theta = \\frac{Q}{2\\pi^2\\varepsilon_0 a^2}\\Big[\\sin\\theta\\Big]_0^{\\pi/2} = +\\frac{Q}{2\\pi^2\\varepsilon_0 a^2}$.<br>• $E_y = \\int_0^{\\pi/2}\\frac{Q}{2\\pi^2\\varepsilon_0 a^2}\\sin\\theta\\,d\\theta = \\frac{Q}{2\\pi^2\\varepsilon_0 a^2}\\Big[-\\cos\\theta\\Big]_0^{\\pi/2} = +\\frac{Q}{2\\pi^2\\varepsilon_0 a^2}$."
+      ],
+      "figures": [
+        {
+          "src": "assets/figures/ch21-95.svg",
+          "caption": "Cung phần tư đường tròn bán kính $a$ mang điện tích $-Q$ và phần tử điện trường $d\\vec{E}$ tại gốc tọa độ $O$."
+        }
       ]
     },
     {
@@ -154,17 +226,30 @@
       "type": "problem",
       "source": "PH1026 PDF • Ch.21",
       "difficulty": "trung-binh",
-      "tags": ["dien-truong", "mat-phang-vo-han", "nguyen-ly-chong-chat"],
+      "tags": [
+        "dien-truong",
+        "mat-phang-vo-han",
+        "nguyen-ly-chong-chat"
+      ],
       "title": "Điện trường tổng hợp của hai mặt phẳng vô hạn vuông góc mang điện trái dấu",
       "statementVi": "Một mặt phẳng vô hạn mang mật độ điện tích mặt dương $+\\sigma$ nằm trong mặt phẳng $xy$ ($z = 0$). Mặt phẳng vô hạn thứ hai mang mật độ điện tích mặt âm $-\\sigma$ nằm trong mặt phẳng $yz$ ($x = 0$). Tìm vectơ cường độ điện trường tổng hợp tại mọi điểm không nằm trên hai mặt phẳng đó, biểu diễn theo các vectơ đơn vị $\\hat{i}, \\hat{j}, \\hat{k}$.",
       "statementEn": "An infinite sheet with positive charge per unit area sigma lies in the xy-plane. A second infinite sheet with negative charge per unit area -sigma lies in the yz-plane. Find the net electric field at all points that do not lie in either of these planes. Express your answer in terms of the unit vectors i, j, and k.",
       "answer": "4 miền: $(x>0,z>0): \\frac{\\sigma}{2\\varepsilon_0}(-\\hat{i}+\\hat{k})$; $(x>0,z\\lt 0): \\frac{\\sigma}{2\\varepsilon_0}(-\\hat{i}-\\hat{k})$; $(x\\lt 0,z>0): \\frac{\\sigma}{2\\varepsilon_0}(\\hat{i}+\\hat{k})$; $(x\\lt 0,z\\lt 0): \\frac{\\sigma}{2\\varepsilon_0}(\\hat{i}-\\hat{k})$.",
       "verified": true,
-      "relatedConcepts": ["ch21#continuous-distribution"],
+      "relatedConcepts": [
+        "ch21#continuous-distribution"
+      ],
       "steps": [
-        "Mặt phẳng vô hạn $+\\sigma$ tại $z = 0$ tạo điện trường đều hướng <strong>ra xa</strong> mặt phẳng: $$\\vec{E}_1 = \\begin{cases} +\\dfrac{\\sigma}{2\\varepsilon_0}\\hat{k} & \\text{khi } z > 0 \\\\[6pt] -\\dfrac{\\sigma}{2\\varepsilon_0}\\hat{k} & \\text{khi } z \\lt  0 \\end{cases}$$",
-        "Mặt phẳng vô hạn $-\\sigma$ tại $x = 0$ tạo điện trường đều hướng <strong>về phía</strong> mặt phẳng: $$\\vec{E}_2 = \\begin{cases} -\\dfrac{\\sigma}{2\\varepsilon_0}\\hat{i} & \\text{khi } x > 0 \\\\[6pt] +\\dfrac{\\sigma}{2\\varepsilon_0}\\hat{i} & \\text{khi } x \\lt  0 \\end{cases}$$",
-        "Áp dụng nguyên lý chồng chất $\\vec{E} = \\vec{E}_1 + \\vec{E}_2$ cho 4 miền không gian (độc lập với $y$):<br>• $x > 0, z > 0$: $\\vec{E} = \\frac{\\sigma}{2\\varepsilon_0}(-\\hat{i} + \\hat{k})$<br>• $x > 0, z \\lt  0$: $\\vec{E} = \\frac{\\sigma}{2\\varepsilon_0}(-\\hat{i} - \\hat{k})$<br>• $x \\lt  0, z > 0$: $\\vec{E} = \\frac{\\sigma}{2\\varepsilon_0}(+\\hat{i} + \\hat{k})$<br>• $x \\lt  0, z \\lt  0$: $\\vec{E} = \\frac{\\sigma}{2\\varepsilon_0}(+\\hat{i} - \\hat{k})$."
+        "<strong>Tóm tắt dữ kiện:</strong> Mặt phẳng 1 (mặt phẳng $xy$, phương trình $z = 0$) vô hạn, mang mật độ mặt dương $+\\sigma$; mặt phẳng 2 (mặt phẳng $yz$, phương trình $x = 0$) vô hạn, mang mật độ mặt âm $-\\sigma$. Hai mặt phẳng chia không gian thành 4 miền theo dấu của $x$ và $z$ (bài toán đối xứng tịnh tiến dọc trục $y$).",
+        "<strong>Công thức gốc & lý do chọn:</strong> Điện trường do một mặt phẳng vô hạn tích điện đều mật độ $\\sigma$ gây ra là điện trường đều vuông góc với mặt phẳng, có độ lớn $E_0 = \\frac{|\\sigma|}{2\\varepsilon_0}$, hướng <em>ra xa</em> nếu tích điện dương và hướng <em>về phía</em> mặt phẳng nếu tích điện âm. Áp dụng nguyên lý chồng chất $\\vec{E} = \\vec{E}_1 + \\vec{E}_2$.",
+        "<strong>Xác định từng vectơ thành phần theo dấu tọa độ:</strong><br>• Mặt phẳng 1 ($+\\sigma$ tại $z = 0$): $\\vec{E}_1 = +\\frac{\\sigma}{2\\varepsilon_0}\\hat{k}$ khi $z > 0$, và $\\vec{E}_1 = -\\frac{\\sigma}{2\\varepsilon_0}\\hat{k}$ khi $z \\lt 0$.<br>• Mặt phẳng 2 ($-\\sigma$ tại $x = 0$): $\\vec{E}_2 = -\\frac{\\sigma}{2\\varepsilon_0}\\hat{i}$ khi $x > 0$ (hướng về $x = 0$), và $\\vec{E}_2 = +\\frac{\\sigma}{2\\varepsilon_0}\\hat{i}$ khi $x \\lt 0$.",
+        "<strong>Tổng hợp $\\vec{E} = \\vec{E}_1 + \\vec{E}_2$ trong cả 4 miền không gian:</strong><br>• Miền $x > 0, z > 0$: $\\vec{E} = \\frac{\\sigma}{2\\varepsilon_0}(-\\hat{i} + \\hat{k})$.<br>• Miền $x > 0, z \\lt 0$: $\\vec{E} = \\frac{\\sigma}{2\\varepsilon_0}(-\\hat{i} - \\hat{k})$.<br>• Miền $x \\lt 0, z > 0$: $\\vec{E} = \\frac{\\sigma}{2\\varepsilon_0}(+\\hat{i} + \\hat{k})$.<br>• Miền $x \\lt 0, z \\lt 0$: $\\vec{E} = \\frac{\\sigma}{2\\varepsilon_0}(+\\hat{i} - \\hat{k})$."
+      ],
+      "figures": [
+        {
+          "src": "assets/figures/ch21-101.svg",
+          "caption": "Thiết diện mặt phẳng $xz$ của hai mặt phẳng vô hạn vuông góc mang điện $+\\sigma$ ($z=0$) và $-\\sigma$ ($x=0$) cùng hướng $\\vec{E}$ trong 4 miền."
+        }
       ]
     },
     {
@@ -173,18 +258,32 @@
       "type": "problem",
       "source": "PH1026 PDF • Ch.21",
       "difficulty": "nang-cao",
-      "tags": ["dinh-luat-coulomb", "dao-dong-dieu-hoa", "khai-trien-nhi-thuc"],
+      "tags": [
+        "dinh-luat-coulomb",
+        "dao-dong-dieu-hoa",
+        "khai-trien-nhi-thuc"
+      ],
       "title": "Dao động điều hòa nhỏ của điện tích điểm giữa hai điện tích cố định",
       "statementVi": "Hai điện tích điểm dương $+Q$ được giữ cố định trên trục $Ox$ tại $x = a$ và $x = -a$. Một điện tích điểm dương thứ ba $+q$ khối lượng $m$ được đặt trên trục $Ox$ lệch khỏi gốc tọa độ một đoạn nhỏ ($|x| \\ll a$), chỉ có thể chuyển động tự do dọc trục $Ox$, rồi thả nhẹ. <strong>(a)</strong> Tìm tần số dao động $f$ của điện tích $q$ (dùng khai triển nhị thức $(1+z)^n = 1 + nz + \\dots$). <strong>(b)</strong> Thay vào đó, nếu đặt $q$ trên trục $Oy$ tại $|y| \\ll a$ và cho phép chuyển động tự do trong mặt phẳng $xy$, điều gì sẽ xảy ra?",
       "statementEn": "Two positive point charges Q are held fixed on the x-axis at x = a and x = -a. A third positive point charge q, with mass m, is placed on the x-axis away from the origin at a coordinate x such that |x| << a. The charge q, which is free to move along the x-axis, is then released. (a) Find the frequency of oscillation of the charge q. (b) Suppose instead that the charge q were placed on the y-axis at a coordinate y such that |y| << a, and then released. If this charge is free to move anywhere in the xy-plane, what will happen to it?",
       "answer": "(a) $f = \\frac{1}{2\\pi}\\sqrt{\\frac{Qq}{\\pi\\varepsilon_0 m a^3}}$; (b) Cân bằng không bền dọc $Oy$, điện tích $q$ bị đẩy trượt ra xa vô cực dọc theo trục $Oy$.",
       "verified": true,
-      "relatedConcepts": ["ch21#coulomb-law", "ch21#dipole-quadrupole"],
+      "relatedConcepts": [
+        "ch21#coulomb-law",
+        "ch21#dipole-quadrupole"
+      ],
       "steps": [
-        "<strong>(a)</strong> Khi $q$ ở tọa độ $x$ ($|x| \\ll a$), điện tích tại $-a$ đẩy sang $+x$ (khoảng cách $a+x$), điện tích tại $+a$ đẩy sang $-x$ (khoảng cách $a-x$): $$F_x = \\frac{Qq}{4\\pi\\varepsilon_0}\\left[\\frac{1}{(a+x)^2} - \\frac{1}{(a-x)^2}\\right] = \\frac{Qq}{4\\pi\\varepsilon_0 a^2}\\left[\\left(1+\\frac{x}{a}\\right)^{-2} - \\left(1-\\frac{x}{a}\\right)^{-2}\\right]$$",
-        "Khai triển nhị thức bậc nhất với $|x/a| \\ll 1$: $(1+x/a)^{-2} \\approx 1 - 2x/a$ và $(1-x/a)^{-2} \\approx 1 + 2x/a$. Thay vào ta được lực hồi phục dạng Hooke: $$F_x \\approx \\frac{Qq}{4\\pi\\varepsilon_0 a^2}\\left(-\\frac{4x}{a}\\right) = -\\left(\\frac{Qq}{\\pi\\varepsilon_0 a^3}\\right)x = -k_{\\text{eff}} x$$",
-        "Tần số góc $\\omega = \\sqrt{k_{\\text{eff}}/m} = \\sqrt{\\frac{Qq}{\\pi\\varepsilon_0 m a^3}}$, suy ra tần số dao động: $$f = \\frac{\\omega}{2\\pi} = \\frac{1}{2\\pi}\\sqrt{\\frac{Qq}{\\pi\\varepsilon_0 m a^3}}$$",
-        "<strong>(b)</strong> Khi đặt $q$ trên trục $Oy$ tại $y > 0$, theo đối xứng $F_x = 0$, còn hai thành phần đẩy theo trục $Oy$ cộng hưởng hướng ra xa gốc: $F_y = \\frac{2Qq y}{4\\pi\\varepsilon_0 (a^2+y^2)^{3/2}} > 0$. Do đó $O$ là <strong>vị trí cân bằng không bền</strong> theo phương $y$: hạt tăng tốc chạy thẳng dọc trục $+Oy$ (hoặc $-Oy$ nếu $y\\lt 0$) ra xa vô cực."
+        "<strong>Tóm tắt dữ kiện:</strong> Hai điện tích dương cố định $+Q$ tại $x = -a$ và $x = +a$; điện tích dương $+q$ (khối lượng $m$) dịch chuyển nhỏ khỏi gốc $O$ với $|x| \\ll a$ (câu a) hoặc $|y| \\ll a$ (câu b).",
+        "<strong>Công thức gốc & lý do chọn:</strong> Áp dụng định luật Coulomb và nguyên lý chồng chất để viết lực tổng hợp tác dụng lên $+q$. Khi lực có dạng hồi phục $F_x = -k_{\\text{eff}} x$, hạt dao động điều hòa với tần số $f = \\frac{1}{2\\pi}\\sqrt{\\frac{k_{\\text{eff}}}{m}}$.",
+        "<strong>(a) Biến đổi lực $F_x$ & khai triển nhị thức:</strong> Khi $+q$ ở tọa độ $x$ trên $Ox$, điện tích tại $-a$ đẩy sang $+x$ (khoảng cách $a+x$), điện tích tại $+a$ đẩy sang $-x$ (khoảng cách $a-x$): $F_x = \\frac{Qq}{4\\pi\\varepsilon_0}\\left[\\frac{1}{(a+x)^2} - \\frac{1}{(a-x)^2}\\right] = \\frac{Qq}{4\\pi\\varepsilon_0 a^2}\\left[\\left(1+\\frac{x}{a}\\right)^{-2} - \\left(1-\\frac{x}{a}\\right)^{-2}\\right]$. Dùng khai triển nhị thức $(1 + z)^{-2} \\approx 1 - 2z$ cho $|x/a| \\ll 1$: $F_x \\approx \\frac{Qq}{4\\pi\\varepsilon_0 a^2}\\left[\\left(1 - \\frac{2x}{a}\\right) - \\left(1 + \\frac{2x}{a}\\right)\\right] = -\\left(\\frac{Qq}{\\pi\\varepsilon_0 a^3}\\right)x$.",
+        "<strong>Suy ra tần số dao động $f$:</strong> Đồng nhất với $F_x = -k_{\\text{eff}} x$ ta có độ cứng hiệu dụng $k_{\\text{eff}} = \\frac{Qq}{\\pi\\varepsilon_0 a^3}$. Tần số góc $\\omega = \\sqrt{\\frac{k_{\\text{eff}}}{m}} = \\sqrt{\\frac{Qq}{\\pi\\varepsilon_0 m a^3}} \\Rightarrow f = \\frac{\\omega}{2\\pi} = \\frac{1}{2\\pi}\\sqrt{\\frac{Qq}{\\pi\\varepsilon_0 m a^3}}$.",
+        "<strong>(b) Phân tích ổn định khi đặt $+q$ trên trục $Oy$:</strong> Tại $(0, y)$ với $y > 0$, theo đối xứng hai thành phần ngang $F_x$ triệt tiêu, còn hai thành phần đứng cùng hướng theo $+Oy$ (đẩy ra xa gốc): $F_y = 2 \\cdot \\frac{Qq}{4\\pi\\varepsilon_0 (a^2 + y^2)} \\cdot \\frac{y}{\\sqrt{a^2 + y^2}} = +\\frac{Qq y}{2\\pi\\varepsilon_0 (a^2 + y^2)^{3/2}} > 0$. Vì lực luôn đẩy $+q$ rời xa vị trí cân bằng $O$, nên $O$ là <strong>vị trí cân bằng không bền dọc theo trục $Oy$</strong>: hạt $+q$ sẽ tăng tốc chạy thẳng dọc trục $Oy$ ra vô cực."
+      ],
+      "figures": [
+        {
+          "src": "assets/figures/ch21-69.svg",
+          "caption": "Hai điện tích $+Q$ cố định tại $\\pm a$: dịch chuyển nhỏ của $+q$ dọc $Ox$ (cân bằng bền) và dọc $Oy$ (cân bằng không bền)."
+        }
       ]
     },
     {
@@ -193,18 +292,31 @@
       "type": "problem",
       "source": "PH1026 PDF • Ch.21",
       "difficulty": "nang-cao",
-      "tags": ["dien-truong", "tu-cuc-dien", "khai-trien-nhi-thuc"],
+      "tags": [
+        "dien-truong",
+        "tu-cuc-dien",
+        "khai-trien-nhi-thuc"
+      ],
       "title": "Điện trường của tứ cực điện và quy luật suy giảm 1/x⁴ ở xa",
       "statementVi": "Ba điện tích điểm đặt trên trục $Oy$: $+q$ tại $y = a$, $-2q$ tại gốc tọa độ $O$, và $+q$ tại $y = -a$. Hệ này gọi là một <em>tứ cực điện</em> (electric quadrupole). <strong>(a)</strong> Tìm độ lớn và hướng của điện trường tại các điểm trên phần dương trục $Ox$. <strong>(b)</strong> Dùng khai triển nhị thức tìm biểu thức gần đúng khi $x \\gg a$. So sánh tốc độ suy giảm này với điện tích điểm và lưỡng cực điện.",
       "statementEn": "Three point charges are placed on the y-axis: a charge q at y = a, a charge -2q at the origin, and a charge q at y = -a. Such an arrangement is called an electric quadrupole. (a) Find the magnitude and direction of the electric field at points on the positive x-axis. (b) Use the binomial expansion to find an approximate expression for the electric field valid for x >> a. Contrast this behavior to that of the electric field of a point charge and that of the electric field of a dipole.",
       "answer": "(a) $E = \\frac{q}{2\\pi\\varepsilon_0 x^2}\\left[1 - \\left(1 + \\frac{a^2}{x^2}\\right)^{-3/2}\\right]$, hướng $-x$; (b) $E \\approx \\frac{3qa^2}{4\\pi\\varepsilon_0 x^4}$ (hướng $-x$), suy giảm nhanh hơn $1/x^2$ (điện tích điểm) và $1/x^3$ (lưỡng cực).",
       "verified": true,
-      "relatedConcepts": ["ch21#dipole-quadrupole", "ch21#electric-field"],
+      "relatedConcepts": [
+        "ch21#dipole-quadrupole",
+        "ch21#electric-field"
+      ],
       "steps": [
-        "<strong>(a)</strong> Tại điểm $P(x, 0)$ với $x > 0$, theo đối xứng qua trục $Ox$ ta có $E_y = 0$. Hai điện tích $+q$ ở $y = \\pm a$ cách $P$ một đoạn $r = \\sqrt{x^2+a^2}$ với $\\cos\\theta = x/r$. Thành phần $E_x$ tổng hợp: $$E_x = \\frac{1}{4\\pi\\varepsilon_0}\\left[\\frac{-2q}{x^2} + 2\\frac{q}{x^2+a^2}\\cdot\\frac{x}{\\sqrt{x^2+a^2}}\\right] = \\frac{q}{2\\pi\\varepsilon_0 x^2}\\left[\\left(1 + \\frac{a^2}{x^2}\\right)^{-3/2} - 1\\right]$$",
-        "Vì $\\left(1 + a^2/x^2\\right)^{-3/2} \\lt  1$ nên $E_x \\lt  0$: điện trường hướng theo chiều <strong>$-x$</strong> (về gốc tọa độ) với độ lớn $E = \\frac{q}{2\\pi\\varepsilon_0 x^2}\\left[1 - \\left(1 + \\frac{a^2}{x^2}\\right)^{-3/2}\\right]$.",
-        "<strong>(b)</strong> Với $x \\gg a$, đặt $z = a^2/x^2 \\ll 1$, khai triển nhị thức $(1+z)^{-3/2} \\approx 1 - \\frac{3}{2}z = 1 - \\frac{3a^2}{2x^2}$. Thay vào biểu thức trên: $$E_x \\approx \\frac{q}{2\\pi\\varepsilon_0 x^2}\\left(-\\frac{3a^2}{2x^2}\\right) = -\\frac{3qa^2}{4\\pi\\varepsilon_0 x^4}$$",
-        "<strong>So sánh:</strong> Ở khoảng cách lớn, điện trường của điện tích điểm giảm theo $1/x^2$; của lưỡng cực giảm theo $1/x^3$ (do tổng điện tích bằng 0); của tứ cực giảm nhanh nhất theo $1/x^4$ (do cả tổng điện tích lẫn tổng mômen lưỡng cực đều bằng 0)."
+        "<strong>Tóm tắt dữ kiện:</strong> Tứ cực điện trên trục $Oy$: $+q$ tại $(0, +a)$, $-2q$ tại $(0, 0)$, $+q$ tại $(0, -a)$. Khảo sát điện trường tại điểm $P(x, 0)$ với $x > 0$.",
+        "<strong>Công thức gốc & tính đối xứng:</strong> Theo đối xứng gương qua trục $Ox$, hai điện tích $+q$ tại $\\pm a$ gây ra hai thành phần $E_y$ bằng nhau và ngược chiều nên $E_y = 0$. Điện trường tổng hợp chỉ còn thành phần $E_x = E_{x,-2q} + 2 E_{x,+q}$.",
+        "<strong>(a) Biến đổi biểu thức chính xác của $E_x$:</strong> Khoảng cách từ hai điện tích $+q$ đến $P$ là $r = \\sqrt{x^2 + a^2}$ với $\\cos\\theta = \\frac{x}{\\sqrt{x^2 + a^2}}$. Do $-2q$ hút về $-x$ và hai $+q$ đẩy sang $+x$: $E_x = \\frac{1}{4\\pi\\varepsilon_0}\\left[\\frac{-2q}{x^2} + 2\\frac{q}{x^2 + a^2}\\cdot\\frac{x}{\\sqrt{x^2 + a^2}}\\right] = \\frac{q}{2\\pi\\varepsilon_0}\\left[\\frac{x}{(x^2 + a^2)^{3/2}} - \\frac{1}{x^2}\\right] = \\frac{q}{2\\pi\\varepsilon_0 x^2}\\left[\\left(1 + \\frac{a^2}{x^2}\\right)^{-3/2} - 1\\right]$. Vì $(1 + a^2/x^2)^{-3/2} \\lt 1$ nên $E_x \\lt 0$: điện trường hướng theo <strong>$-x$</strong> với độ lớn $E = \\frac{q}{2\\pi\\varepsilon_0 x^2}\\left[1 - \\left(1 + \\frac{a^2}{x^2}\\right)^{-3/2}\\right]$.",
+        "<strong>(b) Gần đúng ở xa ($x \\gg a$) & so sánh tốc độ suy giảm:</strong> Đặt $z = \\frac{a^2}{x^2} \\ll 1$, áp dụng khai triển nhị thức $(1 + z)^{-3/2} \\approx 1 - \\frac{3}{2}z = 1 - \\frac{3a^2}{2x^2}$. Thay vào biểu thức câu (a): $E_x \\approx \\frac{q}{2\\pi\\varepsilon_0 x^2}\\left(-\\frac{3a^2}{2x^2}\\right) = -\\frac{3qa^2}{4\\pi\\varepsilon_0 x^4}$ (độ lớn $E \\approx \\frac{3qa^2}{4\\pi\\varepsilon_0 x^4}$, hướng $-x$). <strong>So sánh:</strong> Ở xa, trường điện tích điểm giảm theo $1/x^2$; trường lưỡng cực giảm theo $1/x^3$ (do tổng điện tích bằng 0); trường tứ cực giảm nhanh nhất theo $1/x^4$ (do cả tổng điện tích lẫn mômen lưỡng cực đều triệt tiêu)."
+      ],
+      "figures": [
+        {
+          "src": "assets/figures/ch21-77.svg",
+          "caption": "Hệ tứ cực điện ($+q$ tại $y = \\pm a$, $-2q$ tại $O$) và vectơ điện trường tổng hợp tại điểm $P(x, 0)$."
+        }
       ]
     },
     {
@@ -213,23 +325,33 @@
       "type": "problem",
       "source": "PH1026 PDF • Ch.21",
       "difficulty": "nang-cao",
-      "tags": ["dien-truong", "phan-bo-lien-tuc", "khai-trien-nhi-thuc"],
+      "tags": [
+        "dien-truong",
+        "phan-bo-lien-tuc",
+        "khai-trien-nhi-thuc"
+      ],
       "title": "Điện trường và lực do thanh tích điện hữu hạn trên trục Oy tác dụng lên -q",
       "statementVi": "Điện tích dương $+Q$ phân bố đều dọc phần dương trục $Oy$ từ $y = 0$ đến $y = a$. Một điện tích điểm âm $-q$ nằm trên phần dương trục $Ox$ cách gốc tọa độ một đoạn $x$. <strong>(a)</strong> Tính thành phần $E_x$ và $E_y$ của điện trường do thanh tích điện $Q$ gây ra tại điểm $(x, 0)$. <strong>(b)</strong> Tính thành phần $F_x$ và $F_y$ của lực tác dụng lên $-q$. <strong>(c)</strong> Chứng minh rằng khi $x \\gg a$, $F_x \\approx -\\frac{qQ}{4\\pi\\varepsilon_0 x^2}$ và $F_y \\approx +\\frac{qQa}{8\\pi\\varepsilon_0 x^3}$; giải thích ý nghĩa vật lý.",
       "statementEn": "Positive charge Q is distributed uniformly along the positive y-axis between y = 0 and y = a. A negative point charge -q lies on the positive x-axis, a distance x from the origin. (a) Calculate the x- and y-components of the electric field produced by the charge distribution Q at points on the positive x-axis. (b) Calculate the x- and y-components of the force that the charge distribution Q exerts on q. (c) Show that if x >> a, Fx ≈ -qQ/(4pi eps0 x^2) and Fy ≈ +qQa/(8pi eps0 x^3). Explain why this result is obtained.",
       "pdfNote": "Trong trang 2 file PDF, hình vẽ minh họa in nhầm thanh Q nằm ngang trên trục Ox, trong khi toàn bộ lời đề bài và kết quả câu (c) đều xét thanh Q nằm dọc phần dương trục Oy từ y = 0 đến y = a. Hình SVG bên dưới đã được vẽ lại chính xác theo lời đề.",
-      "figure": {
-        "caption": "Hình vẽ lại đúng theo lời đề bài 21.87(90): thanh tích điện +Q nằm trên trục Oy [0, a] và điện tích -q tại (x, 0).",
-        "svg": "<svg width='300' height='190' viewBox='0 0 300 190' xmlns='http://www.w3.org/2000/svg'><line x1='55' y1='155' x2='275' y2='155' stroke='currentColor' stroke-width='1.8'/><polygon points='280,155 270,150 270,160' fill='currentColor'/><line x1='70' y1='170' x2='70' y2='20' stroke='currentColor' stroke-width='1.8'/><polygon points='70,14 65,24 75,24' fill='currentColor'/><text x='272' y='173' font-size='13' font-style='italic' fill='currentColor'>x</text><text x='54' y='24' font-size='13' font-style='italic' fill='currentColor'>y</text><text x='54' y='170' font-size='12' fill='currentColor'>O</text><rect x='65' y='52' width='10' height='103' rx='4' fill='#DC2626'/><text x='32' y='105' font-size='13' font-weight='700' fill='#DC2626'>+Q</text><text x='80' y='56' font-size='12' fill='currentColor'>y = a</text><circle cx='215' cy='155' r='9' fill='#2563EB'/><text x='211' y='159' font-size='12' fill='#fff' font-weight='700'>-</text><text x='206' y='140' font-size='13' font-weight='700' fill='#2563EB'>-q</text><text x='138' y='173' font-size='12' font-style='italic' fill='currentColor'>x</text><line x1='70' y1='96' x2='215' y2='155' stroke='#94A3B8' stroke-width='1.4' stroke-dasharray='4 3'/><text x='145' y='118' font-size='11' fill='#64748B'>r = √(x²+y²)</text></svg>"
-      },
       "answer": "(a) $E_x = \\frac{Q}{4\\pi\\varepsilon_0 x\\sqrt{x^2+a^2}}$, $E_y = \\frac{Q}{4\\pi\\varepsilon_0 a}\\left(\\frac{1}{\\sqrt{x^2+a^2}} - \\frac{1}{x}\\right)$; (b) $\\vec{F} = -q\\vec{E}$.",
       "verified": true,
-      "relatedConcepts": ["ch21#continuous-distribution", "ch21#electric-field"],
+      "relatedConcepts": [
+        "ch21#continuous-distribution",
+        "ch21#electric-field"
+      ],
       "steps": [
-        "<strong>(a)</strong> Mật độ dài $\\lambda = Q/a$, phần tử $dq = \\lambda\\,dy$ tại $(0, y)$ cách $(x, 0)$ đoạn $r = \\sqrt{x^2+y^2}$. Vì $dq > 0$, $d\\vec{E}$ hướng xuống-phải ($dE_x > 0, dE_y \\lt  0$): $$E_x = \\frac{\\lambda}{4\\pi\\varepsilon_0}\\int_0^a \\frac{x\\,dy}{(x^2+y^2)^{3/2}} = \\frac{Q}{4\\pi\\varepsilon_0 a}\\left[\\frac{y}{x\\sqrt{x^2+y^2}}\\right]_0^a = \\frac{Q}{4\\pi\\varepsilon_0 x\\sqrt{x^2+a^2}}$$",
-        "Tương tự cho thành phần $E_y$: $$E_y = \\frac{\\lambda}{4\\pi\\varepsilon_0}\\int_0^a \\frac{-y\\,dy}{(x^2+y^2)^{3/2}} = \\frac{Q}{4\\pi\\varepsilon_0 a}\\left[\\frac{1}{\\sqrt{x^2+y^2}}\\right]_0^a = \\frac{Q}{4\\pi\\varepsilon_0 a}\\left(\\frac{1}{\\sqrt{x^2+a^2}} - \\frac{1}{x}\\right)$$",
-        "<strong>(b)</strong> Lực tác dụng lên điện tích $-q$ là $\\vec{F} = -q\\vec{E}$: $$F_x = -\\frac{qQ}{4\\pi\\varepsilon_0 x\\sqrt{x^2+a^2}}, \\qquad F_y = +\\frac{qQ}{4\\pi\\varepsilon_0 a}\\left(\\frac{1}{x} - \\frac{1}{\\sqrt{x^2+a^2}}\\right)$$",
-        "<strong>(c)</strong> Khi $x \\gg a$, dùng $\\frac{1}{\\sqrt{x^2+a^2}} = \\frac{1}{x}\\left(1 + \\frac{a^2}{x^2}\\right)^{-1/2} \\approx \\frac{1}{x}\\left(1 - \\frac{a^2}{2x^2}\\right)$: $$F_x \\approx -\\frac{qQ}{4\\pi\\varepsilon_0 x^2}, \\qquad F_y \\approx \\frac{qQ}{4\\pi\\varepsilon_0 a}\\cdot\\frac{a^2}{2x^3} = +\\frac{qQa}{8\\pi\\varepsilon_0 x^3}$$ <strong>Ý nghĩa vật lý:</strong> Ở rất xa ($x \\gg a$), thanh tích điện giống như một điện tích điểm $+Q$ tập trung tại trung điểm $(0, a/2)$ của thanh; lực hút hướng về điểm $(0, a/2)$ nên có thành phần $F_y \\approx |F_x|\\cdot\\frac{a/2}{x} = \\frac{qQa}{8\\pi\\varepsilon_0 x^3}$."
+        "<strong>Tóm tắt dữ kiện & thiết lập tích phân:</strong> Thanh mảnh dài $a$ tích điện đều $+Q$ nằm dọc trục $Oy$ từ $y = 0$ đến $y = a \\Rightarrow$ mật độ dài $\\lambda = Q/a$. Điện tích điểm $-q$ đặt tại $(x, 0)$ với $x > 0$. Xét phần tử thanh $dy$ ở tọa độ $(0, y)$ mang điện tích $dq = \\lambda\\,dy = \\frac{Q}{a}\\,dy$, cách điểm $(x, 0)$ một khoảng $r = \\sqrt{x^2 + y^2}$.",
+        "<strong>Công thức gốc & dấu các thành phần $d\\vec{E}$:</strong> Vì $dq > 0$, vectơ $d\\vec{E}$ do $dq$ gây ra tại $(x, 0)$ hướng từ $(0, y)$ tới $(x, 0)$ (xuống-phải), nên $\\cos\\theta = \\frac{x}{r} > 0$ và $\\sin\\theta = \\frac{y}{r}$ cho $dE_x = +dE\\frac{x}{r}$ và $dE_y = -dE\\frac{y}{r}$ với $dE = \\frac{1}{4\\pi\\varepsilon_0}\\frac{\\lambda\\,dy}{x^2 + y^2}$.",
+        "<strong>(a) Tính tích phân tìm $E_x$ và $E_y$:</strong><br>• $E_x = \\frac{\\lambda x}{4\\pi\\varepsilon_0}\\int_0^a \\frac{dy}{(x^2 + y^2)^{3/2}} = \\frac{Q x}{4\\pi\\varepsilon_0 a}\\left[\\frac{y}{x^2\\sqrt{x^2 + y^2}}\\right]_0^a = \\frac{Q}{4\\pi\\varepsilon_0 x\\sqrt{x^2 + a^2}}$.<br>• $E_y = -\\frac{\\lambda}{4\\pi\\varepsilon_0}\\int_0^a \\frac{y\\,dy}{(x^2 + y^2)^{3/2}} = \\frac{Q}{4\\pi\\varepsilon_0 a}\\left[\\frac{1}{\\sqrt{x^2 + y^2}}\\right]_0^a = \\frac{Q}{4\\pi\\varepsilon_0 a}\\left(\\frac{1}{\\sqrt{x^2 + a^2}} - \\frac{1}{x}\\right)$ (nhỏ hơn $0$).",
+        "<strong>(b) Thành phần lực $\\vec{F}$ tác dụng lên $-q$:</strong> Áp dụng $\\vec{F} = (-q)\\vec{E}$ ta thu được: $F_x = -q E_x = -\\frac{qQ}{4\\pi\\varepsilon_0 x\\sqrt{x^2 + a^2}}$ (hướng $-x$, hút về thanh) và $F_y = -q E_y = +\\frac{qQ}{4\\pi\\varepsilon_0 a}\\left(\\frac{1}{x} - \\frac{1}{\\sqrt{x^2 + a^2}}\\right)$ (hướng $+y$, hút lên phía thanh).",
+        "<strong>(c) Giới hạn khi $x \\gg a$ & ý nghĩa vật lý:</strong> Viết $\\frac{1}{\\sqrt{x^2 + a^2}} = \\frac{1}{x}\\left(1 + \\frac{a^2}{x^2}\\right)^{-1/2} \\approx \\frac{1}{x}\\left(1 - \\frac{a^2}{2x^2}\\right)$. Thay vào $F_x, F_y$: $F_x \\approx -\\frac{qQ}{4\\pi\\varepsilon_0 x^2}$ và $F_y \\approx \\frac{qQ}{4\\pi\\varepsilon_0 a}\\left(\\frac{a^2}{2x^3}\\right) = +\\frac{qQa}{8\\pi\\varepsilon_0 x^3}$. <strong>Ý nghĩa vật lý:</strong> Khi đứng rất xa ($x \\gg a$), thanh tích điện hành xử như một điện tích điểm $+Q$ đặt tại tâm đối xứng $(0, a/2)$ của thanh; lực hút hướng về $(0, a/2)$ nên có $F_x \\approx -\\frac{qQ}{4\\pi\\varepsilon_0 x^2}$ và $F_y \\approx |F_x|\\cdot\\frac{a/2}{x} = +\\frac{qQa}{8\\pi\\varepsilon_0 x^3}$."
+      ],
+      "figures": [
+        {
+          "src": "assets/figures/ch21-87.svg",
+          "caption": "Hình vẽ chuẩn theo lời đề bài 21.87(90): thanh tích điện $+Q$ dọc phần dương trục $Oy$ trên $[0, a]$ và điện tích $-q$ tại $(x, 0)$."
+        }
       ]
     },
     {
@@ -238,16 +360,22 @@
       "type": "question",
       "source": "PH1026 PDF • Ch.21 Questions",
       "difficulty": "ly-thuyet",
-      "tags": ["cau-truc-nguyen-tu", "ly-thuyet-co-ban"],
+      "tags": [
+        "cau-truc-nguyen-tu",
+        "ly-thuyet-co-ban"
+      ],
       "title": "Cách vật nhiễm điện và cấu trúc cơ bản của nguyên tử",
       "statementVi": "Các vật trở nên nhiễm điện như thế nào? Những hạt cơ bản cấu tạo nên vật chất là gì? Mô tả cấu trúc của nguyên tử.",
       "statementEn": "How objects become electrically charged? What are building blocks of matter? Describe the structure of atoms.",
       "answer": "Vật nhiễm điện do nhận thêm hoặc mất bớt electron (cọ xát, tiếp xúc, hưởng ứng); nguyên tử gồm hạt nhân (proton $+e$, neutron trung hòa) ở tâm và lớp vỏ electron ($-e$) chuyển động xung quanh.",
       "verified": true,
-      "relatedConcepts": ["ch21#electric-charge"],
+      "relatedConcepts": [
+        "ch21#electric-charge"
+      ],
       "steps": [
-        "<strong>Ba cơ chế nhiễm điện:</strong> (1) <em>Cọ xát</em>: electron chuyển từ vật có ái lực yếu sang vật có ái lực mạnh hơn; (2) <em>Tiếp xúc</em>: điện tích chia sẻ qua vùng tiếp xúc; (3) <em>Hưởng ứng tĩnh điện</em>: điện trường ngoài phân bố lại điện tích tự do trong vật dẫn (có thể nối đất để giữ lại điện tích dư).",
-        "<strong>Cấu trúc nguyên tử:</strong> Hạt nhân rất nhỏ ở trung tâm ($\\sim 10^{-15}\\,\\text{m}$) chứa proton ($+e$) và neutron ($0$), chiếm hầu hết khối lượng nguyên tử; xung quanh là đám mây electron ($-e$) có kích thước $\\sim 10^{-10}\\,\\text{m}$. Nguyên tử trung hòa có số proton bằng số electron."
+        "<strong>Ba cơ chế nhiễm điện vĩ mô:</strong> Vật nhiễm điện do sự chuyển dịch của electron (nhận thêm electron thành tích điện âm, mất bớt electron thành tích điện dương) thông qua 3 cơ chế: (1) <em>Cọ xát</em>: electron truyền từ vật có công thoát nhỏ sang vật có ái lực electron mạnh hơn; (2) <em>Tiếp xúc</em>: điện tích tự do phân bố lại giữa hai vật chạm nhau; (3) <em>Hưởng ứng tĩnh điện</em>: điện trường ngoài làm phân cực/tách điện tích trái dấu trong vật dẫn (kết hợp nối đất để giữ lại điện tích dư).",
+        "<strong>Các hạt cơ bản cấu tạo vật chất & cấu trúc nguyên tử:</strong> Nguyên tử gồm <em>hạt nhân</em> rất nhỏ ở trung tâm (kích thước $\\sim 10^{-15}\\,\\text{m}$, chứa hầu hết khối lượng nguyên tử) cấu tạo từ <strong>proton</strong> (điện tích $+e$) và <strong>neutron</strong> (không mang điện); xung quanh là lớp vỏ đám mây <strong>electron</strong> (điện tích $-e$, bán kính nguyên tử $\\sim 10^{-10}\\,\\text{m}$).",
+        "<strong>Kết luận:</strong> Nguyên tử bình thường trung hòa điện vì số proton bằng số electron; mọi quá trình nhiễm điện thông thường đều bảo toàn tổng điện tích và chỉ làm thay đổi số electron ở lớp vỏ ngoài cùng."
       ]
     },
     {
@@ -256,18 +384,21 @@
       "type": "question",
       "source": "PH1026 PDF • Ch.21 Questions",
       "difficulty": "ly-thuyet",
-      "tags": ["cau-truc-nguyen-tu", "ly-thuyet-co-ban"],
+      "tags": [
+        "cau-truc-nguyen-tu",
+        "ly-thuyet-co-ban"
+      ],
       "title": "Phân loại vật liệu theo tính chất điện và cho ví dụ",
       "statementVi": "Hãy phân loại vật liệu theo tính chất dẫn điện của chúng và nêu ví dụ minh họa.",
       "statementEn": "Classify materials by their electrical properties. Give examples.",
       "answer": "Gồm 4 nhóm chính: Vật dẫn (kim loại Cu, Ag, Al), Chất cách điện/điện môi (thủy tinh, nhựa, cao su), Chất bán dẫn (Si, Ge), và Chất siêu dẫn (hợp kim Nb-Ti ở nhiệt độ rất thấp).",
       "verified": true,
-      "relatedConcepts": ["ch21#electric-charge"],
+      "relatedConcepts": [
+        "ch21#electric-charge"
+      ],
       "steps": [
-        "<strong>Vật dẫn điện (Conductors):</strong> Chứa mật độ lớn hạt tải điện tự do (electron tự do trong kim loại như đồng, bạc, nhôm; ion trong dung dịch điện phân).",
-        "<strong>Chất cách điện / Điện môi (Insulators):</strong> Electron liên kết chặt với nguyên tử, không di chuyển tự do (nhựa PVC, thủy tinh, gốm, không khí khô).",
-        "<strong>Chất bán dẫn (Semiconductors):</strong> Tính dẫn điện trung gian, điều khiển mạnh bằng nhiệt độ, ánh sáng hoặc pha tạp (Silic Si, Germani Ge, GaAs).",
-        "<strong>Chất siêu dẫn (Superconductors):</strong> Dưới nhiệt độ tới hạn $T_c$, điện trở giảm về đúng bằng không."
+        "<strong>Nguyên tắc phân loại:</strong> Tính chất dẫn điện của vật liệu được quyết định bởi mật độ hạt tải điện tự do (electron tự do hoặc ion) và khả năng di chuyển của chúng dưới tác dụng của điện trường ngoài.",
+        "<strong>Bốn nhóm vật liệu chính & ví dụ:</strong><br>• <em>Vật dẫn điện (Conductors):</em> Mật độ hạt tải tự do rất lớn ($\\sim 10^{28}\\,\\text{m}^{-3}$ trong kim loại như Cu, Ag, Al, Au; hoặc ion trong dung dịch điện phân).<br>• <em>Chất cách điện / Điện môi (Insulators):</em> Electron liên kết chặt với nguyên tử, hầu như không có hạt tải tự do (thủy tinh, nhựa PVC, cao su, gốm, không khí khô).<br>• <em>Chất bán dẫn (Semiconductors):</em> Độ dẫn điện trung gian, tăng mạnh khi tăng nhiệt độ, chiếu sáng hoặc pha tạp (Si, Ge, GaAs).<br>• <em>Chất siêu dẫn (Superconductors):</em> Dưới nhiệt độ tới hạn $T_c$, điện trở giảm đột ngột về đúng bằng $0$ (như hợp kim Nb–Ti, gốm YBCO)."
       ]
     },
     {
@@ -276,16 +407,22 @@
       "type": "question",
       "source": "PH1026 PDF • Ch.21 Questions",
       "difficulty": "ly-thuyet",
-      "tags": ["dinh-luat-coulomb", "ly-thuyet-co-ban"],
+      "tags": [
+        "dinh-luat-coulomb",
+        "ly-thuyet-co-ban"
+      ],
       "title": "So sánh Định luật vạn vật hấp dẫn Newton và Định luật Coulomb",
       "statementVi": "So sánh định luật vạn vật hấp dẫn Newton và định luật Coulomb cho điện tích điểm: điểm giống nhau và khác nhau là gì?",
       "statementEn": "Compare Newton's law of universal gravitational attraction and Coulomb's law for electric charges. What are similarities and distinctions?",
       "answer": "Giống: cùng là lực xuyên tâm, tuân theo quy luật nghịch đảo bình phương khoảng cách $1/r^2$ và nguyên lý chồng chất. Khác: lực hấp dẫn chỉ hút và cực yếu; lực Coulomb vừa hút vừa đẩy, mạnh hơn cỡ $10^{36}$–$10^{42}$ lần và phụ thuộc môi trường điện môi.",
       "verified": true,
-      "relatedConcepts": ["ch21#coulomb-law"],
+      "relatedConcepts": [
+        "ch21#coulomb-law"
+      ],
       "steps": [
-        "<strong>Điểm giống nhau:</strong> Đều tác dụng dọc theo đường thẳng nối hai hạt (lực xuyên tâm), tỷ lệ nghịch với $r^2$, là lực thế (bảo toàn) và tuân theo nguyên lý chồng chất.",
-        "<strong>Điểm khác nhau:</strong> (1) Khối lượng luôn dương nên hấp dẫn chỉ có lực hút; điện tích có hai dấu ($+,-$) nên lực điện vừa hút vừa đẩy (dẫn đến hiệu ứng chắn tĩnh điện). (2) Lực điện lớn hơn lực hấp dẫn khoảng $10^{36}$ lần (giữa hai proton) đến $4{,}2 \\times 10^{42}$ lần (giữa hai electron). (3) Hằng số $G$ không phụ thuộc môi trường, còn lực tĩnh điện trong điện môi giảm $K$ lần."
+        "<strong>Biểu thức hai định luật:</strong> Lực hấp dẫn Newton $F_g = G\\frac{m_1 m_2}{r^2}$ và lực tĩnh điện Coulomb $F_e = \\frac{1}{4\\pi\\varepsilon_0}\\frac{|q_1 q_2|}{r^2}$ (trong chân không).",
+        "<strong>Điểm giống nhau:</strong> Cả hai đều là lực xuyên tâm (tác dụng dọc đường nối hai hạt), tuân theo định luật nghịch đảo bình phương khoảng cách ($\\propto 1/r^2$), là lực thế (bảo toàn cơ năng) và tuân theo nguyên lý chồng chất vectơ.",
+        "<strong>Điểm khác nhau căn bản:</strong> (1) Khối lượng chỉ dương nên lực hấp dẫn <em>chỉ hút</em>; điện tích có hai dấu ($+, -$) nên lực điện <em>vừa hút vừa đẩy</em> và có thể trung hòa/chắn tĩnh điện. (2) Độ lớn lực điện vượt trội hơn lực hấp dẫn rất nhiều: tỷ số $F_e/F_g \\approx 1{,}2 \\times 10^{36}$ giữa hai proton và $\\approx 4{,}2 \\times 10^{42}$ giữa hai electron. (3) Hằng số $G$ bất biến với môi trường, còn lực Coulomb trong điện môi giảm $K$ lần."
       ]
     },
     {
@@ -294,16 +431,21 @@
       "type": "question",
       "source": "PH1026 PDF • Ch.21 Questions",
       "difficulty": "ly-thuyet",
-      "tags": ["dien-truong", "ly-thuyet-co-ban"],
+      "tags": [
+        "dien-truong",
+        "ly-thuyet-co-ban"
+      ],
       "title": "Đại lượng nào của trường hấp dẫn tương đương với cường độ điện trường E?",
       "statementVi": "Đặc trưng nào của trường hấp dẫn tương đương với vectơ cường độ điện trường $\\vec{E}$?",
       "statementEn": "What characteristic of gravitational field is equivalent to electric field intensity E?",
       "answer": "Vectơ cường độ trường hấp dẫn $\\vec{g} = \\vec{F}_g / m$ (gia tốc trọng trường).",
       "verified": true,
-      "relatedConcepts": ["ch21#electric-field"],
+      "relatedConcepts": [
+        "ch21#electric-field"
+      ],
       "steps": [
-        "Cường độ điện trường định nghĩa là lực điện trên một đơn vị điện tích thử: $\\vec{E} = \\vec{F}_e / q_0$.",
-        "Hoàn toàn tương tự, cường độ trường hấp dẫn (gia tốc rơi tự do) là lực hấp dẫn trên một đơn vị khối lượng thử: $\\vec{g} = \\vec{F}_g / m_0$, với trường của khối lượng điểm $M$ là $\\vec{g} = -\\frac{GM}{r^2}\\hat{r}$."
+        "<strong>Định nghĩa cường độ điện trường:</strong> Vectơ cường độ điện trường được định nghĩa là lực điện tác dụng lên một đơn vị điện tích thử dương: $\\vec{E} = \\frac{\\vec{F}_e}{q_0}$ (đơn vị $\\text{N/C}$ hoặc $\\text{V/m}$).",
+        "<strong>Đại lượng tương đương trong trường hấp dẫn:</strong> Hoàn toàn tương tự, đại lượng đặc trưng cho trường hấp dẫn là <strong>vectơ cường độ trường hấp dẫn $\\vec{g}$</strong> (còn gọi là gia tốc trọng trường), định nghĩa là lực hấp dẫn trên một đơn vị khối lượng thử: $\\vec{g} = \\frac{\\vec{F}_g}{m_0}$ (đơn vị $\\text{N/kg} = \\text{m/s}^2$). Với nguồn khối lượng điểm $M$, $\\vec{g} = -\\frac{GM}{r^2}\\hat{r}$, tương ứng hoàn toàn với $\\vec{E} = \\frac{k_e Q}{r^2}\\hat{r}$."
       ]
     },
     {
@@ -312,16 +454,22 @@
       "type": "question",
       "source": "PH1026 PDF • Ch.21 Questions",
       "difficulty": "ly-thuyet",
-      "tags": ["duong-suc-dien", "dien-truong", "ly-thuyet-co-ban"],
+      "tags": [
+        "duong-suc-dien",
+        "dien-truong",
+        "ly-thuyet-co-ban"
+      ],
       "title": "Tính chất của đường sức điện và đường sức điện trường đều",
       "statementVi": "Nêu các tính chất của đường sức điện (electric field lines). Đường sức của một điện trường đều có đặc điểm gì?",
       "statementEn": "What are properties of electric field lines? What are those of a uniform electric field?",
       "answer": "Đường sức điện tiếp tuyến với $\\vec{E}$, đi ra từ điện tích dương (hoặc vô cực), đi vào điện tích âm (hoặc vô cực), mật độ tỷ lệ với độ lớn $E$ và không cắt nhau. Điện trường đều có các đường sức là những đường thẳng song song, cùng chiều và cách đều nhau.",
       "verified": true,
-      "relatedConcepts": ["ch21#electric-field"],
+      "relatedConcepts": [
+        "ch21#electric-field"
+      ],
       "steps": [
-        "<strong>Tính chất chung của đường sức tĩnh điện:</strong> (1) Tiếp tuyến tại mọi điểm trùng với phương chiều $\\vec{E}$; (2) Xuất phát từ điện tích dương, kết thúc ở điện tích âm (hoặc ra vô cực), không khép kín; (3) Số đường sức đi qua một đơn vị diện tích vuông góc tỷ lệ với độ lớn $E$; (4) Hai đường sức không bao giờ cắt nhau (vì tại mỗi điểm $\\vec{E}$ có hướng duy nhất).",
-        "<strong>Điện trường đều:</strong> Do $\\vec{E}$ không đổi cả về hướng và độ lớn tại mọi điểm, các đường sức là hệ thống <strong>đường thẳng song song, cùng chiều và phân bố cách đều nhau</strong>."
+        "<strong>Định nghĩa & bốn tính chất cốt lõi của đường sức điện:</strong> Đường sức điện là đường cong biểu diễn trực quan trường vectơ $\\vec{E}$ với 4 tính chất: (1) Tiếp tuyến tại mỗi điểm trùng với phương và chiều của $\\vec{E}$; (2) Xuất phát từ điện tích dương (hoặc từ vô cực) và kết thúc ở điện tích âm (hoặc ra vô cực), không bao giờ khép kín trong tĩnh điện; (3) Mật độ đường sức qua một đơn vị diện tích vuông góc tỷ lệ thuận với độ lớn $E$; (4) Hai đường sức không bao giờ cắt nhau (vì tại mỗi điểm $\\vec{E}$ chỉ có một hướng duy nhất).",
+        "<strong>Đặc điểm đường sức của điện trường đều:</strong> Vì $\\vec{E}$ có phương, chiều và độ lớn không đổi tại mọi điểm trong không gian, nên hệ đường sức điện trường đều là <strong>tập hợp các đường thẳng song song, cùng chiều và cách đều nhau</strong>."
       ]
     }
   ]

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 290" width="460" height="290">
+  <defs>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0F172A"/>
+    </marker>
+    <marker id="arr-axis" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563EB"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#DC2626"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#059669"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#D97706"/>
+    </marker>
+    <marker id="arr-violet" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#7C3AED"/>
+    </marker>
+    
+  </defs>
+  <style>
+    text { font-family: Inter, system-ui, -apple-system, sans-serif; fill: #0F172A; }
+    .lbl { font-size: 13px; font-weight: 600; }
+    .sub { font-size: 11.5px; fill: #334155; }
+  </style>
+  
+  <!-- Top graph: B(t) -->
+  <line x1="55" y1="115" x2="425" y2="115" stroke="#334155" stroke-width="1.5" marker-end="url(#arr-axis)"/>
+  <line x1="65" y1="125" x2="65" y2="20" stroke="#334155" stroke-width="1.5" marker-end="url(#arr-axis)"/>
+  <text x="74" y="28" class="lbl" fill="#2563EB">B(t) (T)</text>
+  <text x="415" y="132" class="sub">t (s)</text>
+  <polyline points="65,115 145,42 225,42 385,115" fill="#2563EB" fill-opacity="0.10" stroke="#2563EB" stroke-width="2.6"/>
+  <line x1="60" y1="42" x2="70" y2="42" stroke="#334155" stroke-width="1.4"/>
+  <text x="28" y="46" class="sub">0,80</text>
+  <!-- Vertical guides -->
+  <line x1="145" y1="42" x2="145" y2="265" stroke="#64748B" stroke-width="1.1" stroke-dasharray="4 3"/>
+  <line x1="225" y1="42" x2="225" y2="265" stroke="#64748B" stroke-width="1.1" stroke-dasharray="4 3"/>
+  <line x1="385" y1="115" x2="385" y2="265" stroke="#64748B" stroke-width="1.1" stroke-dasharray="4 3"/>
+
+  <!-- Bottom graph: I(t) -->
+  <line x1="55" y1="222" x2="425" y2="222" stroke="#334155" stroke-width="1.5" marker-end="url(#arr-axis)"/>
+  <line x1="65" y1="275" x2="65" y2="145" stroke="#334155" stroke-width="1.5" marker-end="url(#arr-axis)"/>
+  <text x="74" y="155" class="lbl" fill="#DC2626">I(t) (A)</text>
+  <!-- Step function: +16 A (0-0.5), 0 (0.5-1.0), -8 A (1.0-2.0) -->
+  <polyline points="65,162 145,162 145,222 225,222 225,252 385,252 385,222" fill="none" stroke="#DC2626" stroke-width="2.6"/>
+  <text x="25" y="166" class="sub" fill="#DC2626">+16,0</text>
+  <text x="28" y="256" class="sub" fill="#DC2626">−8,0</text>
+  <text x="136" y="283" class="sub">0,5</text>
+  <text x="216" y="283" class="sub">1,0</text>
+  <text x="376" y="283" class="sub">2,0</text>
+
+</svg>

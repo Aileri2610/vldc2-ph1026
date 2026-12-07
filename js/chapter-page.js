@@ -17,17 +17,44 @@
     return params.get(name) || fallback;
   }
 
-  function renderExerciseFigure(figure) {
-    if (!figure) return '';
-    if (figure.svg) {
-      return `
-        <figure class="exercise-figure">
-          ${figure.svg}
-          ${figure.caption ? `<figcaption class="exercise-figure-caption">${escapeHtml(figure.caption)}</figcaption>` : ''}
-        </figure>
-      `;
-    }
-    return '';
+  function renderExerciseFigures(ex) {
+    const list =
+      Array.isArray(ex.figures) && ex.figures.length
+        ? ex.figures
+        : ex.figure
+          ? [ex.figure]
+          : [];
+    if (!list.length) return '';
+
+    const itemsHtml = list
+      .map((fig) => {
+        if (!fig) return '';
+        if (fig.src) {
+          const isSvg = fig.kind === 'svg' || /\.svg(\?.*)?$/i.test(fig.src);
+          const figCls = isSvg ? 'exercise-figure--svg' : 'exercise-figure--raster';
+          const imgCls = isSvg ? 'exercise-figure-img--svg' : 'exercise-figure-img--raster';
+          const altText = fig.alt || fig.caption || ex.title || 'Hình minh họa';
+          return `
+            <figure class="exercise-figure ${figCls}">
+              <img class="exercise-figure-img ${imgCls}" src="${escapeHtml(fig.src)}" alt="${escapeHtml(altText)}" loading="lazy">
+              ${fig.caption ? `<figcaption class="exercise-figure-caption">${escapeHtml(fig.caption)}</figcaption>` : ''}
+            </figure>
+          `;
+        }
+        if (fig.svg) {
+          return `
+            <figure class="exercise-figure exercise-figure--inline-svg">
+              ${fig.svg}
+              ${fig.caption ? `<figcaption class="exercise-figure-caption">${escapeHtml(fig.caption)}</figcaption>` : ''}
+            </figure>
+          `;
+        }
+        return '';
+      })
+      .filter(Boolean)
+      .join('');
+
+    return itemsHtml ? `<div class="exercise-figures">${itemsHtml}</div>` : '';
   }
 
   function renderExerciseCard(ex, chapterId, meta) {
@@ -90,7 +117,7 @@
         <h3 class="exercise-title">${escapeHtml(ex.title)}</h3>
         <div class="exercise-statement">${ex.statementVi}</div>
         ${ex.pdfNote ? `<p class="formula-notes"><strong>Lưu ý đề PDF:</strong> ${ex.pdfNote}</p>` : ''}
-        ${renderExerciseFigure(ex.figure)}
+        ${renderExerciseFigures(ex)}
 
         ${
           ex.statementEn
@@ -180,6 +207,7 @@
             </label>
           </div>
           <div class="exercise-statement">${ex.statementVi}</div>
+          ${renderExerciseFigures(ex)}
           <div class="mcq-options">${opts}</div>
           <div class="exercise-footer">
             <div class="exercise-footer-actions">
@@ -408,6 +436,7 @@
             </label>
           </div>
           <div class="exercise-statement">${ex.statementVi}</div>
+          ${renderExerciseFigures(ex)}
           <div class="mcq-options">${opts}</div>
           <div class="exercise-footer">
             <div class="exercise-footer-actions">

@@ -8,16 +8,28 @@
       "type": "problem",
       "source": "PH1026 PDF • Ch.31",
       "difficulty": "trung-binh",
-      "tags": ["mach-rlc"],
+      "tags": [
+        "mach-rlc"
+      ],
       "title": "Mạch lọc thông cao (High-Pass Filter) dùng mạch R–L–C nối tiếp",
       "statementVi": "Trong mạch $R$–$L$–$C$ nối tiếp trang 22 PDF, điện áp ra $V_{\\text{out}}$ lấy trên cụm $R$–$L$. Thiết lập biểu thức tỷ số biên độ $V_{\\text{out}}/V_s$ theo tần số góc $\\omega$. Chứng minh khi $\\omega$ nhỏ tỷ số tỷ lệ với $\\omega$ (rất nhỏ), còn khi $\\omega$ rất lớn tỷ số tiến tới $1$.",
       "statementEn": "High-pass filter taking V_out across series L-R in an L-R-C circuit. Derive V_out/V_s as a function of omega and check low/high frequency limits.",
       "answer": "$\\frac{V_{\\text{out}}}{V_s} = \\frac{\\sqrt{R^2 + (\\omega L)^2}}{\\sqrt{R^2 + (\\omega L - 1/(\\omega C))^2}}$. Khi $\\omega \\to 0$: $\\approx \\omega RC$; khi $\\omega \\to \\infty$: $\\to 1$.",
       "verified": true,
-      "relatedConcepts": ["ch31-32#ac-rlc"],
+      "relatedConcepts": [
+        "ch31-32#ac-rlc"
+      ],
       "steps": [
-        "Biên độ dòng điện $I = V_s / Z$ với $Z = \\sqrt{R^2 + (\\omega L - 1/(\\omega C))^2}$. Điện áp ra trên cụm $R$–$L$ là $V_{\\text{out}} = I\\sqrt{R^2 + (\\omega L)^2}$.",
-        "Chia hai biểu thức thu được $\\frac{V_{\\text{out}}}{V_s}$. Khi $\\omega \\ll 1/\\sqrt{LC}$, mẫu số xấp xỉ $1/(\\omega C)$ và tử số xấp xỉ $R \\Rightarrow V_{\\text{out}}/V_s \\approx \\omega R C \\propto \\omega$. Khi $\\omega \\to \\infty$, cả tử và mẫu đều xấp xỉ $\\omega L \\Rightarrow$ tỷ số $\\to 1$."
+        "<strong>Bước 1 — Tóm tắt dữ kiện & ký hiệu:</strong> Mạch xoay chiều $R$–$L$–$C$ nối tiếp mắc vào nguồn xoay chiều biên độ $V_s$, tần số góc $\\omega$. Cảm kháng $X_L = \\omega L$, dung kháng $X_C = \\frac{1}{\\omega C}$. Điện áp ra $V_{\\text{out}}$ được lấy trên hai đầu cụm nối tiếp $R$–$L$.",
+        "<strong>Bước 2 — Công thức gốc & lý do chọn:</strong> Trong mạch xoay chiều nối tiếp, cùng dòng điện biên độ $I$ chạy qua $C, R, L$. Tổng trở toàn mạch là $Z = \\sqrt{R^2 + (X_L - X_C)^2}$, và tổng trở của riêng cụm $R$–$L$ là $Z_{RL} = \\sqrt{R^2 + X_L^2}$. Áp dụng định luật Ohm cho mạch xoay chiều: $V_s = I Z$ và $V_{\\text{out}} = I Z_{RL}$.",
+        "<strong>Bước 3 — Biến đổi đại số tìm hàm truyền $V_{\\text{out}}/V_s$:</strong><br/>Chia hai biểu thức biên độ điện áp (khử $I$): $$\\frac{V_{\\text{out}}}{V_s} = \\frac{Z_{RL}}{Z} = \\frac{\\sqrt{R^2 + (\\omega L)^2}}{\\sqrt{R^2 + \\left(\\omega L - \\frac{1}{\\omega C}\\right)^2}}$$",
+        "<strong>Bước 4 — Khảo sát hai giới hạn tần số thấp và cao & kết luận:</strong><br/>• <strong>Khi $\\omega$ rất nhỏ ($\\omega \\to 0$):</strong> $\\omega L \\ll R$ nên tử số $\\sqrt{R^2 + (\\omega L)^2} \\approx R$; ở mẫu số số hạng $\\frac{1}{\\omega C}$ trội hoàn toàn so với $R$ và $\\omega L$, nên mẫu số $\\approx \\frac{1}{\\omega C}$. Suy ra: $$\\frac{V_{\\text{out}}}{V_s} \\approx \\frac{R}{1/(\\omega C)} = \\omega R C \\propto \\omega \\to 0$$Tín hiệu tần số thấp bị chặn gần như hoàn toàn.<br/>• <strong>Khi $\\omega$ rất lớn ($\\omega \\to \\infty$):</strong> $\\frac{1}{\\omega C} \\to 0$ và $\\omega L \\gg R$, nên cả tử số lẫn mẫu số đều xấp xỉ $\\omega L$: $$\\frac{V_{\\text{out}}}{V_s} \\approx \\frac{\\omega L}{\\omega L} \\to 1$$Tín hiệu tần số cao đi qua trọn vẹn — đúng bản chất mạch lọc thông cao."
+      ],
+      "figures": [
+        {
+          "src": "assets/figures/ch31-45-pdf.png",
+          "caption": "Hình gốc từ PDF (Ch.31): Mạch lọc thông cao (High-Pass Filter) lấy điện áp ra V_out trên cụm R–L trong mạch R–L–C nối tiếp."
+        }
       ]
     },
     {
@@ -26,16 +38,28 @@
       "type": "problem",
       "source": "PH1026 PDF • Ch.31",
       "difficulty": "co-ban",
-      "tags": ["mach-rlc"],
+      "tags": [
+        "mach-rlc"
+      ],
       "title": "Tính cảm kháng, dòng hiệu dụng và điện áp nguồn trong mạch R–L–C",
       "statementVi": "Trong mạch $R$–$L$–$C$ nối tiếp, góc lệch pha có độ lớn $54{,}0^\\circ$ với điện áp nguồn <strong>trễ pha</strong> hơn dòng điện. Biết $X_C = 350\\,\\Omega$, $R = 180\\,\\Omega$ và công suất trung bình $P = 140\\,\\text{W}$. Tìm <strong>(a)</strong> $X_L$; <strong>(b)</strong> $I_{\\text{rms}}$; <strong>(c)</strong> $V_{\\text{rms}}$.",
       "statementEn": "Series LRC circuit: phase angle 54.0 deg with voltage lagging current, X_C = 350 ohm, R = 180 ohm, P = 140 W. Find (a) X_L, (b) I_rms, (c) V_rms.",
       "answer": "(a) $X_L = 102\\,\\Omega$; (b) $I_{\\text{rms}} = 0{,}882\\,\\text{A}$; (c) $V_{\\text{rms}} = 270\\,\\text{V}$.",
       "verified": true,
-      "relatedConcepts": ["ch31-32#ac-rlc"],
+      "relatedConcepts": [
+        "ch31-32#ac-rlc"
+      ],
       "steps": [
-        "<strong>(a)</strong> Điện áp trễ pha hơn dòng → $\\phi = -54{,}0^\\circ \\Rightarrow \\tan(-54^\\circ) = \\frac{X_L - X_C}{R} \\Rightarrow X_L = 350 - 180\\tan 54^\\circ \\approx 102\\,\\Omega$.",
-        "<strong>(b)–(c)</strong> Từ $P = I_{\\text{rms}}^2 R \\Rightarrow I_{\\text{rms}} = \\sqrt{140/180} = 0{,}882\\,\\text{A}$. Tổng trở $Z = R/\\cos 54^\\circ = 306{,}2\\,\\Omega \\Rightarrow V_{\\text{rms}} = I_{\\text{rms}} Z \\approx 270\\,\\text{V}$."
+        "<strong>Bước 1 — Tóm tắt dữ kiện & đổi đơn vị SI:</strong> Mạch $R$–$L$–$C$ nối tiếp: độ lớn góc lệch pha $|\\phi| = 54{,}0^\\circ$, điện áp nguồn <strong>trễ pha</strong> hơn dòng điện nên $\\phi = -54{,}0^\\circ$; dung kháng $X_C = 350\\,\\Omega$; điện trở thuần $R = 180\\,\\Omega$; công suất tiêu thụ trung bình $P = 140\\,\\text{W}$.",
+        "<strong>Bước 2 — Công thức gốc & lý do chọn:</strong> Áp dụng quan hệ góc lệch pha $\\tan\\phi = \\frac{X_L - X_C}{R}$ (dấu âm chứng tỏ $X_L \\lt X_C$, mạch có tính dung kháng); công suất tiêu thụ chỉ tỏa trên điện trở $P = I_{\\text{rms}}^2 R$; quan hệ tổng trở $Z = \\frac{R}{\\cos\\phi}$ và $V_{\\text{rms}} = I_{\\text{rms}} Z$.",
+        "<strong>Bước 3 — Biến đổi đại số cho (a), (b), (c):</strong><br/><strong>(a)</strong> Từ $\\tan(-54{,}0^\\circ) = \\frac{X_L - X_C}{R} \\Rightarrow X_L = X_C - R\\tan 54{,}0^\\circ$.<br/><strong>(b)</strong> Từ $P = I_{\\text{rms}}^2 R \\Rightarrow I_{\\text{rms}} = \\sqrt{\\frac{P}{R}}$.<br/><strong>(c)</strong> Tổng trở $Z = \\frac{R}{\\cos 54{,}0^\\circ} \\Rightarrow V_{\\text{rms}} = I_{\\text{rms}} Z = \\frac{I_{\\text{rms}} R}{\\cos 54{,}0^\\circ}$.",
+        "<strong>Bước 4 — Thay số có đơn vị & đối chiếu đáp án:</strong><br/><strong>(a)</strong> $X_L = 350\\,\\Omega - (180\\,\\Omega)\\tan 54{,}0^\\circ = 350 - 180(1{,}3764) = 350 - 247{,}8 = 102{,}2\\,\\Omega \\approx 102\\,\\Omega$.<br/><strong>(b)</strong> $I_{\\text{rms}} = \\sqrt{\\frac{140\\,\\text{W}}{180\\,\\Omega}} = \\sqrt{0{,}7778} = 0{,}8819\\,\\text{A} \\approx 0{,}882\\,\\text{A}$.<br/><strong>(c)</strong> $Z = \\frac{180\\,\\Omega}{\\cos 54{,}0^\\circ} = \\frac{180}{0{,}5878} = 306{,}2\\,\\Omega \\Rightarrow V_{\\text{rms}} = (0{,}8819\\,\\text{A})(306{,}2\\,\\Omega) = 270{,}1\\,\\text{V} \\approx 270\\,\\text{V}$."
+      ],
+      "figures": [
+        {
+          "src": "assets/figures/ch31-57.svg",
+          "caption": "Giản đồ vectơ tổng trở mạch R–L–C nối tiếp có tính dung kháng (X_C > X_L): điện áp trễ pha góc φ = −54,0° so với dòng điện."
+        }
       ]
     },
     {
@@ -44,16 +68,22 @@
       "type": "problem",
       "source": "PH1026 PDF • Ch.31",
       "difficulty": "trung-binh",
-      "tags": ["mach-rlc"],
+      "tags": [
+        "mach-rlc"
+      ],
       "title": "Hai giá trị cảm kháng khả dĩ của mạch R–L–C có cùng điện áp tụ",
       "statementVi": "Mạch $R$–$L$–$C$ nối tiếp có biên độ điện áp nguồn $120\\,\\text{V}$, $R = 80{,}0\\,\\Omega$, $X_C = 480\\,\\Omega$ và biên độ điện áp trên tụ $V_C = 360\\,\\text{V}$. Tìm: <strong>(a)</strong> biên độ dòng $I$; <strong>(b)</strong> tổng trở $Z$; <strong>(c)</strong> hai giá trị có thể của $X_L$; <strong>(d)</strong> giá trị nào ứng với $\\omega \\lt  \\omega_0$?",
       "statementEn": "Series LRC: V = 120 V, R = 80.0 ohm, X_C = 480 ohm, V_C = 360 V. Find (a) I, (b) Z, (c) two values of X_L, (d) which corresponds to omega < omega_0?",
       "answer": "(a) $I = 0{,}750\\,\\text{A}$; (b) $Z = 160\\,\\Omega$; (c) $X_L = 619\\,\\Omega$ hoặc $341\\,\\Omega$; (d) $X_L = 341\\,\\Omega$ (vì $X_L \\lt  X_C$).",
       "verified": true,
-      "relatedConcepts": ["ch31-32#ac-rlc"],
+      "relatedConcepts": [
+        "ch31-32#ac-rlc"
+      ],
       "steps": [
-        "<strong>(a)–(b)</strong> $I = V_C/X_C = 360/480 = 0{,}750\\,\\text{A}$; $Z = V/I = 120/0{,}750 = 160\\,\\Omega$.",
-        "<strong>(c)–(d)</strong> $|X_L - X_C| = \\sqrt{Z^2 - R^2} = \\sqrt{160^2 - 80^2} = 138{,}6\\,\\Omega \\Rightarrow X_L = 480 \\pm 138{,}6 \\in \\{619\\,\\Omega; 341\\,\\Omega\\}$. Khi $\\omega \\lt  \\omega_0$ thì $X_L \\lt  X_C$, ứng với $X_L = 341\\,\\Omega$."
+        "<strong>Bước 1 — Tóm tắt dữ kiện & đổi đơn vị SI:</strong> Mạch $R$–$L$–$C$ nối tiếp: biên độ điện áp nguồn $V = 120\\,\\text{V}$; điện trở $R = 80{,}0\\,\\Omega$; dung kháng $X_C = 480\\,\\Omega$; biên độ điện áp trên tụ $V_C = 360\\,\\text{V}$.",
+        "<strong>Bước 2 — Công thức gốc & lý do chọn:</strong> Áp dụng định luật Ohm xoay chiều cho riêng tụ điện $V_C = I X_C$ và cho toàn mạch $V = I Z$, cùng công thức tổng trở $Z = \\sqrt{R^2 + (X_L - X_C)^2}$. Vì $(X_L - X_C)^2$ nhận cùng một giá trị cho cả hai dấu $\\pm$, phương trình cho hai nghiệm $X_L$ khả dĩ.",
+        "<strong>Bước 3 — Biến đổi đại số & tính toán cho (a), (b):</strong><br/><strong>(a)</strong> Biên độ dòng điện: $I = \\frac{V_C}{X_C} = \\frac{360\\,\\text{V}}{480\\,\\Omega} = 0{,}750\\,\\text{A}$.<br/><strong>(b)</strong> Tổng trở toàn mạch: $Z = \\frac{V}{I} = \\frac{120\\,\\text{V}}{0{,}750\\,\\text{A}} = 160\\,\\Omega$.",
+        "<strong>Bước 4 — Tính hai giá trị $X_L$ cho (c) & biện luận tần số cho (d):</strong><br/><strong>(c)</strong> Từ $Z^2 = R^2 + (X_L - X_C)^2 \\Rightarrow |X_L - X_C| = \\sqrt{Z^2 - R^2} = \\sqrt{160^2 - 80{,}0^2} = \\sqrt{19200} = 138{,}6\\,\\Omega$.<br/>Do đó có hai giá trị cảm kháng khả dĩ: $X_{L1} = 480 + 138{,}6 = 618{,}6\\,\\Omega \\approx 619\\,\\Omega$ và $X_{L2} = 480 - 138{,}6 = 341{,}4\\,\\Omega \\approx 341\\,\\Omega$.<br/><strong>(d)</strong> Tại tần số cộng hưởng $\\omega_0 = 1/\\sqrt{LC}$ thì $X_L = X_C$. Khi $\\omega \\lt \\omega_0$, ta có $\\omega L \\lt \\frac{1}{\\omega C}$, tức $X_L \\lt X_C$ → ứng với giá trị <strong>$X_L = 341\\,\\Omega$</strong>."
       ]
     },
     {
@@ -62,16 +92,28 @@
       "type": "problem",
       "source": "PH1026 PDF • Ch.31",
       "difficulty": "co-ban",
-      "tags": ["mach-rlc"],
+      "tags": [
+        "mach-rlc"
+      ],
       "title": "Dòng trung bình và dòng hiệu dụng (rms) của sóng răng cưa đối xứng",
       "statementVi": "Dòng điện biến thiên tuần hoàn dạng răng cưa tuyến tính từ $-I_0$ đến $+I_0$ trong mỗi chu kỳ $T$ (hình trang 22 PDF). Tính giá trị trung bình $I_{\\text{av}}$ và giá trị hiệu dụng $I_{\\text{rms}}$ theo $I_0$.",
       "statementEn": "Sawtooth current varying linearly from -I0 to +I0 each period T. Find I_av and I_rms.",
       "answer": "$I_{\\text{av}} = 0$; $I_{\\text{rms}} = \\frac{I_0}{\\sqrt{3}} \\approx 0{,}577 I_0$.",
       "verified": true,
-      "relatedConcepts": ["ch31-32#ac-rlc"],
+      "relatedConcepts": [
+        "ch31-32#ac-rlc"
+      ],
       "steps": [
-        "Trong một chu kỳ, $i(t) = I_0\\left(\\frac{2t}{T} - 1\\right)$ đối xứng âm–dương nên $I_{\\text{av}} = 0$.",
-        "$I_{\\text{rms}}^2 = \\frac{1}{T}\\int_0^T I_0^2\\left(\\frac{2t}{T}-1\\right)^2 dt = \\frac{I_0^2}{3} \\Rightarrow I_{\\text{rms}} = \\frac{I_0}{\\sqrt{3}}$."
+        "<strong>Bước 1 — Tóm tắt dữ kiện & biểu thức hàm sóng:</strong> Dòng điện tuần hoàn chu kỳ $T$ (ký hiệu $\\tau$ trên hình PDF), biến thiên tuyến tính từ $-I_0$ đến $+I_0$ trong mỗi chu kỳ. Vì hàm tuần hoàn, ta có thể chọn một chu kỳ chuẩn thuận tiện là $t \\in [0, T]$ (hoặc dịch gốc sang $t \\in [-T/2, T/2]$) với $i(t) = I_0\\left(\\frac{2t}{T} - 1\\right)$ trên $[0, T]$.",
+        "<strong>Bước 2 — Công thức gốc & lý do chọn:</strong> Áp dụng trực tiếp định nghĩa giá trị trung bình và giá trị hiệu dụng (root-mean-square) trên một chu kỳ $T$: $$I_{\\text{av}} = \\frac{1}{T}\\int_0^T i(t)\\,dt, \\qquad I_{\\text{rms}} = \\sqrt{\\frac{1}{T}\\int_0^T [i(t)]^2\\,dt}$$",
+        "<strong>Bước 3 — Tính $I_{\\text{av}}$ và $I_{\\text{rms}}^2$ bằng tích phân:</strong><br/>• <strong>Giá trị trung bình:</strong> Đặt $u = \\frac{2t}{T} - 1 \\Rightarrow dt = \\frac{T}{2}\\,du$ (khi $t: 0 \\to T$ thì $u: -1 \\to +1$): $$I_{\\text{av}} = \\frac{1}{T}\\int_{-1}^{1} (I_0 u)\\frac{T}{2}\\,du = \\frac{I_0}{2}\\left[\\frac{u^2}{2}\\right]_{-1}^{1} = 0$$<br/>• <strong>Bình phương giá trị hiệu dụng:</strong> $$I_{\\text{rms}}^2 = \\frac{1}{T}\\int_{-1}^{1} (I_0 u)^2 \\frac{T}{2}\\,du = \\frac{I_0^2}{2}\\left[\\frac{u^3}{3}\\right]_{-1}^{1} = \\frac{I_0^2}{2}\\left(\\frac{1}{3} - \\left(-\\frac{1}{3}\\right)\\right) = \\frac{I_0^2}{3}$$",
+        "<strong>Bước 4 — Lấy căn bậc hai & đối chiếu đáp án:</strong><br/>$$I_{\\text{av}} = 0, \\qquad I_{\\text{rms}} = \\frac{I_0}{\\sqrt{3}} \\approx 0{,}577 I_0$$So sánh với sóng sin ($I_0/\\sqrt{2} \\approx 0{,}707 I_0$), sóng răng cưa có hệ số hiệu dụng nhỏ hơn vì dành nhiều thời gian hơn ở gần giá trị $0$."
+      ],
+      "figures": [
+        {
+          "src": "assets/figures/ch31-61-pdf.png",
+          "caption": "Hình gốc từ PDF (Ch.31): Đồ thị dòng điện tuần hoàn dạng sóng răng cưa biến thiên tuyến tính từ −I₀ đến +I₀ trong mỗi chu kỳ."
+        }
       ]
     },
     {
@@ -80,16 +122,29 @@
       "type": "problem",
       "source": "PH1026 PDF • Ch.32",
       "difficulty": "co-ban",
-      "tags": ["song-dien-tu", "poynting"],
+      "tags": [
+        "song-dien-tu",
+        "poynting"
+      ],
       "title": "Biên độ trường điện từ và năng lượng trong 1 m chùm tia laser He-Ne",
       "statementVi": "Laser He-Ne phát công suất $P = 3{,}20\\,\\text{mW}$ với đường kính chùm $2{,}50\\,\\text{mm}$. Tính: <strong>(a)</strong> $E_{\\max}$ và $B_{\\max}$; <strong>(b)</strong> mật độ năng lượng trung bình $u_{E,\\text{av}}$ và $u_{B,\\text{av}}$; <strong>(c)</strong> tổng năng lượng chứa trong đoạn chùm tia dài $1{,}00\\,\\text{m}$.",
       "statementEn": "He-Ne laser P = 3.20 mW, beam diameter 2.50 mm. Find (a) E_max and B_max, (b) average electric and magnetic energy densities, (c) total energy in 1.00 m length.",
       "answer": "(a) $E_{\\max} = 701\\,\\text{V/m}$, $B_{\\max} = 2{,}34\\,\\mu\\text{T}$; (b) $u_{E,\\text{av}} = u_{B,\\text{av}} = 1{,}09\\times 10^{-6}\\,\\text{J/m}^3$; (c) $U = 1{,}07\\times 10^{-11}\\,\\text{J}$.",
       "verified": true,
-      "relatedConcepts": ["ch31-32#poynting-radiation"],
+      "relatedConcepts": [
+        "ch31-32#poynting-radiation"
+      ],
       "steps": [
-        "<strong>(a)</strong> $A = \\pi(1{,}25\\times 10^{-3})^2 = 4{,}909\\times 10^{-6}\\,\\text{m}^2 \\Rightarrow I = P/A = 651{,}9\\,\\text{W/m}^2$. $E_{\\max} = \\sqrt{2\\mu_0 c I} = 701\\,\\text{V/m}$, $B_{\\max} = E_{\\max}/c = 2{,}34\\,\\mu\\text{T}$.",
-        "<strong>(b)–(c)</strong> $u_{E,\\text{av}} = u_{B,\\text{av}} = \\frac{1}{4}\\varepsilon_0 E_{\\max}^2 = 1{,}09\\times 10^{-6}\\,\\text{J/m}^3$. Tổng năng lượng trong $1{,}00\\,\\text{m}$ là $U = P\\cdot(1{,}00/c) = 1{,}07\\times 10^{-11}\\,\\text{J}$."
+        "<strong>Bước 1 — Tóm tắt dữ kiện & đổi đơn vị SI:</strong> Công suất laser $P = 3{,}20\\,\\text{mW} = 3{,}20 \\times 10^{-3}\\,\\text{W}$; đường kính chùm tia $d = 2{,}50\\,\\text{mm} = 2{,}50 \\times 10^{-3}\\,\\text{m}$ (bán kính $r = 1{,}25 \\times 10^{-3}\\,\\text{m}$); chiều dài đoạn chùm tia $L = 1{,}00\\,\\text{m}$. Hằng số: $c = 3{,}00 \\times 10^8\\,\\text{m/s}$, $\\mu_0 = 4\\pi \\times 10^{-7}\\,\\text{T}\\cdot\\text{m/A}$, $\\varepsilon_0 = 8{,}854 \\times 10^{-12}\\,\\text{F/m}$.",
+        "<strong>Bước 2 — Công thức gốc & lý do chọn:</strong> Cường độ sóng điện từ đều trên tiết diện tròn $A = \\pi r^2$ là $I = P/A = \\frac{E_{\\max}^2}{2\\mu_0 c}$ và $B_{\\max} = E_{\\max}/c$. Trong sóng điện từ phẳng trong chân không, mật độ năng lượng trung bình chia đều cho điện trường và từ trường: $u_{E,\\text{av}} = u_{B,\\text{av}} = \\frac{1}{4}\\varepsilon_0 E_{\\max}^2$, tổng mật độ $u_{\\text{av}} = I/c$. Tổng năng lượng trong đoạn dài $L$ là $U = u_{\\text{av}}(A L) = P(L/c)$.",
+        "<strong>Bước 3 — Tính toán cho (a):</strong><br/>Tiết diện chùm tia: $A = \\pi(1{,}25 \\times 10^{-3}\\,\\text{m})^2 = 4{,}909 \\times 10^{-6}\\,\\text{m}^2$.<br/>Cường độ chùm tia: $I = \\frac{3{,}20 \\times 10^{-3}\\,\\text{W}}{4{,}909 \\times 10^{-6}\\,\\text{m}^2} = 651{,}9\\,\\text{W/m}^2$.<br/>Biên độ điện trường và từ trường: $$E_{\\max} = \\sqrt{2\\mu_0 c I} = \\sqrt{2(4\\pi \\times 10^{-7})(3{,}00 \\times 10^8)(651{,}9)} = 701{,}1\\,\\text{V/m} \\approx 701\\,\\text{V/m}$$$$B_{\\max} = \\frac{E_{\\max}}{c} = \\frac{701{,}1\\,\\text{V/m}}{3{,}00 \\times 10^8\\,\\text{m/s}} = 2{,}34 \\times 10^{-6}\\,\\text{T} = 2{,}34\\,\\mu\\text{T}$$",
+        "<strong>Bước 4 — Tính toán cho (b), (c) & đối chiếu đáp án:</strong><br/><strong>(b)</strong> Mật độ năng lượng điện trường và từ trường trung bình: $$u_{E,\\text{av}} = u_{B,\\text{av}} = \\frac{1}{4}\\varepsilon_0 E_{\\max}^2 = \\frac{1}{4}(8{,}854 \\times 10^{-12})(701{,}1)^2 = 1{,}09 \\times 10^{-6}\\,\\text{J/m}^3$$<br/><strong>(c)</strong> Tổng năng lượng chứa trong đoạn chùm tia dài $L = 1{,}00\\,\\text{m}$ (ứng với năng lượng laser phát ra trong thời gian $\\Delta t = L/c$): $$U = P\\frac{L}{c} = (3{,}20 \\times 10^{-3}\\,\\text{W})\\frac{1{,}00\\,\\text{m}}{3{,}00 \\times 10^8\\,\\text{m/s}} = 1{,}07 \\times 10^{-11}\\,\\text{J}$$"
+      ],
+      "figures": [
+        {
+          "src": "assets/figures/ch32-39.svg",
+          "caption": "Chùm tia laser He-Ne hình trụ đường kính 2,50 mm, công suất 3,20 mW với sóng điện từ phẳng ngang E ⊥ B truyền dọc chiều c."
+        }
       ]
     },
     {
@@ -98,16 +153,30 @@
       "type": "problem",
       "source": "PH1026 PDF • Ch.32",
       "difficulty": "trung-binh",
-      "tags": ["poynting", "cong-suat-dien"],
+      "tags": [
+        "poynting",
+        "cong-suat-dien"
+      ],
       "title": "Vectơ Poynting đi vào thành dây dẫn trụ bằng đúng công suất tỏa nhiệt I²R",
       "statementVi": "Dây dẫn trụ bán kính $a$, điện trở suất $\\rho$, mang dòng đều $I$. Tại bề mặt dây ($r = a$): <strong>(a)</strong> tìm $\\vec{E}$; <strong>(b)</strong> tìm $\\vec{B}$; <strong>(c)</strong> tìm vectơ Poynting $\\vec{S}$; <strong>(d)</strong> tích phân $\\vec{S}$ qua mặt trụ dài $l$ và so sánh với công suất tỏa nhiệt Joule.",
       "statementEn": "Cylindrical conductor radius a, resistivity rho, current I. Find (a) E, (b) B, (c) Poynting vector S at surface, (d) integrate S over length l and compare to Joule heating.",
       "answer": "(a) $E = \\frac{\\rho I}{\\pi a^2}$ (cùng chiều $I$); (b) $B = \\frac{\\mu_0 I}{2\\pi a}$; (c) $S = \\frac{\\rho I^2}{2\\pi^2 a^3}$ hướng <strong>xuyên tâm vào trong dây</strong>; (d) $P = S(2\\pi a l) = I^2\\frac{\\rho l}{\\pi a^2} = I^2 R$.",
       "verified": true,
-      "relatedConcepts": ["ch31-32#poynting-radiation", "ch25#emf-power"],
+      "relatedConcepts": [
+        "ch31-32#poynting-radiation",
+        "ch25#emf-power"
+      ],
       "steps": [
-        "Từ $E = \\rho J = \\frac{\\rho I}{\\pi a^2}$ dọc dây và $B = \\frac{\\mu_0 I}{2\\pi a}$ tiếp tuyến quanh dây → $\\vec{S} = \\frac{1}{\\mu_0}\\vec{E}\\times\\vec{B}$ hướng xuyên tâm vào trong trục dây.",
-        "Thông lượng năng lượng vào đoạn dây dài $l$: $P = S(2\\pi a l) = \\frac{\\rho I^2}{2\\pi^2 a^3}(2\\pi a l) = I^2\\left(\\frac{\\rho l}{\\pi a^2}\\right) = I^2 R$."
+        "<strong>Bước 1 — Tóm tắt dữ kiện & thiết lập hệ tọa độ trụ:</strong> Dây dẫn hình trụ đặc dài bán kính $a$, điện trở suất $\\rho$, mang dòng điện đều $I$ dọc theo trục dây (giả sử hướng $+z$). Xét điểm ngay trên bề mặt dây ($r = a$) trên đoạn dài $l$.",
+        "<strong>Bước 2 — Công thức gốc & lý do chọn:</strong> Áp dụng định luật Ohm dạng vi mô $\\vec{E} = \\rho\\vec{J}$ với mật độ dòng $J = I/(\\pi a^2)$, định luật Ampère tại mặt ngoài $r = a$ cho $B = \\frac{\\mu_0 I}{2\\pi a}$, và định nghĩa vectơ Poynting $\\vec{S} = \\frac{1}{\\mu_0}\\vec{E}\\times\\vec{B}$ để tính thông lượng năng lượng điện từ đi vào dây.",
+        "<strong>Bước 3 — Biến đổi đại số cho (a), (b), (c):</strong><br/><strong>(a)</strong> Điện trường dọc theo dây (cùng chiều dòng $I$, dọc $+z$): $E = \\rho J = \\frac{\\rho I}{\\pi a^2}$.<br/><strong>(b)</strong> Cảm ứng từ tại bề mặt $r = a$ (tiếp tuyến đường tròn quanh dây theo quy tắc nắm tay phải, hướng $\\hat{\\phi}$): $B = \\frac{\\mu_0 I}{2\\pi a}$.<br/><strong>(c)</strong> Vì $\\vec{E} \\perp \\vec{B}$ (hướng $\\hat{z} \\perp \\hat{\\phi}$), ta có $\\hat{z}\\times\\hat{\\phi} = -\\hat{r}$, nên vectơ Poynting $\\vec{S}$ hướng <strong>xuyên tâm vào trong trục dây</strong> với độ lớn: $$S = \\frac{E B}{\\mu_0} = \\frac{1}{\\mu_0}\\left(\\frac{\\rho I}{\\pi a^2}\\right)\\left(\\frac{\\mu_0 I}{2\\pi a}\\right) = \\frac{\\rho I^2}{2\\pi^2 a^3}$$",
+        "<strong>Bước 4 — Tích phân thông lượng Poynting cho (d) & so sánh công suất Joule:</strong><br/><strong>(d)</strong> Diện tích mặt xung quanh đoạn dây trụ dài $l$ là $A_{\\text{xq}} = 2\\pi a l$. Vì $\\vec{S}$ có độ lớn đều và vuông góc hướng vào mọi điểm trên mặt trụ: $$P = \\oint \\vec{S}\\cdot d\\vec{A} = S(2\\pi a l) = \\left(\\frac{\\rho I^2}{2\\pi^2 a^3}\\right)(2\\pi a l) = I^2\\left(\\frac{\\rho l}{\\pi a^2}\\right) = I^2 R$$Kết quả chứng minh năng lượng tỏa nhiệt Joule trong dây dẫn thực chất truyền từ trường điện từ xung quanh đi xuyên qua mặt bên vào trong dây!"
+      ],
+      "figures": [
+        {
+          "src": "assets/figures/ch32-45.svg",
+          "caption": "Dây dẫn trụ bán kính a mang dòng đều I: vectơ E dọc trục, vectơ B tiếp tuyến quanh dây, và vectơ Poynting S hướng xuyên tâm đi vào trong dây."
+        }
       ]
     },
     {
@@ -116,16 +185,30 @@
       "type": "problem",
       "source": "PH1026 PDF • Ch.32",
       "difficulty": "trung-binh",
-      "tags": ["song-dien-tu", "cam-ung-dien-tu"],
+      "tags": [
+        "song-dien-tu",
+        "cam-ung-dien-tu"
+      ],
       "title": "Suất điện động cảm ứng cực đại trên ăng-ten vòng thu sóng radio 95 MHz",
       "statementVi": "Một ăng-ten vòng đường kính $18{,}0\\,\\text{cm}$ đặt cách đài phát vô hướng công suất $55{,}0\\,\\text{kW}$, tần số $95{,}0\\,\\text{MHz}$ một khoảng $2{,}50\\,\\text{km}$ (mặt phẳng vòng vuông góc $\\vec{B}$). Tính suất điện động cảm ứng cực đại $\\mathcal{E}_{\\max}$.",
       "statementEn": "Circular loop antenna diameter 18.0 cm at 2.50 km from 95.0-MHz 55.0-kW isotropic source. Find max induced emf.",
       "answer": "$\\mathcal{E}_{\\max} = 36{,}8\\,\\text{mV}$.",
       "verified": true,
-      "relatedConcepts": ["ch31-32#poynting-radiation", "ch29#faraday-lenz"],
+      "relatedConcepts": [
+        "ch31-32#poynting-radiation",
+        "ch29#faraday-lenz"
+      ],
       "steps": [
-        "Cường độ sóng tại $r = 2500\\,\\text{m}$: $I = \\frac{P}{4\\pi r^2} = 7{,}00\\times 10^{-4}\\,\\text{W/m}^2 \\Rightarrow B_{\\max} = \\sqrt{\\frac{2\\mu_0 I}{c}} = 2{,}42\\times 10^{-9}\\,\\text{T}$.",
-        "Từ định luật Faraday: $\\mathcal{E}_{\\max} = \\omega A B_{\\max} = (2\\pi\\times 95\\times 10^6)(\\pi\\times 0{,}09^2)(2{,}42\\times 10^{-9}) \\approx 3{,}68 \\times 10^{-2}\\,\\text{V} = 36{,}8\\,\\text{mV}$."
+        "<strong>Bước 1 — Tóm tắt dữ kiện & đổi đơn vị SI:</strong> Đường kính ăng-ten vòng $d = 18{,}0\\,\\text{cm} = 0{,}180\\,\\text{m}$ (bán kính $a = 0{,}0900\\,\\text{m}$); khoảng cách từ đài phát $r = 2{,}50\\,\\text{km} = 2{,}50 \\times 10^3\\,\\text{m}$; công suất phát vô hướng $P = 55{,}0\\,\\text{kW} = 5{,}50 \\times 10^4\\,\\text{W}$; tần số sóng $f = 95{,}0\\,\\text{MHz} = 9{,}50 \\times 10^7\\,\\text{Hz}$. Hằng số: $\\mu_0 = 4\\pi \\times 10^{-7}\\,\\text{T}\\cdot\\text{m/A}$, $c = 3{,}00 \\times 10^8\\,\\text{m/s}$.",
+        "<strong>Bước 2 — Công thức gốc & lý do chọn:</strong> Với nguồn phát vô hướng, cường độ sóng tại khoảng cách $r$ phân bố đều trên mặt cầu $4\\pi r^2$: $I = \\frac{P}{4\\pi r^2}$. Từ $I = \\frac{c B_{\\max}^2}{2\\mu_0}$ rút ra biên độ từ trường $B_{\\max}$. Vì bước sóng $\\lambda = c/f \\approx 3{,}16\\,\\text{m} \\gg d = 0{,}180\\,\\text{m}$, từ trường xem như đều trên diện tích vòng $A = \\pi a^2$: $\\Phi_B(t) = A B_{\\max}\\cos(\\omega t)$. Theo định luật Faraday: $\\mathcal{E}_{\\max} = \\omega A B_{\\max} = (2\\pi f) A B_{\\max}$.",
+        "<strong>Bước 3 — Tính cường độ sóng $I$ và biên độ từ trường $B_{\\max}$:</strong><br/>Cường độ sóng tại vị trí ăng-ten: $$I = \\frac{5{,}50 \\times 10^4\\,\\text{W}}{4\\pi(2{,}50 \\times 10^3\\,\\text{m})^2} = 7{,}003 \\times 10^{-4}\\,\\text{W/m}^2$$<br/>Biên độ cảm ứng từ của sóng: $$B_{\\max} = \\sqrt{\\frac{2\\mu_0 I}{c}} = \\sqrt{\\frac{2(4\\pi \\times 10^{-7})(7{,}003 \\times 10^{-4})}{3{,}00 \\times 10^8}} = 2{,}422 \\times 10^{-9}\\,\\text{T}$$",
+        "<strong>Bước 4 — Tính suất điện động cảm ứng cực đại & đối chiếu đáp án:</strong><br/>Diện tích vòng ăng-ten: $A = \\pi(0{,}0900\\,\\text{m})^2 = 2{,}545 \\times 10^{-2}\\,\\text{m}^2$.<br/>Tần số góc: $\\omega = 2\\pi(9{,}50 \\times 10^7\\,\\text{Hz}) = 5{,}969 \\times 10^8\\,\\text{rad/s}$.<br/>Suất điện động cực đại: $$\\mathcal{E}_{\\max} = \\omega A B_{\\max} = (5{,}969 \\times 10^8\\,\\text{rad/s})(2{,}545 \\times 10^{-2}\\,\\text{m}^2)(2{,}422 \\times 10^{-9}\\,\\text{T}) = 3{,}68 \\times 10^{-2}\\,\\text{V} = 36{,}8\\,\\text{mV}$$"
+      ],
+      "figures": [
+        {
+          "src": "assets/figures/ch32-47.svg",
+          "caption": "Đài phát vô hướng 55,0 kW (95,0 MHz) phát sóng tới ăng-ten vòng đường kính 18,0 cm ở khoảng cách 2,50 km với mặt vòng vuông góc B."
+        }
       ]
     },
     {
@@ -134,16 +217,23 @@
       "type": "problem",
       "source": "PH1026 PDF • Ch.32",
       "difficulty": "co-ban",
-      "tags": ["song-dien-tu", "poynting"],
+      "tags": [
+        "song-dien-tu",
+        "poynting"
+      ],
       "title": "Dùng đèn pin 200 W làm 'tên lửa ánh sáng' đẩy phi hành gia về tàu",
       "statementVi": "Một phi hành gia (tổng khối lượng $150\\,\\text{kg}$) đứng yên ngoài không gian cách tàu $16{,}0\\,\\text{m}$, bật đèn pin công suất $200\\,\\text{W}$ chiếu ngược hướng về tàu để tạo phản lực bức xạ. <strong>(a)</strong> Mất bao lâu để về tới tàu? <strong>(b)</strong> Còn cách nào nhanh hơn dùng chính chiếc đèn pin đó không?",
       "statementEn": "Astronaut (150 kg) floating 16.0 m from ship uses a 200-W flashlight as a light rocket. (a) Time to reach ship? (b) Another way?",
       "answer": "(a) $t = 8{,}48 \\times 10^4\\,\\text{s} \\approx 23{,}6\\,\\text{giờ}$; (b) Ném chiếc đèn pin ra xa ngược hướng tàu (bảo toàn động lượng cơ học sẽ nhanh hơn hàng nghìn lần!).",
       "verified": true,
-      "relatedConcepts": ["ch31-32#poynting-radiation"],
+      "relatedConcepts": [
+        "ch31-32#poynting-radiation"
+      ],
       "steps": [
-        "<strong>(a)</strong> Lực đẩy bức xạ $F = P/c = 200/(3{,}00\\times 10^8) = 6{,}67\\times 10^{-7}\\,\\text{N}$, gia tốc $a = F/m = 4{,}45\\times 10^{-9}\\,\\text{m/s}^2$. Thời gian $t = \\sqrt{2d/a} \\approx 8{,}48\\times 10^4\\,\\text{s} \\approx 23{,}6\\,\\text{giờ}$.",
-        "<strong>(b)</strong> Ném mạnh chiếc đèn pin ra xa theo chiều ngược lại sẽ cho vận tốc giật lùi cỡ vài cm/s → về tàu trong vài phút."
+        "<strong>Bước 1 — Tóm tắt dữ kiện & đổi đơn vị SI:</strong> Tổng khối lượng phi hành gia và thiết bị $m = 150\\,\\text{kg}$; khoảng cách tới tàu $d = 16{,}0\\,\\text{m}$; công suất đèn pin $P = 200\\,\\text{W}$; tốc độ ánh sáng $c = 3{,}00 \\times 10^8\\,\\text{m/s}$; vận tốc ban đầu $v_0 = 0$.",
+        "<strong>Bước 2 — Công thức gốc & lý do chọn:</strong> Chùm sáng công suất $P$ mang theo động lượng với tốc độ $\\frac{dp}{dt} = \\frac{P}{c}$. Theo định luật bảo toàn động lượng (định luật III Newton cho bức xạ), đèn pin chịu lực phản lực hướng về tàu có độ lớn $F = \\frac{P}{c}$. Phi hành gia chuyển động thẳng nhanh dần đều với gia tốc $a = F/m$, đi quãng đường $d = \\frac{1}{2} a t^2 \\Rightarrow t = \\sqrt{\\frac{2d}{a}}$.",
+        "<strong>Bước 3 — Thay số có đơn vị cho (a):</strong><br/>Lực đẩy bức xạ: $F = \\frac{P}{c} = \\frac{200\\,\\text{W}}{3{,}00 \\times 10^8\\,\\text{m/s}} = 6{,}667 \\times 10^{-7}\\,\\text{N}$.<br/>Gia tốc phi hành gia: $a = \\frac{F}{m} = \\frac{6{,}667 \\times 10^{-7}\\,\\text{N}}{150\\,\\text{kg}} = 4{,}444 \\times 10^{-9}\\,\\text{m/s}^2$.<br/>Thời gian về tới tàu: $$t = \\sqrt{\\frac{2(16{,}0\\,\\text{m})}{4{,}444 \\times 10^{-9}\\,\\text{m/s}^2}} = \\sqrt{7{,}20 \\times 10^9} = 8{,}485 \\times 10^4\\,\\text{s} \\approx 8{,}48 \\times 10^4\\,\\text{s} \\approx 23{,}6\\,\\text{giờ}$$",
+        "<strong>Bước 4 — Đề xuất phương án nhanh hơn cho (b) & so sánh:</strong><br/><strong>(b)</strong> Thay vì bật đèn, phi hành gia chỉ cần <strong>ném chiếc đèn pin ra xa theo hướng ngược lại với tàu</strong>! Ví dụ đèn pin nặng $m_{\\text{đèn}} = 1\\,\\text{kg}$ ném với tốc độ $10\\,\\text{m/s}$ sẽ truyền cho phi hành gia vận tốc giật lùi $v = \\frac{1 \\times 10}{149} \\approx 0{,}067\\,\\text{m/s}$, về tới tàu chỉ trong $t = 16/0{,}067 \\approx 4\\,\\text{phút}$ — nhanh hơn hàng trăm lần!"
       ]
     },
     {
@@ -152,17 +242,30 @@
       "type": "problem",
       "source": "PH1026 PDF • Ch.32",
       "difficulty": "nang-cao",
-      "tags": ["song-dien-tu", "poynting"],
+      "tags": [
+        "song-dien-tu",
+        "poynting"
+      ],
       "title": "Giới hạn kích thước bụi liên hành tinh do áp suất bức xạ Mặt Trời",
       "statementVi": "Xét hạt bụi hình cầu bán kính $R$, khối lượng riêng $\\rho = 3000\\,\\text{kg/m}^3$ cách Mặt Trời (khối lượng $M_\\odot$, độ sáng $L_\\odot = 3{,}9\\times 10^{26}\\,\\text{W}$) một khoảng $r$. <strong>(a)</strong> Viết lực hấp dẫn. <strong>(b)</strong> Viết lực áp suất bức xạ (hấp thụ toàn phần). <strong>(c)</strong> Tìm bán kính $R$ để hai lực cân bằng. <strong>(d)</strong> Giải thích vì sao bụi nhỏ hơn $R$ hiếm gặp trong Hệ Mặt Trời.",
       "statementEn": "Spherical dust particle (radius R, density 3000 kg/m^3) near Sun (luminosity 3.9e26 W). (a) Gravity force. (b) Radiation force. (c) Radius R where forces are equal. (d) Why smaller dust is absent.",
       "pdfNote": "Trang 23 PDF in thiếu số mũ độ sáng Mặt Trời là '3.9x10^6 W'; giá trị vật lý chuẩn là $L_\\odot = 3{,}9 \\times 10^{26}\\,\\text{W}$.",
       "answer": "(c) $R = \\frac{3 L_\\odot}{16\\pi G M_\\odot \\rho c} \\approx 1{,}9 \\times 10^{-7}\\,\\text{m} = 0{,}19\\,\\mu\\text{m}$ (không phụ thuộc khoảng cách $r$!). (d) Với hạt nhỏ hơn $R$, lực bức xạ lớn hơn hấp dẫn nên bị thổi bay khỏi Hệ Mặt Trời.",
       "verified": true,
-      "relatedConcepts": ["ch31-32#poynting-radiation"],
+      "relatedConcepts": [
+        "ch31-32#poynting-radiation"
+      ],
       "steps": [
-        "<strong>(a)–(b)</strong> $F_g = \\frac{G M_\\odot (\\frac{4}{3}\\pi R^3\\rho)}{r^2}$. Diện tích hứng sáng là tiết diện tròn $\\pi R^2$: $F_{\\text{rad}} = \\frac{I}{c}(\\pi R^2) = \\frac{L_\\odot R^2}{4 c r^2}$.",
-        "<strong>(c)–(d)</strong> Tỷ số $\\frac{F_{\\text{rad}}}{F_g} = \\frac{3L_\\odot}{16\\pi G M_\\odot \\rho c R}$ hoàn toàn độc lập với $r$! Cho bằng 1 rút ra $R \\approx 0{,}19\\,\\mu\\text{m}$. Hạt nhỏ hơn có $F_{\\text{rad}} > F_g$ nên bị bức xạ Mặt Trời đẩy ra ngoài."
+        "<strong>Bước 1 — Tóm tắt dữ kiện & đổi đơn vị SI:</strong> Hạt bụi hình cầu bán kính $R$, khối lượng riêng $\\rho = 3000\\,\\text{kg/m}^3$ ở khoảng cách $r$ tới Mặt Trời. Các hằng số thiên văn và vật lý: $G = 6{,}674 \\times 10^{-11}\\,\\text{N}\\cdot\\text{m}^2/\\text{kg}^2$; khối lượng Mặt Trời $M_\\odot = 1{,}989 \\times 10^{30}\\,\\text{kg}$; độ sáng Mặt Trời $L_\\odot = 3{,}9 \\times 10^{26}\\,\\text{W}$ (hiệu đính lỗi in số mũ trang 23 PDF); tốc độ ánh sáng $c = 3{,}00 \\times 10^8\\,\\text{m/s}$.",
+        "<strong>Bước 2 — Công thức gốc & lý do chọn:</strong> Khối lượng hạt bụi cầu $m = \\frac{4}{3}\\pi R^3 \\rho$, chịu lực hấp dẫn $F_g = \\frac{G M_\\odot m}{r^2}$. Mặt Trời bức xạ đẳng hướng với cường độ $I = \\frac{L_\\odot}{4\\pi r^2}$; diện tích hình chiếu vuông góc hứng ánh sáng của hình cầu là hình tròn tiết diện $A_\\perp = \\pi R^2$. Với hạt hấp thụ toàn phần, áp suất bức xạ là $p_{\\text{rad}} = I/c$ nên lực bức xạ $F_{\\text{rad}} = (I/c) A_\\perp$.",
+        "<strong>Bước 3 — Biến đổi đại số cho (a), (b), (c):</strong><br/><strong>(a)</strong> Lực hấp dẫn hướng về Mặt Trời: $F_g = \\frac{G M_\\odot (\\frac{4}{3}\\pi R^3 \\rho)}{r^2} = \\frac{4\\pi G M_\\odot \\rho R^3}{3 r^2}$.<br/><strong>(b)</strong> Lực áp suất bức xạ hướng ra xa Mặt Trời: $F_{\\text{rad}} = \\frac{L_\\odot}{4\\pi r^2 c}(\\pi R^2) = \\frac{L_\\odot R^2}{4 c r^2}$.<br/><strong>(c)</strong> Lập tỷ số hai lực (khoảng cách $r^2$ tự triệt tiêu hoàn toàn!): $$\\frac{F_{\\text{rad}}}{F_g} = \\frac{L_\\odot R^2 / (4 c r^2)}{4\\pi G M_\\odot \\rho R^3 / (3 r^2)} = \\frac{3 L_\\odot}{16\\pi G M_\\odot \\rho c R}$$Điều kiện cân bằng $F_{\\text{rad}} = F_g \\Rightarrow R = \\frac{3 L_\\odot}{16\\pi G M_\\odot \\rho c}$.",
+        "<strong>Bước 4 — Thay số có đơn vị cho (c) & giải thích (d):</strong><br/>$$R = \\frac{3(3{,}9 \\times 10^{26}\\,\\text{W})}{16\\pi(6{,}674 \\times 10^{-11})(1{,}989 \\times 10^{30})(3000)(3{,}00 \\times 10^8)} = 1{,}95 \\times 10^{-7}\\,\\text{m} \\approx 0{,}19\\,\\mu\\text{m}$$<strong>(d)</strong> Vì $\\frac{F_{\\text{rad}}}{F_g} \\propto \\frac{1}{R}$ và không phụ thuộc $r$, mọi hạt bụi nhỏ hơn bán kính tới hạn $R \\approx 0{,}19\\,\\mu\\text{m}$ luôn chịu $F_{\\text{rad}} > F_g$ tại mọi vị trí nên bị áp suất bức xạ Mặt Trời thổi bay ra khỏi Hệ Mặt Trời (đây cũng là lý do đuôi bụi sao chổi luôn hướng ra xa Mặt Trời)."
+      ],
+      "figures": [
+        {
+          "src": "assets/figures/ch32-51.svg",
+          "caption": "Hạt bụi hình cầu bán kính R gần Mặt Trời chịu đồng thời lực hút hấp dẫn F_g (∝ R³/r²) và lực đẩy áp suất bức xạ F_rad (∝ R²/r²)."
+        }
       ]
     },
     {
@@ -171,15 +274,22 @@
       "type": "question",
       "source": "PH1026 PDF • Ch.31–32 Questions",
       "difficulty": "ly-thuyet",
-      "tags": ["mach-lc", "ly-thuyet-co-ban"],
+      "tags": [
+        "mach-lc",
+        "ly-thuyet-co-ban"
+      ],
       "title": "Khó khăn kỹ thuật khi chế tạo mạch L–C ở tần số cực thấp 0,01 Hz hoặc cực cao 10¹⁰ Hz",
       "statementVi": "Những khó khăn kỹ thuật nào gặp phải khi muốn chế tạo mạch $L$–$C$ ở tần số $0{,}01\\,\\text{Hz}$ hoặc $10^{10}\\,\\text{Hz}$?",
       "statementEn": "Engineering difficulties constructing LC circuit at 0.01 Hz or 10^10 Hz?",
       "answer": "Ở $0{,}01\\,\\text{Hz}$ cần $LC \\approx 253\\,\\text{H}\\cdot\\text{F}$ (cuộn cảm và tụ cực kỳ cồng kềnh, điện trở dây lớn làm tắt dao động); ở $10^{10}\\,\\text{Hz}$ cần $LC \\approx 2{,}5\\times 10^{-22}$ nhỏ hơn cả điện dung/tự cảm ký sinh của dây nối và bức xạ sóng rất mạnh.",
       "verified": true,
-      "relatedConcepts": ["ch31-32#ac-rlc"],
+      "relatedConcepts": [
+        "ch31-32#ac-rlc"
+      ],
       "steps": [
-        "Công thức $f = \\frac{1}{2\\pi\\sqrt{LC}}$ cho thấy hai thái cực này vượt quá phạm vi linh kiện tập trung $L, C$ thực tế."
+        "<strong>Bước 1 — Công thức định lượng tích $LC$:</strong> Từ tần số dao động riêng $f = \\frac{1}{2\\pi\\sqrt{L C}}$, ta có tích cần thiết là $L C = \\frac{1}{4\\pi^2 f^2}$.",
+        "<strong>Bước 2 — Khó khăn ở tần số cực thấp ($f = 0{,}01\\,\\text{Hz}$, chu kỳ $100\\,\\text{s}$):</strong> Cần $L C = \\frac{1}{4\\pi^2 (0{,}01)^2} \\approx 253\\,\\text{H}\\cdot\\text{F}$. Việc chế tạo cuộn cảm hàng trăm Henry và tụ điện hàng Farad đòi hỏi kích thước cực kỳ cồng kềnh, nặng nề, đắt tiền; hơn nữa cuộn dây rất dài sẽ có điện trở thuần $R$ lớn làm tiêu hao năng lượng và tắt dao động ngay lập tức (hệ số phẩm chất $Q$ quá nhỏ).",
+        "<strong>Bước 3 — Khó khăn ở tần số cực cao ($f = 10^{10}\\,\\text{Hz} = 10\\,\\text{GHz}$, bước sóng $3\\,\\text{cm}$):</strong> Cần $L C = \\frac{1}{4\\pi^2 (10^{10})^2} \\approx 2{,}5 \\times 10^{-22}\\,\\text{H}\\cdot\\text{F}$, nhỏ hơn cả độ tự cảm và điện dung ký sinh của bản thân dây nối và bản cực linh kiện. Ngoài ra, kích thước mạch xấp xỉ bước sóng ($3\\,\\text{cm}$) khiến mạch bức xạ sóng điện từ rất mạnh nên không thể dùng linh kiện $L, C$ tập trung mà phải dùng hốc cộng hưởng vi sóng."
       ]
     },
     {
@@ -188,15 +298,22 @@
       "type": "question",
       "source": "PH1026 PDF • Ch.31–32 Questions",
       "difficulty": "ly-thuyet",
-      "tags": ["song-dien-tu", "ly-thuyet-co-ban"],
+      "tags": [
+        "song-dien-tu",
+        "ly-thuyet-co-ban"
+      ],
       "title": "Tỷ số bước sóng trong chân không và trong cáp đồng trục",
       "statementVi": "Tìm tỷ số bước sóng trong chân không $\\lambda_0$ và bước sóng trong cáp đồng trục $\\lambda$ khi biết hằng số điện môi $K$ và từ thẩm tương đối $K_m$ của lớp cách điện cáp.",
       "statementEn": "Ratio of wavelength in vacuum to wavelength in coaxial cable given dielectric and magnetic permittivities.",
       "answer": "$\\frac{\\lambda_0}{\\lambda} = \\frac{c}{v} = \\sqrt{K K_m} = \\sqrt{\\frac{\\varepsilon\\mu}{\\varepsilon_0\\mu_0}}$.",
       "verified": true,
-      "relatedConcepts": ["ch31-32#em-waves"],
+      "relatedConcepts": [
+        "ch31-32#em-waves"
+      ],
       "steps": [
-        "Khi sóng truyền vào môi trường, tần số $f$ không đổi, còn tốc độ giảm $\\sqrt{KK_m}$ lần → bước sóng $\\lambda = v/f$ cũng giảm $\\sqrt{KK_m}$ lần."
+        "<strong>Bước 1 — Tốc độ truyền sóng điện từ trong chân không và trong môi trường cáp:</strong> Trong chân không, tốc độ truyền sóng điện từ là $c = \\frac{1}{\\sqrt{\\varepsilon_0 \\mu_0}}$. Trong lớp cách điện của cáp đồng trục có hằng số điện môi $K = \\varepsilon/\\varepsilon_0$ và từ thẩm tương đối $K_m = \\mu/\\mu_0$, tốc độ truyền sóng là: $$v = \\frac{1}{\\sqrt{\\varepsilon \\mu}} = \\frac{1}{\\sqrt{K\\varepsilon_0 \\cdot K_m\\mu_0}} = \\frac{c}{\\sqrt{K K_m}}$$",
+        "<strong>Bước 2 — Liên hệ bước sóng khi truyền qua môi trường:</strong> Tần số $f$ của sóng điện từ do nguồn phát quyết định và <strong>không thay đổi</strong> khi sóng truyền từ chân không vào cáp đồng trục. Áp dụng $\\lambda = v/f$ cho cả hai môi trường: $\\lambda_0 = c/f$ và $\\lambda = v/f$.",
+        "<strong>Bước 3 — Suy ra tỷ số bước sóng & kết luận:</strong> Chia hai biểu thức (khử $f$): $$\\frac{\\lambda_0}{\\lambda} = \\frac{c}{v} = \\sqrt{K K_m} = \\sqrt{\\frac{\\varepsilon \\mu}{\\varepsilon_0 \\mu_0}}$$Thông thường lớp cách điện là chất phi từ ($K_m \\approx 1$), nên $\\lambda_0 / \\lambda \\approx \\sqrt{K}$ (bước sóng trong cáp ngắn hơn trong chân không $\\sqrt{K}$ lần)."
       ]
     }
   ]

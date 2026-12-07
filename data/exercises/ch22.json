@@ -8,18 +8,31 @@
       "type": "problem",
       "source": "PH1026 PDF • Ch.22",
       "difficulty": "co-ban",
-      "tags": ["dinh-luat-gauss", "thong-luong-dien"],
+      "tags": [
+        "dinh-luat-gauss",
+        "thong-luong-dien"
+      ],
       "title": "Thông lượng điện trường và điện tích trong hình hộp xiên",
       "statementVi": "Điện trường $\\vec{E}_1$ tại một mặt của hình hộp chữ nhật (kích thước $5{,}00\\,\\text{cm} \\times 6{,}00\\,\\text{cm}$) đều và hướng ra ngoài mặt; tại mặt đối diện, điện trường $\\vec{E}_2$ đều và hướng vào trong mặt. Hai mặt nghiêng $30{,}0^\\circ$ so với phương ngang, còn $\\vec{E}_1$ và $\\vec{E}_2$ đều nằm ngang với $E_1 = 2{,}50 \\times 10^4\\,\\text{N/C}$ và $E_2 = 7{,}00 \\times 10^4\\,\\text{N/C}$. <strong>(a)</strong> Giả sử không có đường sức qua các mặt khác, tìm điện tích tổng cộng bên trong hình hộp. <strong>(b)</strong> Điện trường có chỉ do các điện tích bên trong hình hộp gây ra không? Giải thích.",
       "statementEn": "The electric field E1 at one face of a parallelepiped is uniform and directed out of the face. At the opposite face, E2 is uniform and directed into that face. The two faces are inclined at 30.0 deg from the horizontal, while E1 and E2 are both horizontal; E1 = 2.50x10^4 N/C, E2 = 7.00x10^4 N/C. (a) Determine the net charge contained within. (b) Is the electric field produced only by the charges within, or also by charges outside?",
       "answer": "(a) $Q_{\\text{enc}} = -5{,}98 \\times 10^{-10}\\,\\text{C} = -0{,}598\\,\\text{nC}$; (b) Có cả điện tích bên ngoài (vì điện trường đều xuyên qua hai mặt và không có đường sức ở các mặt bên).",
       "verified": true,
-      "relatedConcepts": ["ch22#electric-flux", "ch22#gauss-law"],
+      "relatedConcepts": [
+        "ch22#electric-flux",
+        "ch22#gauss-law"
+      ],
       "steps": [
-        "<strong>(a)</strong> Diện tích mỗi mặt $A = 0{,}0500 \\times 0{,}0600 = 3{,}00 \\times 10^{-3}\\,\\text{m}^2$. Vì mặt nghiêng $30^\\circ$ so với phương ngang nên pháp tuyến hợp với phương ngang (phương $\\vec{E}$) góc $\\phi = 60^\\circ$ ($\\cos 60^\\circ = \\sin 30^\\circ = 0{,}500$).",
-        "Thông lượng tổng cộng: $\\Phi_E = E_1 A\\cos 60^\\circ - E_2 A\\cos 60^\\circ = (2{,}50 - 7{,}00)\\times 10^4 \\times (3{,}00\\times 10^{-3}) \\times 0{,}500 = -67{,}5\\,\\text{N}\\cdot\\text{m}^2/\\text{C}$.",
-        "Theo định luật Gauss: $Q_{\\text{enc}} = \\varepsilon_0 \\Phi_E = (8{,}854\\times 10^{-12})(-67{,}5) \\approx -5{,}98 \\times 10^{-10}\\,\\text{C}$.",
-        "<strong>(b)</strong> Điện trường phải có đóng góp từ <strong>các điện tích bên ngoài</strong> vì chỉ riêng điện tích âm bên trong sẽ tạo đường sức hướng vào mọi phía chứ không thể làm điện trường hướng ra ngoài ở mặt 1 và bằng 0 ở bốn mặt bên."
+        "<strong>Tóm tắt dữ kiện & đổi đơn vị SI:</strong> Kích thước mỗi mặt nghiêng $5{,}00\\,\\text{cm} \\times 6{,}00\\,\\text{cm} = 0{,}0500\\,\\text{m} \\times 0{,}0600\\,\\text{m}$; góc nghiêng của mặt so với phương ngang là $\\theta = 30{,}0^\\circ$; điện trường đều nằm ngang $E_1 = 2{,}50 \\times 10^4\\,\\text{N/C}$ (hướng ra ngoài mặt 1) và $E_2 = 7{,}00 \\times 10^4\\,\\text{N/C}$ (hướng vào trong mặt 2); hằng số điện môi chân không $\\varepsilon_0 = 8{,}854 \\times 10^{-12}\\,\\text{C}^2/(\\text{N}\\cdot\\text{m}^2)$.",
+        "<strong>Công thức gốc & góc giữa $\\vec{E}$ và pháp tuyến $\\vec{n}$:</strong> Áp dụng định luật Gauss $\\Phi_E = \\oint \\vec{E}\\cdot d\\vec{A} = \\frac{Q_{\\text{enc}}}{\\varepsilon_0}$. Vì mặt phẳng nghiêng $30{,}0^\\circ$ so với phương ngang nên vectơ pháp tuyến hướng ra ngoài hợp với phương ngang (phương của $\\vec{E}_1, \\vec{E}_2$) một góc $\\phi = 90^\\circ - 30{,}0^\\circ = 60{,}0^\\circ$ (với $\\cos 60{,}0^\\circ = 0{,}500$).",
+        "<strong>(a) Tính thông lượng toàn phần $\\Phi_E$:</strong> Diện tích mỗi mặt: $A = (0{,}0500\\,\\text{m})(0{,}0600\\,\\text{m}) = 3{,}00 \\times 10^{-3}\\,\\text{m}^2$. Thông lượng qua mặt 1 dương (đi ra), qua mặt 2 âm (đi vào), qua 4 mặt bên bằng 0: $\\Phi_E = +E_1 A\\cos 60{,}0^\\circ - E_2 A\\cos 60{,}0^\\circ = (E_1 - E_2)A\\cos 60{,}0^\\circ = (2{,}50 - 7{,}00)\\times 10^4 \\times (3{,}00 \\times 10^{-3}) \\times 0{,}500 = -67{,}5\\,\\text{N}\\cdot\\text{m}^2/\\text{C}$.",
+        "<strong>Tính $Q_{\\text{enc}}$ & đối chiếu đáp án:</strong> $Q_{\\text{enc}} = \\varepsilon_0 \\Phi_E = (8{,}854 \\times 10^{-12}\\,\\text{C}^2/(\\text{N}\\cdot\\text{m}^2))(-67{,}5\\,\\text{N}\\cdot\\text{m}^2/\\text{C}) \\approx -5{,}98 \\times 10^{-10}\\,\\text{C} = -0{,}598\\,\\text{nC}$.",
+        "<strong>(b) Nguồn gốc điện trường:</strong> Điện trường chắc chắn <strong>có đóng góp từ các điện tích bên ngoài hình hộp</strong>. Nếu chỉ có điện tích âm $Q_{\\text{enc}} < 0$ bên trong thì đường sức sẽ hướng vào trong ở mọi phía (không thể hướng ra ngoài ở mặt 1 và bằng 0 trên cả bốn mặt bên)."
+      ],
+      "figures": [
+        {
+          "src": "assets/figures/ch22-33-pdf.png",
+          "caption": "Hình gốc PDF bài 22.33(35): hình hộp xiên có hai mặt nghiêng $30^\\circ$ kích thước $5{,}00\\,\\text{cm} \\times 6{,}00\\,\\text{cm}$ và các điện trường ngang $\\vec{E}_1, \\vec{E}_2$."
+        }
       ]
     },
     {
@@ -28,17 +41,30 @@
       "type": "problem",
       "source": "PH1026 PDF • Ch.22",
       "difficulty": "co-ban",
-      "tags": ["dinh-luat-gauss", "nguyen-ly-chong-chat", "mat-phang-vo-han"],
+      "tags": [
+        "dinh-luat-gauss",
+        "nguyen-ly-chong-chat",
+        "mat-phang-vo-han"
+      ],
       "title": "Điểm triệt tiêu điện trường bên trong quả cầu tích điện đặt trên tấm phẳng",
       "statementVi": "Một quả cầu cách điện bán kính $R = 0{,}120\\,\\text{m}$ có điện tích $Q = +0{,}900\\,\\text{nC}$ phân bố đều trong thể tích. Tâm quả cầu nằm cách phía trên một mặt phẳng lớn tích điện đều mật độ $\\sigma = -8{,}00\\,\\text{nC/m}^2$ một đoạn $0{,}240\\,\\text{m}$. Tìm mọi điểm bên trong quả cầu nơi điện trường tổng hợp bằng không.",
       "statementEn": "An insulating sphere with radius 0.120 m has 0.900 nC uniformly distributed throughout its volume. The center is 0.240 m above a large uniform sheet with charge density -8.00 nC/m^2. Find all points inside the sphere where the electric field is zero.",
       "answer": "Có duy nhất 1 điểm nằm thẳng đứng <strong>phía trên tâm quả cầu</strong> một đoạn $r = 0{,}0965\\,\\text{m} = 9{,}65\\,\\text{cm}$ (tức cách mặt phẳng $0{,}3365\\,\\text{m}$).",
       "verified": true,
-      "relatedConcepts": ["ch22#symmetric-fields"],
+      "relatedConcepts": [
+        "ch22#symmetric-fields"
+      ],
       "steps": [
-        "Mặt phẳng tích điện âm ($\\sigma \\lt  0$) gây ra điện trường đều hướng <strong>thẳng đứng xuống dưới</strong> có độ lớn: $$E_{\\text{tấm}} = \\frac{|\\sigma|}{2\\varepsilon_0} = \\frac{8{,}00\\times 10^{-9}}{2(8{,}854\\times 10^{-12})} \\approx 451{,}8\\,\\text{N/C}$$",
-        "Để triệt tiêu, điện trường của quả cầu phải hướng <strong>thẳng đứng lên trên</strong> → điểm đó phải nằm trên đường thẳng đứng phía trên tâm quả cầu, cách tâm đoạn $r \\lt  R$.",
-        "Bên trong quả cầu đặc đều: $E_{\\text{cầu}} = \\frac{k_e Q r}{R^3} = E_{\\text{tấm}} \\Rightarrow r = \\frac{E_{\\text{tấm}} R^3}{k_e Q} = \\frac{451{,}8 \\times 0{,}120^3}{(8{,}988\\times 10^9)(0{,}900\\times 10^{-9})} \\approx 0{,}0965\\,\\text{m} \\lt  0{,}120\\,\\text{m}$."
+        "<strong>Tóm tắt dữ kiện & đổi đơn vị SI:</strong> Quả cầu cách điện bán kính $R = 0{,}120\\,\\text{m}$, tổng điện tích $Q = +0{,}900\\,\\text{nC} = 0{,}900 \\times 10^{-9}\\,\\text{C}$, tâm cách mặt phẳng $h = 0{,}240\\,\\text{m}$; mặt phẳng rộng vô hạn tích điện đều $\\sigma = -8{,}00\\,\\text{nC/m}^2 = -8{,}00 \\times 10^{-9}\\,\\text{C/m}^2$; $\\varepsilon_0 = 8{,}854 \\times 10^{-12}\\,\\text{C}^2/(\\text{N}\\cdot\\text{m}^2)$, $k_e = 8{,}988 \\times 10^9\\,\\text{N}\\cdot\\text{m}^2/\\text{C}^2$.",
+        "<strong>Công thức gốc & xác định phương vị điểm $E = 0$:</strong> Theo định luật Gauss, mặt phẳng tích điện âm tạo điện trường đều hướng <strong>thẳng đứng xuống dưới</strong> có độ lớn $E_{\\text{tấm}} = \\frac{|\\sigma|}{2\\varepsilon_0}$. Bên trong quả cầu tích điện đều ($r < R$), điện trường hướng xuyên tâm ra ngoài với độ lớn $E_{\\text{cầu}} = \\frac{k_e Q r}{R^3}$. Để $\\vec{E}_{\\text{cầu}} + \\vec{E}_{\\text{tấm}} = \\vec{0}$, $\\vec{E}_{\\text{cầu}}$ phải hướng <strong>thẳng đứng lên trên</strong> → điểm cần tìm chỉ có thể nằm trên đường thẳng đứng đi qua tâm và <strong>phía trên tâm quả cầu</strong>.",
+        "<strong>Tính $E_{\\text{tấm}}$ và giải tìm $r$:</strong> $E_{\\text{tấm}} = \\frac{8{,}00 \\times 10^{-9}\\,\\text{C/m}^2}{2(8{,}854 \\times 10^{-12}\\,\\text{C}^2/(\\text{N}\\cdot\\text{m}^2))} = 451{,}8\\,\\text{N/C}$. Từ điều kiện $\\frac{k_e Q r}{R^3} = E_{\\text{tấm}} \\Rightarrow r = \\frac{E_{\\text{tấm}} R^3}{k_e Q}$.",
+        "<strong>Thay số có đơn vị & kiểm tra điều kiện $r < R$:</strong> $r = \\frac{(451{,}8\\,\\text{N/C})(0{,}120\\,\\text{m})^3}{(8{,}988 \\times 10^9\\,\\text{N}\\cdot\\text{m}^2/\\text{C}^2)(0{,}900 \\times 10^{-9}\\,\\text{C})} = \\frac{0{,}7807}{8{,}089} \\approx 0{,}0965\\,\\text{m} = 9{,}65\\,\\text{cm}$. Vì $0{,}0965\\,\\text{m} < R = 0{,}120\\,\\text{m}$ nên điểm này nằm hoàn toàn bên trong quả cầu (cách mặt phẳng $0{,}240 + 0{,}0965 = 0{,}3365\\,\\text{m}$)."
+      ],
+      "figures": [
+        {
+          "src": "assets/figures/ch22-35.svg",
+          "caption": "Quả cầu tích điện dương $+Q$ đặt phía trên mặt phẳng vô hạn $-\\sigma$ và điểm triệt tiêu điện trường $E = 0$ bên trong quả cầu."
+        }
       ]
     },
     {
@@ -47,16 +73,23 @@
       "type": "problem",
       "source": "PH1026 PDF • Ch.22",
       "difficulty": "co-ban",
-      "tags": ["dinh-luat-gauss", "dinh-luat-coulomb"],
+      "tags": [
+        "dinh-luat-gauss",
+        "dinh-luat-coulomb"
+      ],
       "title": "Lực do vỏ cầu tích điện đều tác dụng lên điện tích điểm ở ngoài và trong vỏ",
       "statementVi": "Điện tích âm $-Q$ phân bố đều trên bề mặt một vỏ cầu cách điện mỏng bán kính $R$. Tính độ lớn và hướng của lực mà vỏ cầu tác dụng lên điện tích điểm dương $+q$ đặt ở khoảng cách: <strong>(a)</strong> $r > R$ (bên ngoài vỏ); <strong>(b)</strong> $r \\lt  R$ (bên trong vỏ).",
       "statementEn": "Negative charge -Q is distributed uniformly over the surface of a thin spherical insulating shell with radius R. Calculate the force on a positive point charge q at (a) r > R and (b) r < R.",
       "answer": "(a) $F = \\frac{qQ}{4\\pi\\varepsilon_0 r^2}$, hướng vào tâm vỏ cầu; (b) $F = 0$.",
       "verified": true,
-      "relatedConcepts": ["ch22#symmetric-fields"],
+      "relatedConcepts": [
+        "ch22#symmetric-fields"
+      ],
       "steps": [
-        "<strong>(a) Với $r > R$:</strong> Mặt cầu Gauss bán kính $r$ bao toàn bộ điện tích $-Q$, nên $E = \\frac{Q}{4\\pi\\varepsilon_0 r^2}$ hướng vào tâm. Lực hút lên $+q$ có độ lớn $F = qE = \\frac{qQ}{4\\pi\\varepsilon_0 r^2}$ hướng vào tâm.",
-        "<strong>(b) Với $r \\lt  R$:</strong> Mặt cầu Gauss bán kính $r$ không chứa điện tích nào ($Q_{\\text{enc}} = 0$), nên $E = 0 \\Rightarrow F = 0$."
+        "<strong>Tóm tắt dữ kiện:</strong> Vỏ cầu cách điện mỏng bán kính $R$ mang điện tích âm $-Q$ phân bố đều trên bề mặt; điện tích điểm dương $+q$ đặt cách tâm vỏ cầu một khoảng $r$.",
+        "<strong>Công thức gốc & đối xứng cầu:</strong> Do phân bố điện tích đối xứng cầu hoàn toàn, chọn mặt cầu Gauss đồng tâm bán kính $r$. Điện trường có phương xuyên tâm và độ lớn $E(r)$ không đổi trên mặt Gauss, nên định luật Gauss cho $E(r)\\cdot 4\\pi r^2 = \\frac{Q_{\\text{enc}}}{\\varepsilon_0}$, từ đó suy ra lực $\\vec{F} = q\\vec{E}$.",
+        "<strong>(a) Trường hợp $r > R$ (bên ngoài vỏ cầu):</strong> Mặt cầu Gauss bao trọn toàn bộ vỏ cầu nên $Q_{\\text{enc}} = -Q$. Suy ra $E(r) = \\frac{Q}{4\\pi\\varepsilon_0 r^2}$ (hướng vào tâm vì vỏ mang điện âm). Lực tĩnh điện tác dụng lên $+q$ có độ lớn $F = qE = \\frac{qQ}{4\\pi\\varepsilon_0 r^2}$ và <strong>hướng vào tâm vỏ cầu</strong> (lực hút).",
+        "<strong>(b) Trường hợp $r \\lt R$ (bên trong vỏ cầu):</strong> Mặt cầu Gauss nằm hoàn toàn trong phần rỗng nên không chứa điện tích nào ($Q_{\\text{enc}} = 0$). Suy ra $E(r) = 0$ tại mọi điểm bên trong vỏ, do đó lực tác dụng lên $+q$ bằng $F = qE = 0$."
       ]
     },
     {
@@ -65,18 +98,30 @@
       "type": "problem",
       "source": "PH1026 PDF • Ch.22",
       "difficulty": "trung-binh",
-      "tags": ["dinh-luat-gauss", "can-bang-tinh-dien"],
+      "tags": [
+        "dinh-luat-gauss",
+        "can-bang-tinh-dien"
+      ],
       "title": "Hai vỏ cầu dẫn đồng tâm mang điện +2q và +4q",
       "statementVi": "Một vỏ cầu dẫn nhỏ có bán kính trong $a$, ngoài $b$ đồng tâm với một vỏ cầu dẫn lớn có bán kính trong $c$, ngoài $d$. Vỏ trong mang tổng điện tích $+2q$, vỏ ngoài mang tổng điện tích $+4q$. <strong>(a)</strong> Tính điện trường $\\vec{E}(r)$ trong 5 miền: (i) $r\\lt a$; (ii) $a\\lt r\\lt b$; (iii) $b\\lt r\\lt c$; (iv) $c\\lt r\\lt d$; (v) $r>d$. <strong>(b)</strong> Tìm điện tích trên 4 bề mặt (mặt trong/ngoài vỏ nhỏ; mặt trong/ngoài vỏ lớn).",
       "statementEn": "A small conducting spherical shell (inner radius a, outer b) is concentric with a larger conducting spherical shell (inner c, outer d). Inner shell has +2q, outer has +4q. (a) Calculate E(r) in all 5 regions. (b) Find charge on each of the 4 surfaces.",
       "answer": "(a) $E=0$ với $r\\lt a$, $a\\lt r\\lt b$, $c\\lt r\\lt d$; $E = \\frac{2q}{4\\pi\\varepsilon_0 r^2}$ với $b\\lt r\\lt c$; $E = \\frac{6q}{4\\pi\\varepsilon_0 r^2}$ với $r>d$. (b) Các bề mặt lần lượt: $0$, $+2q$, $-2q$, $+6q$.",
       "verified": true,
-      "relatedConcepts": ["ch22#gauss-law", "ch22#conductors-equilibrium"],
+      "relatedConcepts": [
+        "ch22#gauss-law",
+        "ch22#conductors-equilibrium"
+      ],
       "steps": [
-        "<strong>(a)</strong> Trong miền (i) $r\\lt a$: $Q_{\\text{enc}}=0 \\Rightarrow E=0$. Trong hai lớp kim loại (ii) $a\\lt r\\lt b$ và (iv) $c\\lt r\\lt d$: vật dẫn cân bằng tĩnh điện nên $E = 0$.",
-        "Miền (iii) $b\\lt r\\lt c$: $Q_{\\text{enc}} = +2q \\Rightarrow E = \\frac{2q}{4\\pi\\varepsilon_0 r^2}$ (hướng ra ngoài). Miền (v) $r>d$: $Q_{\\text{enc}} = +2q + 4q = +6q \\Rightarrow E = \\frac{6q}{4\\pi\\varepsilon_0 r^2}$ (hướng ra ngoài).",
-        "<strong>(b)</strong> Mặt trong vỏ nhỏ ($r=a$): $0$ (vì $r\\lt a$ không có điện tích) → Mặt ngoài vỏ nhỏ ($r=b$): $+2q$.",
-        "Đặt mặt Gauss nằm trong kim loại vỏ lớn ($c\\lt r\\lt d$), có $E=0 \\Rightarrow Q_{\\text{enc}} = 2q + q_{\\text{trong lớn}} = 0 \\Rightarrow q_{\\text{trong lớn}} = -2q$. Do tổng điện tích vỏ lớn là $+4q$, mặt ngoài vỏ lớn mang $+4q - (-2q) = +6q$."
+        "<strong>Tóm tắt dữ kiện:</strong> Hai vỏ cầu dẫn đồng tâm: vỏ nhỏ ($a < r < b$) mang tổng điện tích $+2q$; vỏ lớn ($c < r < d$) mang tổng điện tích $+4q$. Cả hai ở trạng thái cân bằng tĩnh điện.",
+        "<strong>Công thức gốc & tính chất vật dẫn:</strong> Áp dụng định luật Gauss cho mặt cầu đồng tâm bán kính $r$: $E(r) = \\frac{Q_{\\text{enc}}}{4\\pi\\varepsilon_0 r^2}$ (hướng xuyên tâm ra ngoài nếu $Q_{\\text{enc}} > 0$). Bên trong phần kim loại của vật dẫn cân bằng tĩnh điện luôn có $\\vec{E} = \\vec{0}$, nên mọi mặt Gauss nằm trong kim loại đều phải có $Q_{\\text{enc}} = 0$.",
+        "<strong>(a) Tính điện trường $E(r)$ trong 5 miền:</strong><br>• (i) $r \\lt a$: không có điện tích bên trong ($Q_{\\text{enc}} = 0$) $\\Rightarrow E = 0$.<br>• (ii) $a \\lt r \\lt b$ (trong kim loại vỏ nhỏ): $E = 0$.<br>• (iii) $b \\lt r \\lt c$: bao trọn vỏ nhỏ ($Q_{\\text{enc}} = +2q$) $\\Rightarrow E = \\frac{2q}{4\\pi\\varepsilon_0 r^2}$ (hướng ra ngoài).<br>• (iv) $c \\lt r \\lt d$ (trong kim loại vỏ lớn): $E = 0$.<br>• (v) $r > d$: bao cả hai vỏ ($Q_{\\text{enc}} = +2q + 4q = +6q$) $\\Rightarrow E = \\frac{6q}{4\\pi\\varepsilon_0 r^2}$ (hướng ra ngoài).",
+        "<strong>(b) Xác định điện tích trên 4 bề mặt:</strong><br>• Mặt trong vỏ nhỏ ($r = a$): đặt mặt Gauss trong kim loại ($a < r < b$) có $Q_{\\text{enc}} = q_a = 0 \\Rightarrow q_a = 0$.<br>• Mặt ngoài vỏ nhỏ ($r = b$): bảo toàn điện tích vỏ nhỏ $\\Rightarrow q_b = +2q - 0 = +2q$.<br>• Mặt trong vỏ lớn ($r = c$): đặt mặt Gauss trong kim loại ($c < r < d$) có $Q_{\\text{enc}} = +2q + q_c = 0 \\Rightarrow q_c = -2q$.<br>• Mặt ngoài vỏ lớn ($r = d$): bảo toàn điện tích vỏ lớn $\\Rightarrow q_d = +4q - q_c = +4q - (-2q) = +6q$."
+      ],
+      "figures": [
+        {
+          "src": "assets/figures/ch22-39-pdf.png",
+          "caption": "Hình gốc PDF bài 22.39(45): hai vỏ cầu dẫn đồng tâm có bán kính trong/ngoài lần lượt là $a, b$ và $c, d$."
+        }
       ]
     },
     {
@@ -85,18 +130,30 @@
       "type": "problem",
       "source": "PH1026 PDF • Ch.22",
       "difficulty": "trung-binh",
-      "tags": ["dinh-luat-gauss", "can-bang-tinh-dien"],
+      "tags": [
+        "dinh-luat-gauss",
+        "can-bang-tinh-dien"
+      ],
       "title": "Cáp đồng trục có lõi mang mật độ dài +α và vỏ ngoài trung hòa",
       "statementVi": "Một cáp đồng trục dài gồm lõi trụ dẫn bán kính $a$ và vỏ trụ dẫn đồng trục bán kính trong $b$, ngoài $c$. Vỏ ngoài đặt trên giá cách điện và trung hòa điện; lõi trong mang mật độ điện tích dài $+\\alpha$. Tính điện trường <strong>(a)</strong> giữa hai trụ ($a\\lt r\\lt b$) và <strong>(b)</strong> ngoài vỏ ($r>c$). <strong>(c)</strong> Mô tả đồ thị $E(r)$ từ $0$ đến $2c$. <strong>(d)</strong> Tìm mật độ điện tích dài trên mặt trong và mặt ngoài vỏ trụ.",
       "statementEn": "A long coaxial cable has inner cylinder radius a (charge per length +alpha) and outer shell inner radius b, outer c (zero net charge). Find E for (a) a<r<b and (b) r>c. (c) Graph E(r). (d) Find charge per length on inner and outer surfaces of outer cylinder.",
       "answer": "(a) $E = \\frac{\\alpha}{2\\pi\\varepsilon_0 r}$; (b) $E = \\frac{\\alpha}{2\\pi\\varepsilon_0 r}$; (d) Mặt trong vỏ: $-\\alpha$, mặt ngoài vỏ: $+\\alpha$.",
       "verified": true,
-      "relatedConcepts": ["ch22#symmetric-fields", "ch22#conductors-equilibrium"],
+      "relatedConcepts": [
+        "ch22#symmetric-fields",
+        "ch22#conductors-equilibrium"
+      ],
       "steps": [
-        "Chọn mặt trụ Gauss đồng trục bán kính $r$, chiều dài $L$: $E(2\\pi r L) = Q_{\\text{enc}}/\\varepsilon_0$.",
-        "<strong>(a)</strong> Với $a\\lt r\\lt b$: $Q_{\\text{enc}} = +\\alpha L \\Rightarrow E = \\frac{\\alpha}{2\\pi\\varepsilon_0 r}$ (hướng xuyên tâm ra ngoài).",
-        "<strong>(b)</strong> Với $r>c$: vỏ ngoài trung hòa nên $Q_{\\text{enc}} = +\\alpha L + 0 = +\\alpha L \\Rightarrow E = \\frac{\\alpha}{2\\pi\\varepsilon_0 r}$. Trong hai vùng kim loại ($r\\lt a$ và $b\\lt r\\lt c$), $E = 0$.",
-        "<strong>(d)</strong> Để $E=0$ trong vùng $b\\lt r\\lt c$, mặt trong vỏ cảm ứng mật độ $-\\alpha$. Vì vỏ trung hòa nên mặt ngoài mang $+\\alpha$."
+        "<strong>Tóm tắt dữ kiện:</strong> Cáp đồng trục rất dài gồm lõi trụ dẫn bán kính $a$ mang mật độ dài $+\\alpha$, và vỏ trụ dẫn đồng trục bán kính trong $b$, ngoài $c$, trung hòa điện (tổng mật độ dài bằng $0$).",
+        "<strong>Công thức gốc & đối xứng trụ:</strong> Chọn mặt trụ Gauss đồng trục bán kính $r$, chiều dài $L$. Do đối xứng trụ, $\\vec{E}$ hướng xuyên tâm vuông góc trục trụ, thông lượng qua hai đáy bằng 0, chỉ còn qua mặt xung quanh: $\\Phi_E = E(r)(2\\pi r L) = \\frac{Q_{\\text{enc}}}{\\varepsilon_0} \\Rightarrow E(r) = \\frac{Q_{\\text{enc}}}{2\\pi\\varepsilon_0 r L}$.",
+        "<strong>(a)–(b) Tính $E(r)$ giữa hai trụ và ngoài vỏ:</strong><br>• Miền $a \\lt r \\lt b$: mặt Gauss chỉ bao lõi nên $Q_{\\text{enc}} = +\\alpha L \\Rightarrow E(r) = \\frac{\\alpha}{2\\pi\\varepsilon_0 r}$ (hướng xuyên tâm ra ngoài).<br>• Miền $r > c$: vỏ ngoài trung hòa nên tổng điện tích bao bởi mặt Gauss vẫn là $Q_{\\text{enc}} = +\\alpha L + 0 = +\\alpha L \\Rightarrow E(r) = \\frac{\\alpha}{2\\pi\\varepsilon_0 r}$.",
+        "<strong>(c)–(d) Đồ thị $E(r)$ và mật độ điện tích cảm ứng trên vỏ:</strong> Trong lõi ($r \\lt a$) và trong thành vỏ kim loại ($b \\lt r \\lt c$), $E = 0$ (đồ thị giảm theo $1/r$ ở $a \\lt r \\lt b$, nhảy về 0 trong $b \\lt r \\lt c$, rồi lại giảm theo $1/r$ khi $r > c$). Để $Q_{\\text{enc}} = 0$ khi $b \\lt r \\lt c$, mặt trong vỏ ($r = b$) phải mang mật độ cảm ứng $\\lambda_{\\text{trong}} = -\\alpha$; vì tổng điện tích vỏ bằng $0$, mặt ngoài vỏ ($r = c$) mang mật độ $\\lambda_{\\text{ngoài}} = +\\alpha$."
+      ],
+      "figures": [
+        {
+          "src": "assets/figures/ch22-45.svg",
+          "caption": "Mặt cắt ngang cáp đồng trục (trái) và đồ thị cường độ điện trường $E(r)$ từ $0$ đến $2c$ (phải)."
+        }
       ]
     },
     {
@@ -105,16 +162,30 @@
       "type": "problem",
       "source": "PH1026 PDF • Ch.22",
       "difficulty": "trung-binh",
-      "tags": ["dinh-luat-gauss", "can-bang-tinh-dien"],
+      "tags": [
+        "dinh-luat-gauss",
+        "can-bang-tinh-dien"
+      ],
       "title": "Ống dẫn rỗng mang mật độ −α bọc dây dẫn trục mang +α",
       "statementVi": "Một ống kim loại rỗng rất dài bán kính trong $a$, ngoài $b$ mang mật độ điện tích dài $-\\alpha$. Dọc trục ống có một dây mang mật độ dài $+\\alpha$. <strong>(a)</strong> Tính $E(r)$ với (i) $r\\lt a$; (ii) $a\\lt r\\lt b$; (iii) $r>b$. <strong>(b)</strong> Tìm mật độ điện tích dài trên mặt trong và mặt ngoài của ống.",
       "statementEn": "A very long conducting tube (inner a, outer b) carries -alpha per unit length; an axial line carries +alpha. (a) Calculate E(r) for r<a, a<r<b, r>b. (b) Charge per unit length on inner and outer surfaces.",
       "answer": "(a) $r\\lt a: E = \\frac{\\alpha}{2\\pi\\varepsilon_0 r}$; $a\\lt r\\lt b: E = 0$; $r>b: E = 0$. (b) Mặt trong: $-\\alpha$; mặt ngoài: $0$.",
       "verified": true,
-      "relatedConcepts": ["ch22#symmetric-fields", "ch22#conductors-equilibrium"],
+      "relatedConcepts": [
+        "ch22#symmetric-fields",
+        "ch22#conductors-equilibrium"
+      ],
       "steps": [
-        "<strong>(a)</strong> Với $r\\lt a$: $Q_{\\text{enc}} = +\\alpha L \\Rightarrow E = \\frac{\\alpha}{2\\pi\\varepsilon_0 r}$. Trong kim loại ($a\\lt r\\lt b$): $E = 0$. Ngoài ống ($r>b$): $Q_{\\text{enc}} = (+\\alpha - \\alpha)L = 0 \\Rightarrow E = 0$ (hiệu ứng chắn tĩnh điện hoàn toàn!).",
-        "<strong>(b)</strong> Để $Q_{\\text{enc}} = 0$ khi $a\\lt r\\lt b$, toàn bộ $-\\alpha$ tập trung ở mặt trong ($r=a$), còn mặt ngoài ($r=b$) mang mật độ $0$."
+        "<strong>Tóm tắt dữ kiện:</strong> Ống kim loại rỗng rất dài bán kính trong $a$, ngoài $b$, mang mật độ điện tích dài $-\\alpha$; dây mảnh đặt dọc trục ống mang mật độ dài $+\\alpha$.",
+        "<strong>Công thức gốc:</strong> Chọn mặt trụ Gauss đồng trục bán kính $r$, chiều dài $L$: $E(r)(2\\pi r L) = \\frac{Q_{\\text{enc}}}{\\varepsilon_0} \\Rightarrow E(r) = \\frac{Q_{\\text{enc}}}{2\\pi\\varepsilon_0 r L}$.",
+        "<strong>(a) Tính $E(r)$ trong 3 miền:</strong><br>• (i) $r \\lt a$: chỉ bao dây trục ($Q_{\\text{enc}} = +\\alpha L$) $\\Rightarrow E(r) = \\frac{\\alpha}{2\\pi\\varepsilon_0 r}$ (hướng ra ngoài).<br>• (ii) $a \\lt r \\lt b$: nằm bên trong kim loại cân bằng tĩnh điện $\\Rightarrow E = 0$.<br>• (iii) $r > b$: bao cả dây trục và ống nên $Q_{\\text{enc}} = (+\\alpha - \\alpha)L = 0 \\Rightarrow E = 0$ (hiệu ứng chắn tĩnh điện hoàn toàn, nguyên lý cáp đồng trục chống nhiễu).",
+        "<strong>(b) Mật độ điện tích trên hai mặt của ống:</strong> Đặt mặt trụ Gauss trong kim loại ($a \\lt r \\lt b$), điều kiện $E = 0 \\Rightarrow Q_{\\text{enc}} = (\\alpha + \\lambda_{\\text{trong}})L = 0 \\Rightarrow \\lambda_{\\text{trong}} = -\\alpha$. Vì tổng mật độ của ống là $-\\alpha$, suy ra mặt ngoài ống có mật độ $\\lambda_{\\text{ngoài}} = (-\\alpha) - (-\\alpha) = 0$."
+      ],
+      "figures": [
+        {
+          "src": "assets/figures/ch22-47.svg",
+          "caption": "Mặt cắt ống dẫn rỗng mang $-\\alpha$ bọc dây trục $+\\alpha$: điện trường bị chắn hoàn toàn ở miền $r > b$."
+        }
       ]
     },
     {
@@ -123,17 +194,29 @@
       "type": "problem",
       "source": "PH1026 PDF • Ch.22",
       "difficulty": "trung-binh",
-      "tags": ["dinh-luat-gauss", "can-bang-tinh-dien"],
+      "tags": [
+        "dinh-luat-gauss",
+        "can-bang-tinh-dien"
+      ],
       "title": "Mô hình nguyên tử Thomson (2 electron trong quả cầu tích điện +2e)",
       "statementVi": "Trong mô hình nguyên tử Thomson, xét nguyên tử gồm 2 electron (mỗi hạt $-e$) nhúng trong quả cầu tích điện dương đều $+2e$ bán kính $R$. Ở trạng thái cân bằng, mỗi electron nằm cách tâm quả cầu một đoạn $d$ về hai phía đối xứng nhau. Tìm khoảng cách $d$ theo $R$.",
       "statementEn": "In Thomson's model, two electrons (-e each) are embedded in a uniformly charged sphere of +2e and radius R. In equilibrium, each electron is distance d from the center. Find d in terms of R.",
       "answer": "$d = \\frac{R}{2}$.",
       "verified": true,
-      "relatedConcepts": ["ch22#symmetric-fields"],
+      "relatedConcepts": [
+        "ch22#symmetric-fields"
+      ],
       "steps": [
-        "Quả cầu dương $+2e$ gây ra lực hút hướng vào tâm lên mỗi electron tại khoảng cách $d$: $$F_{\\text{hút}} = e \\cdot E_{\\text{cầu}}(d) = e \\cdot \\frac{k_e (2e) d}{R^3} = \\frac{2 k_e e^2 d}{R^3}$$",
-        "Electron còn lại cách đoạn $2d$ gây ra lực đẩy hướng ra ngoài: $$F_{\\text{đẩy}} = \\frac{k_e e^2}{(2d)^2} = \\frac{k_e e^2}{4d^2}$$",
-        "Điều kiện cân bằng $F_{\\text{hút}} = F_{\\text{đẩy}} \\Rightarrow \\frac{2d}{R^3} = \\frac{1}{4d^2} \\Rightarrow d^3 = \\frac{R^3}{8} \\Rightarrow d = \\frac{R}{2}$."
+        "<strong>Tóm tắt dữ kiện:</strong> Quả cầu tích điện dương đều bán kính $R$, tổng điện tích $Q = +2e$; hai electron (mỗi hạt mang điện $-e$) nằm đối xứng hai bên tâm, mỗi hạt cách tâm một khoảng $d$ (khoảng cách giữa hai electron là $2d$).",
+        "<strong>Công thức gốc & lý do chọn:</strong> Theo định luật Gauss, điện trường bên trong quả cầu tích điện đều tại khoảng cách $r = d < R$ là $E_{\\text{cầu}}(d) = \\frac{k_e Q d}{R^3} = \\frac{2 k_e e d}{R^3}$ hướng ra ngoài. Do đó quả cầu hút mỗi electron về tâm, còn electron kia đẩy nó ra ngoài theo định luật Coulomb.",
+        "<strong>Biến đổi phương trình cân bằng lực cho một electron:</strong><br>• Lực hút về tâm do quả cầu dương: $F_{\\text{hút}} = e E_{\\text{cầu}}(d) = \\frac{2 k_e e^2 d}{R^3}$.<br>• Lực đẩy ra ngoài do electron thứ hai cách $2d$: $F_{\\text{đẩy}} = \\frac{k_e e^2}{(2d)^2} = \\frac{k_e e^2}{4d^2}$.",
+        "<strong>Giải phương trình tìm $d$ theo $R$:</strong> Ở trạng thái cân bằng $F_{\\text{hút}} = F_{\\text{đẩy}} \\Rightarrow \\frac{2 k_e e^2 d}{R^3} = \\frac{k_e e^2}{4d^2}$. Rút gọn $k_e e^2$ hai vế: $8 d^3 = R^3 \\Rightarrow d^3 = \\frac{R^3}{8} \\Rightarrow d = \\frac{R}{2}$."
+      ],
+      "figures": [
+        {
+          "src": "assets/figures/ch22-51-pdf.png",
+          "caption": "Hình gốc PDF bài 22.51(53): mô hình nguyên tử Thomson gồm quả cầu $+2e$ bán kính $R$ và hai electron $-e$ cách tâm đoạn $d$."
+        }
       ]
     },
     {
@@ -142,18 +225,29 @@
       "type": "problem",
       "source": "PH1026 PDF • Ch.22",
       "difficulty": "nang-cao",
-      "tags": ["dinh-luat-gauss", "phan-bo-lien-tuc"],
+      "tags": [
+        "dinh-luat-gauss",
+        "phan-bo-lien-tuc"
+      ],
       "title": "Tấm cách điện dày 2d có mật độ khối không đều ρ(x) = ρ₀(x/d)²",
       "statementVi": "Một tấm cách điện vô hạn theo phương $y, z$ có bề dày $2d$ giới hạn bởi $x = -d$ và $x = +d$. Mật độ điện tích khối thay đổi theo $\\rho(x) = \\rho_0 (x/d)^2$ ($\\rho_0 > 0$). <strong>(a)</strong> Giải thích vì sao $E = 0$ tại mặt phẳng tâm $x = 0$. <strong>(b)</strong> Dùng định luật Gauss tìm $\\vec{E}$ tại mọi điểm trong không gian.",
       "statementEn": "An insulating slab of thickness 2d (-d <= x <= d) has charge density rho(x) = rho0 (x/d)^2. (a) Explain why E = 0 at x = 0. (b) Using Gauss's law, find E everywhere.",
       "answer": "(b) Trong tấm ($|x| \\le d$): $E = \\frac{\\rho_0 |x|^3}{3\\varepsilon_0 d^2}$ (hướng ra xa mặt $x=0$); Ngoài tấm ($|x| \\ge d$): $E = \\frac{\\rho_0 d}{3\\varepsilon_0}$ (đều, hướng ra xa tấm).",
       "verified": true,
-      "relatedConcepts": ["ch22#gauss-law"],
+      "relatedConcepts": [
+        "ch22#gauss-law"
+      ],
       "steps": [
-        "<strong>(a)</strong> Vì $\\rho(-x) = \\rho(x)$ đối xứng gương qua mặt phẳng $x = 0$, điện trường tại $x=0$ do hai nửa $x>0$ và $x\\lt 0$ gây ra bằng nhau và ngược chiều nên triệt tiêu ($E(0) = 0$).",
-        "<strong>(b)</strong> Chọn hình hộp Gauss tiết diện $A$, một đáy ở $x = 0$ (nơi $E=0$) và đáy kia ở $x > 0$. Thông lượng $\\Phi_E = E(x) A$.",
-        "Với $0 \\le x \\le d$: $Q_{\\text{enc}} = A\\int_0^x \\rho_0\\frac{x'^2}{d^2}\\,dx' = \\frac{\\rho_0 A x^3}{3d^2} \\Rightarrow E(x) = \\frac{\\rho_0 x^3}{3\\varepsilon_0 d^2}$ (hướng $+\\hat{i}$ với $x>0$, $-\\hat{i}$ với $x\\lt 0$).",
-        "Với $|x| \\ge d$: tích phân chỉ lấy từ $0$ đến $d$: $Q_{\\text{enc}} = \\frac{\\rho_0 A d}{3} \\Rightarrow E = \\frac{\\rho_0 d}{3\\varepsilon_0}$ (không đổi)."
+        "<strong>Tóm tắt dữ kiện:</strong> Tấm cách điện vô hạn theo $y, z$, giới hạn bởi $-d \\le x \\le +d$; mật độ điện tích khối không đều $\\rho(x) = \\rho_0 (x/d)^2$ với $\\rho_0 > 0$.",
+        "<strong>(a) Giải thích $E(0) = 0$ bằng đối xứng:</strong> Vì $\\rho(-x) = \\rho_0(-x/d)^2 = \\rho(x)$ là hàm chẵn, phân bố điện tích hoàn toàn đối xứng gương qua mặt phẳng $x = 0$. Điện trường tại $x = 0$ do nửa $x > 0$ và nửa $x \\lt 0$ gây ra có độ lớn bằng nhau nhưng ngược chiều nhau nên triệt tiêu: $\\vec{E}(0) = \\vec{0}$.",
+        "<strong>(b) Chọn mặt Gauss & tính $E(x)$ trong tấm ($0 \\le x \\le d$):</strong> Chọn hình hộp chữ nhật Gauss tiết diện $A$ song song mặt $yz$, một đáy nằm tại $x = 0$ (nơi $E = 0$) và đáy kia tại $x > 0$. Thông lượng chỉ qua đáy tại $x$: $\\Phi_E = E_x(x) A$. Điện tích chứa trong hộp: $Q_{\\text{enc}} = \\int_0^x \\rho(x') A\\,dx' = A\\rho_0 \\int_0^x \\frac{x'^2}{d^2}\\,dx' = \\frac{\\rho_0 A x^3}{3d^2}$. Theo định luật Gauss: $E_x(x) A = \\frac{Q_{\\text{enc}}}{\\varepsilon_0} \\Rightarrow E_x(x) = \\frac{\\rho_0 x^3}{3\\varepsilon_0 d^2}$ (với mọi $|x| \\le d$, độ lớn $E = \\frac{\\rho_0 |x|^3}{3\\varepsilon_0 d^2}$, hướng ra xa mặt phẳng $x = 0$).",
+        "<strong>Tính $E(x)$ ngoài tấm ($|x| \\ge d$):</strong> Khi đáy hộp nằm ngoài tấm ($x \\ge d$), điện tích chỉ tồn tại trên $[0, d]$ nên $Q_{\\text{enc}} = A\\rho_0 \\int_0^d \\frac{x'^2}{d^2}\\,dx' = \\frac{\\rho_0 A d}{3}$. Suy ra $E = \\frac{\\rho_0 d}{3\\varepsilon_0}$ (điện trường đều, không phụ thuộc $x$, hướng $+x$ khi $x \\ge d$ và $-x$ khi $x \\le -d$)."
+      ],
+      "figures": [
+        {
+          "src": "assets/figures/ch22-55.svg",
+          "caption": "Tấm cách điện dày $2d$ với mật độ $\\rho(x) = \\rho_0(x/d)^2$ và đồ thị thành phần điện trường $E_x(x)$."
+        }
       ]
     },
     {
@@ -162,18 +256,30 @@
       "type": "problem",
       "source": "PH1026 PDF • Ch.22",
       "difficulty": "nang-cao",
-      "tags": ["dinh-luat-gauss", "phan-bo-lien-tuc"],
+      "tags": [
+        "dinh-luat-gauss",
+        "phan-bo-lien-tuc"
+      ],
       "title": "Quả cầu đối xứng cầu có mật độ không đều ρ(r) = ρ₀(1 − r/R)",
       "statementVi": "Một phân bố điện tích đối xứng cầu có mật độ $\\rho(r) = \\rho_0(1 - r/R)$ với $r \\le R$ và $\\rho(r) = 0$ với $r \\ge R$, trong đó $\\rho_0 = 3Q/(\\pi R^3)$. <strong>(a)</strong> Chứng minh tổng điện tích bằng $Q$. <strong>(b)</strong> Chứng minh khi $r \\ge R$ điện trường giống điện tích điểm $Q$. <strong>(c)</strong> Tìm $E(r)$ khi $r \\le R$. <strong>(e)</strong> Tìm vị trí $r$ tại đó $E$ đạt cực đại và tính $E_{\\max}$.",
       "statementEn": "Spherically symmetric charge density rho(r) = rho0(1 - r/R) for r <= R with rho0 = 3Q/(pi R^3). (a) Show total charge is Q. (b) Show E for r >= R equals point charge Q. (c) Find E for r <= R. (e) Find r where E is maximum and E_max.",
       "answer": "(c) $E(r) = \\frac{Q}{\\pi\\varepsilon_0 R^3}\\left(r - \\frac{3r^2}{4R}\\right)$; (e) $E_{\\max} = \\frac{Q}{3\\pi\\varepsilon_0 R^2}$ đạt tại $r = \\frac{2}{3}R$.",
       "verified": true,
-      "relatedConcepts": ["ch22#gauss-law"],
+      "relatedConcepts": [
+        "ch22#gauss-law"
+      ],
       "steps": [
-        "<strong>(a)</strong> $Q_{\\text{tot}} = \\int_0^R \\rho_0\\left(1 - \\frac{r}{R}\\right)4\\pi r^2\\,dr = 4\\pi\\rho_0\\left(\\frac{R^3}{3} - \\frac{R^3}{4}\\right) = \\frac{\\pi\\rho_0 R^3}{3} = Q$.",
-        "<strong>(b)</strong> Với $r \\ge R$, mặt cầu Gauss bao trọn tổng điện tích $Q \\Rightarrow E(r) = \\frac{Q}{4\\pi\\varepsilon_0 r^2}$.",
-        "<strong>(c)</strong> Với $r \\le R$: $Q_{\\text{enc}}(r) = 4\\pi\\rho_0\\left(\\frac{r^3}{3} - \\frac{r^4}{4R}\\right) = \\frac{12Q}{R^3}\\left(\\frac{r^3}{3} - \\frac{r^4}{4R}\\right) = Q\\left(\\frac{4r^3}{R^3} - \\frac{3r^4}{R^4}\\right)$. Chia cho $4\\pi\\varepsilon_0 r^2$: $$E(r) = \\frac{Q}{\\pi\\varepsilon_0 R^3}\\left(r - \\frac{3r^2}{4R}\\right)$$",
-        "<strong>(e)</strong> Lấy đạo hàm $\\frac{dE}{dr} = 0 \\Rightarrow 1 - \\frac{3r}{2R} = 0 \\Rightarrow r = \\frac{2}{3}R$. Thay vào được $E_{\\max} = \\frac{Q}{3\\pi\\varepsilon_0 R^2}$."
+        "<strong>Tóm tắt dữ kiện:</strong> Phân bố đối xứng cầu có $\\rho(r) = \\rho_0(1 - r/R)$ với $r \\le R$ và $\\rho(r) = 0$ với $r \\ge R$, trong đó $\\rho_0 = \\frac{3Q}{\\pi R^3}$.",
+        "<strong>(a) Chứng minh tổng điện tích bằng $Q$:</strong> Chia quả cầu thành các lớp cầu mỏng bán kính $r$, bề dày $dr$ có thể tích $dV = 4\\pi r^2\\,dr$: $Q_{\\text{tot}} = \\int_0^R \\rho_0\\left(1 - \\frac{r}{R}\\right) 4\\pi r^2\\,dr = 4\\pi\\rho_0 \\left[\\frac{r^3}{3} - \\frac{r^4}{4R}\\right]_0^R = 4\\pi\\rho_0\\left(\\frac{R^3}{3} - \\frac{R^3}{4}\\right) = \\frac{\\pi\\rho_0 R^3}{3}$. Thay $\\rho_0 = \\frac{3Q}{\\pi R^3}$ thu đúng $Q_{\\text{tot}} = Q$.",
+        "<strong>(b) Chứng minh điện trường bên ngoài ($r \\ge R$):</strong> Chọn mặt cầu Gauss bán kính $r \\ge R$, điện tích chứa bên trong đúng bằng tổng điện tích $Q$. Theo định luật Gauss: $E(r)(4\\pi r^2) = \\frac{Q}{\\varepsilon_0} \\Rightarrow E(r) = \\frac{Q}{4\\pi\\varepsilon_0 r^2}$, hoàn toàn giống điện trường của điện tích điểm $Q$ đặt tại tâm.",
+        "<strong>(c) Tìm điện trường bên trong ($r \\le R$):</strong> Điện tích chứa trong mặt cầu Gauss bán kính $r \\le R$: $Q_{\\text{enc}}(r) = 4\\pi\\rho_0\\left(\\frac{r^3}{3} - \\frac{r^4}{4R}\\right) = 4\\pi\\left(\\frac{3Q}{\\pi R^3}\\right)\\left(\\frac{r^3}{3} - \\frac{r^4}{4R}\\right) = Q\\left(\\frac{4r^3}{R^3} - \\frac{3r^4}{R^4}\\right)$. Áp dụng định luật Gauss $E(r) = \\frac{Q_{\\text{enc}}(r)}{4\\pi\\varepsilon_0 r^2} = \\frac{Q}{\\pi\\varepsilon_0 R^3}\\left(r - \\frac{3r^2}{4R}\\right)$.",
+        "<strong>(e) Tìm cực đại của $E(r)$:</strong> Trên miền $0 \\le r \\le R$, lấy đạo hàm $\\frac{dE}{dr} = \\frac{Q}{\\pi\\varepsilon_0 R^3}\\left(1 - \\frac{3r}{2R}\\right) = 0 \\Rightarrow r = \\frac{2}{3}R$ (nằm trong quả cầu). Thay $r = \\frac{2}{3}R$ vào biểu thức câu (c): $E_{\\max} = \\frac{Q}{\\pi\\varepsilon_0 R^3}\\left(\\frac{2}{3}R - \\frac{3}{4R}\\cdot\\frac{4}{9}R^2\\right) = \\frac{Q}{\\pi\\varepsilon_0 R^2}\\left(\\frac{2}{3} - \\frac{1}{3}\\right) = \\frac{Q}{3\\pi\\varepsilon_0 R^2}$."
+      ],
+      "figures": [
+        {
+          "src": "assets/figures/ch22-57.svg",
+          "caption": "Đồ thị mật độ điện tích $\\rho(r) = \\rho_0(1 - r/R)$ và cường độ điện trường $E(r)$ đạt cực đại tại $r = \\frac{2}{3}R$."
+        }
       ]
     },
     {
@@ -182,17 +288,29 @@
       "type": "problem",
       "source": "PH1026 PDF • Ch.22",
       "difficulty": "nang-cao",
-      "tags": ["dinh-luat-gauss", "nguyen-ly-chong-chat"],
+      "tags": [
+        "dinh-luat-gauss",
+        "nguyen-ly-chong-chat"
+      ],
       "title": "Điện trường đều bên trong hốc cầu rỗng lệch tâm của quả cầu cách điện",
       "statementVi": "<strong>(a)</strong> Một quả cầu cách điện bán kính $a$, mật độ đều $\\rho$ có tâm đặt tại $\\vec{r} = \\vec{b}$. Chứng minh điện trường bên trong quả cầu là $\\vec{E} = \\frac{\\rho(\\vec{r} - \\vec{b})}{3\\varepsilon_0}$. <strong>(b)</strong> Một quả cầu cách điện bán kính $R$ mật độ đều $\\rho$ bị khoét một lỗ cầu rỗng bán kính $a$ có tâm cách tâm quả cầu lớn đoạn $\\vec{b}$ ($a \\lt  b \\lt  R$). Dùng nguyên lý chồng chất chứng minh điện trường bên trong lỗ rỗng là điện trường đều và tìm biểu thức của nó.",
       "statementEn": "(a) Show E inside a uniformly charged sphere centered at b is rho(r - b)/(3 eps0). (b) A sphere of radius R has a spherical hole of radius a centered at b. Find E inside the hole and show it is uniform.",
       "answer": "(b) $\\vec{E}_{\\text{hốc}} = \\frac{\\rho\\vec{b}}{3\\varepsilon_0}$ (điện trường đều, cùng hướng vectơ $\\vec{b}$ từ tâm cầu lớn tới tâm hốc).",
       "verified": true,
-      "relatedConcepts": ["ch22#symmetric-fields"],
+      "relatedConcepts": [
+        "ch22#symmetric-fields"
+      ],
       "steps": [
-        "<strong>(a)</strong> Theo định luật Gauss, bên trong quả cầu đều tâm $O$, $\\vec{E} = \\frac{\\rho\\vec{r}}{3\\varepsilon_0}$. Khi dời tâm đến $\\vec{b}$, vectơ vị trí tương đối so với tâm cầu là $\\vec{r}' = \\vec{r} - \\vec{b} \\Rightarrow \\vec{E} = \\frac{\\rho(\\vec{r} - \\vec{b})}{3\\varepsilon_0}$.",
-        "<strong>(b)</strong> Coi vật có hốc rỗng là chồng chất của: (1) quả cầu đặc nguyên vẹn bán kính $R$, tâm $O$, mật độ $+\\rho$; và (2) quả cầu nhỏ lấp đầy hốc bán kính $a$, tâm $\\vec{b}$, mật độ $-\\rho$.",
-        "Tại điểm $\\vec{r}$ bất kỳ trong hốc: $$\\vec{E} = \\frac{+\\rho\\vec{r}}{3\\varepsilon_0} + \\frac{-\\rho(\\vec{r} - \\vec{b})}{3\\varepsilon_0} = \\frac{\\rho\\vec{b}}{3\\varepsilon_0}$$ Biểu thức không phụ thuộc $\\vec{r}$ nên điện trường hoàn toàn đều trong toàn bộ hốc!"
+        "<strong>Tóm tắt dữ kiện:</strong> Quả cầu cách điện đặc bán kính $R$, mật độ điện tích khối đều $\\rho$, tâm tại gốc $O$; bị khoét một hốc cầu rỗng bán kính $a$ có tâm tại vectơ vị trí $\\vec{b}$ ($a \\lt b \\lt R$).",
+        "<strong>(a) Điện trường trong quả cầu đều dời tâm:</strong> Với quả cầu đều tâm $O$, định luật Gauss cho $E(r)(4\\pi r^2) = \\frac{\\rho(\\frac{4}{3}\\pi r^3)}{\\varepsilon_0} \\Rightarrow \\vec{E}(\\vec{r}) = \\frac{\\rho\\vec{r}}{3\\varepsilon_0}$. Khi dời tâm quả cầu đến vị trí $\\vec{b}$, vectơ vị trí tương đối từ tâm quả cầu đến điểm khảo sát $\\vec{r}$ là $\\vec{r}' = \\vec{r} - \\vec{b}$, do đó $\\vec{E}(\\vec{r}) = \\frac{\\rho(\\vec{r} - \\vec{b})}{3\\varepsilon_0}$.",
+        "<strong>(b) Áp dụng nguyên lý chồng chất cho quả cầu có hốc rỗng:</strong> Ta tách vật có hốc rỗng thành sự chồng chất của hai quả cầu đặc: (1) quả cầu lớn nguyên vẹn bán kính $R$, tâm $O$, mật độ $+\\rho$; và (2) quả cầu nhỏ lấp đầy hốc bán kính $a$, tâm $\\vec{b}$, mật độ $-\\rho$ (khi chồng lên nhau, vùng hốc có tổng mật độ $+\\rho - \\rho = 0$).",
+        "<strong>Cộng vectơ & kết luận:</strong> Tại điểm $\\vec{r}$ bất kỳ nằm trong hốc (đồng thời nằm trong cả hai quả cầu), điện trường tổng hợp là: $\\vec{E}_{\\text{hốc}}(\\vec{r}) = \\vec{E}_1(\\vec{r}) + \\vec{E}_2(\\vec{r}) = \\frac{+\\rho\\vec{r}}{3\\varepsilon_0} + \\frac{-\\rho(\\vec{r} - \\vec{b})}{3\\varepsilon_0} = \\frac{\\rho\\vec{b}}{3\\varepsilon_0}$. Biểu thức hoàn toàn <strong>không phụ thuộc tọa độ $\\vec{r}$</strong>, chứng tỏ điện trường bên trong hốc là điện trường đều, hướng dọc theo $\\vec{b}$."
+      ],
+      "figures": [
+        {
+          "src": "assets/figures/ch22-61-pdf.png",
+          "caption": "Hình gốc PDF bài 22.61(61): quả cầu cách điện bán kính $R$ mật độ đều $\\rho$ chứa hốc cầu rỗng bán kính $a$ lệch tâm $\\vec{b}$."
+        }
       ]
     },
     {
@@ -201,19 +319,30 @@
       "type": "problem",
       "source": "PH1026 PDF • Ch.22",
       "difficulty": "trung-binh",
-      "tags": ["dinh-luat-gauss", "nguyen-ly-chong-chat"],
+      "tags": [
+        "dinh-luat-gauss",
+        "nguyen-ly-chong-chat"
+      ],
       "title": "Hai quả cầu tích điện đều tiếp xúc nhau trên trục Ox",
       "statementVi": "Điện tích dương $+Q$ phân bố đều trên mỗi quả cầu trong hai quả cầu bán kính $R$: một quả cầu tâm tại $x = 0$, quả cầu kia tâm tại $x = 2R$. Tìm độ lớn và hướng điện trường tổng hợp trên trục $Ox$ tại: <strong>(a)</strong> $x = 0$; <strong>(b)</strong> $x = R/2$; <strong>(c)</strong> $x = R$; <strong>(d)</strong> $x = 3R$.",
       "statementEn": "Positive charge Q is distributed uniformly over each of two spheres of radius R centered at x = 0 and x = 2R. Find net E on the x-axis at (a) x = 0; (b) x = R/2; (c) x = R; (d) x = 3R.",
       "answer": "(a) $\\frac{Q}{16\\pi\\varepsilon_0 R^2}$ hướng $-x$; (b) $\\frac{Q}{72\\pi\\varepsilon_0 R^2}$ hướng $+x$; (c) $E = 0$; (d) $\\frac{10Q}{36\\pi\\varepsilon_0 R^2} = \\frac{5Q}{18\\pi\\varepsilon_0 R^2}$ hướng $+x$.",
       "verified": true,
-      "relatedConcepts": ["ch22#symmetric-fields"],
+      "relatedConcepts": [
+        "ch22#symmetric-fields"
+      ],
       "steps": [
-        "Gọi $E_1$ là trường của cầu tâm $0$ và $E_2$ là trường của cầu tâm $2R$.",
-        "<strong>(a) Tại $x=0$:</strong> $E_1 = 0$; điểm nằm ngoài cầu 2 (cách $2R$) nên $E_2 = \\frac{Q}{4\\pi\\varepsilon_0 (2R)^2} = \\frac{Q}{16\\pi\\varepsilon_0 R^2}$ hướng $-x$.",
-        "<strong>(b) Tại $x=R/2$:</strong> nằm trong cầu 1 ($E_{1x} = +\\frac{Q(R/2)}{4\\pi\\varepsilon_0 R^3} = \\frac{Q}{8\\pi\\varepsilon_0 R^2}$) và ngoài cầu 2 (cách $3R/2$, $E_{2x} = -\\frac{Q}{4\\pi\\varepsilon_0 (3R/2)^2} = -\\frac{Q}{9\\pi\\varepsilon_0 R^2}$). Tổng: $E_x = \\frac{Q}{4\\pi\\varepsilon_0 R^2}(\\frac{1}{2} - \\frac{4}{9}) = +\\frac{Q}{72\\pi\\varepsilon_0 R^2}$.",
-        "<strong>(c) Tại $x=R$ (điểm tiếp xúc):</strong> đối xứng nên $E_1$ và $E_2$ triệt tiêu nhau: $E = 0$.",
-        "<strong>(d) Tại $x=3R$:</strong> ngoài cả hai cầu (cách $3R$ và $R$), cùng hướng $+x$: $E_x = \\frac{Q}{4\\pi\\varepsilon_0 R^2}(\\frac{1}{9} + 1) = \\frac{5Q}{18\\pi\\varepsilon_0 R^2}$."
+        "<strong>Tóm tắt dữ kiện & công thức gốc:</strong> Hai quả cầu tích điện đều bán kính $R$, mỗi quả mang tổng điện tích $+Q$: cầu 1 có tâm tại $x_1 = 0$, cầu 2 có tâm tại $x_2 = 2R$. Theo định luật Gauss, điện trường trên trục $Ox$ của mỗi quả cầu có độ lớn $E_{\\text{trong}} = \\frac{Q|x - x_i|}{4\\pi\\varepsilon_0 R^3}$ (khi $|x - x_i| \\le R$) và $E_{\\text{ngoài}} = \\frac{Q}{4\\pi\\varepsilon_0 (x - x_i)^2}$ (khi $|x - x_i| \\ge R$), hướng ra xa tâm $x_i$.",
+        "<strong>(a) Tại $x = 0$:</strong> Điểm nằm ngay tại tâm cầu 1 nên $E_{1x} = 0$. Điểm nằm bên ngoài cầu 2, cách tâm cầu 2 đoạn $2R$ về phía trái (hướng $-x$): $E_{2x} = -\\frac{Q}{4\\pi\\varepsilon_0 (2R)^2} = -\\frac{Q}{16\\pi\\varepsilon_0 R^2}$. Tổng: $E = \\frac{Q}{16\\pi\\varepsilon_0 R^2}$ hướng $-x$.",
+        "<strong>(b) Tại $x = R/2$:</strong> Điểm nằm trong cầu 1 (bên phải tâm $O$, cách $R/2$): $E_{1x} = +\\frac{Q(R/2)}{4\\pi\\varepsilon_0 R^3} = +\\frac{Q}{8\\pi\\varepsilon_0 R^2}$. Điểm nằm ngoài cầu 2 (bên trái tâm $2R$, cách $3R/2$): $E_{2x} = -\\frac{Q}{4\\pi\\varepsilon_0 (3R/2)^2} = -\\frac{Q}{9\\pi\\varepsilon_0 R^2}$. Cộng lại: $E_x = \\frac{Q}{\\pi\\varepsilon_0 R^2}\\left(\\frac{1}{8} - \\frac{1}{9}\\right) = +\\frac{Q}{72\\pi\\varepsilon_0 R^2}$ (hướng $+x$).",
+        "<strong>(c) Tại $x = R$ (điểm tiếp xúc):</strong> Cách đều hai tâm một đoạn $R$, hai điện trường có độ lớn bằng nhau $\\frac{Q}{4\\pi\\varepsilon_0 R^2}$ nhưng ngược chiều nhau ($E_{1x} > 0, E_{2x} < 0$) nên triệt tiêu: $E = 0$.",
+        "<strong>(d) Tại $x = 3R$:</strong> Điểm nằm bên ngoài và ở phía phải cả hai quả cầu (cách tâm cầu 1 đoạn $3R$ và tâm cầu 2 đoạn $R$), cả hai vectơ đều hướng $+x$: $E_x = \\frac{Q}{4\\pi\\varepsilon_0 (3R)^2} + \\frac{Q}{4\\pi\\varepsilon_0 R^2} = \\frac{Q}{4\\pi\\varepsilon_0 R^2}\\left(\\frac{1}{9} + 1\\right) = \\frac{10Q}{36\\pi\\varepsilon_0 R^2} = \\frac{5Q}{18\\pi\\varepsilon_0 R^2}$ (hướng $+x$)."
+      ],
+      "figures": [
+        {
+          "src": "assets/figures/ch22-63-pdf.png",
+          "caption": "Hình gốc PDF bài 22.63(63): hai quả cầu tích điện đều $+Q$ bán kính $R$ tiếp xúc nhau tại $x = R$."
+        }
       ]
     },
     {
@@ -222,16 +351,22 @@
       "type": "question",
       "source": "PH1026 PDF • Ch.22 Questions",
       "difficulty": "ly-thuyet",
-      "tags": ["dinh-luat-gauss", "thong-luong-dien", "ly-thuyet-co-ban"],
+      "tags": [
+        "dinh-luat-gauss",
+        "thong-luong-dien",
+        "ly-thuyet-co-ban"
+      ],
       "title": "Sự thay đổi thông lượng điện khi biến đổi mặt Gauss và vị trí điện tích",
       "statementVi": "Một điện tích điểm đặt tại tâm mặt cầu Gauss. Thông lượng $\\Phi_E$ thay đổi thế nào nếu: (a) thay mặt cầu bằng hình lập phương cùng thể tích; (b) dịch điện tích khỏi tâm (vẫn trong cầu); (c) đưa điện tích ra ngoài cầu; (d) đặt thêm điện tích khác bên ngoài cầu; (e) đặt thêm điện tích khác bên trong cầu?",
       "statementEn": "A point charge is at the center of a spherical Gauss surface. How does flux change if we (a) replace with a cube; (b) shift charge off center; (c) take charge outside; (d) place another charge outside; (e) place another charge inside?",
       "answer": "(a) Không đổi; (b) Không đổi; (c) Giảm về 0; (d) Không đổi; (e) Thay đổi theo $Q_{\\text{enc}}$ mới ($\\Phi_E = (q + q')/\\varepsilon_0$).",
       "verified": true,
-      "relatedConcepts": ["ch22#gauss-law"],
+      "relatedConcepts": [
+        "ch22#gauss-law"
+      ],
       "steps": [
-        "Theo định luật Gauss $\\Phi_E = Q_{\\text{enc}}/\\varepsilon_0$, thông lượng toàn phần qua mặt kín <strong>chỉ phụ thuộc tổng điện tích bên trong mặt kín</strong>.",
-        "Do đó (a), (b), (d) không làm đổi $Q_{\\text{enc}}$ → thông lượng không đổi; (c) làm $Q_{\\text{enc}} = 0$ → thông lượng bằng 0; (e) làm đổi $Q_{\\text{enc}}$ → thông lượng đổi tương ứng."
+        "<strong>Định luật chi phối:</strong> Theo định luật Gauss, thông lượng điện trường toàn phần đi qua bất kỳ mặt kín nào cũng chỉ phụ thuộc tổng đại số điện tích nằm bên trong mặt kín đó: $\\Phi_E = \\oint \\vec{E}\\cdot d\\vec{A} = \\frac{Q_{\\text{enc}}}{\\varepsilon_0}$, hoàn toàn không phụ thuộc vào hình dạng, kích thước mặt kín hay vị trí cụ thể của điện tích bên trong.",
+        "<strong>Phân tích từng trường hợp:</strong><br>• <em>(a) Thay cầu bằng hình lập phương:</em> $Q_{\\text{enc}} = q$ không đổi $\\Rightarrow \\Phi_E$ <strong>không đổi</strong>.<br>• <em>(b) Dịch điện tích khỏi tâm nhưng vẫn trong cầu:</em> $Q_{\\text{enc}} = q$ không đổi $\\Rightarrow \\Phi_E$ <strong>không đổi</strong> (dù phân bố $\\vec{E}$ trên mặt cầu thay đổi).<br>• <em>(c) Đưa điện tích ra ngoài cầu:</em> $Q_{\\text{enc}} = 0 \\Rightarrow \\Phi_E$ <strong>giảm về 0</strong>.<br>• <em>(d) Đặt thêm điện tích bên ngoài:</em> đường sức của điện tích ngoài đi vào bao nhiêu sẽ đi ra bấy nhiêu nên không đóng góp vào thông lượng toàn phần $\\Rightarrow \\Phi_E$ <strong>không đổi</strong>.<br>• <em>(e) Đặt thêm điện tích $q'$ bên trong:</em> $Q_{\\text{enc}}$ đổi thành $q + q'$ $\\Rightarrow \\Phi_E$ <strong>thay đổi</strong> thành $(q + q')/\\varepsilon_0$."
       ]
     },
     {
@@ -240,16 +375,23 @@
       "type": "question",
       "source": "PH1026 PDF • Ch.22 Questions",
       "difficulty": "ly-thuyet",
-      "tags": ["dinh-luat-gauss", "dinh-luat-coulomb", "ly-thuyet-co-ban"],
+      "tags": [
+        "dinh-luat-gauss",
+        "dinh-luat-coulomb",
+        "ly-thuyet-co-ban"
+      ],
       "title": "Định luật Gauss có còn đúng nếu lực Coulomb không tỷ lệ với 1/r²?",
       "statementVi": "Định luật Gauss có còn đúng không nếu lực Coulomb giữa hai điện tích điểm không tỷ lệ nghịch với bình phương khoảng cách giữa chúng?",
       "statementEn": "Would Gauss' law still be valid if Coulomb force between two point charges were not proportional to inverse square of the distance between them?",
       "answer": "Không còn đúng.",
       "verified": true,
-      "relatedConcepts": ["ch22#gauss-law"],
+      "relatedConcepts": [
+        "ch22#gauss-law"
+      ],
       "steps": [
-        "Với mặt cầu bán kính $r$ bao quanh điện tích điểm $q$, diện tích mặt cầu tỷ lệ với $r^2$ ($A = 4\\pi r^2$).",
-        "Chỉ khi $E \\propto 1/r^2$ thì tích $E \\cdot 4\\pi r^2$ mới triệt tiêu hoàn toàn $r$ để thông lượng độc lập với kích thước và hình dạng mặt Gauss. Nếu $E \\propto 1/r^n$ với $n \\neq 2$, thông lượng sẽ phụ thuộc $r^{2-n}$ nên định luật Gauss không còn nghiệm đúng."
+        "<strong>Kiểm tra cơ sở toán học của định luật Gauss:</strong> Xét một điện tích điểm $q$ đặt tại tâm mặt cầu bán kính $r$. Diện tích mặt cầu tỷ lệ thuận với $r^2$ ($A = 4\\pi r^2$).",
+        "<strong>Điều kiện nghiệm đúng:</strong> Nếu lực Coulomb tuân theo quy luật tổng quát $E(r) = \\frac{k q}{r^n}$, thông lượng qua mặt cầu bán kính $r$ sẽ là $\\Phi_E = E(r)\\cdot 4\\pi r^2 = 4\\pi k q \\, r^{2-n}$. Chỉ duy nhất khi $n = 2$ (định luật nghịch đảo bình phương) thì thừa số $r^{2-n} = r^0 = 1$ mới triệt tiêu để thông lượng độc lập với bán kính $r$ và hình dạng mặt kín.",
+        "<strong>Kết luận:</strong> Nếu lực Coulomb không tỷ lệ nghịch với bình phương khoảng cách ($n \\neq 2$), thông lượng sẽ phụ thuộc kích thước và hình dạng mặt bao quanh điện tích nên <strong>định luật Gauss không còn đúng</strong>."
       ]
     }
   ]

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 260" width="440" height="260">
+  <defs>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0F172A"/>
+    </marker>
+    <marker id="arr-axis" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563EB"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#DC2626"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#059669"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#D97706"/>
+    </marker>
+    <marker id="arr-violet" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#7C3AED"/>
+    </marker>
+    
+  </defs>
+  <style>
+    text { font-family: Inter, system-ui, -apple-system, sans-serif; fill: #0F172A; }
+    .lbl { font-size: 13px; font-weight: 600; }
+    .sub { font-size: 11.5px; fill: #334155; }
+  </style>
+  
+  <!-- Origin at (105, 105) -->
+  <!-- Reference axis I and V_R along +x -->
+  <line x1="105" y1="105" x2="365" y2="105" stroke="#334155" stroke-width="1.4" stroke-dasharray="4 3"/>
+  <line x1="105" y1="25" x2="105" y2="235" stroke="#334155" stroke-width="1.4" stroke-dasharray="4 3"/>
+
+  <!-- R = 180 ohm (scaled 0.55 px/ohm -> 99 px) -->
+  <line x1="105" y1="105" x2="204" y2="105" stroke="#059669" stroke-width="2.8" marker-end="url(#arr-green)"/>
+  <text x="150" y="96" class="lbl" fill="#059669">R = 180 Ω (I)</text>
+
+  <!-- X_L = 102 ohm upward (56 px) -->
+  <line x1="105" y1="105" x2="105" y2="49" stroke="#2563EB" stroke-width="2.4" marker-end="url(#arr-blue)"/>
+  <text x="20" y="65" class="lbl" fill="#2563EB">X_L = 102 Ω</text>
+
+  <!-- X_C = 350 ohm downward (wait: draw X_L - X_C = -248 ohm -> 136 px down) -->
+  <line x1="105" y1="105" x2="105" y2="241" stroke="#7C3AED" stroke-width="2.4" marker-end="url(#arr-violet)"/>
+  <text x="14" y="205" class="lbl" fill="#7C3AED">X_L − X_C</text>
+  <text x="14" y="222" class="sub" fill="#7C3AED">= −248 Ω</text>
+
+  <!-- Resultant Z = 306.2 ohm at -54 deg -->
+  <line x1="105" y1="105" x2="204" y2="241" stroke="#DC2626" stroke-width="3" marker-end="url(#arr-red)"/>
+  <line x1="204" y1="105" x2="204" y2="241" stroke="#64748B" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <line x1="105" y1="241" x2="204" y2="241" stroke="#64748B" stroke-width="1.2" stroke-dasharray="4 3"/>
+
+  <!-- Angle arc -54 deg -->
+  <path d="M 148 105 A 43 43 0 0 1 130 140" fill="none" stroke="#DC2626" stroke-width="1.8"/>
+  <text x="148" y="138" class="lbl" fill="#DC2626">φ = −54,0°</text>
+
+  <!-- Z label -->
+  <text x="218" y="192" class="lbl" fill="#DC2626">Z = 306,2 Ω</text>
+  <text x="218" y="212" class="sub">V_rms = 270 V (trễ pha hơn I)</text>
+  <text x="218" y="230" class="sub">I_rms = 0,882 A</text>
+
+</svg>

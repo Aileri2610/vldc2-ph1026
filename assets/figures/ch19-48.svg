@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 260">
+<defs>
+  <marker id="arr-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#334155"/>
+  </marker>
+  <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#2563EB"/>
+  </marker>
+  <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#DC2626"/>
+  </marker>
+  <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#059669"/>
+  </marker>
+  <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#D97706"/>
+  </marker>
+  <marker id="arr-violet" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#7C3AED"/>
+  </marker>
+</defs>
+<style>
+  text { font-family: Inter, system-ui, -apple-system, sans-serif; fill: #0F172A; }
+  .ax { stroke: #334155; stroke-width: 1.8; fill: none; }
+  .dash { stroke: #64748B; stroke-width: 1.3; stroke-dasharray: 4 3; fill: none; }
+  .lbl { font-size: 13px; font-weight: 600; }
+  .sub { font-size: 12px; fill: #334155; }
+  .ital { font-style: italic; }
+</style>
+
+  <line x1="58" y1="230" x2="58" y2="24" class="ax" marker-end="url(#arr-ink)"/>
+  <line x1="48" y1="220" x2="405" y2="220" class="ax" marker-end="url(#arr-ink)"/>
+  <text x="38" y="30" class="lbl ital">p</text>
+  <text x="405" y="236" class="lbl ital">V</text>
+  <!-- Shaded cycle area: a(130,165), c(325,165), b(130,58) -->
+  <path d="M 130 165 L 325 165 Q 205 130 130 58 Z" fill="#DC2626" fill-opacity="0.12"/>
+  <!-- a -> c isobaric expansion -->
+  <line x1="130" y1="165" x2="318" y2="165" stroke="#2563EB" stroke-width="2.5" marker-end="url(#arr-blue)"/>
+  <!-- c -> b adiabatic compression -->
+  <path d="M 325 165 Q 205 130 134 62" fill="none" stroke="#D97706" stroke-width="2.5" marker-end="url(#arr-amber)"/>
+  <!-- b -> a isochoric cooling -->
+  <line x1="130" y1="58" x2="130" y2="159" stroke="#059669" stroke-width="2.5" marker-end="url(#arr-green)"/>
+  <!-- Points -->
+  <circle cx="130" cy="165" r="4.5" fill="#0F172A"/><text x="72" y="178" class="lbl">a (300 K)</text>
+  <circle cx="325" cy="165" r="4.5" fill="#0F172A"/><text x="328" y="178" class="lbl">c (492 K)</text>
+  <circle cx="130" cy="58" r="4.5" fill="#0F172A"/><text x="72" y="55" class="lbl">b (600 K)</text>
+  <!-- Labels -->
+  <text x="180" y="185" class="lbl" fill="#2563EB">a → c: đẳng áp</text>
+  <text x="220" y="96" class="lbl" fill="#D97706">c → b: đoạn nhiệt (Q = 0)</text>
+  <text x="138" y="114" class="sub" fill="#059669">b → a</text>
+  <text x="138" y="130" class="sub" fill="#059669">đẳng tích</text>
+  <text x="165" y="148" class="lbl" fill="#DC2626">Ngược KĐH: W &lt; 0</text>
+
+</svg>

@@ -12,6 +12,46 @@
     'ly-thuyet': { label: 'Câu hỏi lý thuyết', cls: 'badge-info' }
   };
 
+  function renderExerciseFigures(ex) {
+    const list =
+      Array.isArray(ex.figures) && ex.figures.length
+        ? ex.figures
+        : ex.figure
+          ? [ex.figure]
+          : [];
+    if (!list.length) return '';
+
+    const itemsHtml = list
+      .map((fig) => {
+        if (!fig) return '';
+        if (fig.src) {
+          const isSvg = fig.kind === 'svg' || /\.svg(\?.*)?$/i.test(fig.src);
+          const figCls = isSvg ? 'exercise-figure--svg' : 'exercise-figure--raster';
+          const imgCls = isSvg ? 'exercise-figure-img--svg' : 'exercise-figure-img--raster';
+          const altText = fig.alt || fig.caption || ex.title || 'Hình minh họa';
+          return `
+            <figure class="exercise-figure ${figCls}">
+              <img class="exercise-figure-img ${imgCls}" src="${escapeHtml(fig.src)}" alt="${escapeHtml(altText)}" loading="lazy">
+              ${fig.caption ? `<figcaption class="exercise-figure-caption">${escapeHtml(fig.caption)}</figcaption>` : ''}
+            </figure>
+          `;
+        }
+        if (fig.svg) {
+          return `
+            <figure class="exercise-figure exercise-figure--inline-svg">
+              ${fig.svg}
+              ${fig.caption ? `<figcaption class="exercise-figure-caption">${escapeHtml(fig.caption)}</figcaption>` : ''}
+            </figure>
+          `;
+        }
+        return '';
+      })
+      .filter(Boolean)
+      .join('');
+
+    return itemsHtml ? `<div class="exercise-figures">${itemsHtml}</div>` : '';
+  }
+
   async function init() {
     const { meta, allExercises } = await global.VLDC2Nav.initShell({ page: 'exercises' });
     const root = document.getElementById('exercisesRoot');
@@ -196,6 +236,8 @@
               </div>
               <h3 class="exercise-title">${escapeHtml(ex.title)}</h3>
               <div class="exercise-statement">${ex.statementVi}</div>
+              ${ex.pdfNote ? `<p class="formula-notes"><strong>Lưu ý đề PDF:</strong> ${ex.pdfNote}</p>` : ''}
+              ${renderExerciseFigures(ex)}
               <div class="exercise-tags">
                 ${(ex.tags || [])
                   .map(

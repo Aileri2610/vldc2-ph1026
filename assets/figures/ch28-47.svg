@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 240" width="440" height="240">
+  <defs>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0F172A"/>
+    </marker>
+    <marker id="arr-axis" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563EB"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#DC2626"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#059669"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#D97706"/>
+    </marker>
+    <marker id="arr-violet" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#7C3AED"/>
+    </marker>
+    
+  </defs>
+  <style>
+    text { font-family: Inter, system-ui, -apple-system, sans-serif; fill: #0F172A; }
+    .lbl { font-size: 13px; font-weight: 600; }
+    .sub { font-size: 11.5px; fill: #334155; }
+    .math { font-size: 13px; font-style: italic; font-weight: 600; }
+  </style>
+  
+  <!-- Long straight wire -->
+  <line x1="115" y1="220" x2="115" y2="25" stroke="#D97706" stroke-width="5"/>
+  <line x1="115" y1="160" x2="115" y2="75" stroke="#0F172A" stroke-width="2.4" marker-end="url(#arr-ink)"/>
+  <text x="25" y="105" class="lbl" fill="#D97706">I = 2,50 A</text>
+
+  <!-- B into page on right side -->
+  <g stroke="#2563EB" stroke-width="1.8" fill="none">
+    <circle cx="210" cy="60" r="8"/><line x1="205" y1="55" x2="215" y2="65"/><line x1="215" y1="55" x2="205" y2="65"/>
+    <circle cx="320" cy="60" r="8"/><line x1="315" y1="55" x2="325" y2="65"/><line x1="325" y1="55" x2="315" y2="65"/>
+    <circle cx="320" cy="185" r="8"/><line x1="315" y1="180" x2="325" y2="190"/><line x1="325" y1="180" x2="315" y2="190"/>
+  </g>
+  <text x="235" y="56" class="lbl" fill="#2563EB">B (vào trang)</text>
+
+  <!-- Electron -->
+  <circle cx="275" cy="125" r="9" fill="#DC2626" fill-opacity="0.2" stroke="#DC2626" stroke-width="2.2"/>
+  <text x="271" y="129.5" font-size="15" font-weight="700" fill="#DC2626">−</text>
+  <text x="292" y="129" class="lbl">e⁻</text>
+
+  <!-- Velocity v toward wire -->
+  <line x1="264" y1="125" x2="190" y2="125" stroke="#059669" stroke-width="2.5" marker-end="url(#arr-green)"/>
+  <text x="195" y="114" class="lbl" fill="#059669">v = 6,00×10⁴ m/s</text>
+
+  <!-- Force F downward (opposite I) -->
+  <line x1="275" y1="114" x2="275" y2="48" stroke="#DC2626" stroke-width="2.8" marker-end="url(#arr-red)"/>
+  <text x="286" y="76" class="lbl" fill="#DC2626">F = q(v × B)</text>
+  <text x="286" y="93" class="sub" fill="#DC2626">(cùng chiều I)</text>
+
+  <!-- Distance r -->
+  <line x1="119" y1="158" x2="270" y2="158" stroke="#64748B" stroke-width="1.3" stroke-dasharray="4 3" marker-start="url(#arr-axis)" marker-end="url(#arr-axis)"/>
+  <text x="160" y="175" class="sub">r = 4,50 cm</text>
+
+</svg>

@@ -8,16 +8,30 @@
       "type": "problem",
       "source": "PH1026 PDF • Ch.24",
       "difficulty": "co-ban",
-      "tags": ["tu-dien", "nang-luong-dien-truong"],
+      "tags": [
+        "tu-dien",
+        "nang-luong-dien-truong"
+      ],
       "title": "Tính các thông số cơ bản của tụ điện phẳng không khí",
       "statementVi": "Một tụ phẳng không khí gồm hai bản vuông cạnh $16\\,\\text{cm}$, đặt cách nhau $d = 9{,}4\\,\\text{mm}$, nối vào nguồn $12\\,\\text{V}$. Tính: <strong>(a)</strong> Điện dung $C$; <strong>(b)</strong> Điện tích $Q$ mỗi bản; <strong>(c)</strong> Cường độ điện trường $E$ giữa hai bản; <strong>(d)</strong> Năng lượng tích trữ $U$.",
       "statementEn": "Parallel-plate air capacitor with 16-cm square plates spaced 9.4 mm apart, connected to 12-V battery. Find (a) C, (b) Q, (c) E, (d) U.",
       "answer": "(a) $24{,}1\\,\\text{pF}$; (b) $289\\,\\text{pC}$; (c) $1{,}28 \\times 10^3\\,\\text{V/m}$; (d) $1{,}74 \\times 10^{-9}\\,\\text{J}$.",
       "verified": true,
-      "relatedConcepts": ["ch24#capacitance-def", "ch24#electric-energy"],
+      "relatedConcepts": [
+        "ch24#capacitance-def",
+        "ch24#electric-energy"
+      ],
       "steps": [
-        "<strong>(a)</strong> $C = \\frac{\\varepsilon_0 A}{d} = \\frac{(8{,}854\\times 10^{-12})(0{,}16^2)}{9{,}4\\times 10^{-3}} \\approx 24{,}1\\,\\text{pF}$.",
-        "<strong>(b)–(d)</strong> $Q = CV = 2{,}89 \\times 10^{-10}\\,\\text{C}$; $E = V/d = 12 / 0{,}0094 \\approx 1277\\,\\text{V/m}$; $U = \\frac{1}{2}CV^2 \\approx 1{,}74 \\times 10^{-9}\\,\\text{J}$."
+        "<strong>Tóm tắt dữ kiện & đổi đơn vị SI:</strong> Cạnh bản vuông $a = 16\\,\\text{cm} = 0{,}16\\,\\text{m} \\Rightarrow$ diện tích $A = a^2 = 0{,}0256\\,\\text{m}^2$; khoảng cách hai bản $d = 9{,}4\\,\\text{mm} = 9{,}4 \\times 10^{-3}\\,\\text{m}$; hiệu điện thế nguồn $V = 12\\,\\text{V}$; hằng số $\\varepsilon_0 = 8{,}854 \\times 10^{-12}\\,\\text{F/m}$ (không khí lấy $K \\approx 1$).",
+        "<strong>Công thức gốc:</strong> Điện dung tụ phẳng $C = \\frac{\\varepsilon_0 A}{d}$; điện tích $Q = CV$; điện trường đều giữa hai bản $E = \\frac{V}{d}$; năng lượng tĩnh điện tích trữ $U = \\frac{1}{2}CV^2$.",
+        "<strong>(a)–(b) Tính điện dung $C$ và điện tích $Q$:</strong><br>• $C = \\frac{(8{,}854 \\times 10^{-12}\\,\\text{F/m})(0{,}0256\\,\\text{m}^2)}{9{,}4 \\times 10^{-3}\\,\\text{m}} = 2{,}411 \\times 10^{-11}\\,\\text{F} \\approx 24{,}1\\,\\text{pF}$.<br>• $Q = CV = (2{,}411 \\times 10^{-11}\\,\\text{F})(12\\,\\text{V}) = 2{,}894 \\times 10^{-10}\\,\\text{C} \\approx 289\\,\\text{pC}$.",
+        "<strong>(c)–(d) Tính cường độ điện trường $E$ và năng lượng $U$:</strong><br>• $E = \\frac{V}{d} = \\frac{12\\,\\text{V}}{9{,}4 \\times 10^{-3}\\,\\text{m}} = 1277\\,\\text{V/m} \\approx 1{,}28 \\times 10^3\\,\\text{V/m}$.<br>• $U = \\frac{1}{2}CV^2 = \\frac{1}{2}(2{,}411 \\times 10^{-11}\\,\\text{F})(12\\,\\text{V})^2 = 1{,}736 \\times 10^{-9}\\,\\text{J} \\approx 1{,}74 \\times 10^{-9}\\,\\text{J}$."
+      ],
+      "figures": [
+        {
+          "src": "assets/figures/ch24-51.svg",
+          "caption": "Tụ phẳng không khí gồm hai bản vuông cạnh $16\\,\\text{cm}$, cách nhau $d = 9{,}4\\,\\text{mm}$, nối nguồn $12\\,\\text{V}$."
+        }
       ]
     },
     {
@@ -26,17 +40,23 @@
       "type": "problem",
       "source": "PH1026 PDF • Ch.24",
       "difficulty": "co-ban",
-      "tags": ["tu-dien"],
+      "tags": [
+        "tu-dien"
+      ],
       "title": "Điện dung của Trái Đất (vật dẫn cầu cô lập)",
       "statementVi": "<strong>(a)</strong> Giải thích cách định nghĩa điện dung cho một vật dẫn đơn lẻ. <strong>(b)</strong> Chứng minh điện dung quả cầu dẫn bán kính $R$ là $C = 4\\pi\\varepsilon_0 R$. <strong>(c)</strong> Tính điện dung của Trái Đất ($R = 6380\\,\\text{km}$) và so sánh với tụ điện thông dụng ($10\\,\\text{pF}$ – $100\\,\\mu\\text{F}$).",
       "statementEn": "(a) Discuss capacitance of a single conductor. (b) Show C = 4pi eps0 R. (c) Calculate capacitance of Earth (R = 6380 km).",
       "pdfNote": "Dòng đầu trang 7 ghi 67(67) nhưng phần đề bài bên dưới ghi 24.47(47).",
       "answer": "(c) $C_{\\text{Trái Đất}} \\approx 710\\,\\mu\\text{F}$ (chỉ lớn hơn khoảng 7 lần tụ hóa $100\\,\\mu\\text{F}$ thông thường!).",
       "verified": true,
-      "relatedConcepts": ["ch24#capacitance-def"],
+      "relatedConcepts": [
+        "ch24#capacitance-def"
+      ],
       "steps": [
-        "<strong>(a)–(b)</strong> Coi bản cực thứ hai là mặt cầu ở vô cực ($V_\\infty = 0$). Với quả cầu mang điện $Q$, $V = \\frac{Q}{4\\pi\\varepsilon_0 R} \\Rightarrow C = \\frac{Q}{V} = 4\\pi\\varepsilon_0 R$.",
-        "<strong>(c)</strong> $C = 4\\pi(8{,}854\\times 10^{-12})(6{,}38\\times 10^6) \\approx 7{,}10 \\times 10^{-4}\\,\\text{F} = 710\\,\\mu\\text{F}$ — minh họa rằng đơn vị $1\\,\\text{F}$ là cực kỳ lớn."
+        "<strong>Tóm tắt dữ kiện & đổi đơn vị SI:</strong> Bán kính Trái Đất $R = 6380\\,\\text{km} = 6{,}38 \\times 10^6\\,\\text{m}$; hằng số $\\varepsilon_0 = 8{,}854 \\times 10^{-12}\\,\\text{F/m}$.",
+        "<strong>(a) Định nghĩa điện dung của một vật dẫn cô lập:</strong> Một vật dẫn đơn lẻ đặt trong không gian có thể được xem như một tụ điện mà bản cực thứ hai là mặt cầu dẫn ở vô cực (nơi chọn mốc $V_\\infty = 0$). Điện dung của nó được định nghĩa là tỷ số giữa điện tích $Q$ trên vật dẫn và điện thế $V$ của nó so với vô cực: $C = \\frac{Q}{V}$.",
+        "<strong>(b) Chứng minh $C = 4\\pi\\varepsilon_0 R$:</strong> Một quả cầu dẫn bán kính $R$ mang điện tích $Q$ có điện thế bề mặt so với vô cực là $V = \\frac{Q}{4\\pi\\varepsilon_0 R}$. Thay vào định nghĩa điện dung: $C = \\frac{Q}{V} = \\frac{Q}{Q / (4\\pi\\varepsilon_0 R)} = 4\\pi\\varepsilon_0 R$.",
+        "<strong>(c) Thay số tính điện dung Trái Đất & nhận xét:</strong> $C_{\\text{Trái Đất}} = 4\\pi (8{,}854 \\times 10^{-12}\\,\\text{F/m})(6{,}38 \\times 10^6\\,\\text{m}) = 7{,}099 \\times 10^{-4}\\,\\text{F} \\approx 710\\,\\mu\\text{F}$. Dù Trái Đất khổng lồ, điện dung của nó chỉ lớn gấp khoảng $7$ lần một tụ hóa $100\\,\\mu\\text{F}$ nhỏ gọn trong mạch điện tử — minh họa rõ ràng rằng $1\\,\\text{F}$ là một đơn vị điện dung cực kỳ lớn!"
       ]
     },
     {
@@ -45,17 +65,29 @@
       "type": "problem",
       "source": "PH1026 PDF • Ch.24",
       "difficulty": "trung-binh",
-      "tags": ["tu-dien", "ghep-tu"],
+      "tags": [
+        "tu-dien",
+        "ghep-tu"
+      ],
       "title": "Đấu lại hai tụ đã tích điện theo cực trái dấu",
       "statementVi": "Hai tụ $4{,}00\\,\\mu\\text{F}$ và $6{,}00\\,\\mu\\text{F}$ mắc song song vào nguồn $660\\,\\text{V}$. <strong>(a)</strong> Tìm điện tích và hiệu điện thế trên mỗi tụ. <strong>(b)</strong> Ngắt hai tụ khỏi nguồn rồi đấu lại song song sao cho các bản <strong>trái dấu</strong> nối với nhau. Tìm điện tích và hiệu điện thế cuối cùng trên mỗi tụ.",
       "statementEn": "A 4.00-uF and 6.00-uF capacitor are in parallel across 660 V. (a) Charge and voltage on each. (b) Disconnected and reconnected with unlike signs together. Find final charge and voltage on each.",
       "answer": "(a) $V = 660\\,\\text{V}$, $Q_1 = 2{,}64\\,\\text{mC}$, $Q_2 = 3{,}96\\,\\text{mC}$; (b) $V' = 132\\,\\text{V}$, $Q_1' = 0{,}528\\,\\text{mC}$, $Q_2' = 0{,}792\\,\\text{mC}$.",
       "verified": true,
-      "relatedConcepts": ["ch24#cap-network"],
+      "relatedConcepts": [
+        "ch24#cap-network"
+      ],
       "steps": [
-        "<strong>(a)</strong> $Q_1 = 4{,}00\\times 660 = 2640\\,\\mu\\text{C} = 2{,}64\\,\\text{mC}$; $Q_2 = 6{,}00\\times 660 = 3960\\,\\mu\\text{C} = 3{,}96\\,\\text{mC}$.",
-        "<strong>(b)</strong> Nối bản trái dấu → tổng điện tích còn lại $Q_{\\text{net}} = Q_2 - Q_1 = 1{,}32\\,\\text{mC}$, phân bố trên $C_{\\text{ss}} = 4 + 6 = 10{,}0\\,\\mu\\text{F}$.",
-        "Hiệu điện thế mới $V' = Q_{\\text{net}}/C_{\\text{ss}} = 132\\,\\text{V} \\Rightarrow Q_1' = 0{,}528\\,\\text{mC}$, $Q_2' = 0{,}792\\,\\text{mC}$."
+        "<strong>Tóm tắt dữ kiện & đổi đơn vị SI:</strong> $C_1 = 4{,}00\\,\\mu\\text{F} = 4{,}00 \\times 10^{-6}\\,\\text{F}$; $C_2 = 6{,}00\\,\\mu\\text{F} = 6{,}00 \\times 10^{-6}\\,\\text{F}$; nguồn nạp ban đầu $V = 660\\,\\text{V}$.",
+        "<strong>Công thức gốc & lý do chọn:</strong> Khi mắc song song vào nguồn, hai tụ có cùng hiệu điện thế $V$ và $Q_i = C_i V$. Sau khi ngắt nguồn và nối các bản trái dấu của hai tụ với nhau, điện tích trên mỗi cặp bản nối chung được bảo toàn theo tổng đại số ($Q_{\\text{net}} = |Q_2 - Q_1|$) và phân bố lại sao cho hai tụ đạt cùng hiệu điện thế mới $V' = \\frac{Q_{\\text{net}}}{C_1 + C_2}$.",
+        "<strong>(a) Điện tích và hiệu điện thế ban đầu:</strong> Cả hai tụ có cùng $V_1 = V_2 = 660\\,\\text{V}$. Điện tích mỗi tụ:<br>• $Q_1 = C_1 V = (4{,}00 \\times 10^{-6}\\,\\text{F})(660\\,\\text{V}) = 2{,}64 \\times 10^{-3}\\,\\text{C} = 2{,}64\\,\\text{mC}$.<br>• $Q_2 = C_2 V = (6{,}00 \\times 10^{-6}\\,\\text{F})(660\\,\\text{V}) = 3{,}96 \\times 10^{-3}\\,\\text{C} = 3{,}96\\,\\text{mC}$.",
+        "<strong>(b) Đấu lại theo cực trái dấu — tính $V'$, $Q_1'$, $Q_2'$:</strong> Khi nối bản dương của $C_2$ với bản âm của $C_1$, một phần điện tích trung hòa nhau, để lại tổng điện tích dư: $Q_{\\text{net}} = Q_2 - Q_1 = 3{,}96\\,\\text{mC} - 2{,}64\\,\\text{mC} = 1{,}32\\,\\text{mC}$. Điện dung tương đương song song: $C_{\\text{ss}} = C_1 + C_2 = 4{,}00 + 6{,}00 = 10{,}0\\,\\mu\\text{F}$. Hiệu điện thế mới: $V' = \\frac{1{,}32 \\times 10^{-3}\\,\\text{C}}{10{,}0 \\times 10^{-6}\\,\\text{F}} = 132\\,\\text{V}$. Điện tích cuối cùng trên mỗi tụ: $Q_1' = C_1 V' = (4{,}00\\,\\mu\\text{F})(132\\,\\text{V}) = 528\\,\\mu\\text{C} = 0{,}528\\,\\text{mC}$ và $Q_2' = C_2 V' = (6{,}00\\,\\mu\\text{F})(132\\,\\text{V}) = 792\\,\\mu\\text{C} = 0{,}792\\,\\text{mC}$."
+      ],
+      "figures": [
+        {
+          "src": "assets/figures/ch24-57.svg",
+          "caption": "Hai tụ $C_1 = 4{,}00\\,\\mu\\text{F}$ và $C_2 = 6{,}00\\,\\mu\\text{F}$ sau khi nạp song song ở $660\\,\\text{V}$ được đấu lại theo cực trái dấu."
+        }
       ]
     },
     {
@@ -64,17 +96,29 @@
       "type": "problem",
       "source": "PH1026 PDF • Ch.24",
       "difficulty": "trung-binh",
-      "tags": ["tu-dien", "ghep-tu"],
+      "tags": [
+        "tu-dien",
+        "ghep-tu"
+      ],
       "title": "Mạch tụ hỗn hợp 5 tụ (C₁=C₅=8,4 μF; C₂=C₃=C₄=4,2 μF)",
       "statementVi": "Trong mạch tụ trang 7 PDF: $C_1 = C_5 = 8{,}4\\,\\mu\\text{F}$ và $C_2 = C_3 = C_4 = 4{,}2\\,\\mu\\text{F}$, đặt hiệu điện thế $V_{ab} = 220\\,\\text{V}$. <strong>(a)</strong> Tính điện dung tương đương $C_{ab}$. <strong>(b)</strong> Tính điện tích và hiệu điện thế trên mỗi tụ.",
       "statementEn": "Network with C1 = C5 = 8.4 uF, C2 = C3 = C4 = 4.2 uF, Vab = 220 V. (a) Equivalent capacitance. (b) Charge and voltage on each capacitor.",
       "answer": "(a) $C_{ab} = 2{,}52\\,\\mu\\text{F}$; (b) $Q_1 = Q_5 = 554\\,\\mu\\text{C}$ ($V_1=V_5=66\\,\\text{V}$); $V_2 = 88\\,\\text{V}$ ($Q_2 = 370\\,\\mu\\text{C}$); $V_3=V_4=44\\,\\text{V}$ ($Q_3=Q_4=185\\,\\mu\\text{C}$).",
       "verified": true,
-      "relatedConcepts": ["ch24#cap-network"],
+      "relatedConcepts": [
+        "ch24#cap-network"
+      ],
       "steps": [
-        "<strong>(a)</strong> Nhánh phải: $C_3$ nối tiếp $C_4 \\Rightarrow C_{34} = 4{,}2/2 = 2{,}1\\,\\mu\\text{F}$. Mắc song song với $C_2$: $C_{234} = 4{,}2 + 2{,}1 = 6{,}3\\,\\mu\\text{F}$.",
-        "Cuối cùng $C_1$ nối tiếp $C_{234}$ nối tiếp $C_5$: $\\frac{1}{C_{ab}} = \\frac{1}{8{,}4} + \\frac{1}{6{,}3} + \\frac{1}{8{,}4} = \\frac{5}{12{,}6} \\Rightarrow C_{ab} = 2{,}52\\,\\mu\\text{F}$.",
-        "<strong>(b)</strong> $Q_{\\text{tổng}} = C_{ab}V_{ab} = 554{,}4\\,\\mu\\text{C} = Q_1 = Q_5 \\Rightarrow V_1 = V_5 = 66{,}0\\,\\text{V}$. Phần giữa $V_{234} = 220 - 132 = 88{,}0\\,\\text{V} = V_2 \\Rightarrow Q_2 = 369{,}6\\,\\mu\\text{C}$; $V_3 = V_4 = 44{,}0\\,\\text{V}$, $Q_3 = Q_4 = 184{,}8\\,\\mu\\text{C}$."
+        "<strong>Tóm tắt dữ kiện:</strong> $C_1 = C_5 = 8{,}4\\,\\mu\\text{F}$; $C_2 = C_3 = C_4 = 4{,}2\\,\\mu\\text{F}$; hiệu điện thế toàn mạch $V_{ab} = 220\\,\\text{V}$.",
+        "<strong>Công thức gốc & cấu trúc mạch:</strong> Ghép nối tiếp: $\\frac{1}{C_{\\text{nt}}} = \\sum \\frac{1}{C_i}$ (cùng điện tích $Q$); ghép song song: $C_{\\text{ss}} = \\sum C_i$ (cùng hiệu điện thế $V$). Nhìn sơ đồ: $C_3$ nối tiếp $C_4$, cụm $(C_3, C_4)$ mắc song song với $C_2$, rồi cả cụm giữa mắc nối tiếp với $C_1$ và $C_5$.",
+        "<strong>(a) Rút gọn từng bước tìm $C_{ab}$:</strong><br>• Nhánh phải $C_3$ nối tiếp $C_4$: $C_{34} = \\frac{C_3 C_4}{C_3 + C_4} = \\frac{4{,}2 \\times 4{,}2}{4{,}2 + 4{,}2} = 2{,}1\\,\\mu\\text{F}$.<br>• Song song với $C_2$: $C_{234} = C_2 + C_{34} = 4{,}2 + 2{,}1 = 6{,}3\\,\\mu\\text{F}$.<br>• Nối tiếp $C_1$, $C_{234}$, $C_5$: $\\frac{1}{C_{ab}} = \\frac{1}{8{,}4} + \\frac{1}{6{,}3} + \\frac{1}{8{,}4} = \\frac{2}{8{,}4} + \\frac{1}{6{,}3} = \\frac{3 + 2}{12{,}6} = \\frac{5}{12{,}6} \\Rightarrow C_{ab} = \\frac{12{,}6}{5} = 2{,}52\\,\\mu\\text{F}$.",
+        "<strong>(b) Tính điện tích và hiệu điện thế trên từng tụ:</strong><br>• Tổng điện tích mạch chính (cũng là điện tích trên $C_1, C_5$): $Q_1 = Q_5 = C_{ab} V_{ab} = (2{,}52\\,\\mu\\text{F})(220\\,\\text{V}) = 554{,}4\\,\\mu\\text{C} \\approx 554\\,\\mu\\text{C}$. Suy ra $V_1 = V_5 = \\frac{554{,}4}{8{,}4} = 66{,}0\\,\\text{V}$.<br>• Hiệu điện thế trên cụm giữa: $V_{234} = V_{ab} - V_1 - V_5 = 220 - 66{,}0 - 66{,}0 = 88{,}0\\,\\text{V}$. Vì $C_2$ song song với $C_{34}$ nên $V_2 = 88{,}0\\,\\text{V} \\Rightarrow Q_2 = C_2 V_2 = (4{,}2)(88{,}0) = 369{,}6\\,\\mu\\text{C} \\approx 370\\,\\mu\\text{C}$.<br>• Trên nhánh $C_3$ nối tiếp $C_4$ ($C_3 = C_4$): $Q_3 = Q_4 = C_{34} V_{234} = (2{,}1)(88{,}0) = 184{,}8\\,\\mu\\text{C} \\approx 185\\,\\mu\\text{C}$ và $V_3 = V_4 = \\frac{88{,}0}{2} = 44{,}0\\,\\text{V}$."
+      ],
+      "figures": [
+        {
+          "src": "assets/figures/ch24-59-pdf.png",
+          "caption": "Hình gốc PDF bài 24.59(59): mạch tụ hỗn hợp gồm 5 tụ $C_1, C_2, C_3, C_4, C_5$ giữa hai đầu $a, b$."
+        }
       ]
     },
     {
@@ -83,16 +127,25 @@
       "type": "problem",
       "source": "PH1026 PDF • Ch.24",
       "difficulty": "trung-binh",
-      "tags": ["tu-dien", "ghep-tu", "nang-luong-dien-truong"],
+      "tags": [
+        "tu-dien",
+        "ghep-tu",
+        "nang-luong-dien-truong"
+      ],
       "title": "Nạp 3 tụ nối tiếp rồi tháo ra ghép lại song song cùng cực",
       "statementVi": "Ba tụ $8{,}4\\,\\mu\\text{F}$, $8{,}4\\,\\mu\\text{F}$ và $4{,}2\\,\\mu\\text{F}$ mắc nối tiếp vào nguồn $36\\,\\text{V}$. <strong>(a)</strong> Điện tích trên tụ $4{,}2\\,\\mu\\text{F}$? <strong>(b)</strong> Tổng năng lượng tích trữ? <strong>(c)</strong> Ngắt khỏi nguồn rồi ghép song song các bản dương với nhau. Hiệu điện thế mới là bao nhiêu? <strong>(d)</strong> Tổng năng lượng mới?",
       "statementEn": "Three capacitors 8.4, 8.4, 4.2 uF in series across 36 V. (a) Q on 4.2 uF. (b) Total energy. (c) Reconnected in parallel (+ to +). New voltage? (d) New total energy?",
       "answer": "(a) $75{,}6\\,\\mu\\text{C}$; (b) $1{,}36\\,\\text{mJ}$; (c) $10{,}8\\,\\text{V}$; (d) $1{,}22\\,\\text{mJ}$ (năng lượng giảm $0{,}14\\,\\text{mJ}$).",
       "verified": true,
-      "relatedConcepts": ["ch24#cap-network", "ch24#electric-energy"],
+      "relatedConcepts": [
+        "ch24#cap-network",
+        "ch24#electric-energy"
+      ],
       "steps": [
-        "<strong>(a)–(b)</strong> Ghép nối tiếp: $\\frac{1}{C_{\\text{nt}}} = \\frac{1}{8{,}4} + \\frac{1}{8{,}4} + \\frac{1}{4{,}2} = \\frac{4}{8{,}4} \\Rightarrow C_{\\text{nt}} = 2{,}1\\,\\mu\\text{F}$. Điện tích mỗi tụ bằng nhau: $Q = C_{\\text{nt}} V = 75{,}6\\,\\mu\\text{C}$. Năng lượng $U_1 = \\frac{1}{2}C_{\\text{nt}} V^2 = 1{,}36\\,\\text{mJ}$.",
-        "<strong>(c)–(d)</strong> Ghép song song cùng cực: $Q_{\\text{tot}} = 3Q = 226{,}8\\,\\mu\\text{C}$, $C_{\\text{ss}} = 8{,}4 + 8{,}4 + 4{,}2 = 21{,}0\\,\\mu\\text{F} \\Rightarrow V' = 226{,}8/21{,}0 = 10{,}8\\,\\text{V}$ và $U_2 = \\frac{1}{2}C_{\\text{ss}} V'^2 = 1{,}225\\,\\text{mJ}$."
+        "<strong>Tóm tắt dữ kiện & đổi đơn vị SI:</strong> Ba tụ $C_1 = 8{,}4\\,\\mu\\text{F}$, $C_2 = 8{,}4\\,\\mu\\text{F}$, $C_3 = 4{,}2\\,\\mu\\text{F}$; nguồn nạp nối tiếp $V = 36\\,\\text{V}$.",
+        "<strong>Công thức gốc:</strong> Ghép nối tiếp có cùng điện tích $Q = C_{\\text{nt}} V$ và năng lượng $U_1 = \\frac{1}{2}C_{\\text{nt}} V^2$. Khi tháo ra ghép song song các bản dương với nhau, tổng điện tích được bảo toàn: $Q_{\\text{tot}} = Q_1 + Q_2 + Q_3 = 3Q$, phân bố trên $C_{\\text{ss}} = C_1 + C_2 + C_3$.",
+        "<strong>(a)–(b) Khi mắc nối tiếp vào nguồn $36\\,\\text{V}$:</strong> $\\frac{1}{C_{\\text{nt}}} = \\frac{1}{8{,}4} + \\frac{1}{8{,}4} + \\frac{1}{4{,}2} = \\frac{1 + 1 + 2}{8{,}4} = \\frac{4}{8{,}4} \\Rightarrow C_{\\text{nt}} = 2{,}1\\,\\mu\\text{F}$. Điện tích trên mỗi tụ (kể cả tụ $4{,}2\\,\\mu\\text{F}$): $Q = (2{,}1\\,\\mu\\text{F})(36\\,\\text{V}) = 75{,}6\\,\\mu\\text{C}$. Tổng năng lượng tích trữ: $U_1 = \\frac{1}{2}C_{\\text{nt}} V^2 = \\frac{1}{2}(2{,}1 \\times 10^{-6}\\,\\text{F})(36\\,\\text{V})^2 = 1{,}361 \\times 10^{-3}\\,\\text{J} \\approx 1{,}36\\,\\text{mJ}$.",
+        "<strong>(c)–(d) Khi ngắt nguồn và ghép song song cùng cực:</strong> Tổng điện tích trên cụm bản dương: $Q_{\\text{tot}} = 3Q = 3(75{,}6\\,\\mu\\text{C}) = 226{,}8\\,\\mu\\text{C}$. Điện dung song song: $C_{\\text{ss}} = 8{,}4 + 8{,}4 + 4{,}2 = 21{,}0\\,\\mu\\text{F}$. Hiệu điện thế mới: $V' = \\frac{Q_{\\text{tot}}}{C_{\\text{ss}}} = \\frac{226{,}8\\,\\mu\\text{C}}{21{,}0\\,\\mu\\text{F}} = 10{,}8\\,\\text{V}$. Tổng năng lượng mới: $U_2 = \\frac{1}{2}C_{\\text{ss}} V'^2 = \\frac{1}{2}(21{,}0 \\times 10^{-6}\\,\\text{F})(10{,}8\\,\\text{V})^2 = 1{,}225 \\times 10^{-3}\\,\\text{J} \\approx 1{,}22\\,\\text{mJ}$ (năng lượng giảm $0{,}14\\,\\text{mJ}$ do tỏa nhiệt/bức xạ trong quá trình phân bố lại điện tích)."
       ]
     },
     {
@@ -101,16 +154,29 @@
       "type": "problem",
       "source": "PH1026 PDF • Ch.24",
       "difficulty": "trung-binh",
-      "tags": ["tu-dien", "ghep-tu"],
+      "tags": [
+        "tu-dien",
+        "ghep-tu"
+      ],
       "title": "Mạch thang 9 tụ điện (C₁ = 6,9 μF, C₂ = 4,6 μF)",
       "statementVi": "Trong mạch thang trang 7 PDF, mỗi $C_1 = 6{,}9\\,\\mu\\text{F}$ và mỗi $C_2 = 4{,}6\\,\\mu\\text{F}$, đặt $V_{ab} = 420\\,\\text{V}$. <strong>(a)</strong> Tính điện dung tương đương $C_{ab}$. <strong>(b)</strong> Tính điện tích trên 3 tụ gần hai đầu $a, b$ nhất. <strong>(c)</strong> Tính hiệu điện thế $V_{cd}$.",
       "statementEn": "Ladder network with C1 = 6.9 uF, C2 = 4.6 uF, Vab = 420 V. (a) Equivalent capacitance. (b) Charge on three capacitors nearest a and b. (c) Compute Vcd.",
       "answer": "(a) $C_{ab} = 2{,}30\\,\\mu\\text{F}$; (b) Hai tụ $C_1$ ngoài cùng: $966\\,\\mu\\text{C}$, tụ $C_2$ đầu tiên: $644\\,\\mu\\text{C}$; (c) $V_{cd} = 46{,}7\\,\\text{V}$.",
       "verified": true,
-      "relatedConcepts": ["ch24#cap-network"],
+      "relatedConcepts": [
+        "ch24#cap-network"
+      ],
       "steps": [
-        "<strong>(a)</strong> Rút gọn từ phải sang trái: 3 tụ $C_1$ ngoài cùng bên phải nối tiếp cho $C_1/3 = 2{,}3\\,\\mu\\text{F}$. Song song với $C_2 = 4{,}6\\,\\mu\\text{F}$ thành $6{,}9\\,\\mu\\text{F} = C_1$. Lặp lại tương tự cho tầng giữa → còn $6{,}9\\,\\mu\\text{F}$, nối tiếp với hai tụ $C_1$ đầu vào → $C_{ab} = C_1/3 = 2{,}30\\,\\mu\\text{F}$.",
-        "<strong>(b)–(c)</strong> $Q_{\\text{tổng}} = 2{,}30 \\times 420 = 966\\,\\mu\\text{C}$. Hai tụ $C_1$ đầu vào mỗi tụ sụt áp $966/6{,}9 = 140\\,\\text{V}$ → hiệu điện thế trên tầng 1 là $420 - 280 = 140\\,\\text{V}$ ($Q_{C2} = 4{,}6\\times 140 = 644\\,\\mu\\text{C}$). Chia tương tự qua tầng 2 (giảm 3 lần mỗi tầng): $V_{cd} = 140/3 \\approx 46{,}7\\,\\text{V}$."
+        "<strong>Tóm tắt dữ kiện:</strong> $C_1 = 6{,}9\\,\\mu\\text{F}$, $C_2 = 4{,}6\\,\\mu\\text{F}$ (chú ý tỷ số đặc biệt $C_2 = \\frac{2}{3}C_1$); hiệu điện thế đầu vào $V_{ab} = 420\\,\\text{V}$.",
+        "<strong>Công thức gốc & chiến lược rút gọn:</strong> Với mạch thang hữu hạn, ta rút gọn tuần tự từng mắt thang từ phải sang trái để tìm $C_{ab}$, sau đó truy ngược điện thế từng tầng từ trái sang phải (từ $a, b$ tới $c, d$).",
+        "<strong>(a) Rút gọn từ phải sang trái tìm $C_{ab}$:</strong><br>• <em>Tầng ngoài cùng bên phải:</em> Ba tụ $C_1$ mắc nối tiếp tạo thành $C_{\\text{phải}} = \\frac{C_1}{3} = \\frac{6{,}9}{3} = 2{,}3\\,\\mu\\text{F}$.<br>• <em>Ghép song song với $C_2$ (tại cặp nút $c, d$):</em> $C_{cd} = C_2 + C_{\\text{phải}} = 4{,}6 + 2{,}3 = 6{,}9\\,\\mu\\text{F} = C_1$.<br>• <em>Tầng giữa:</em> Hai tụ $C_1$ trên/dưới nối tiếp với $C_{cd} = C_1$ lại cho $C_{\\text{giữa}} = \\frac{C_1}{3} = 2{,}3\\,\\mu\\text{F}$; song song với tụ $C_2$ đầu tiên lại cho $C_{\\text{tầng 1}} = 4{,}6 + 2{,}3 = 6{,}9\\,\\mu\\text{F} = C_1$.<br>• <em>Đầu vào $a, b$:</em> Hai tụ $C_1$ gần $a, b$ nối tiếp với $C_{\\text{tầng 1}} = C_1$ cho $C_{ab} = \\frac{C_1}{3} = \\frac{6{,}9}{3} = 2{,}30\\,\\mu\\text{F}$.",
+        "<strong>(b)–(c) Truy ngược điện tích 3 tụ đầu vào và hiệu điện thế $V_{cd}$:</strong><br>• Điện tích tổng vào mạch (cũng là điện tích trên hai tụ $C_1$ ngoài cùng sát $a, b$): $Q_{\\text{tổng}} = C_{ab} V_{ab} = (2{,}30\\,\\mu\\text{F})(420\\,\\text{V}) = 966\\,\\mu\\text{C}$.<br>• Độ sụt áp trên mỗi tụ $C_1$ đầu vào: $V_{C1} = \\frac{966\\,\\mu\\text{C}}{6{,}9\\,\\mu\\text{F}} = 140\\,\\text{V}$. Hiệu điện thế trên tụ $C_2$ đầu tiên: $V_1 = V_{ab} - 2 V_{C1} = 420 - 280 = 140\\,\\text{V} = \\frac{V_{ab}}{3}$. Điện tích trên tụ $C_2$ đầu tiên: $Q_{C2} = C_2 V_1 = (4{,}6\\,\\mu\\text{F})(140\\,\\text{V}) = 644\\,\\mu\\text{C}$.<br>• Vì tầng giữa có cấu trúc lặp hệt tầng đầu (chia điện áp giảm đúng $3$ lần), hiệu điện thế giữa hai nút $c, d$ là: $V_{cd} = \\frac{V_1}{3} = \\frac{140\\,\\text{V}}{3} \\approx 46{,}7\\,\\text{V}$."
+      ],
+      "figures": [
+        {
+          "src": "assets/figures/ch24-63-pdf.png",
+          "caption": "Hình gốc PDF bài 24.63(63): mạch thang 9 tụ điện gồm các tụ $C_1 = 6{,}9\\,\\mu\\text{F}$ và $C_2 = 4{,}6\\,\\mu\\text{F}$ với hai nút $c, d$."
+        }
       ]
     },
     {
@@ -119,16 +185,29 @@
       "type": "problem",
       "source": "PH1026 PDF • Ch.24",
       "difficulty": "trung-binh",
-      "tags": ["tu-dien", "dien-moi"],
+      "tags": [
+        "tu-dien",
+        "dien-moi"
+      ],
       "title": "Rút một phần tấm điện môi ra khỏi tụ phẳng đã ngắt nguồn",
       "statementVi": "Một tụ phẳng không khí được nạp rồi ngắt khỏi nguồn; vôn kế đo được $45{,}0\\,\\text{V}$. Khi chèn đầy tấm điện môi vào khe tụ, vôn kế chỉ $11{,}5\\,\\text{V}$. <strong>(a)</strong> Tìm hằng số điện môi $K$. <strong>(b)</strong> Nếu rút bớt tấm điện môi sao cho nó chỉ chiếm $1/3$ khoảng không gian giữa hai bản, vôn kế chỉ bao nhiêu?",
       "statementEn": "Charged isolated air capacitor reads 45.0 V; completely filled with dielectric reads 11.5 V. (a) Find K. (b) Reading if dielectric fills only 1/3 of space?",
       "answer": "(a) $K = 3{,}91$; (b) $V' = 22{,}8\\,\\text{V}$.",
       "verified": true,
-      "relatedConcepts": ["ch24#dielectrics"],
+      "relatedConcepts": [
+        "ch24#dielectrics"
+      ],
       "steps": [
-        "<strong>(a)</strong> Vì ngắt nguồn nên $Q$ không đổi: $K = \\frac{V_0}{V_1} = \\frac{45{,}0}{11{,}5} \\approx 3{,}91$.",
-        "<strong>(b)</strong> Khi rút ngang ra chỉ còn $1/3$ diện tích có điện môi, tụ tương đương 2 tụ song song ($1/3$ có $K$, $2/3$ không khí): $$C' = \\frac{2}{3}C_0 + \\frac{1}{3}K C_0 = \\left(\\frac{2 + 3{,}913}{3}\\right)C_0 = 1{,}971 C_0 \\Rightarrow V' = \\frac{45{,}0}{1{,}971} \\approx 22{,}8\\,\\text{V}$$"
+        "<strong>Tóm tắt dữ kiện:</strong> Tụ phẳng cô lập (đã ngắt nguồn $\\Rightarrow Q = \\text{const}$): hiệu điện thế ban đầu (không khí) $V_0 = 45{,}0\\,\\text{V}$; khi lấp đầy điện môi $V_1 = 11{,}5\\,\\text{V}$; sau đó rút bớt điện môi sao cho nó chỉ chiếm $1/3$ khoảng không gian giữa hai bản.",
+        "<strong>Công thức gốc & lý do chọn:</strong> Do $Q$ không đổi, hiệu điện thế tỷ lệ nghịch với điện dung: $V = Q/C \\Rightarrow \\frac{V'}{V_0} = \\frac{C_0}{C'}$. Khi chèn đầy điện môi, $C_1 = K C_0$. Khi rút ngang tấm điện môi để nó chiếm $1/3$ diện tích bản $A$ (cùng khoảng cách $d$ và cùng hiệu điện thế $V'$), tụ tương đương hai tụ phẳng mắc song song: phần có điện môi diện tích $A/3$ và phần không khí diện tích $2A/3$.",
+        "<strong>(a) Tính hằng số điện môi $K$:</strong> Từ $Q = C_0 V_0 = (K C_0) V_1 \\Rightarrow K = \\frac{V_0}{V_1} = \\frac{45{,}0\\,\\text{V}}{11{,}5\\,\\text{V}} = 3{,}913 \\approx 3{,}91$.",
+        "<strong>(b) Tính số chỉ vôn kế $V'$ khi điện môi chiếm $1/3$ khe tụ:</strong> Điện dung mới của hệ ghép song song: $C' = C_{\\text{đm}} + C_{\\text{kk}} = K\\frac{\\varepsilon_0 (A/3)}{d} + \\frac{\\varepsilon_0 (2A/3)}{d} = \\left(\\frac{K + 2}{3}\\right)C_0 = \\left(\\frac{3{,}913 + 2}{3}\\right)C_0 = 1{,}971\\,C_0$. Vì $Q$ không đổi: $V' = \\frac{V_0}{1{,}971} = \\frac{45{,}0\\,\\text{V}}{1{,}971} \\approx 22{,}8\\,\\text{V}$."
+      ],
+      "figures": [
+        {
+          "src": "assets/figures/ch24-65.svg",
+          "caption": "Tụ phẳng khi rút bớt tấm điện môi chỉ còn chiếm $1/3$ diện tích bản (tương đương hai tụ ghép song song)."
+        }
       ]
     },
     {
@@ -137,16 +216,24 @@
       "type": "problem",
       "source": "PH1026 PDF • Ch.24",
       "difficulty": "nang-cao",
-      "tags": ["nang-luong-dien-truong", "dinh-luat-gauss"],
+      "tags": [
+        "nang-luong-dien-truong",
+        "dinh-luat-gauss"
+      ],
       "title": "Mật độ năng lượng và tổng năng lượng điện trường của quả cầu tích điện đều",
       "statementVi": "Quả cầu cách điện bán kính $R$ tích điện đều tổng điện tích $Q$. Tính mật độ năng lượng điện trường $u_E(r)$ với <strong>(a)</strong> $r \\lt  R$, <strong>(b)</strong> $r > R$, và <strong>(c)</strong> tích phân tính tổng năng lượng điện trường toàn không gian.",
       "statementEn": "Uniformly charged sphere of radius R and total charge Q. Calculate electric-field energy density for (a) r < R, (b) r > R, and (c) total electric-field energy.",
       "answer": "(a) $u_E = \\frac{Q^2 r^2}{32\\pi^2\\varepsilon_0 R^6}$; (b) $u_E = \\frac{Q^2}{32\\pi^2\\varepsilon_0 r^4}$; (c) $U = \\frac{3Q^2}{20\\pi\\varepsilon_0 R}$.",
       "verified": true,
-      "relatedConcepts": ["ch24#electric-energy", "ch22#symmetric-fields"],
+      "relatedConcepts": [
+        "ch24#electric-energy",
+        "ch22#symmetric-fields"
+      ],
       "steps": [
-        "<strong>(a)–(b)</strong> Thay $E(r\\lt R) = \\frac{Qr}{4\\pi\\varepsilon_0 R^3}$ và $E(r>R) = \\frac{Q}{4\\pi\\varepsilon_0 r^2}$ vào $u_E = \\frac{1}{2}\\varepsilon_0 E^2$ thu ngay hai biểu thức mật độ năng lượng.",
-        "<strong>(c)</strong> Tích phân theo lớp cầu $dV = 4\\pi r^2 dr$: $$U_{\\text{trong}} = \\int_0^R \\frac{Q^2 r^2}{32\\pi^2\\varepsilon_0 R^6}4\\pi r^2 dr = \\frac{Q^2}{40\\pi\\varepsilon_0 R}, \\qquad U_{\\text{ngoài}} = \\int_R^\\infty \\frac{Q^2}{32\\pi^2\\varepsilon_0 r^4}4\\pi r^2 dr = \\frac{Q^2}{8\\pi\\varepsilon_0 R}$$ Cộng lại: $U = \\frac{Q^2}{40\\pi\\varepsilon_0 R}(1 + 5) = \\frac{3Q^2}{20\\pi\\varepsilon_0 R}$."
+        "<strong>Tóm tắt dữ kiện:</strong> Quả cầu cách điện bán kính $R$ tích điện đều với tổng điện tích $Q$ (mật độ khối $\\rho = \\frac{Q}{\\frac{4}{3}\\pi R^3}$).",
+        "<strong>Công thức gốc & lý do chọn:</strong> Mật độ năng lượng điện trường trong chân không là $u_E = \\frac{1}{2}\\varepsilon_0 E^2$. Theo định luật Gauss, cường độ điện trường của quả cầu tích điện đều là $E(r) = \\frac{Qr}{4\\pi\\varepsilon_0 R^3}$ khi $r \\lt R$ và $E(r) = \\frac{Q}{4\\pi\\varepsilon_0 r^2}$ khi $r > R$. Tổng năng lượng điện trường tính bằng tích phân theo các lớp cầu đồng tâm $dV = 4\\pi r^2\\,dr$: $U = \\int_0^\\infty u_E(r)\\,4\\pi r^2\\,dr$.",
+        "<strong>(a)–(b) Tính mật độ năng lượng $u_E(r)$ trong và ngoài quả cầu:</strong><br>• Với $r \\lt R$: $u_E(r) = \\frac{1}{2}\\varepsilon_0 \\left(\\frac{Qr}{4\\pi\\varepsilon_0 R^3}\\right)^2 = \\frac{Q^2 r^2}{32\\pi^2\\varepsilon_0 R^6}$.<br>• Với $r > R$: $u_E(r) = \\frac{1}{2}\\varepsilon_0 \\left(\\frac{Q}{4\\pi\\varepsilon_0 r^2}\\right)^2 = \\frac{Q^2}{32\\pi^2\\varepsilon_0 r^4}$.",
+        "<strong>(c) Tích phân tính tổng năng lượng điện trường $U$:</strong> Tách thành hai miền:<br>• Năng lượng bên trong quả cầu ($0 \\le r \\le R$): $U_{\\text{trong}} = \\int_0^R \\frac{Q^2 r^2}{32\\pi^2\\varepsilon_0 R^6}(4\\pi r^2\\,dr) = \\frac{Q^2}{8\\pi\\varepsilon_0 R^6}\\int_0^R r^4\\,dr = \\frac{Q^2}{8\\pi\\varepsilon_0 R^6}\\cdot\\frac{R^5}{5} = \\frac{Q^2}{40\\pi\\varepsilon_0 R}$.<br>• Năng lượng bên ngoài quả cầu ($R \\le r \\lt \\infty$): $U_{\\text{ngoài}} = \\int_R^\\infty \\frac{Q^2}{32\\pi^2\\varepsilon_0 r^4}(4\\pi r^2\\,dr) = \\frac{Q^2}{8\\pi\\varepsilon_0}\\int_R^\\infty \\frac{dr}{r^2} = \\frac{Q^2}{8\\pi\\varepsilon_0}\\left[-\\frac{1}{r}\\right]_R^\\infty = \\frac{Q^2}{8\\pi\\varepsilon_0 R}$.<br>• Cộng hai phần: $U = U_{\\text{trong}} + U_{\\text{ngoài}} = \\frac{Q^2}{40\\pi\\varepsilon_0 R} + \\frac{5Q^2}{40\\pi\\varepsilon_0 R} = \\frac{6Q^2}{40\\pi\\varepsilon_0 R} = \\frac{3Q^2}{20\\pi\\varepsilon_0 R}$."
       ]
     },
     {
@@ -155,16 +242,31 @@
       "type": "problem",
       "source": "PH1026 PDF • Ch.24",
       "difficulty": "trung-binh",
-      "tags": ["tu-dien", "dien-moi", "ghep-tu"],
+      "tags": [
+        "tu-dien",
+        "dien-moi",
+        "ghep-tu"
+      ],
       "title": "Tụ phẳng chứa hai lớp điện môi song song dày d/2",
       "statementVi": "Khoảng không gian giữa hai bản tụ phẳng (diện tích $A$, khoảng cách $d$) được lấp đầy bởi hai tấm điện môi có hằng số $K_1$ và $K_2$, mỗi tấm dày $d/2$. Chứng minh điện dung của tụ là $C = \\frac{2\\varepsilon_0 A}{d}\\left(\\frac{K_1 K_2}{K_1 + K_2}\\right)$.",
       "statementEn": "Parallel-plate capacitor filled with two slabs of thickness d/2 and constants K1, K2. Show C = (2 eps0 A / d)(K1 K2 / (K1 + K2)).",
       "answer": "Hai lớp tương đương 2 tụ nối tiếp $C_1 = 2K_1\\varepsilon_0 A/d$ và $C_2 = 2K_2\\varepsilon_0 A/d \\Rightarrow C = \\frac{C_1 C_2}{C_1 + C_2} = \\frac{2\\varepsilon_0 A}{d}\\left(\\frac{K_1 K_2}{K_1 + K_2}\\right)$.",
       "verified": true,
-      "relatedConcepts": ["ch24#dielectrics", "ch24#cap-network"],
+      "relatedConcepts": [
+        "ch24#dielectrics",
+        "ch24#cap-network"
+      ],
       "steps": [
-        "Mặt phân cách giữa hai lớp điện môi là một mặt đẳng thế song song với hai bản tụ. Ta có thể coi hệ như hai tụ phẳng ghép nối tiếp có khoảng cách bản là $d/2$: $C_1 = \\frac{K_1\\varepsilon_0 A}{d/2} = \\frac{2K_1\\varepsilon_0 A}{d}$ và $C_2 = \\frac{2K_2\\varepsilon_0 A}{d}$.",
-        "Điện dung tương đương ghép nối tiếp: $C = \\frac{C_1 C_2}{C_1 + C_2} = \\frac{2\\varepsilon_0 A}{d}\\left(\\frac{K_1 K_2}{K_1 + K_2}\\right)$."
+        "<strong>Tóm tắt dữ kiện:</strong> Tụ điện phẳng có diện tích mỗi bản là $A$, khoảng cách giữa hai bản là $d$, chứa hai tấm điện môi có hằng số $K_1$ và $K_2$ xếp chồng song song với hai bản, mỗi tấm dày $d_1 = d_2 = d/2$.",
+        "<strong>Công thức gốc & lý do chọn:</strong> Vì mặt phân cách giữa hai lớp điện môi song song với hai bản tụ và vuông góc với đường sức điện trường đều $\\vec{E}$, nên mặt phân cách là một <strong>mặt đẳng thế</strong>. Ta có thể chèn một lá kim loại cực mỏng tại mặt phân cách mà không làm thay đổi điện trường, nhờ đó tách tụ thành <strong>hai tụ phẳng ghép nối tiếp</strong> $C_1$ và $C_2$.",
+        "<strong>Tính điện dung từng lớp tụ:</strong> Với khoảng cách bản là $d/2$, điện dung mỗi tụ thành phần là: $C_1 = \\frac{K_1\\varepsilon_0 A}{d/2} = \\frac{2K_1\\varepsilon_0 A}{d}$ và $C_2 = \\frac{K_2\\varepsilon_0 A}{d/2} = \\frac{2K_2\\varepsilon_0 A}{d}$.",
+        "<strong>Biến đổi đại số công thức ghép nối tiếp & kết luận:</strong> $\\frac{1}{C} = \\frac{1}{C_1} + \\frac{1}{C_2} \\Rightarrow C = \\frac{C_1 C_2}{C_1 + C_2} = \\frac{\\left(\\frac{2\\varepsilon_0 A}{d}\\right)^2 K_1 K_2}{\\left(\\frac{2\\varepsilon_0 A}{d}\\right)(K_1 + K_2)} = \\frac{2\\varepsilon_0 A}{d}\\left(\\frac{K_1 K_2}{K_1 + K_2}\\right)$ (điều phải chứng minh)."
+      ],
+      "figures": [
+        {
+          "src": "assets/figures/ch24-71-pdf.png",
+          "caption": "Hình gốc PDF bài 24.71(71): tụ phẳng chứa hai lớp điện môi song song $K_1, K_2$, mỗi lớp dày $d/2$."
+        }
       ]
     }
   ]

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 260">
+<defs>
+  <marker id="arr-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#334155"/>
+  </marker>
+  <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#2563EB"/>
+  </marker>
+  <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#DC2626"/>
+  </marker>
+  <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#059669"/>
+  </marker>
+  <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#D97706"/>
+  </marker>
+  <marker id="arr-violet" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#7C3AED"/>
+  </marker>
+</defs>
+<style>
+  text { font-family: Inter, system-ui, -apple-system, sans-serif; fill: #0F172A; }
+  .ax { stroke: #334155; stroke-width: 1.8; fill: none; }
+  .dash { stroke: #64748B; stroke-width: 1.3; stroke-dasharray: 4 3; fill: none; }
+  .lbl { font-size: 13px; font-weight: 600; }
+  .sub { font-size: 12px; fill: #334155; }
+  .ital { font-style: italic; }
+</style>
+
+  <line x1="50" y1="210" x2="320" y2="210" class="ax" marker-end="url(#arr-ink)"/>
+  <line x1="95" y1="242" x2="95" y2="25" class="ax" marker-end="url(#arr-ink)"/>
+  <text x="322" y="214" class="lbl ital">x</text>
+  <text x="80" y="30" class="lbl ital">y</text>
+  <text x="76" y="226" class="lbl">O</text>
+  <!-- Quarter circle radius 140 centered at (95, 210) -->
+  <path d="M 95 70 A 140 140 0 0 1 235 210" fill="none" stroke="#2563EB" stroke-width="6" stroke-linecap="round"/>
+  <text x="206" y="102" class="lbl" fill="#2563EB">Cung −Q (bán kính a)</text>
+  <!-- Highlight element dq at 40 deg -->
+  <circle cx="202" cy="120" r="5" fill="#DC2626"/>
+  <text x="212" y="124" class="sub" fill="#DC2626">dq = λa dθ</text>
+  <line x1="95" y1="210" x2="202" y2="120" class="dash"/>
+  <path d="M 135 210 A 40 40 0 0 0 125 184" fill="none" stroke="#334155" stroke-width="1.5"/>
+  <text x="140" y="198" class="sub">θ</text>
+  <!-- dE vector pointing toward dq -->
+  <line x1="95" y1="210" x2="165" y2="152" stroke="#059669" stroke-width="2.6" marker-end="url(#arr-green)"/>
+  <text x="166" y="170" class="lbl" fill="#059669">dE</text>
+  <!-- Summary box -->
+  <text x="255" y="160" class="lbl" fill="#059669">Tại O (hút về −Q):</text>
+  <text x="255" y="182" class="sub">E_x = +Q / (2π²ε₀a²)</text>
+  <text x="255" y="202" class="sub">E_y = +Q / (2π²ε₀a²)</text>
+
+</svg>

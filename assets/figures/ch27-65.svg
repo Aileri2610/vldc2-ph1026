@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 450 270" width="450" height="270">
+  <defs>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0F172A"/>
+    </marker>
+    <marker id="arr-axis" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563EB"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#DC2626"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#059669"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#D97706"/>
+    </marker>
+    <marker id="arr-violet" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#7C3AED"/>
+    </marker>
+    
+  </defs>
+  <style>
+    text { font-family: Inter, system-ui, -apple-system, sans-serif; fill: #0F172A; }
+    .lbl { font-size: 13px; font-weight: 600; }
+    .sub { font-size: 11.5px; fill: #334155; }
+    .math { font-size: 13px; font-style: italic; font-weight: 600; }
+  </style>
+  
+  <!-- Axes origin at O (150, 190) -->
+  <!-- Cube edges (dashed back, solid front) -->
+  <!-- Back face z=0: (150,190)-(270,190)-(270,70)-(150,70) -->
+  <!-- Front face z=a: shift (-55, +45) -> (95,235)-(215,235)-(215,115)-(95,115) -->
+  <g stroke="#64748B" stroke-width="1.3" stroke-dasharray="4 3" fill="none">
+    <rect x="150" y="70" width="120" height="120"/>
+    <rect x="95" y="115" width="120" height="120"/>
+    <line x1="150" y1="70" x2="95" y2="115"/>
+    <line x1="270" y1="70" x2="215" y2="115"/>
+    <line x1="150" y1="190" x2="95" y2="235"/>
+    <line x1="270" y1="190" x2="215" y2="235"/>
+  </g>
+  <!-- Axes -->
+  <line x1="150" y1="190" x2="335" y2="190" stroke="#334155" stroke-width="1.5" marker-end="url(#arr-axis)"/>
+  <text x="342" y="194" class="lbl">+x</text>
+  <line x1="150" y1="190" x2="150" y2="28" stroke="#334155" stroke-width="1.5" marker-end="url(#arr-axis)"/>
+  <text x="156" y="34" class="lbl">+y</text>
+  <line x1="150" y1="190" x2="55" y2="267" stroke="#334155" stroke-width="1.5" marker-end="url(#arr-axis)"/>
+  <text x="38" y="264" class="lbl">+z</text>
+
+  <!-- Bent wire a->b->c->d->e->f -->
+  <!-- a=(0,0,a)=(95,235), b=(0,a,a)=(95,115), c=(a,a,a)=(215,115), d=(a,a,0)=(270,70), e=(a,0,0)=(270,190), f=(0,0,0)=(150,190) -->
+  <polyline points="95,235 95,115 215,115 270,70 270,190 150,190" fill="none" stroke="#D97706" stroke-width="3.2"/>
+  <circle cx="95" cy="235" r="4" fill="#D97706"/><text x="78" y="242" class="lbl">a</text>
+  <circle cx="95" cy="115" r="4" fill="#D97706"/><text x="78" y="114" class="lbl">b</text>
+  <circle cx="215" cy="115" r="4" fill="#D97706"/><text x="218" y="132" class="lbl">c</text>
+  <circle cx="270" cy="70" r="4" fill="#D97706"/><text x="276" y="68" class="lbl">d</text>
+  <circle cx="270" cy="190" r="4" fill="#D97706"/><text x="275" y="206" class="lbl">e</text>
+  <circle cx="150" cy="190" r="4" fill="#D97706"/><text x="157" y="182" class="lbl">f</text>
+
+  <!-- Equivalent vector L_af from a to f (-a k_hat) -->
+  <line x1="95" y1="235" x2="145" y2="194" stroke="#059669" stroke-width="2.6" marker-end="url(#arr-green)"/>
+  <text x="128" y="226" class="lbl" fill="#059669">L_af = −a k̂</text>
+
+  <!-- Uniform B along +x -->
+  <line x1="305" y1="90" x2="395" y2="90" stroke="#2563EB" stroke-width="2.5" marker-end="url(#arr-blue)"/>
+  <text x="305" y="78" class="lbl" fill="#2563EB">B = 0,860 T (î)</text>
+
+  <!-- Net force F_net along -y -->
+  <line x1="355" y1="120" x2="355" y2="178" stroke="#DC2626" stroke-width="2.8" marker-end="url(#arr-red)"/>
+  <text x="364" y="148" class="lbl" fill="#DC2626">F_net</text>
+  <text x="364" y="164" class="sub" fill="#DC2626">(−y, 4,24 N)</text>
+
+</svg>

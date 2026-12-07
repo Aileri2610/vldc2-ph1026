@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" width="480" height="300">
+  <defs>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0F172A"/>
+    </marker>
+    <marker id="arr-axis" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563EB"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#DC2626"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#059669"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#D97706"/>
+    </marker>
+    <marker id="arr-violet" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#7C3AED"/>
+    </marker>
+    
+  </defs>
+  <style>
+    text { font-family: Inter, system-ui, -apple-system, sans-serif; fill: #0F172A; }
+    .lbl { font-size: 13px; font-weight: 600; }
+    .sub { font-size: 11.5px; fill: #334155; }
+    .math { font-size: 13px; font-style: italic; font-weight: 600; }
+  </style>
+  
+  <!-- (a) Diode -->
+  <g transform="translate(20, 15)">
+    <text x="15" y="14" class="lbl">(a) Điôt bán dẫn</text>
+    <line x1="15" y1="85" x2="205" y2="85" stroke="#334155" stroke-width="1.5" marker-end="url(#arr-axis)"/>
+    <line x1="100" y1="125" x2="100" y2="25" stroke="#334155" stroke-width="1.5" marker-end="url(#arr-axis)"/>
+    <text x="196" y="100" class="sub">V</text><text x="106" y="33" class="sub">I</text>
+    <path d="M 25 89 L 100 85 Q 130 84 142 75 Q 158 58 168 30" fill="none" stroke="#2563EB" stroke-width="2.5"/>
+    <text x="130" y="100" class="sub" fill="#2563EB">V_ngưỡng</text>
+  </g>
+  <!-- (b) Dielectric -->
+  <g transform="translate(250, 15)">
+    <text x="15" y="14" class="lbl">(b) Chất điện môi</text>
+    <line x1="15" y1="85" x2="205" y2="85" stroke="#334155" stroke-width="1.5" marker-end="url(#arr-axis)"/>
+    <line x1="100" y1="125" x2="100" y2="25" stroke="#334155" stroke-width="1.5" marker-end="url(#arr-axis)"/>
+    <text x="196" y="100" class="sub">V</text><text x="106" y="33" class="sub">I</text>
+    <path d="M 35 120 L 42 85 L 158 85 L 165 30" fill="none" stroke="#7C3AED" stroke-width="2.5"/>
+    <text x="136" y="101" class="sub" fill="#7C3AED">V_đt</text>
+  </g>
+  <!-- (c) Superconductor -->
+  <g transform="translate(20, 160)">
+    <text x="15" y="14" class="lbl">(c) Chất siêu dẫn</text>
+    <line x1="15" y1="85" x2="205" y2="85" stroke="#334155" stroke-width="1.5" marker-end="url(#arr-axis)"/>
+    <line x1="100" y1="125" x2="100" y2="25" stroke="#334155" stroke-width="1.5" marker-end="url(#arr-axis)"/>
+    <text x="196" y="100" class="sub">V</text><text x="106" y="33" class="sub">I</text>
+    <line x1="100" y1="115" x2="100" y2="55" stroke="#059669" stroke-width="3.2"/>
+    <path d="M 100 55 L 165 38" fill="none" stroke="#059669" stroke-width="2" stroke-dasharray="4 3"/>
+    <text x="108" y="55" class="sub" fill="#059669">I_c (V = 0)</text>
+  </g>
+  <!-- (d) Photocell -->
+  <g transform="translate(250, 160)">
+    <text x="15" y="14" class="lbl">(d) Tế bào quang điện</text>
+    <line x1="15" y1="95" x2="205" y2="95" stroke="#334155" stroke-width="1.5" marker-end="url(#arr-axis)"/>
+    <line x1="100" y1="125" x2="100" y2="25" stroke="#334155" stroke-width="1.5" marker-end="url(#arr-axis)"/>
+    <text x="196" y="110" class="sub">V</text><text x="106" y="33" class="sub">I</text>
+    <path d="M 55 95 Q 75 93 95 62 Q 112 48 188 48" fill="none" stroke="#DC2626" stroke-width="2.5"/>
+    <text x="34" y="111" class="sub" fill="#DC2626">−V_h</text>
+    <text x="130" y="42" class="sub" fill="#DC2626">I_bão hòa</text>
+  </g>
+
+</svg>

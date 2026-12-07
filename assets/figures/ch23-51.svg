@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 250">
+<defs>
+  <marker id="arr-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#334155"/>
+  </marker>
+  <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#2563EB"/>
+  </marker>
+  <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#DC2626"/>
+  </marker>
+  <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#059669"/>
+  </marker>
+  <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#D97706"/>
+  </marker>
+  <marker id="arr-violet" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#7C3AED"/>
+  </marker>
+</defs>
+<style>
+  text { font-family: Inter, system-ui, -apple-system, sans-serif; fill: #0F172A; }
+  .ax { stroke: #334155; stroke-width: 1.8; fill: none; }
+  .dash { stroke: #64748B; stroke-width: 1.3; stroke-dasharray: 4 3; fill: none; }
+  .lbl { font-size: 13px; font-weight: 600; }
+  .sub { font-size: 12px; fill: #334155; }
+  .ital { font-style: italic; }
+</style>
+
+  <line x1="70" y1="220" x2="70" y2="25" class="ax" marker-end="url(#arr-ink)"/>
+  <line x1="60" y1="205" x2="405" y2="205" class="ax" marker-end="url(#arr-ink)"/>
+  <text x="80" y="34" class="lbl">V(x) (V)</text>
+  <text x="392" y="224" class="lbl">x (mm)</text>
+  <polyline points="70.0,205.0 74.7,204.4 79.5,203.4 84.2,202.3 89.0,201.0 93.7,199.6 98.5,198.1 103.2,196.5 108.0,194.9 112.7,193.2 117.5,191.4 122.2,189.6 126.9,187.7 131.7,185.7 136.4,183.7 141.2,181.6 145.9,179.5 150.7,177.4 155.4,175.2 160.2,173.0 164.9,170.7 169.7,168.4 174.4,166.1 179.2,163.7 183.9,161.3 188.6,158.9 193.4,156.4 198.1,153.9 202.9,151.3 207.6,148.8 212.4,146.2 217.1,143.5 221.9,140.9 226.6,138.2 231.4,135.5 236.1,132.7 240.8,130.0 245.6,127.2 250.3,124.3 255.1,121.5 259.8,118.6 264.6,115.7 269.3,112.8 274.1,109.9 278.8,106.9 283.6,104.0 288.3,100.9 293.1,97.9 297.8,94.9 302.5,91.8 307.3,88.7 312.0,85.6 316.8,82.5 321.5,79.3 326.3,76.1 331.0,73.0 335.8,69.7 340.5,66.5 345.3,63.3 350.0,60.0" fill="none" stroke="#2563EB" stroke-width="2.8"/>
+  <line x1="350" y1="60" x2="350" y2="205" class="dash"/>
+  <line x1="70" y1="60" x2="350" y2="60" class="dash"/>
+  <text x="336" y="224" class="lbl">13,0</text>
+  <text x="28" y="64" class="lbl">240 V</text>
+  <text x="64" y="224" class="sub">0 (Catôt)</text>
+  <!-- Midpoint x = 6.5 mm -->
+  <circle cx="210" cy="147" r="4.5" fill="#DC2626"/>
+  <line x1="210" y1="147" x2="210" y2="205" class="dash"/>
+  <text x="196" y="224" class="sub" fill="#DC2626">6,5</text>
+  <line x1="210" y1="147" x2="270" y2="147" stroke="#059669" stroke-width="2.2" marker-end="url(#arr-green)"/>
+  <text x="220" y="138" class="lbl" fill="#059669">F_e (về anôt)</text>
+  <text x="160" y="88" class="lbl" fill="#2563EB">V(x) = C x^(4/3)</text>
+
+</svg>

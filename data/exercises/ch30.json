@@ -8,16 +8,24 @@
       "type": "problem",
       "source": "PH1026 PDF • Ch.30",
       "difficulty": "co-ban",
-      "tags": ["do-tu-cam", "nang-luong-tu-truong"],
+      "tags": [
+        "do-tu-cam",
+        "nang-luong-tu-truong"
+      ],
       "title": "Tính độ tự cảm, tổng từ thông và tỷ số công suất tích lũy/tỏa nhiệt của cuộn dây",
       "statementVi": "Dòng điện qua một cuộn dây tăng đều từ $0$ đến $48{,}0\\,\\text{A}$ trong $12{,}0\\,\\text{s}$, sinh suất điện động tự cảm $30{,}0\\,\\text{V}$. Tính: <strong>(a)</strong> độ tự cảm $L$; <strong>(b)</strong> tổng từ thông $N\\Phi_B$ khi $I = 48{,}0\\,\\text{A}$; <strong>(c)</strong> nếu $R = 60{,}0\\,\\Omega$, tỷ số giữa tốc độ tích lũy năng lượng từ và công suất tỏa nhiệt tại $I = 48{,}0\\,\\text{A}$.",
       "statementEn": "Current increases uniformly from 0 to 48.0 A in 12.0 s, induced emf 30.0 V. Find (a) L, (b) total flux at 48.0 A, (c) ratio of magnetic energy storage rate to Joule dissipation for R = 60.0 ohm.",
       "answer": "(a) $L = 7{,}50\\,\\text{H}$; (b) $N\\Phi_B = 360\\,\\text{Wb}$; (c) $P_L / P_R = 1{,}04 \\times 10^{-2}$.",
       "verified": true,
-      "relatedConcepts": ["ch30#self-inductance", "ch30#magnetic-energy"],
+      "relatedConcepts": [
+        "ch30#self-inductance",
+        "ch30#magnetic-energy"
+      ],
       "steps": [
-        "<strong>(a)–(b)</strong> $di/dt = 48{,}0/12{,}0 = 4{,}00\\,\\text{A/s} \\Rightarrow L = |\\mathcal{E}|/(di/dt) = 30{,}0/4{,}00 = 7{,}50\\,\\text{H}$. Tổng từ thông $N\\Phi_B = LI = 360\\,\\text{Wb}$.",
-        "<strong>(c)</strong> $\\frac{P_L}{P_R} = \\frac{Li(di/dt)}{i^2 R} = \\frac{|\\mathcal{E}|}{IR} = \\frac{30{,}0}{48{,}0\\times 60{,}0} \\approx 0{,}0104$."
+        "<strong>Bước 1 — Tóm tắt dữ kiện & đổi đơn vị SI:</strong> Dòng điện tăng tuyến tính từ $I_0 = 0$ đến $I = 48{,}0\\,\\text{A}$ trong khoảng thời gian $\\Delta t = 12{,}0\\,\\text{s}$; độ lớn suất điện động tự cảm $|\\mathcal{E}| = 30{,}0\\,\\text{V}$; điện trở cuộn dây (phần c) $R = 60{,}0\\,\\Omega$.",
+        "<strong>Bước 2 — Công thức gốc & lý do chọn:</strong> Áp dụng định nghĩa độ tự cảm qua suất điện động tự cảm $|\\mathcal{E}| = L\\left|\\frac{di}{dt}\\right|$ và qua tổng từ thông móc vòng $N\\Phi_B = L I$. Tốc độ tích lũy năng lượng từ trường trong cuộn cảm là $P_L = \\frac{d}{dt}\\left(\\frac{1}{2} L i^2\\right) = L i \\frac{di}{dt} = |\\mathcal{E}| i$, còn công suất tỏa nhiệt Joule trên điện trở là $P_R = i^2 R$.",
+        "<strong>Bước 3 — Biến đổi đại số từng phần:</strong><br/><strong>(a)</strong> Tốc độ biến thiên dòng không đổi: $\\frac{di}{dt} = \\frac{\\Delta I}{\\Delta t} \\Rightarrow L = \\frac{|\\mathcal{E}|}{di/dt}$.<br/><strong>(b)</strong> Tổng từ thông móc vòng tại dòng $I$: $N\\Phi_B = L I$.<br/><strong>(c)</strong> Tỷ số công suất tích lũy năng lượng từ và công suất tỏa nhiệt: $$\\frac{P_L}{P_R} = \\frac{L I (di/dt)}{I^2 R} = \\frac{|\\mathcal{E}|}{I R}$$",
+        "<strong>Bước 4 — Thay số có đơn vị & đối chiếu đáp án:</strong><br/><strong>(a)</strong> $\\frac{di}{dt} = \\frac{48{,}0\\,\\text{A}}{12{,}0\\,\\text{s}} = 4{,}00\\,\\text{A/s} \\Rightarrow L = \\frac{30{,}0\\,\\text{V}}{4{,}00\\,\\text{A/s}} = 7{,}50\\,\\text{H}$.<br/><strong>(b)</strong> $N\\Phi_B = (7{,}50\\,\\text{H})(48{,}0\\,\\text{A}) = 360\\,\\text{Wb}$.<br/><strong>(c)</strong> $\\frac{P_L}{P_R} = \\frac{30{,}0\\,\\text{V}}{(48{,}0\\,\\text{A})(60{,}0\\,\\Omega)} = \\frac{30{,}0}{2880} = 1{,}042 \\times 10^{-2} \\approx 1{,}04 \\times 10^{-2}$."
       ]
     },
     {
@@ -26,16 +34,31 @@
       "type": "problem",
       "source": "PH1026 PDF • Ch.30",
       "difficulty": "trung-binh",
-      "tags": ["do-tu-cam", "nang-luong-tu-truong", "dinh-luat-ampere"],
+      "tags": [
+        "do-tu-cam",
+        "nang-luong-tu-truong",
+        "dinh-luat-ampere"
+      ],
       "title": "Tính độ tự cảm cáp đồng trục bằng tích phân mật độ năng lượng từ trường",
       "statementVi": "Cáp đồng trục gồm lõi đặc bán kính $a$ và vỏ mỏng bán kính $b$ mang dòng ngược chiều bằng nhau $i$. <strong>(a)</strong> Tìm $B(r)$ giữa hai dây. <strong>(b)–(c)</strong> Tích phân mật độ năng lượng $u_B = B^2/(2\\mu_0)$ trong thể tích đoạn dài $l$ để tìm $U_B$. <strong>(d)</strong> Suy ra độ tự cảm $L$.",
       "statementEn": "Coaxial cable radii a and b carrying opposite currents i. (a) B(r) between conductors. (b)-(c) Integrate magnetic energy density over length l. (d) Deduce L.",
       "answer": "(a) $B = \\frac{\\mu_0 i}{2\\pi r}$; (c) $U_B = \\frac{\\mu_0 l i^2}{4\\pi}\\ln(b/a)$; (d) $L = \\frac{\\mu_0 l}{2\\pi}\\ln(b/a)$.",
       "verified": true,
-      "relatedConcepts": ["ch30#self-inductance", "ch30#magnetic-energy"],
+      "relatedConcepts": [
+        "ch30#self-inductance",
+        "ch30#magnetic-energy"
+      ],
       "steps": [
-        "<strong>(a)–(c)</strong> Giữa hai dây $B = \\frac{\\mu_0 i}{2\\pi r} \\Rightarrow dU = \\frac{B^2}{2\\mu_0}(2\\pi r l\\,dr) = \\frac{\\mu_0 l i^2}{4\\pi}\\frac{dr}{r}$. Tích phân từ $a$ đến $b$ được $U_B = \\frac{\\mu_0 l i^2}{4\\pi}\\ln(b/a)$.",
-        "<strong>(d)</strong> So sánh với $U_B = \\frac{1}{2}Li^2 \\Rightarrow L = \\frac{\\mu_0 l}{2\\pi}\\ln(b/a)$."
+        "<strong>Bước 1 — Tóm tắt dữ kiện & thiết lập hình học:</strong> Cáp đồng trục dài $l$ gồm dây dẫn trong bán kính $a$ và vỏ trụ mỏng đồng trục bán kính $b$ ($b > a$) mang dòng điện bằng nhau và ngược chiều $i$. Bỏ qua từ trường bên trong lõi bán kính $a$; chỉ xét năng lượng từ trường chứa trong không gian giữa hai dây ($a \\le r \\le b$).",
+        "<strong>Bước 2 — Công thức gốc & lý do chọn:</strong> Áp dụng định luật Ampère cho vòng tròn đồng tâm bán kính $r \\in (a, b)$ để tìm $B(r)$. Mật độ năng lượng từ trường là $u_B = \\frac{B^2}{2\\mu_0}$. Chia không gian giữa hai dây thành các lớp vỏ trụ mỏng bán kính $r$, bề dày $dr$, chiều dài $l$ có thể tích vi phân $dV = 2\\pi r l\\,dr$. Sau khi tính tổng năng lượng $U_B = \\int_a^b u_B\\,dV$, so sánh với $U_B = \\frac{1}{2} L i^2$ để rút ra $L$.",
+        "<strong>Bước 3 — Biến đổi đại số cho (a), (b), (c):</strong><br/><strong>(a)</strong> Với $a \\lt r \\lt b$, vòng Ampère chỉ bao quanh dòng $i$ của lõi trong: $B(2\\pi r) = \\mu_0 i \\Rightarrow B(r) = \\frac{\\mu_0 i}{2\\pi r}$.<br/><strong>(b)</strong> Năng lượng từ trường trong lớp vỏ trụ vi phân $dV = 2\\pi r l\\,dr$: $$dU_B = u_B\\,dV = \\frac{1}{2\\mu_0}\\left(\\frac{\\mu_0 i}{2\\pi r}\\right)^2 (2\\pi r l\\,dr) = \\frac{\\mu_0 l i^2}{4\\pi}\\frac{dr}{r}$$<br/><strong>(c)</strong> Tích phân từ $r = a$ đến $r = b$: $$U_B = \\frac{\\mu_0 l i^2}{4\\pi}\\int_a^b \\frac{dr}{r} = \\frac{\\mu_0 l i^2}{4\\pi}\\ln\\left(\\frac{b}{a}\\right)$$",
+        "<strong>Bước 4 — Suy ra độ tự cảm $L$ cho (d) & đối chiếu đáp án:</strong><br/><strong>(d)</strong> Đồng nhất với biểu thức năng lượng cuộn cảm $U_B = \\frac{1}{2} L i^2$: $$\\frac{1}{2} L i^2 = \\frac{\\mu_0 l i^2}{4\\pi}\\ln\\left(\\frac{b}{a}\\right) \\Rightarrow L = \\frac{\\mu_0 l}{2\\pi}\\ln\\left(\\frac{b}{a}\\right)$$Kết quả hoàn toàn độc lập với cường độ dòng điện $i$, chỉ phụ thuộc hình học cáp ($a, b, l$) và hằng số $\\mu_0$."
+      ],
+      "figures": [
+        {
+          "src": "assets/figures/ch30-51.svg",
+          "caption": "Tiết diện ngang cáp đồng trục (lõi trong bán kính a, vỏ ngoài bán kính b) với lớp vỏ trụ vi phân bề dày dr để tích phân mật độ năng lượng từ trường u_B."
+        }
       ]
     },
     {
@@ -44,17 +67,30 @@
       "type": "problem",
       "source": "PH1026 PDF • Ch.30",
       "difficulty": "trung-binh",
-      "tags": ["mach-rl", "nang-luong-tu-truong"],
+      "tags": [
+        "mach-rl",
+        "nang-luong-tu-truong"
+      ],
       "title": "Xả năng lượng từ trường của cuộn cảm qua điện trở R",
       "statementVi": "Mạch $R$–$L$ có $\\mathcal{E} = 60{,}0\\,\\text{V}$, $R = 240\\,\\Omega$, $L = 0{,}160\\,\\text{H}$ đã đạt dòng ổn định thì ngắt nguồn để cuộn cảm xả kín qua $R$. <strong>(a)</strong> Năng lượng ban đầu trong $L$? <strong>(b)–(c)</strong> Tại $t = 4{,}00\\times 10^{-4}\\,\\text{s}$, tốc độ giảm năng lượng từ và công suất tỏa nhiệt trên $R$? <strong>(d)</strong> Tích phân nhiệt lượng từ $0\\to\\infty$ so sánh với (a).",
       "statementEn": "RL decay circuit: E=60 V, R=240 ohm, L=0.160 H. (a) Initial energy. (b)-(c) At t=4.00e-4 s, rate of energy decrease in L and Joule heating in R. (d) Integrate thermal energy to infinity.",
       "answer": "(a) $U_0 = 5{,}00\\,\\text{mJ}$; (b)–(c) Đều bằng $4{,}52\\,\\text{W}$; (d) Tổng nhiệt tỏa ra $= \\frac{1}{2}LI_0^2 = 5{,}00\\,\\text{mJ}$ (bảo toàn năng lượng).",
       "verified": true,
-      "relatedConcepts": ["ch30#rl-lc-circuits", "ch30#magnetic-energy"],
+      "relatedConcepts": [
+        "ch30#rl-lc-circuits",
+        "ch30#magnetic-energy"
+      ],
       "steps": [
-        "<strong>(a)</strong> $I_0 = 60/240 = 0{,}250\\,\\text{A} \\Rightarrow U_0 = \\frac{1}{2}(0{,}160)(0{,}250)^2 = 5{,}00 \\times 10^{-3}\\,\\text{J}$.",
-        "<strong>(b)–(c)</strong> $\\tau = L/R = 6{,}667\\times 10^{-4}\\,\\text{s}$. Dòng $i(t) = I_0 e^{-t/\\tau} \\Rightarrow P_R = i^2 R = 15{,}0 e^{-2t/\\tau}$. Tại $t = 4{,}00\\times 10^{-4}\\,\\text{s}$: $P_R = |dU_B/dt| \\approx 4{,}52\\,\\text{W}$.",
-        "<strong>(d)</strong> $\\int_0^\\infty I_0^2 R e^{-2Rt/L}dt = \\frac{1}{2}L I_0^2 = U_0$."
+        "<strong>Bước 1 — Tóm tắt dữ kiện & đổi đơn vị SI:</strong> Suất điện động nguồn $\\mathcal{E} = 60{,}0\\,\\text{V}$; điện trở $R = 240\\,\\Omega$; độ tự cảm $L = 0{,}160\\,\\text{H}$; thời điểm xét $t = 4{,}00 \\times 10^{-4}\\,\\text{s}$ sau khi ngắt nguồn ($S_1$ mở) và đóng kín mạch xả ($S_2$ đóng).",
+        "<strong>Bước 2 — Công thức gốc & lý do chọn:</strong> Trước khi ngắt nguồn, dòng điện đã đạt trạng thái xác lập $I_0 = \\mathcal{E}/R$, tích lũy năng lượng từ $U_0 = \\frac{1}{2} L I_0^2$. Khi xả kín qua $R$, dòng giảm theo hàm mũ $i(t) = I_0 e^{-t/\\tau}$ với hằng số thời gian $\\tau = L/R$. Công suất tỏa nhiệt trên $R$ là $P_R(t) = i(t)^2 R$, còn tốc độ giảm năng lượng từ trường là $-\\frac{dU_B}{dt} = -L i\\frac{di}{dt}$.",
+        "<strong>Bước 3 — Tính toán cho (a), (b), (c):</strong><br/><strong>(a)</strong> Dòng ban đầu $I_0 = \\frac{60{,}0\\,\\text{V}}{240\\,\\Omega} = 0{,}250\\,\\text{A}$. Năng lượng ban đầu trong cuộn cảm: $$U_0 = \\frac{1}{2}(0{,}160\\,\\text{H})(0{,}250\\,\\text{A})^2 = 5{,}00 \\times 10^{-3}\\,\\text{J} = 5{,}00\\,\\text{mJ}$$<br/><strong>(b)–(c)</strong> Hằng số thời gian $\\tau = \\frac{L}{R} = \\frac{0{,}160\\,\\text{H}}{240\\,\\Omega} = 6{,}667 \\times 10^{-4}\\,\\text{s}$.<br/>Tại $t = 4{,}00 \\times 10^{-4}\\,\\text{s}$: $\\frac{t}{\\tau} = \\frac{4{,}00}{6{,}667} = 0{,}600 \\Rightarrow e^{-2t/\\tau} = e^{-1{,}20} = 0{,}3012$.<br/>Công suất tỏa nhiệt trên $R$: $P_R = I_0^2 R e^{-2t/\\tau} = (0{,}250)^2(240)(0{,}3012) = 15{,}0(0{,}3012) = 4{,}52\\,\\text{W}$.<br/>Vì $L\\frac{di}{dt} = -i R$, tốc độ giảm năng lượng từ trường $-\\frac{dU_B}{dt} = -L i\\frac{di}{dt} = i^2 R = P_R = 4{,}52\\,\\text{W}$.",
+        "<strong>Bước 4 — Tích phân kiểm tra bảo toàn năng lượng cho (d):</strong><br/><strong>(d)</strong> Tổng nhiệt lượng tỏa ra trên điện trở $R$ từ $t = 0$ đến $t \\to \\infty$: $$Q_{\\text{nhiệt}} = \\int_0^\\infty P_R(t)\\,dt = \\int_0^\\infty I_0^2 R e^{-2Rt/L}\\,dt = I_0^2 R \\left[ -\\frac{L}{2R} e^{-2Rt/L} \\right]_0^\\infty = \\frac{1}{2} L I_0^2 = U_0 = 5{,}00\\,\\text{mJ}$$Toàn bộ năng lượng từ trường tích trữ ban đầu trong cuộn cảm đã chuyển hóa hoàn toàn thành nhiệt năng trên $R$."
+      ],
+      "figures": [
+        {
+          "src": "assets/figures/ch30-55-pdf.png",
+          "caption": "Hình gốc từ PDF (Ch.30): Mạch xả R–L gồm nguồn ℰ = 60,0 V, điện trở R = 240 Ω, cuộn cảm L = 0,160 H và hai khóa S₁, S₂."
+        }
       ]
     },
     {
@@ -63,15 +99,23 @@
       "type": "problem",
       "source": "PH1026 PDF • Ch.30",
       "difficulty": "co-ban",
-      "tags": ["mach-lc", "nang-luong-tu-truong"],
+      "tags": [
+        "mach-lc",
+        "nang-luong-tu-truong"
+      ],
       "title": "Chứng minh phương trình bảo toàn năng lượng trong mạch dao động R–L–C tắt dần",
       "statementVi": "Nhân hai vế phương trình mạch $-iR - L\\frac{di}{dt} - \\frac{q}{C} = 0$ với $-i = -\\frac{dq}{dt}$ để thu biểu thức bảo toàn năng lượng và nêu ý nghĩa vật lý.",
       "statementEn": "Multiply -iR - L di/dt - q/C = 0 by -i = -dq/dt to derive the energy conservation equation.",
       "answer": "$\\frac{d}{dt}\\left(\\frac{1}{2}Li^2 + \\frac{q^2}{2C}\\right) = -i^2 R$: tốc độ giảm tổng năng lượng điện–từ bằng đúng công suất tỏa nhiệt Joule trên điện trở $R$.",
       "verified": true,
-      "relatedConcepts": ["ch30#rl-lc-circuits"],
+      "relatedConcepts": [
+        "ch30#rl-lc-circuits"
+      ],
       "steps": [
-        "Nhân $-i$ vào hai vế: $i^2 R + Li\\frac{di}{dt} + \\frac{q}{C}\\frac{dq}{dt} = 0 \\Leftrightarrow \\frac{d}{dt}\\left(\\frac{1}{2}Li^2\\right) + \\frac{d}{dt}\\left(\\frac{q^2}{2C}\\right) = -i^2 R$."
+        "<strong>Bước 1 — Tóm tắt dữ kiện & phương trình vòng mạch:</strong> Xét mạch dao động kín $R$–$L$–$C$ nối tiếp không có nguồn ngoài. Phương trình vòng Kirchhoff tại thời điểm bất kỳ $t$ là: $$-i R - L\\frac{di}{dt} - \\frac{q}{C} = 0$$với quan hệ dòng điện và điện tích tụ $i = \\frac{dq}{dt}$.",
+        "<strong>Bước 2 — Công thức gốc & lý do chọn:</strong> Nhân hai vế phương trình điện áp (đơn vị V) với cường độ dòng điện (đơn vị A) sẽ chuyển phương trình về đơn vị công suất (W = J/s), từ đó biểu diễn trực tiếp định luật bảo toàn năng lượng của mạch dao động tắt dần.",
+        "<strong>Bước 3 — Biến đổi đại số từng bước:</strong><br/>Nhân cả hai vế phương trình với $-i = -\\frac{dq}{dt}$: $$i^2 R + L i\\frac{di}{dt} + \\frac{q}{C}\\frac{dq}{dt} = 0$$Áp dụng quy tắc đạo hàm hàm hợp: $L i\\frac{di}{dt} = \\frac{d}{dt}\\left(\\frac{1}{2} L i^2\\right)$ và $\\frac{q}{C}\\frac{dq}{dt} = \\frac{d}{dt}\\left(\\frac{q^2}{2 C}\\right)$.<br/>Chuyển số hạng $i^2 R$ sang vế phải: $$\\frac{d}{dt}\\left(\\frac{1}{2} L i^2 + \\frac{q^2}{2 C}\\right) = -i^2 R$$",
+        "<strong>Bước 4 — Nêu ý nghĩa vật lý & đối chiếu đáp án:</strong><br/>Vế trái là tốc độ biến thiên theo thời gian của tổng năng lượng điện–từ $U = U_B + U_E = \\frac{1}{2} L i^2 + \\frac{q^2}{2C}$ tích trữ trong cuộn cảm và tụ điện. Dấu trừ ở vế phải khẳng định $U$ luôn giảm theo thời gian (dao động tắt dần) với tốc độ giảm bằng đúng công suất tỏa nhiệt Joule $i^2 R$ trên điện trở $R$."
       ]
     },
     {
@@ -80,16 +124,29 @@
       "type": "problem",
       "source": "PH1026 PDF • Ch.30",
       "difficulty": "co-ban",
-      "tags": ["mach-lc", "tu-dien"],
+      "tags": [
+        "mach-lc",
+        "tu-dien"
+      ],
       "title": "Thiết kế mạch L–C tạo còi báo động ô tô tần số 3500 Hz",
       "statementVi": "Còi báo động ô tô cần mạch $L$–$C$ dao động ở tần số $f = 3500\\,\\text{Hz}$, điện áp cực đại trên tụ $V_{\\max} = 12{,}0\\,\\text{V}$ và năng lượng tích trữ $U = 0{,}0160\\,\\text{J}$. Chọn giá trị $C$ và $L$.",
       "statementEn": "Car alarm LC circuit: f = 3500 Hz, Vmax = 12.0 V, U = 0.0160 J. Find C and L.",
       "answer": "$C = 222\\,\\mu\\text{F}$, $L = 9{,}31\\,\\mu\\text{H}$.",
       "verified": true,
-      "relatedConcepts": ["ch30#rl-lc-circuits"],
+      "relatedConcepts": [
+        "ch30#rl-lc-circuits"
+      ],
       "steps": [
-        "Từ $U = \\frac{1}{2}C V_{\\max}^2 \\Rightarrow C = \\frac{2(0{,}0160)}{12{,}0^2} = 2{,}22 \\times 10^{-4}\\,\\text{F} = 222\\,\\mu\\text{F}$.",
-        "Từ $f = \\frac{1}{2\\pi\\sqrt{LC}} \\Rightarrow L = \\frac{1}{(2\\pi f)^2 C} \\approx 9{,}31 \\times 10^{-6}\\,\\text{H} = 9{,}31\\,\\mu\\text{H}$."
+        "<strong>Bước 1 — Tóm tắt dữ kiện & đổi đơn vị SI:</strong> Tần số dao động riêng $f = 3500\\,\\text{Hz}$; điện áp cực đại trên tụ $V_{\\max} = 12{,}0\\,\\text{V}$; tổng năng lượng tích trữ trong mạch $U = 0{,}0160\\,\\text{J}$.",
+        "<strong>Bước 2 — Công thức gốc & lý do chọn:</strong> Trong mạch $L$–$C$ lý tưởng (không tiêu hao), khi điện áp trên tụ đạt cực đại $V_{\\max}$ thì dòng điện bằng $0$ nên toàn bộ năng lượng nằm trong điện trường tụ: $U = \\frac{1}{2} C V_{\\max}^2$. Tần số dao động riêng liên hệ với $L, C$ qua công thức $f = \\frac{1}{2\\pi\\sqrt{L C}}$.",
+        "<strong>Bước 3 — Biến đổi đại số tìm $C$ và $L$:</strong><br/>Từ $U = \\frac{1}{2} C V_{\\max}^2 \\Rightarrow C = \\frac{2 U}{V_{\\max}^2}$.<br/>Bình phương hai vế của $f = \\frac{1}{2\\pi\\sqrt{L C}} \\Rightarrow f^2 = \\frac{1}{4\\pi^2 L C} \\Rightarrow L = \\frac{1}{4\\pi^2 f^2 C}$.",
+        "<strong>Bước 4 — Thay số có đơn vị & đối chiếu đáp án:</strong><br/>Điện dung tụ điện: $$C = \\frac{2(0{,}0160\\,\\text{J})}{(12{,}0\\,\\text{V})^2} = \\frac{0{,}0320}{144} = 2{,}222 \\times 10^{-4}\\,\\text{F} = 222\\,\\mu\\text{F}$$<br/>Độ tự cảm cuộn dây: $$L = \\frac{1}{4\\pi^2 (3500\\,\\text{Hz})^2 (2{,}222 \\times 10^{-4}\\,\\text{F})} = 9{,}307 \\times 10^{-6}\\,\\text{H} \\approx 9{,}31\\,\\mu\\text{H}$$"
+      ],
+      "figures": [
+        {
+          "src": "assets/figures/ch30-59.svg",
+          "caption": "Mạch dao động lý tưởng L–C cho còi báo động 3500 Hz và đồ thị trao đổi tuần hoàn giữa năng lượng điện trường U_E và năng lượng từ trường U_B."
+        }
       ]
     },
     {
@@ -98,16 +155,28 @@
       "type": "problem",
       "source": "PH1026 PDF • Ch.30",
       "difficulty": "trung-binh",
-      "tags": ["mach-rl"],
+      "tags": [
+        "mach-rl"
+      ],
       "title": "Xác định độ tự cảm và điện trở trong của ống dây từ đồ thị dao động ký",
       "statementVi": "Mắc ống dây nối tiếp điện trở $R = 10{,}0\\,\\Omega$ và pin lý tưởng; dao động ký đo điện áp trên một linh kiện cho đồ thị trang 20 PDF: tại $t=0$ là $50\\,\\text{V}$, giảm theo hàm mũ tiệm cận $15\\,\\text{V}$ khi $t\\to\\infty$ (tại $t = 3{,}0\\,\\text{ms}$ điện áp khoảng $25\\,\\text{V}$). Xác định: <strong>(a)</strong> đo trên ống dây hay điện trở; <strong>(b)</strong> vì sao không về 0; <strong>(c)</strong> $\\mathcal{E}$; <strong>(d)</strong> $I_{\\max}$; <strong>(e)</strong> $r_L$ và $L$.",
       "statementEn": "Oscilloscope trace across solenoid or 10-ohm resistor starts at 50 V and decays asymptotically to 15 V. Find (a) which element, (b) why nonzero asymptote, (c) emf, (d) Imax, (e) internal resistance and L.",
       "answer": "(a) Đo trên <strong>ống dây</strong>; (b) Vì ống dây có điện trở trong $r_L > 0$; (c) $\\mathcal{E} = 50\\,\\text{V}$; (d) $I_{\\max} = 3{,}5\\,\\text{A}$; (e) $r_L = 4{,}29\\,\\Omega$, $L \\approx 0{,}034\\,\\text{H}$ [chưa xác minh: đọc điểm đồ thị trang 20 PDF].",
       "verified": false,
-      "relatedConcepts": ["ch30#rl-lc-circuits"],
+      "relatedConcepts": [
+        "ch30#rl-lc-circuits"
+      ],
       "steps": [
-        "<strong>(a)–(c)</strong> Tại $t=0^+$, $i=0$ nên điện áp trên điện trở bằng 0 còn trên ống dây bằng $\\mathcal{E} = 50\\,\\text{V}$ → dao động ký mắc vào ống dây.",
-        "<strong>(d)–(e)</strong> Khi $t\\to\\infty$, $V_R = 50 - 15 = 35\\,\\text{V} \\Rightarrow I_{\\max} = 35/10 = 3{,}5\\,\\text{A}$, và $r_L = 15 / 3{,}5 \\approx 4{,}29\\,\\Omega$. Từ hằng số thời gian $\\tau = L/(R+r_L)$ đọc trên đồ thị rút ra $L$."
+        "<strong>Bước 1 — Tóm tắt dữ kiện & đọc đồ thị PDF:</strong> Mạch nối tiếp gồm pin lý tưởng $\\mathcal{E}$, điện trở ngoài $R = 10{,}0\\,\\Omega$, và ống dây thực có độ tự cảm $L$ cùng điện trở trong $r_L$. Từ đồ thị dao động ký: tại $t = 0^+$, $V(0) = 50\\,\\text{V}$; khi $t \\to \\infty$, $V(\\infty) = 15\\,\\text{V}$; điểm tham chiếu theo đề: tại $t = 3{,}0\\,\\text{ms} = 3{,}0 \\times 10^{-3}\\,\\text{s}$, $V(3{,}0\\,\\text{ms}) \\approx 25\\,\\text{V}$.",
+        "<strong>Bước 2 — Công thức gốc & lý do chọn:</strong> Trong mạch $R$–$L$ đóng nguồn tại $t = 0$, dòng điện tăng theo $i(t) = I_{\\max}(1 - e^{-t/\\tau})$ với $I_{\\max} = \\frac{\\mathcal{E}}{R + r_L}$ và $\\tau = \\frac{L}{R + r_L}$. Điện áp trên điện trở $R$ là $V_R(t) = i(t) R$ (bắt đầu từ $0$), còn điện áp trên ống dây thực là $V_{\\text{ống}}(t) = i(t) r_L + L\\frac{di}{dt} = I_{\\max} r_L + (\\mathcal{E} - I_{\\max} r_L) e^{-t/\\tau}$ (giảm từ $\\mathcal{E}$ về $I_{\\max} r_L$).",
+        "<strong>Bước 3 — Biện luận cho (a), (b), (c), (d):</strong><br/><strong>(a)</strong> Vì điện áp đo được bắt đầu từ giá trị lớn nhất $50\\,\\text{V}$ tại $t = 0^+$ rồi giảm dần (trong khi $V_R(0^+) = 0$), dao động ký chắc chắn đang đo trên <strong>ống dây</strong>.<br/><strong>(b)</strong> Khi $t \\to \\infty$, dòng ổn định ($di/dt = 0$) nhưng điện áp trên ống dây không về $0$ mà tiến tới $15\\,\\text{V} > 0$, chứng tỏ ống dây có <strong>điện trở trong $r_L > 0$</strong>.<br/><strong>(c)</strong> Tại $t = 0^+$, $i(0^+) = 0$ nên không có sụt áp trên $R$, toàn bộ suất điện động nguồn đặt lên ống dây: $\\mathcal{E} = V(0^+) = 50\\,\\text{V}$.<br/><strong>(d)</strong> Khi $t \\to \\infty$, $V_{\\text{ống}}(\\infty) = 15\\,\\text{V} \\Rightarrow V_R(\\infty) = \\mathcal{E} - 15\\,\\text{V} = 35\\,\\text{V} \\Rightarrow I_{\\max} = \\frac{V_R(\\infty)}{R} = \\frac{35\\,\\text{V}}{10{,}0\\,\\Omega} = 3{,}5\\,\\text{A}$.",
+        "<strong>Bước 4 — Tính $r_L$ và $L$ cho (e) & đối chiếu đáp án:</strong><br/><strong>(e)</strong> Điện trở trong ống dây: $r_L = \\frac{V_{\\text{ống}}(\\infty)}{I_{\\max}} = \\frac{15\\,\\text{V}}{3{,}5\\,\\text{A}} = 4{,}29\\,\\Omega$. Tổng điện trở mạch: $R_{\\text{tổng}} = R + r_L = 14{,}29\\,\\Omega$.<br/>Từ $V(t) = 15 + 35 e^{-t/\\tau}$, thay $t = 3{,}0\\,\\text{ms}$ và $V = 25\\,\\text{V}$: $$25 = 15 + 35 e^{-3{,}0/\\tau} \\Rightarrow e^{-3{,}0/\\tau} = \\frac{10}{35} = \\frac{2}{7} \\Rightarrow \\tau = \\frac{3{,}0\\,\\text{ms}}{\\ln(3{,}5)} = 2{,}395\\,\\text{ms}$$Suy ra độ tự cảm: $L = \\tau(R + r_L) = (2{,}395 \\times 10^{-3}\\,\\text{s})(14{,}29\\,\\Omega) \\approx 0{,}034\\,\\text{H}$."
+      ],
+      "figures": [
+        {
+          "src": "assets/figures/ch30-63-pdf.png",
+          "caption": "Hình gốc từ PDF (Ch.30): Đồ thị dao động ký V(t) đo trên ống dây bắt đầu từ 50 V tại t = 0 và tiệm cận 15 V khi t → ∞."
+        }
       ]
     },
     {
@@ -116,16 +185,29 @@
       "type": "problem",
       "source": "PH1026 PDF • Ch.30",
       "difficulty": "trung-binh",
-      "tags": ["mach-rl", "tu-dien"],
+      "tags": [
+        "mach-rl",
+        "tu-dien"
+      ],
       "title": "Đọc số chỉ ampe kế và vôn kế ngay khi đóng khóa và khi xác lập trong mạch R–L–C",
       "statementVi": "Mạch hình trang 20 PDF gồm nguồn $40{,}0\\,\\text{V}$, nhánh $50\\,\\Omega$, nhánh cuộn cảm $5{,}00\\,\\text{mH}$ nối tiếp $100\\,\\Omega$, và nhánh tụ $12{,}0\\,\\mu\\text{F}$ song song điện trở $50\\,\\Omega$. <strong>(a)</strong> Số chỉ các ampe kế, vôn kế ngay sau khi đóng khóa S ($t=0^+$). <strong>(b)</strong> Sau thời gian rất dài ($t\\to\\infty$). <strong>(c)</strong> Điện tích cực đại trên tụ.",
       "statementEn": "Circuit with 40.0 V, 50 ohm, 5.00 mH + 100 ohm branch, 12.0 uF + 50 ohm branches. Find meter readings (a) just after closing S, (b) after long time, (c) max capacitor charge.",
-      "answer": "(a) $t=0^+$: $L$ hở mạch ($A_2=0$), $C$ nối tắt ($V_5=0, A_4=0$), $A_1=A_3=0{,}80\\,\\text{A}$, $V_1=40\\,\\text{V}$; (b) $t\\to\\infty$: $L$ nối tắt ($V_2=0$), $C$ hở mạch ($A_3=0$); (c) $Q_{\\max} = C V_{C,\\infty}$.",
+      "answer": "(a) $t = 0^+$: $A_1 = A_4 = 0{,}800\\,\\text{A}$, $A_2 = A_3 = 0$, $V_1 = 40{,}0\\,\\text{V}$, $V_2 = V_3 = V_4 = V_5 = 0$; (b) $t \\to \\infty$: $A_1 = 0{,}480\\,\\text{A}$, $A_2 = 0{,}160\\,\\text{A}$, $A_3 = 0{,}320\\,\\text{A}$, $A_4 = 0$, $V_1 = 24{,}0\\,\\text{V}$, $V_2 = 0$, $V_3 = V_4 = V_5 = 16{,}0\\,\\text{V}$; (c) $Q_{\\max} = 192\\,\\mu\\text{C}$.",
       "verified": true,
-      "relatedConcepts": ["ch30#rl-lc-circuits"],
+      "relatedConcepts": [
+        "ch30#rl-lc-circuits"
+      ],
       "steps": [
-        "<strong>(a)</strong> Tại $t = 0^+$: cuộn cảm chặn dòng ($i_L = 0$), tụ chưa nạp nên ngắn mạch nhánh song song ($V_C = 0$) → toàn bộ $40{,}0\\,\\text{V}$ rơi trên điện trở $50{,}0\\,\\Omega$ đầu vào ($I = 40/50 = 0{,}80\\,\\text{A}$).",
-        "<strong>(b)–(c)</strong> Tại $t \\to \\infty$: cuộn cảm là dây dẫn ($V_L = 0$), tụ hở mạch ($i_C = 0$). Mạch trở thành $50\\,\\Omega$ nối tiếp với $(100\\,\\Omega \\parallel 50\\,\\Omega = 33{,}3\\,\\Omega)$ → $I_{\\text{tổng}} = 40 / 83{,}3 = 0{,}48\\,\\text{A}$, điện áp nhánh song song $V = 16{,}0\\,\\text{V} \\Rightarrow Q_{\\max} = (12{,}0\\,\\mu\\text{F})(16{,}0\\,\\text{V}) = 192\\,\\mu\\text{C}$."
+        "<strong>Bước 1 — Tóm tắt dữ kiện & đọc sơ đồ mạch từ hình PDF:</strong> Nguồn $\\mathcal{E} = 40{,}0\\,\\text{V}$; nhánh chính nối tiếp khóa $S$, điện trở $R_1 = 50{,}0\\,\\Omega$ (vôn kế $V_1$) và ampe kế tổng $A_1$. Phía sau $R_1$ có 3 nhánh mắc song song: nhánh giữa trái gồm $L = 5{,}00\\,\\text{mH}$ ($V_2$), $A_2$, $R_2 = 100{,}0\\,\\Omega$ ($V_3$); nhánh giữa phải gồm tụ $C = 12{,}0\\,\\mu\\text{F}$ ($V_5$) nối tiếp $A_4$; nhánh ngoài cùng phải gồm $A_3$ nối tiếp $R_3 = 50{,}0\\,\\Omega$ ($V_4$). Các ampe kế và vôn kế đều lý tưởng.",
+        "<strong>Bước 2 — Công thức gốc & quy tắc quá độ $t = 0^+$ và $t \\to \\infty$:</strong><br/>• <strong>Ngay sau khi đóng $S$ ($t = 0^+$):</strong> Dòng qua cuộn cảm không thể nhảy vọt nên $i_L(0^+) = 0$ (cuộn cảm như <strong>mạch hở</strong>); tụ chưa tích điện nên $V_C(0^+) = 0$ (tụ như <strong>dây dẫn nối tắt</strong>).<br/>• <strong>Sau thời gian rất dài ($t \\to \\infty$):</strong> Dòng ổn định ($di/dt = 0$) nên $V_L = 0$ (cuộn cảm như <strong>dây dẫn nối tắt</strong>); tụ nạp đầy nên $i_C = 0$ (tụ như <strong>mạch hở</strong>).",
+        "<strong>Bước 3 — Tính toàn bộ số chỉ tại $t = 0^+$ cho (a):</strong><br/>Vì tụ $C$ nối tắt cụm 3 nhánh song song, điện áp trên cả 3 nhánh song song đều bằng $0$: $V_5 = V_4 = V_2 + V_3 = 0$.<br/>Do đó: $A_2 = 0$ (vì $L$ chặn dòng) $\\Rightarrow V_3 = A_2 R_2 = 0 \\Rightarrow V_2 = 0$; và $A_3 = V_4 / R_3 = 0$.<br/>Toàn bộ $40{,}0\\,\\text{V}$ rơi trên $R_1 = 50{,}0\\,\\Omega$: $V_1 = 40{,}0\\,\\text{V}$, và dòng chính chạy hết qua nhánh tụ $C$: $A_1 = A_4 = \\frac{40{,}0\\,\\text{V}}{50{,}0\\,\\Omega} = 0{,}800\\,\\text{A}$.",
+        "<strong>Bước 4 — Tính số chỉ tại $t \\to \\infty$ (b) & điện tích cực đại trên tụ (c):</strong><br/><strong>(b)</strong> Cuộn cảm $L$ nối tắt ($V_2 = 0$), tụ $C$ hở mạch ($A_4 = 0$). Mạch quy về $R_1 = 50{,}0\\,\\Omega$ nối tiếp với $(R_2 \\parallel R_3)$:<br/>$R_{23} = \\frac{100{,}0 \\times 50{,}0}{100{,}0 + 50{,}0} = 33{,}33\\,\\Omega \\Rightarrow R_{\\text{tđ}} = 50{,}0 + 33{,}33 = 83{,}33\\,\\Omega$.<br/>Dòng tổng: $A_1 = \\frac{40{,}0\\,\\text{V}}{83{,}33\\,\\Omega} = 0{,}480\\,\\text{A} \\Rightarrow V_1 = A_1 R_1 = (0{,}480)(50{,}0) = 24{,}0\\,\\text{V}$.<br/>Điện áp trên cụm song song: $V_3 = V_4 = V_5 = 40{,}0 - 24{,}0 = 16{,}0\\,\\text{V}$.<br/>Dòng qua các nhánh: $A_2 = \\frac{16{,}0}{100{,}0} = 0{,}160\\,\\text{A}$; $A_3 = \\frac{16{,}0}{50{,}0} = 0{,}320\\,\\text{A}$ (kiểm tra: $0{,}160 + 0{,}320 = 0{,}480\\,\\text{A} = A_1$).<br/><strong>(c)</strong> Điện tích cực đại trên tụ khi xác lập: $Q_{\\max} = C V_5 = (12{,}0 \\times 10^{-6}\\,\\text{F})(16{,}0\\,\\text{V}) = 1{,}92 \\times 10^{-4}\\,\\text{C} = 192\\,\\mu\\text{C}$."
+      ],
+      "figures": [
+        {
+          "src": "assets/figures/ch30-65-pdf.png",
+          "caption": "Hình gốc từ PDF (Ch.30): Mạch R–L–C gồm nguồn 40,0 V, khóa S, 4 ampe kế (A₁–A₄) và 5 vôn kế (V₁–V₅)."
+        }
       ]
     },
     {
@@ -134,16 +216,28 @@
       "type": "problem",
       "source": "PH1026 PDF • Ch.30",
       "difficulty": "trung-binh",
-      "tags": ["mach-rl"],
+      "tags": [
+        "mach-rl"
+      ],
       "title": "Hiệu điện thế trên điện trở và cuộn cảm ngay khi đóng và ngay khi ngắt khóa S",
       "statementVi": "Mạch trang 20 PDF: $\\mathcal{E} = 60{,}0\\,\\text{V}$, $R_1 = 40{,}0\\,\\Omega$ mắc song song nhánh $(R_2 = 25{,}0\\,\\Omega$ nối tiếp $L = 0{,}300\\,\\text{H})$. Tìm $V_{ab}$ (trên $R_1$), $V_{cd}$ (trên $L$) và điểm có thế cao hơn: <strong>(a)–(d)</strong> ngay sau khi đóng khóa S; <strong>(e)–(h)</strong> sau khi đóng lâu rồi đột ngột ngắt khóa S.",
       "statementEn": "E=60 V, R1=40 ohm in parallel with (R2=25 ohm + L=0.300 H). Find Vab, Vcd and higher potential (a)-(d) just after closing S, (e)-(h) just after reopening S.",
       "answer": "Ngay khi đóng: $V_{ab} = 60\\,\\text{V}$ ($a$ cao hơn), $V_{cd} = 60\\,\\text{V}$ ($c$ cao hơn). Ngay khi ngắt: $I_L = 2{,}40\\,\\text{A}$ tiếp tục chạy qua $R_1, R_2$ → $V_{ab} = 96{,}0\\,\\text{V}$ ($b$ cao hơn), $V_{cd} = 156\\,\\text{V}$ ($d$ cao hơn!).",
       "verified": true,
-      "relatedConcepts": ["ch30#rl-lc-circuits"],
+      "relatedConcepts": [
+        "ch30#rl-lc-circuits"
+      ],
       "steps": [
-        "<strong>Khi vừa đóng S:</strong> $i_L = 0$ nên không sụt áp trên $R_2$, toàn bộ $60{,}0\\,\\text{V}$ đặt lên cả $R_1$ và $L$ ($a$ cao hơn $b$, $c$ cao hơn $d$).",
-        "<strong>Khi vừa ngắt S:</strong> Trước khi ngắt, $I_L = \\mathcal{E}/R_2 = 60/25 = 2{,}40\\,\\text{A}$. Ngay sau khi ngắt, dòng $2{,}40\\,\\text{A}$ giữ nguyên chạy vòng qua $R_1 + R_2$: $V_{ab} = I_L R_1 = 96{,}0\\,\\text{V}$ (đảo cực: $b$ cao hơn $a$) và $|V_{cd}| = I_L(R_1 + R_2) = 156\\,\\text{V}$ ($d$ cao hơn $c$)."
+        "<strong>Bước 1 — Tóm tắt dữ kiện & đổi đơn vị SI:</strong> Suất điện động $\\mathcal{E} = 60{,}0\\,\\text{V}$ (cực dương bên trái nối về điểm $a$ qua khóa $S$); $R_1 = 40{,}0\\,\\Omega$ nối giữa $a$ và $b$; nhánh song song dưới gồm $R_2 = 25{,}0\\,\\Omega$ (giữa $a$ và $c$) nối tiếp $L = 0{,}300\\,\\text{H}$ (giữa $c$ và $d$, với $d$ nối thẳng về $b$).",
+        "<strong>Bước 2 — Công thức gốc & tính liên tục của dòng qua cuộn cảm:</strong> Do năng lượng từ trường $U_B = \\frac{1}{2} L i_L^2$ không thể biến đổi nhảy vọt, cường độ dòng điện qua cuộn cảm $i_L$ luôn <strong>liên tục</strong> ngay tại thời điểm đóng hoặc ngắt khóa $S$. Áp dụng định luật vòng Kirchhoff cho mạch tại từng thời điểm.",
+        "<strong>Bước 3 — Xét ngay sau khi đóng khóa $S$ cho (a)–(d):</strong><br/>Trước khi đóng $S$, $i_L = 0$, nên ngay sau khi đóng $S$ vẫn có $i_L(0^+) = 0$.<br/>• Trên nhánh $R_1$: hiệu điện thế đặt trực tiếp hai đầu $a, b$ bằng nguồn $\\mathcal{E}$: $V_{ab} = 60{,}0\\,\\text{V}$, điểm <strong>$a$</strong> có điện thế cao hơn $b$.<br/>• Trên nhánh $R_2$–$L$: vì $i_L = 0$, sụt áp trên $R_2$ bằng $0$ ($V_c = V_a$), nên toàn bộ $60{,}0\\,\\text{V}$ đặt lên cuộn cảm $L$: $V_{cd} = 60{,}0\\,\\text{V}$, điểm <strong>$c$</strong> có điện thế cao hơn $d$.",
+        "<strong>Bước 4 — Xét ngay sau khi ngắt khóa $S$ cho (e)–(h) & đối chiếu đáp án:</strong><br/>Sau khi đóng lâu (trước khi ngắt $S$), cuộn cảm nối tắt ($V_{cd} = 0$) nên dòng ổn định qua nhánh dưới chạy từ $a \\to c \\to d \\to b$ là: $I_L = \\frac{\\mathcal{E}}{R_2} = \\frac{60{,}0\\,\\text{V}}{25{,}0\\,\\Omega} = 2{,}40\\,\\text{A}$.<br/>Ngay sau khi đột ngột ngắt khóa $S$, nhánh nguồn bị tách ra, nhưng dòng $I_L = 2{,}40\\,\\text{A}$ tiếp tục chạy theo chiều cũ qua $c \\to d \\to b$, rồi vòng ngược qua $R_1$ từ <strong>$b$ sang $a$</strong> và qua $R_2$ từ $a$ sang $c$:<br/>• Hiệu điện thế trên $R_1$: vì dòng qua $R_1$ chạy từ $b \\to a$, điểm <strong>$b$</strong> có điện thế cao hơn $a$ với $|V_{ab}| = I_L R_1 = (2{,}40\\,\\text{A})(40{,}0\\,\\Omega) = 96{,}0\\,\\text{V}$.<br/>• Hiệu điện thế tự cảm trên $L$: cuộn cảm lúc này đóng vai trò nguồn phát dòng ra từ đầu $d$, nên điểm <strong>$d$</strong> có điện thế cao hơn $c$ với $|V_{cd}| = I_L(R_1 + R_2) = (2{,}40\\,\\text{A})(40{,}0 + 25{,}0\\,\\Omega) = 156\\,\\text{V}$ (lớn hơn $2{,}6$ lần điện áp nguồn!)."
+      ],
+      "figures": [
+        {
+          "src": "assets/figures/ch30-69-pdf.png",
+          "caption": "Hình gốc từ PDF (Ch.30): Mạch gồm nguồn ℰ = 60,0 V, khóa S, điện trở R₁ = 40,0 Ω mắc song song nhánh (R₂ = 25,0 Ω nối tiếp L = 0,300 H)."
+        }
       ]
     },
     {
@@ -152,16 +246,28 @@
       "type": "problem",
       "source": "PH1026 PDF • Ch.30",
       "difficulty": "trung-binh",
-      "tags": ["mach-rl"],
+      "tags": [
+        "mach-rl"
+      ],
       "title": "Biểu thức thời gian của dòng i₀ và điện áp Vac, Vcb trong mạch R–L",
       "statementVi": "Mạch trang 21 PDF có $\\mathcal{E} = 36{,}0\\,\\text{V}$, $R_0 = 50{,}0\\,\\Omega$, $L = 4{,}00\\,\\text{H}$ (và điện trở $R$ nối tiếp $L$). Tìm $i_0, V_{ac}, V_{cb}$ tại <strong>(a)</strong> $t=0^+$, <strong>(b)</strong> $t\\to\\infty$ và <strong>(c)</strong> hàm theo thời gian $t$ khi đóng $S_1$ ($S_2$ mở).",
       "statementEn": "Series RL circuit E=36.0 V, R0=50.0 ohm, R, L=4.00 H. Find i0, Vac, Vcb at (a) t=0+, (b) t->inf, (c) as functions of t.",
       "answer": "(a) $i_0 = 0, V_{ac} = 0, V_{cb} = 36{,}0\\,\\text{V}$; (b) $i_0 = \\frac{\\mathcal{E}}{R_0+R}$; (c) $i_0(t) = \\frac{\\mathcal{E}}{R_0+R}(1 - e^{-(R_0+R)t/L})$.",
       "verified": true,
-      "relatedConcepts": ["ch30#rl-lc-circuits"],
+      "relatedConcepts": [
+        "ch30#rl-lc-circuits"
+      ],
       "steps": [
-        "Gọi $R_{\\text{tổng}} = R_0 + R$. Phương trình vòng: $\\mathcal{E} = i_0 R_{\\text{tổng}} + L\\frac{di_0}{dt} \\Rightarrow i_0(t) = \\frac{\\mathcal{E}}{R_{\\text{tổng}}}\\left(1 - e^{-R_{\\text{tổng}}t/L}\\right)$.",
-        "Từ đó $V_{ac}(t) = i_0(t) R_0$ và $V_{cb}(t) = \\mathcal{E} - V_{ac}(t)$."
+        "<strong>Bước 1 — Tóm tắt dữ kiện & ký hiệu:</strong> Mạch gồm nguồn $\\mathcal{E} = 36{,}0\\,\\text{V}$ (cực dương bên trái nối về điểm $a$ qua khóa $S_1$), điện trở $R_0 = 50{,}0\\,\\Omega$ nằm giữa $a$ và $c$, cụm $(R$ nối tiếp $L = 4{,}00\\,\\text{H})$ nằm giữa $c$ và $b$. Đóng $S_1$ tại $t = 0$ (giữ $S_2$ mở). Đặt tổng điện trở vòng $R_{\\text{tổng}} = R_0 + R$.",
+        "<strong>Bước 2 — Công thức gốc & lý do chọn:</strong> Áp dụng định luật vòng Kirchhoff cho mạch kín khi $S_1$ đóng ($S_2$ mở): $$\\mathcal{E} - i_0 R_0 - i_0 R - L\\frac{di_0}{dt} = 0 \\Leftrightarrow L\\frac{di_0}{dt} + R_{\\text{tổng}} i_0 = \\mathcal{E}$$với điều kiện ban đầu $i_0(0) = 0$.",
+        "<strong>Bước 3 — Giải phương trình vi phân tìm $i_0(t)$, $V_{ac}(t)$, $V_{cb}(t)$ cho (c):</strong><br/>Tách biến và tích phân từ $0$ đến $t$: $$\\int_0^{i_0} \\frac{di'}{\\mathcal{E}/R_{\\text{tổng}} - i'} = \\frac{R_{\\text{tổng}}}{L}\\int_0^t dt' \\Rightarrow i_0(t) = \\frac{\\mathcal{E}}{R_0 + R}\\left(1 - e^{-(R_0 + R)t/L}\\right)$$Từ đó suy ra hiệu điện thế trên $R_0$ và trên nhánh $R$–$L$: $$V_{ac}(t) = i_0(t) R_0 = \\frac{\\mathcal{E} R_0}{R_0 + R}\\left(1 - e^{-(R_0 + R)t/L}\\right)$$$$V_{cb}(t) = \\mathcal{E} - V_{ac}(t) = \\mathcal{E}\\left[\\frac{R}{R_0 + R} + \\frac{R_0}{R_0 + R} e^{-(R_0 + R)t/L}\\right]$$",
+        "<strong>Bước 4 — Xét hai giới hạn đặc biệt cho (a) và (b):</strong><br/><strong>(a) Tại $t = 0^+$:</strong> $e^0 = 1 \\Rightarrow i_0(0^+) = 0$, $V_{ac}(0^+) = 0$, và $V_{cb}(0^+) = \\mathcal{E} = 36{,}0\\,\\text{V}$.<br/><strong>(b) Khi $t \\to \\infty$:</strong> $e^{-\\infty} = 0 \\Rightarrow i_0(\\infty) = \\frac{\\mathcal{E}}{R_0 + R}$, $V_{ac}(\\infty) = \\frac{\\mathcal{E} R_0}{R_0 + R}$, và $V_{cb}(\\infty) = \\frac{\\mathcal{E} R}{R_0 + R}$."
+      ],
+      "figures": [
+        {
+          "src": "assets/figures/ch30-71-pdf.png",
+          "caption": "Hình gốc từ PDF (Ch.30): Mạch R–L nối tiếp với nguồn ℰ = 36,0 V, R₀ = 50,0 Ω, R, L = 4,00 H và hai khóa S₁, S₂."
+        }
       ]
     },
     {
@@ -170,16 +276,28 @@
       "type": "problem",
       "source": "PH1026 PDF • Ch.30",
       "difficulty": "nang-cao",
-      "tags": ["mach-rl"],
+      "tags": [
+        "mach-rl"
+      ],
       "title": "Mạch có nhiều cuộn cảm ghép hỗn hợp (12 mH, 15 mH, 18 mH)",
       "statementVi": "Mạch trang 21 PDF gồm nguồn $20{,}0\\,\\text{V}$, điện trở $50{,}0\\,\\Omega$ và $25{,}0\\,\\Omega$, cùng 3 cuộn cảm $12{,}0\\,\\text{mH}$, $15{,}0\\,\\text{mH}$ nối tiếp nhau rồi mắc song song $18{,}0\\,\\text{mH}$. Tìm số chỉ ampe kế và vôn kế: <strong>(a)</strong> ngay khi đóng S; <strong>(b)</strong> sau thời gian rất dài; <strong>(c)</strong> tại $t = 0{,}115\\,\\text{ms}$.",
       "statementEn": "Circuit with 20.0 V, 50 ohm + 25 ohm, and inductors (12 mH + 15 mH) in parallel with 18 mH. Find A and V readings at (a) t=0+, (b) t->inf, (c) t=0.115 ms.",
       "answer": "(a) $I = 0$, $V = 20{,}0\\,\\text{V}$; (b) $I = 0{,}267\\,\\text{A}$, $V = 0$; (c) $L_{\\text{tđ}} = 10{,}8\\,\\text{mH}$, $\\tau = 0{,}144\\,\\text{ms} \\Rightarrow I = 0{,}147\\,\\text{A}$, $V = 9{,}00\\,\\text{V}$.",
       "verified": true,
-      "relatedConcepts": ["ch30#rl-lc-circuits"],
+      "relatedConcepts": [
+        "ch30#rl-lc-circuits"
+      ],
       "steps": [
-        "Độ tự cảm tương đương (không hỗ cảm): $(12 + 15)\\,\\text{mH} = 27\\,\\text{mH}$ song song $18\\,\\text{mH} \\Rightarrow L_{\\text{tđ}} = \\frac{27\\times 18}{27+18} = 10{,}8\\,\\text{mH}$. Tổng điện trở $R = 50 + 25 = 75{,}0\\,\\Omega$.",
-        "Hằng số thời gian $\\tau = L_{\\text{tđ}}/R = 0{,}144\\,\\text{ms}$. Tại $t = 0{,}115\\,\\text{ms}$: $e^{-t/\\tau} = e^{-0{,}7986} \\approx 0{,}450 \\Rightarrow V = 20{,}0(0{,}450) = 9{,}00\\,\\text{V}$, $I = (20/75)(1 - 0{,}450) = 0{,}147\\,\\text{A}$."
+        "<strong>Bước 1 — Tóm tắt dữ kiện & đổi đơn vị SI:</strong> Nguồn $\\mathcal{E} = 20{,}0\\,\\text{V}$; hai điện trở nối tiếp ở mạch chính $R_1 = 50{,}0\\,\\Omega$ và $R_2 = 25{,}0\\,\\Omega$; ba cuộn cảm (không hỗ cảm): $L_1 = 12{,}0\\,\\text{mH}$ nối tiếp $L_2 = 15{,}0\\,\\text{mH}$, cả nhánh này mắc song song với $L_3 = 18{,}0\\,\\text{mH}$; thời điểm xét $t = 0{,}115\\,\\text{ms} = 1{,}15 \\times 10^{-4}\\,\\text{s}$. Ampe kế $A$ đo dòng mạch chính, vôn kế $V$ đo điện áp trên cụm cuộn cảm.",
+        "<strong>Bước 2 — Công thức gốc & lý do chọn:</strong> Với các cuộn cảm không hỗ cảm, quy tắc ghép tương đương giống điện trở: ghép nối tiếp $L_{\\text{nt}} = L_1 + L_2$, ghép song song $\\frac{1}{L_{\\text{tđ}}} = \\frac{1}{L_{\\text{nt}}} + \\frac{1}{L_3}$. Mạch quy về mạch $R$–$L$ nối tiếp chuẩn với $R = R_1 + R_2$, hằng số thời gian $\\tau = L_{\\text{tđ}}/R$: $I(t) = \\frac{\\mathcal{E}}{R}(1 - e^{-t/\\tau})$ và $V(t) = L_{\\text{tđ}}\\frac{dI}{dt} = \\mathcal{E} e^{-t/\\tau}$.",
+        "<strong>Bước 3 — Tính $R$, $L_{\\text{tđ}}$, $\\tau$ và xét hai giới hạn (a), (b):</strong><br/>Tổng điện trở mạch: $R = 50{,}0 + 25{,}0 = 75{,}0\\,\\Omega$.<br/>Độ tự cảm tương đương: $L_{12} = 12{,}0 + 15{,}0 = 27{,}0\\,\\text{mH} \\Rightarrow L_{\\text{tđ}} = \\frac{L_{12} L_3}{L_{12} + L_3} = \\frac{27{,}0 \\times 18{,}0}{27{,}0 + 18{,}0} = 10{,}8\\,\\text{mH} = 1{,}08 \\times 10^{-2}\\,\\text{H}$.<br/>Hằng số thời gian: $\\tau = \\frac{L_{\\text{tđ}}}{R} = \\frac{1{,}08 \\times 10^{-2}\\,\\text{H}}{75{,}0\\,\\Omega} = 1{,}44 \\times 10^{-4}\\,\\text{s} = 0{,}144\\,\\text{ms}$.<br/><strong>(a) Ngay khi đóng $S$ ($t = 0^+$):</strong> $I = 0$, $V = \\mathcal{E} = 20{,}0\\,\\text{V}$.<br/><strong>(b) Sau thời gian rất dài ($t \\to \\infty$):</strong> $I = \\frac{20{,}0\\,\\text{V}}{75{,}0\\,\\Omega} = 0{,}267\\,\\text{A}$, $V = 0$.",
+        "<strong>Bước 4 — Thay số tại $t = 0{,}115\\,\\text{ms}$ cho (c) & đối chiếu đáp án:</strong><br/><strong>(c)</strong> Tính hệ số mũ: $\\frac{t}{\\tau} = \\frac{0{,}115\\,\\text{ms}}{0{,}144\\,\\text{ms}} = 0{,}7986 \\Rightarrow e^{-t/\\tau} = e^{-0{,}7986} = 0{,}4500$.<br/>Số chỉ vôn kế: $V = (20{,}0\\,\\text{V})(0{,}4500) = 9{,}00\\,\\text{V}$.<br/>Số chỉ ampe kế: $I = (0{,}2667\\,\\text{A})(1 - 0{,}4500) = 0{,}147\\,\\text{A}$."
+      ],
+      "figures": [
+        {
+          "src": "assets/figures/ch30-73-pdf.png",
+          "caption": "Hình gốc từ PDF (Ch.30): Mạch chứa nguồn 20,0 V, hai điện trở 50,0 Ω và 25,0 Ω, cùng cụm ba cuộn cảm ghép hỗn hợp (12,0 mH, 15,0 mH nối tiếp, song song 18,0 mH)."
+        }
       ]
     },
     {
@@ -188,17 +306,28 @@
       "type": "problem",
       "source": "PH1026 PDF • Ch.30",
       "difficulty": "nang-cao",
-      "tags": ["mach-rl"],
+      "tags": [
+        "mach-rl"
+      ],
       "title": "Thí nghiệm bóng đèn lóe sáng khi ngắt khóa mạch cuộn cảm",
       "statementVi": "Dùng sơ đồ bài 30.69 với bóng đèn $40{,}0\\,\\text{W}$–$120\\,\\text{V}$ ($R_1$) song song nhánh $(R_2, L = 22{,}0\\,\\text{H})$. Khi ngắt khóa S, dòng quá độ qua đèn bắt đầu từ $0{,}600\\,\\text{A}$ và không giảm dưới $0{,}150\\,\\text{A}$ trước $t = 0{,}0800\\,\\text{s}$. Tìm $R_2$, $\\mathcal{E}$ và dòng qua đèn trước khi ngắt khóa.",
       "statementEn": "Inductance demonstration: 40W-120V bulb (R1), L=22.0 H, R2. After opening S, current starts at 0.600 A and stays >= 0.150 A for 0.0800 s. Find R2, E, and initial bulb current.",
-      "answer": "$R_1 = 360\\,\\Omega$, $R_2 \\le 21{,}1\\,\\Omega$, $\\mathcal{E} \\approx 12{,}7\\,\\text{V}$; trước khi ngắt, dòng qua đèn chỉ $0{,}035\\,\\text{A}$ (sáng mờ), khi ngắt tăng vọt lên $0{,}600\\,\\text{A}$ (lóe sáng mạnh!).",
+      "answer": "$R_1 = 360\\,\\Omega$, $R_2 \\le 21{,}2\\,\\Omega$, $\\mathcal{E} \\approx 12{,}7\\,\\text{V}$; trước khi ngắt, dòng qua đèn chỉ $0{,}0354\\,\\text{A}$ (sáng mờ), khi ngắt tăng vọt lên $0{,}600\\,\\text{A}$ (lóe sáng mạnh!).",
       "verified": true,
-      "relatedConcepts": ["ch30#rl-lc-circuits"],
+      "relatedConcepts": [
+        "ch30#rl-lc-circuits"
+      ],
       "steps": [
-        "Điện trở bóng đèn: $R_1 = V^2/P = 120^2 / 40 = 360\\,\\Omega$.",
-        "Khi ngắt khóa, $i(t) = 0{,}600 e^{-(R_1+R_2)t/L} \\ge 0{,}150$ tại $t = 0{,}0800\\,\\text{s} \\Rightarrow \\frac{(R_1+R_2)(0{,}0800)}{22{,}0} \\le \\ln 4 = 1{,}386 \\Rightarrow R_1 + R_2 \\le 381{,}2\\,\\Omega \\Rightarrow R_2 = 21{,}2\\,\\Omega$.",
-        "Suất điện động $\\mathcal{E} = I_2 R_2 = (0{,}600)(21{,}2) \\approx 12{,}7\\,\\text{V}$; dòng qua đèn khi đóng khóa chỉ là $I_1 = 12{,}7/360 = 0{,}035\\,\\text{A}$."
+        "<strong>Bước 1 — Tóm tắt dữ kiện & đổi đơn vị SI:</strong> Bóng đèn định mức $P_{\\text{đm}} = 40{,}0\\,\\text{W}$, $V_{\\text{đm}} = 120\\,\\text{V}$ đóng vai trò $R_1$; cuộn cảm lớn $L = 22{,}0\\,\\text{H}$ nối tiếp $R_2$. Sau khi ngắt khóa $S$, dòng quá độ qua đèn bắt đầu từ $I_0 = 0{,}600\\,\\text{A}$ và tại $t = 0{,}0800\\,\\text{s}$ vẫn duy trì $i(t) \\ge 0{,}150\\,\\text{A}$.",
+        "<strong>Bước 2 — Công thức gốc & lý do chọn:</strong> Điện trở bóng đèn $R_1 = V_{\\text{đm}}^2 / P_{\\text{đm}}$. Khi ngắt khóa $S$, mạch xả kín gồm $L$ nối tiếp $(R_1 + R_2)$ có dòng giảm theo hàm mũ $i(t) = I_0 e^{-(R_1 + R_2)t/L}$, trong đó $I_0 = \\mathcal{E}/R_2$ là dòng ổn định qua cuộn cảm ngay trước khi ngắt khóa.",
+        "<strong>Bước 3 — Biến đổi đại số tìm $R_1$ và điều kiện của $R_2$:</strong><br/>Điện trở bóng đèn: $R_1 = \\frac{(120\\,\\text{V})^2}{40{,}0\\,\\text{W}} = 360\\,\\Omega$.<br/>Điều kiện dòng tại $t = 0{,}0800\\,\\text{s}$: $$0{,}600\\,e^{-(R_1 + R_2)t/L} \\ge 0{,}150 \\Leftrightarrow e^{-(R_1 + R_2)t/L} \\ge \\frac{1}{4} \\Leftrightarrow \\frac{(R_1 + R_2)t}{L} \\le \\ln 4$$Suy ra $R_1 + R_2 \\le \\frac{L\\ln 4}{t}$.",
+        "<strong>Bước 4 — Thay số có đơn vị tìm $R_2$, $\\mathcal{E}$, $I_1$ & đối chiếu đáp án:</strong><br/>$R_1 + R_2 \\le \\frac{(22{,}0\\,\\text{H})(\\ln 4)}{0{,}0800\\,\\text{s}} = \\frac{22{,}0 \\times 1{,}3863}{0{,}0800} = 381{,}2\\,\\Omega \\Rightarrow R_2 \\le 381{,}2 - 360 = 21{,}2\\,\\Omega$.<br/>Chọn giá trị biên $R_2 = 21{,}2\\,\\Omega$, suất điện động nguồn cần dùng là: $\\mathcal{E} = I_0 R_2 = (0{,}600\\,\\text{A})(21{,}23\\,\\Omega) = 12{,}74\\,\\text{V} \\approx 12{,}7\\,\\text{V}$.<br/>Trước khi ngắt khóa, dòng điện ổn định qua bóng đèn chỉ là $I_1 = \\frac{\\mathcal{E}}{R_1} = \\frac{12{,}74\\,\\text{V}}{360\\,\\Omega} = 0{,}0354\\,\\text{A}$ (đèn chỉ sáng rất mờ). Ngay khi ngắt khóa, dòng qua đèn tăng vọt gấp $17$ lần lên $0{,}600\\,\\text{A}$, làm bóng đèn lóe sáng rực rỡ!"
+      ],
+      "figures": [
+        {
+          "src": "assets/figures/ch30-69-pdf.png",
+          "caption": "Dùng sơ đồ mạch bài 30.69 (PDF Ch.30) với bóng đèn 40 W–120 V đóng vai trò R₁ mắc song song nhánh (R₂, L = 22,0 H)."
+        }
       ]
     },
     {
@@ -207,15 +336,22 @@
       "type": "question",
       "source": "PH1026 PDF • Ch.30 Questions",
       "difficulty": "ly-thuyet",
-      "tags": ["do-tu-cam", "ly-thuyet-co-ban"],
+      "tags": [
+        "do-tu-cam",
+        "ly-thuyet-co-ban"
+      ],
       "title": "Chia ống solenoid thành 3 đoạn bằng nhau: đoạn nào tự cảm lớn nhất?",
       "statementVi": "Nếu chia ảo một ống solenoid dài thành 3 phần bằng nhau (trái, giữa, phải), phần nào có độ tự cảm riêng (và từ thông) lớn nhất?",
       "statementEn": "Dividing a solenoid into 3 equal parts (left, middle, right), which has greatest inductance?",
       "answer": "<strong>Phần ở giữa</strong> có từ thông hiệu dụng lớn nhất (ít hiệu ứng rìa nhất); hai phần đầu trái và phải có giá trị nhỏ hơn và bằng nhau.",
       "verified": true,
-      "relatedConcepts": ["ch30#self-inductance"],
+      "relatedConcepts": [
+        "ch30#self-inductance"
+      ],
       "steps": [
-        "Do hiệu ứng rìa ở hai đầu ống, cảm ứng từ tại hai đầu chỉ còn xấp xỉ $B_0/2$ so với vùng lõi ở giữa."
+        "<strong>Bước 1 — Liên hệ giữa độ tự cảm và từ thông:</strong> Đối với mỗi đoạn gồm $N/3$ vòng dây của ống solenoid, độ tự cảm hiệu dụng tỷ lệ thuận với tổng từ thông móc vòng qua đoạn đó ($L_{\\text{đoạn}} = \\Phi_{\\text{tổng}}/I$).",
+        "<strong>Bước 2 — Ảnh hưởng của hiệu ứng rìa ở hai đầu ống:</strong> Ở phần <strong>ở giữa</strong> ống solenoid dài, các đường sức từ chạy gần như song song và tập trung đều với cảm ứng từ cực đại $B_0 = \\mu_0 n I$. Ngược lại, ở <strong>hai phần đầu (trái và phải)</strong>, đường sức từ bị loe ra ngoài (hiệu ứng rìa) khiến cảm ứng từ giảm dần xuống còn khoảng $B_0/2$ ngay tại miệng ống.",
+        "<strong>Bước 3 — Kết luận:</strong> <strong>Phần ở giữa</strong> có từ thông hiệu dụng (và độ tự cảm hiệu dụng trong ống) lớn nhất; hai phần đầu trái và phải có giá trị nhỏ hơn và đối xứng bằng nhau."
       ]
     },
     {
@@ -224,15 +360,22 @@
       "type": "question",
       "source": "PH1026 PDF • Ch.30 Questions",
       "difficulty": "ly-thuyet",
-      "tags": ["do-tu-cam", "ly-thuyet-co-ban"],
+      "tags": [
+        "do-tu-cam",
+        "ly-thuyet-co-ban"
+      ],
       "title": "Cách xếp N vòng dây nối tiếp để độ tự cảm đạt cực đại",
       "statementVi": "Có $N$ vòng dây dẫn giống nhau mắc nối tiếp. Cách bố trí hình học nào cho độ tự cảm tổng lớn nhất?",
       "statementEn": "Configuration of N conducting rings in series that maximizes self-inductance.",
       "answer": "Xếp <strong>chồng khít hoàn toàn lên nhau</strong> thành một cuộn dây phẳng mỏng (bán kính lớn nhất có thể, cùng chiều dòng điện) để mọi đường sức của mỗi vòng đều xuyên qua tất cả $N-1$ vòng còn lại ($L \\propto N^2$).",
       "verified": true,
-      "relatedConcepts": ["ch30#self-inductance"],
+      "relatedConcepts": [
+        "ch30#self-inductance"
+      ],
       "steps": [
-        "Khi xếp khít, hỗ cảm $M_{ij}$ giữa mọi cặp vòng đạt cực đại và cộng hưởng cùng dấu."
+        "<strong>Bước 1 — Công thức tổng độ tự cảm của $N$ vòng nối tiếp:</strong> Khi mắc nối tiếp $N$ vòng dây giống nhau (mỗi vòng có độ tự cảm riêng $L_0$), độ tự cảm tổng của hệ bằng tổng các tự cảm riêng cộng với tất cả các hỗ cảm đôi một: $$L_{\\text{tổng}} = \\sum_{i=1}^N L_0 + \\sum_{i \\neq j} M_{ij} = N L_0 + \\sum_{i \\neq j} M_{ij}$$",
+        "<strong>Bước 2 — Điều kiện cực đại hóa hỗ cảm $M_{ij}$:</strong> Theo bất đẳng thức hỗ cảm $|M_{ij}| \\le \\sqrt{L_i L_j} = L_0$, dấu bằng xảy ra khi và chỉ khi hệ số ghép từ $k = 1$ — tức mọi đường sức từ do vòng $i$ sinh ra đều xuyên trọn vẹn qua vòng $j$ theo cùng một chiều.",
+        "<strong>Bước 3 — Kết luận cấu hình tối ưu:</strong> Cần xếp <strong>chồng khít hoàn toàn $N$ vòng dây lên nhau</strong> thành một cuộn dây phẳng mỏng (đồng trục, cùng bán kính lớn nhất có thể, dòng chạy cùng chiều). Khi đó $M_{ij} \\approx L_0$ với mọi cặp, giúp độ tự cảm đạt cực đại $L_{\\max} \\approx N^2 L_0$."
       ]
     },
     {
@@ -241,15 +384,22 @@
       "type": "question",
       "source": "PH1026 PDF • Ch.30 Questions",
       "difficulty": "ly-thuyet",
-      "tags": ["mach-rl", "ly-thuyet-co-ban"],
+      "tags": [
+        "mach-rl",
+        "ly-thuyet-co-ban"
+      ],
       "title": "Suất điện động tự cảm có thể lớn hơn suất điện động pin không?",
       "statementVi": "Trong mạch $R$–$L$ nối với pin, suất điện động tự cảm của cuộn dây có thể lớn hơn suất điện động pin tại một thời điểm nào đó không?",
       "statementEn": "Can induced emf of an inductor exceed battery emf at some instant?",
       "answer": "<strong>Có!</strong> Khi ngắt khóa đột ngột (hoặc tăng điện trở mạch đột ngột như bài 30.69 & 30.75), tốc độ giảm dòng $|di/dt|$ rất lớn nên $|\\mathcal{E}_L| = L|di/dt|$ có thể lớn gấp nhiều lần $\\mathcal{E}$ của pin (đó là lý do xuất hiện tia lửa điện ở công tắc).",
       "verified": true,
-      "relatedConcepts": ["ch30#self-inductance"],
+      "relatedConcepts": [
+        "ch30#self-inductance"
+      ],
       "steps": [
-        "Khi đóng khóa thì $|\\mathcal{E}_L| \\le \\mathcal{E}$, nhưng khi ngắt mạch thì không bị giới hạn bởi $\\mathcal{E}$."
+        "<strong>Bước 1 — So sánh giai đoạn đóng khóa và ngắt khóa:</strong><br/>• <strong>Khi đóng khóa</strong> nối pin vào mạch $R$–$L$: phương trình vòng là $\\mathcal{E} = i R + L\\frac{di}{dt}$, suy ra $|\\mathcal{E}_L| = L\\frac{di}{dt} = \\mathcal{E} - i R \\le \\mathcal{E}$ (chỉ đạt tối đa bằng $\\mathcal{E}$ lúc $t = 0^+$).",
+        "<strong>Bước 2 — Trường hợp suất điện động tự cảm vượt xa $\\mathcal{E}$:</strong> <strong>Có thể lớn hơn rất nhiều!</strong> Khi mạch đang có dòng ổn định $I_0$ mà ta <strong>ngắt khóa đột ngột</strong> (hoặc chuyển sang điện trở xả $R_{\\text{lớn}} \\gg R_{\\text{cũ}}$ như ở bài 30.69 và 30.75), tốc độ giảm dòng $\\left|\\frac{di}{dt}\\right|$ cực lớn. Lúc này $|\\mathcal{E}_L| = L\\left|\\frac{di}{dt}\\right| = I_0 R_{\\text{mới}}$ không hề bị giới hạn bởi $\\mathcal{E}$ của pin.",
+        "<strong>Bước 3 — Hiện tượng thực tế:</strong> Chính xung điện áp tự cảm rất cao này (có thể lên tới hàng trăm hoặc hàng nghìn vôn từ một pin vài vôn) gây ra tia lửa điện đánh xuyên khe hở không khí tại công tắc khi ngắt mạch tải cảm (và được ứng dụng trong bô-bin đánh lửa bugi xe máy)."
       ]
     },
     {
@@ -258,15 +408,22 @@
       "type": "question",
       "source": "PH1026 PDF • Ch.30 Questions",
       "difficulty": "ly-thuyet",
-      "tags": ["mach-lc", "ly-thuyet-co-ban"],
+      "tags": [
+        "mach-lc",
+        "ly-thuyet-co-ban"
+      ],
       "title": "Ước lượng tần số cực đại có thể tạo ra bởi mạch L–C thông thường",
       "statementVi": "Ước lượng tần số dao động lớn nhất có thể tạo bởi một mạch $L$–$C$ tập trung thông thường.",
       "statementEn": "Estimate the highest frequency generated by an LC circuit.",
       "answer": "Cỡ vài trăm MHz đến khoảng $1$–$10\\,\\text{GHz}$ (ứng với $L \\sim 1\\,\\text{nH}$, $C \\sim 1\\,\\text{pF} \\Rightarrow f = \\frac{1}{2\\pi\\sqrt{10^{-21}}} \\approx 5\\,\\text{GHz}$).",
       "verified": true,
-      "relatedConcepts": ["ch30#rl-lc-circuits"],
+      "relatedConcepts": [
+        "ch30#rl-lc-circuits"
+      ],
       "steps": [
-        "Ở tần số cao hơn, điện dung ký sinh và độ tự cảm của bản thân dây nối chiếm ưu thế, đồng thời mạch bức xạ sóng điện từ rất mạnh nên phải chuyển sang hốc cộng hưởng vi sóng."
+        "<strong>Bước 1 — Công thức tần số và giới hạn vật lý của linh kiện tập trung:</strong> Tần số dao động riêng của mạch $L$–$C$ là $f = \\frac{1}{2\\pi\\sqrt{L C}}$. Để đạt tần số cao nhất, cần chế tạo $L$ và $C$ nhỏ nhất có thể trong giới hạn kích thước mạch tập trung thông thường.",
+        "<strong>Bước 2 — Ước lượng bậc độ lớn:</strong> Một vòng dây cực nhỏ cỡ milimet có độ tự cảm tối thiểu $L \\sim 1\\,\\text{nH} = 10^{-9}\\,\\text{H}$, và một tụ điện cực nhỏ có điện dung tối thiểu $C \\sim 1\\,\\text{pF} = 10^{-12}\\,\\text{F}$ (nhỏ hơn nữa sẽ bị lấn át bởi điện dung ký sinh giữa các dây nối). Thay vào công thức: $$f_{\\max} \\approx \\frac{1}{2\\pi\\sqrt{(10^{-9}\\,\\text{H})(10^{-12}\\,\\text{F})}} = \\frac{1}{2\\pi\\sqrt{10^{-21}}} \\approx 5 \\times 10^9\\,\\text{Hz} = 5\\,\\text{GHz}$$",
+        "<strong>Bước 3 — Kết luận giới hạn kỹ thuật:</strong> Vậy mạch $L$–$C$ tập trung thông thường chỉ đạt tối đa cỡ vài trăm MHz đến khoảng $1$–$10\\,\\text{GHz}$. Ở tần số cao hơn, bước sóng nhỏ cỡ kích thước mạch khiến mạch bức xạ sóng điện từ rất mạnh và phải thay bằng hốc cộng hưởng vi sóng hoặc ống dẫn sóng."
       ]
     }
   ]

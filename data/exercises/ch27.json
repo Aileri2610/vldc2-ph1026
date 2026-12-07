@@ -8,16 +8,29 @@
       "type": "problem",
       "source": "PH1026 PDF • Ch.27",
       "difficulty": "co-ban",
-      "tags": ["luc-lorentz", "tu-truong"],
+      "tags": [
+        "luc-lorentz",
+        "tu-truong"
+      ],
       "title": "Xác định vectơ cảm ứng từ B từ hai phương vận tốc vuông góc",
       "statementVi": "Khi hạt mang điện $q > 0$ chuyển động với vận tốc $\\vec{v}_1$ trong mặt phẳng $xy$ hợp góc $45{,}0^\\circ$ với $+Ox$, từ trường đều gây lực $\\vec{F}_1$ theo chiều $-z$. Khi hạt chuyển động với cùng tốc độ $v_2 = v_1$ dọc $+Oz$, lực $\\vec{F}_2$ (độ lớn $F_2$) hướng theo $+Ox$. <strong>(a)</strong> Tìm độ lớn (theo $q, v_1, F_2$) và hướng của $\\vec{B}$. <strong>(b)</strong> Tính $F_1$ theo $F_2$.",
       "statementEn": "Particle q>0 moves with v1 at 45 deg to +x in xy-plane, force F1 along -z. With v2 = v1 along +z, force F2 along +x. (a) Find magnitude and direction of B. (b) Find F1 in terms of F2.",
       "answer": "(a) $\\vec{B} = -\\frac{F_2}{q v_1}\\hat{j}$ (hướng $-y$); (b) $F_1 = \\frac{\\sqrt{2}}{2} F_2 \\approx 0{,}707 F_2$.",
       "verified": true,
-      "relatedConcepts": ["ch27#lorentz-force"],
+      "relatedConcepts": [
+        "ch27#lorentz-force"
+      ],
       "steps": [
-        "<strong>(a)</strong> Vì $\\vec{F}_1$ theo $-z$ và $\\vec{F}_2$ theo $+x$, mà $\\vec{B}$ vuông góc cả hai lực → $\\vec{B}$ nằm dọc trục $Oy$. Với $\\vec{v}_2 = v_1\\hat{k}$ và $\\vec{F}_2 = q\\vec{v}_2\\times\\vec{B} = +F_2\\hat{i}$, vì $\\hat{k}\\times(-\\hat{j}) = +\\hat{i}$ nên $\\vec{B}$ hướng theo <strong>$-y$</strong> với $B = \\frac{F_2}{q v_1}$.",
-        "<strong>(b)</strong> $\\vec{v}_1$ hợp với $-\\hat{j}$ góc $135^\\circ$ ($\\sin 135^\\circ = \\sqrt{2}/2$), nên $F_1 = q v_1 B\\sin 135^\\circ = \\frac{\\sqrt{2}}{2}F_2$."
+        "<strong>Bước 1 — Tóm tắt dữ kiện & hệ tọa độ:</strong> Hạt điện tích $q > 0$. Trường hợp 1: $\\vec{v}_1$ nằm trong mặt phẳng $xy$, hợp góc $45{,}0^\\circ$ với $+Ox$, tức $\\vec{v}_1 = v_1(\\cos 45^\\circ\\hat{i} + \\sin 45^\\circ\\hat{j})$; lực từ $\\vec{F}_1 = -F_1\\hat{k}$ (hướng $-z$). Trường hợp 2: $\\vec{v}_2 = v_1\\hat{k}$ (cùng độ lớn $v_2 = v_1$, hướng $+z$); lực từ $\\vec{F}_2 = +F_2\\hat{i}$ (hướng $+x$).",
+        "<strong>Bước 2 — Công thức gốc & lý do chọn:</strong> Lực từ Lorentz $\\vec{F} = q\\vec{v}\\times\\vec{B}$ luôn vuông góc với cả $\\vec{v}$ lẫn $\\vec{B}$. Do đó $\\vec{B}$ phải vuông góc đồng thời với $\\vec{F}_1$ và $\\vec{F}_2$.",
+        "<strong>Bước 3 — Xác định hướng và độ lớn $\\vec{B}$ cho (a):</strong><br/>Vì $\\vec{F}_1$ dọc trục $Oz$ và $\\vec{F}_2$ dọc trục $Ox$, vectơ vuông góc với cả hai trục này buộc phải nằm dọc trục $Oy$: $\\vec{B} = B_y\\hat{j}$.<br/>Áp dụng cho trường hợp 2: $\\vec{F}_2 = q(v_1\\hat{k})\\times(B_y\\hat{j}) = q v_1 B_y (\\hat{k}\\times\\hat{j}) = -q v_1 B_y \\hat{i}$.<br/>Theo đề bài $\\vec{F}_2 = +F_2\\hat{i}$ (với $q > 0, v_1 > 0, F_2 > 0$), suy ra $-q v_1 B_y = F_2 \\Rightarrow B_y = -\\frac{F_2}{q v_1} \\lt 0$.<br/>Vậy $\\vec{B} = -\\frac{F_2}{q v_1}\\hat{j}$, có độ lớn $B = \\frac{F_2}{q v_1}$ và hướng theo <strong>$-y$</strong>.",
+        "<strong>Bước 4 — Tính $F_1$ theo $F_2$ cho (b) & kiểm tra dấu:</strong><br/>Thay $\\vec{v}_1$ và $\\vec{B}$ vào công thức lực từ: $$\\vec{F}_1 = q\\vec{v}_1\\times\\vec{B} = q v_1\\left(\\frac{\\sqrt{2}}{2}\\hat{i} + \\frac{\\sqrt{2}}{2}\\hat{j}\\right)\\times\\left(-\\frac{F_2}{q v_1}\\hat{j}\\right) = -\\frac{\\sqrt{2}}{2} F_2 (\\hat{i}\\times\\hat{j}) = -\\frac{\\sqrt{2}}{2} F_2\\hat{k}$$Hướng $-\\hat{k}$ trùng khớp hoàn toàn giả thiết đề bài, và độ lớn là $F_1 = \\frac{\\sqrt{2}}{2} F_2 \\approx 0{,}707 F_2$."
+      ],
+      "figures": [
+        {
+          "src": "assets/figures/ch27-53-pdf.png",
+          "caption": "Hình gốc từ PDF (Ch.27): Hạt điện tích q > 0 chuyển động theo hai phương vận tốc v₁ (góc 45,0° trong mặt phẳng xy) và v₂ (dọc +Oz) chịu lực từ F₁, F₂."
+        }
       ]
     },
     {
@@ -26,17 +39,29 @@
       "type": "problem",
       "source": "PH1026 PDF • Ch.27",
       "difficulty": "co-ban",
-      "tags": ["luc-lorentz", "chuyen-dong-hat-tich-dien"],
+      "tags": [
+        "luc-lorentz",
+        "chuyen-dong-hat-tich-dien"
+      ],
       "title": "Năng lượng cực đại và chu kỳ quay của proton và hạt alpha trong cyclotron",
       "statementVi": "Một cyclotron nhỏ có $B = 0{,}85\\,\\text{T}$ và bán kính cực đại $R = 0{,}40\\,\\text{m}$. <strong>(a)</strong> Tính động năng cực đại của proton (theo J và MeV). <strong>(b)</strong> Thời gian một vòng quay? <strong>(c)</strong> Cần tăng $B$ lên bao nhiêu để động năng cực đại tăng gấp đôi? <strong>(d)</strong> Với $B = 0{,}85\\,\\text{T}$, động năng cực đại của hạt alpha ($q = 2e$, $m_\\alpha = 6{,}65\\times 10^{-27}\\,\\text{kg}$) bằng bao nhiêu?",
       "statementEn": "Cyclotron B = 0.85 T, R = 0.40 m. (a) Max energy of protons (J and eV). (b) Time for one revolution. (c) B needed to double max energy. (d) Max energy for alpha particles.",
       "answer": "(a) $8{,}87 \\times 10^{-13}\\,\\text{J} = 5{,}54\\,\\text{MeV}$; (b) $7{,}72 \\times 10^{-8}\\,\\text{s}$; (c) $B' = 1{,}20\\,\\text{T}$; (d) $5{,}57\\,\\text{MeV}$ (gần bằng proton vì $q_\\alpha^2/m_\\alpha \\approx q_p^2/m_p$).",
       "verified": true,
-      "relatedConcepts": ["ch27#lorentz-force"],
+      "relatedConcepts": [
+        "ch27#lorentz-force"
+      ],
       "steps": [
-        "<strong>(a)</strong> $K_{\\max} = \\frac{q^2 B^2 R^2}{2m_p} = \\frac{(1{,}602\\times 10^{-19})^2(0{,}85)^2(0{,}40)^2}{2(1{,}673\\times 10^{-27})} \\approx 8{,}87 \\times 10^{-13}\\,\\text{J} = 5{,}54\\,\\text{MeV}$.",
-        "<strong>(b)</strong> $T = \\frac{2\\pi m_p}{eB} \\approx 7{,}72 \\times 10^{-8}\\,\\text{s}$.",
-        "<strong>(c)–(d)</strong> Vì $K_{\\max} \\propto B^2$ nên để tăng gấp đôi cần $B' = \\sqrt{2}B \\approx 1{,}20\\,\\text{T}$. Với hạt alpha ($q=2e, m_\\alpha \\approx 4m_p$): $K_\\alpha \\approx 5{,}57\\,\\text{MeV}$."
+        "<strong>Bước 1 — Tóm tắt dữ kiện & đổi đơn vị SI:</strong> Cảm ứng từ $B = 0{,}85\\,\\text{T}$; bán kính cực đại $R = 0{,}40\\,\\text{m}$. Proton: $q_p = e = 1{,}602 \\times 10^{-19}\\,\\text{C}$, $m_p = 1{,}673 \\times 10^{-27}\\,\\text{kg}$. Hạt alpha: $q_\\alpha = 2e = 3{,}204 \\times 10^{-19}\\,\\text{C}$, $m_\\alpha = 6{,}65 \\times 10^{-27}\\,\\text{kg}$. Quy đổi: $1\\,\\text{MeV} = 1{,}602 \\times 10^{-13}\\,\\text{J}$.",
+        "<strong>Bước 2 — Công thức gốc & lý do chọn:</strong> Trong mỗi nửa hộp D, lực từ đóng vai trò lực hướng tâm giữ hạt chuyển động tròn: $q v B = \\frac{m v^2}{R} \\Rightarrow v_{\\max} = \\frac{q B R}{m}$. Từ đó động năng cực đại $K_{\\max} = \\frac{1}{2} m v_{\\max}^2 = \\frac{q^2 B^2 R^2}{2 m}$ và chu kỳ quay cyclotron $T = \\frac{2\\pi R}{v_{\\max}} = \\frac{2\\pi m}{q B}$.",
+        "<strong>Bước 3 — Thay số cho (a) và (b):</strong><br/><strong>(a)</strong> Động năng cực đại của proton: $$K_{\\max} = \\frac{(1{,}602 \\times 10^{-19}\\,\\text{C})^2 (0{,}85\\,\\text{T})^2 (0{,}40\\,\\text{m})^2}{2(1{,}673 \\times 10^{-27}\\,\\text{kg})} = 8{,}87 \\times 10^{-13}\\,\\text{J}$$Đổi sang MeV: $K_{\\max} = \\frac{8{,}87 \\times 10^{-13}\\,\\text{J}}{1{,}602 \\times 10^{-13}\\,\\text{J/MeV}} = 5{,}54\\,\\text{MeV}$.<br/><strong>(b)</strong> Thời gian một vòng quay: $$T = \\frac{2\\pi (1{,}673 \\times 10^{-27}\\,\\text{kg})}{(1{,}602 \\times 10^{-19}\\,\\text{C})(0{,}85\\,\\text{T})} = 7{,}72 \\times 10^{-8}\\,\\text{s}$$",
+        "<strong>Bước 4 — Biến đổi & thay số cho (c) và (d):</strong><br/><strong>(c)</strong> Vì $K_{\\max} \\propto B^2$ (với $q, m, R$ cố định), để $K'_{\\max} = 2 K_{\\max}$ cần $(B'/B)^2 = 2 \\Rightarrow B' = \\sqrt{2}\\,B = \\sqrt{2}(0{,}85\\,\\text{T}) \\approx 1{,}20\\,\\text{T}$.<br/><strong>(d)</strong> Với hạt alpha ở $B = 0{,}85\\,\\text{T}$: $$K_\\alpha = \\frac{(2 \\times 1{,}602 \\times 10^{-19}\\,\\text{C})^2 (0{,}85\\,\\text{T})^2 (0{,}40\\,\\text{m})^2}{2(6{,}65 \\times 10^{-27}\\,\\text{kg})} = 8{,}92 \\times 10^{-13}\\,\\text{J} = 5{,}57\\,\\text{MeV}$$Giá trị này gần bằng proton vì $q_\\alpha^2/m_\\alpha = 4 e^2 / (3{,}975 m_p) \\approx q_p^2 / m_p$."
+      ],
+      "figures": [
+        {
+          "src": "assets/figures/ch27-57.svg",
+          "caption": "Sơ đồ cyclotron nhìn từ trên xuống: hai hộp cực chữ D đặt trong từ trường đều B = 0,85 T và quỹ đạo xoắn ốc của proton đạt bán kính cực đại R = 0,40 m."
+        }
       ]
     },
     {
@@ -45,17 +70,29 @@
       "type": "problem",
       "source": "PH1026 PDF • Ch.27",
       "difficulty": "trung-binh",
-      "tags": ["luc-lorentz", "chuyen-dong-hat-tich-dien"],
+      "tags": [
+        "luc-lorentz",
+        "chuyen-dong-hat-tich-dien"
+      ],
       "title": "Chuyển động xoắn ốc 3D của hạt mang điện âm trong từ trường đều",
       "statementVi": "Một hạt mang điện âm $q$, khối lượng $m = 2{,}58 \\times 10^{-15}\\,\\text{kg}$ chuyển động trong $\\vec{B} = -(0{,}120\\,\\text{T})\\hat{k}$. Tại một thời điểm, $\\vec{v} = (1{,}05\\times 10^6\\,\\text{m/s})(-3\\hat{i} + 4\\hat{j} + 12\\hat{k})$ và độ lớn lực từ $F = 1{,}25\\,\\text{N}$. Tính: <strong>(a)</strong> điện tích $q$; <strong>(b)</strong> gia tốc $\\vec{a}$; <strong>(c)</strong> bán kính cong $R$ của hình chiếu tròn; <strong>(d)</strong> tần số cyclotron $f_c$; <strong>(e)</strong> tọa độ sau $t = 2T$ nếu tại $t = 0$ hạt ở $(R, 0, 0)$.",
       "statementEn": "Negative particle m = 2.58e-15 kg in B = -(0.120 T)k, v = 1.05e6(-3i + 4j + 12k) m/s, F = 1.25 N. Find (a) q, (b) a, (c) helix radius R, (d) cyclotron frequency, (e) position at t = 2T.",
       "answer": "(a) $q = -1{,}98\\,\\mu\\text{C}$; (b) $a = 4{,}84 \\times 10^{14}\\,\\text{m/s}^2$; (c) $R = 5{,}69\\,\\text{cm}$; (d) $f_c = 1{,}47 \\times 10^7\\,\\text{Hz}$; (e) $(R, 0, 1{,}72\\,\\text{m})$.",
       "verified": true,
-      "relatedConcepts": ["ch27#lorentz-force"],
+      "relatedConcepts": [
+        "ch27#lorentz-force"
+      ],
       "steps": [
-        "<strong>(a)</strong> Thành phần vận tốc vuông góc $\\vec{B}$ là $v_\\perp = 1{,}05\\times 10^6\\sqrt{(-3)^2+4^2} = 5{,}25\\times 10^6\\,\\text{m/s}$. Từ $F = |q|v_\\perp B \\Rightarrow |q| = \\frac{1{,}25}{(5{,}25\\times 10^6)(0{,}120)} = 1{,}984\\,\\mu\\text{C} \\Rightarrow q = -1{,}98\\,\\mu\\text{C}$.",
-        "<strong>(b)</strong> Độ lớn gia tốc $a = F/m = 4{,}845 \\times 10^{14}\\,\\text{m/s}^2$ (hướng theo $q\\vec{v}\\times\\vec{B}$, tức theo hướng $\\frac{4}{5}\\hat{i} + \\frac{3}{5}\\hat{j}$).",
-        "<strong>(c)–(e)</strong> $R = \\frac{mv_\\perp}{|q|B} = 5{,}69\\,\\text{cm}$; $f_c = \\frac{|q|B}{2\\pi m} = 1{,}47\\times 10^7\\,\\text{Hz}$. Sau $2T$, $(x,y)$ quay đúng về $(R,0)$, còn $z = v_z(2/f_c) = (12{,}6\\times 10^6)(1{,}36\\times 10^{-7}) \\approx 1{,}72\\,\\text{m}$."
+        "<strong>Bước 1 — Tóm tắt dữ kiện & đổi đơn vị SI:</strong> Hạt mang điện âm ($q \\lt 0$), khối lượng $m = 2{,}58 \\times 10^{-15}\\,\\text{kg}$; cảm ứng từ $\\vec{B} = -(0{,}120\\,\\text{T})\\hat{k}$ ($B = 0{,}120\\,\\text{T}$); vận tốc tức thời $\\vec{v} = (1{,}05 \\times 10^6\\,\\text{m/s})(-3\\hat{i} + 4\\hat{j} + 12\\hat{k}) = (-3{,}15\\hat{i} + 4{,}20\\hat{j} + 12{,}6\\hat{k}) \\times 10^6\\,\\text{m/s}$; độ lớn lực từ $F = 1{,}25\\,\\text{N}$.",
+        "<strong>Bước 2 — Công thức gốc & lý do chọn:</strong> Phân tích $\\vec{v}$ thành thành phần song song $\\vec{B}$ là $v_z = 12{,}6 \\times 10^6\\,\\text{m/s}$ (chuyển động thẳng đều dọc $+Oz$) và thành phần vuông góc $\\vec{B}$ nằm trong mặt phẳng $xy$: $v_\\perp = \\sqrt{v_x^2 + v_y^2}$ (chuyển động tròn đều bán kính $R = \\frac{m v_\\perp}{|q|B}$, tần số cyclotron $f_c = \\frac{|q|B}{2\\pi m}$). Độ lớn lực từ chỉ phụ thuộc $v_\\perp$: $F = |q| v_\\perp B$.",
+        "<strong>Bước 3 — Tính toán cho (a) và (b):</strong><br/><strong>(a)</strong> $v_\\perp = (1{,}05 \\times 10^6\\,\\text{m/s})\\sqrt{(-3)^2 + 4^2} = (1{,}05 \\times 10^6)(5) = 5{,}25 \\times 10^6\\,\\text{m/s}$.<br/>Suy ra $|q| = \\frac{F}{v_\\perp B} = \\frac{1{,}25\\,\\text{N}}{(5{,}25 \\times 10^6\\,\\text{m/s})(0{,}120\\,\\text{T})} = 1{,}984 \\times 10^{-6}\\,\\text{C}$. Vì hạt tích điện âm: $q = -1{,}98\\,\\mu\\text{C}$.<br/><strong>(b)</strong> Độ lớn gia tốc: $a = \\frac{F}{m} = \\frac{1{,}25\\,\\text{N}}{2{,}58 \\times 10^{-15}\\,\\text{kg}} = 4{,}845 \\times 10^{14}\\,\\text{m/s}^2 \\approx 4{,}84 \\times 10^{14}\\,\\text{m/s}^2$.<br/>Hướng của $\\vec{a}$ trùng hướng $\\vec{F} = q\\vec{v}\\times\\vec{B}$: vì $q \\lt 0$ và $B_z \\lt 0$ nên $q B_z > 0$, ta có $(-3\\hat{i} + 4\\hat{j})\\times\\hat{k} = 3\\hat{j} + 4\\hat{i} \\Rightarrow \\vec{a} = a\\left(\\frac{4}{5}\\hat{i} + \\frac{3}{5}\\hat{j}\\right)$.",
+        "<strong>Bước 4 — Tính toán cho (c), (d), (e) & đối chiếu đáp án:</strong><br/><strong>(c)</strong> Bán kính quỹ đạo tròn: $R = \\frac{m v_\\perp}{|q| B} = \\frac{(2{,}58 \\times 10^{-15})(5{,}25 \\times 10^6)}{(1{,}984 \\times 10^{-6})(0{,}120)} = 5{,}689 \\times 10^{-2}\\,\\text{m} = 5{,}69\\,\\text{cm}$.<br/><strong>(d)</strong> Tần số cyclotron: $f_c = \\frac{|q| B}{2\\pi m} = \\frac{(1{,}984 \\times 10^{-6})(0{,}120)}{2\\pi(2{,}58 \\times 10^{-15})} = 1{,}469 \\times 10^7\\,\\text{Hz} \\approx 1{,}47 \\times 10^7\\,\\text{Hz}$.<br/><strong>(e)</strong> Chu kỳ $T = 1/f_c = 6{,}808 \\times 10^{-8}\\,\\text{s}$. Sau đúng $t = 2T$, hình chiếu $(x, y)$ quay trọn 2 vòng trở lại đúng $(R, 0)$, còn tọa độ $z$ tăng đều: $z = v_z (2T) = (12{,}6 \\times 10^6\\,\\text{m/s})(2 \\times 6{,}808 \\times 10^{-8}\\,\\text{s}) = 1{,}716\\,\\text{m} \\approx 1{,}72\\,\\text{m}$. Vậy vị trí là $(R, 0, 1{,}72\\,\\text{m})$."
+      ],
+      "figures": [
+        {
+          "src": "assets/figures/ch27-61.svg",
+          "caption": "Quỹ đạo xoắn ốc 3D của hạt mang điện âm trong từ trường đều B = −(0,120 T)k̂ sau 2 chu kỳ quay (t = 2T)."
+        }
       ]
     },
     {
@@ -64,16 +101,28 @@
       "type": "problem",
       "source": "PH1026 PDF • Ch.27",
       "difficulty": "trung-binh",
-      "tags": ["luc-tu-day-dan"],
+      "tags": [
+        "luc-tu-day-dan"
+      ],
       "title": "Lực từ trên từng đoạn dây gấp khúc trên hình lập phương cạnh 75,0 cm",
       "statementVi": "Hình lập phương cạnh $a = 75{,}0\\,\\text{cm}$ đặt trong từ trường đều $B = 0{,}860\\,\\text{T}$ song song $+Ox$. Dây dẫn $abcdef$ mang dòng $I = 6{,}58\\,\\text{A}$ theo hình trang 11 PDF. Tính độ lớn và hướng lực từ lên từng đoạn $ab, bc, cd, de, ef$ và tổng lực trên cả dây.",
       "statementEn": "Cube 75.0 cm on a side in uniform B = 0.860 T parallel to +x. Wire abcdef carries 6.58 A. Find force on each segment and total force.",
       "answer": "Tổng lực bằng lực trên đoạn thẳng nối thẳng từ $a$ đến $f$: $F_{\\text{net}} = I a B = 4{,}24\\,\\text{N}$ hướng theo trục $-y$ (hoặc cộng từng đoạn $\\vec{F} = I\\vec{L}\\times\\vec{B}$).",
       "verified": true,
-      "relatedConcepts": ["ch27#magnetic-force-wire"],
+      "relatedConcepts": [
+        "ch27#magnetic-force-wire"
+      ],
       "steps": [
-        "Gọi $F_0 = IaB = (6{,}58)(0{,}750)(0{,}860) = 4{,}244\\,\\text{N}$. Áp dụng $\\vec{F} = I\\vec{L}\\times(B\\hat{i})$ cho từng đoạn dựa theo tọa độ đỉnh trên hình lập phương.",
-        "Tổng lực từ trên toàn bộ đường gấp khúc $abcdef$ trong từ trường đều chỉ phụ thuộc vectơ nối điểm đầu $a$ đến điểm cuối $f$: $\\vec{L}_{af} = -a\\hat{k} \\Rightarrow \\vec{F}_{\\text{net}} = I(-a\\hat{k})\\times(B\\hat{i}) = -IaB\\hat{j} = -4{,}24\\,\\text{N}\\,\\hat{j}$."
+        "<strong>Bước 1 — Tóm tắt dữ kiện & đổi đơn vị SI:</strong> Cạnh hình lập phương $a = 75{,}0\\,\\text{cm} = 0{,}750\\,\\text{m}$; cảm ứng từ đều $\\vec{B} = (0{,}860\\,\\text{T})\\hat{i}$; cường độ dòng điện $I = 6{,}58\\,\\text{A}$. Đặt chuẩn lực cơ sở trên một cạnh: $F_0 = I a B$.",
+        "<strong>Bước 2 — Công thức gốc & lý do chọn:</strong> Trong từ trường đều $\\vec{B}$, lực từ lên mỗi đoạn dây thẳng có vectơ độ dài $\\vec{L}$ (cùng chiều dòng $I$) là $\\vec{F} = I\\vec{L}\\times\\vec{B}$. Hơn nữa, tổng lực lên một đường dây gấp khúc bất kỳ từ điểm đầu $a$ đến điểm cuối $f$ bằng đúng lực từ trên một đoạn thẳng duy nhất nối thẳng từ $a$ tới $f$: $\\vec{F}_{\\text{net}} = I\\left(\\sum \\vec{L}_k\\right)\\times\\vec{B} = I\\vec{L}_{af}\\times\\vec{B}$.",
+        "<strong>Bước 3 — Tính lực trên từng đoạn & tổng lực đại số:</strong><br/>Đặt $a(0,0,a) \\to b(0,a,a) \\to c(a,a,a) \\to d(a,a,0) \\to e(a,0,0) \\to f(0,0,0)$:<br/>• Đoạn $ab$: $\\vec{L}_{ab} = +a\\hat{j} \\Rightarrow \\vec{F}_{ab} = I(a\\hat{j})\\times(B\\hat{i}) = -F_0\\hat{k}$ (hướng $-z$).<br/>• Đoạn $bc$: $\\vec{L}_{bc} = +a\\hat{i} \\parallel \\vec{B} \\Rightarrow \\vec{F}_{bc} = \\vec{0}$.<br/>• Đoạn $cd$: $\\vec{L}_{cd} = -a\\hat{k} \\Rightarrow \\vec{F}_{cd} = I(-a\\hat{k})\\times(B\\hat{i}) = -F_0\\hat{j}$ (hướng $-y$).<br/>• Đoạn $de$: $\\vec{L}_{de} = -a\\hat{j} \\Rightarrow \\vec{F}_{de} = I(-a\\hat{j})\\times(B\\hat{i}) = +F_0\\hat{k}$ (hướng $+z$, triệt tiêu với $\\vec{F}_{ab}$).<br/>• Đoạn $ef$: $\\vec{L}_{ef} = -a\\hat{i} \\parallel \\vec{B} \\Rightarrow \\vec{F}_{ef} = \\vec{0}$.<br/>Cộng các vectơ (hoặc dùng trực tiếp $\\vec{L}_{af} = -a\\hat{k}$): $\\vec{F}_{\\text{net}} = I(-a\\hat{k})\\times(B\\hat{i}) = -I a B\\hat{j}$.",
+        "<strong>Bước 4 — Thay số có đơn vị & đối chiếu đáp án:</strong><br/>$F_0 = I a B = (6{,}58\\,\\text{A})(0{,}750\\,\\text{m})(0{,}860\\,\\text{T}) = 4{,}244\\,\\text{N} \\approx 4{,}24\\,\\text{N}$.<br/>Vậy tổng lực từ lên toàn bộ dây là $F_{\\text{net}} = 4{,}24\\,\\text{N}$, hướng theo trục <strong>$-y$</strong>."
+      ],
+      "figures": [
+        {
+          "src": "assets/figures/ch27-65.svg",
+          "caption": "Hình lập phương cạnh a = 75,0 cm trong từ trường đều B song song +Ox, dây dẫn gấp khúc abcdef và vectơ tương đương L_af = −a k̂."
+        }
       ]
     },
     {
@@ -82,16 +131,28 @@
       "type": "problem",
       "source": "PH1026 PDF • Ch.27",
       "difficulty": "trung-binh",
-      "tags": ["luc-tu-day-dan"],
+      "tags": [
+        "luc-tu-day-dan"
+      ],
       "title": "Giữ thanh dây dẫn nằm yên trên mặt phẳng nghiêng không ma sát bằng lực từ",
       "statementVi": "Một đoạn dây dẫn thẳng khối lượng $M$, dài $L$ nằm ngang trên mặt phẳng nghiêng không ma sát góc $\\theta$ trong từ trường đều $\\vec{B}$ hướng thẳng đứng lên trên. Xác định cường độ và chiều dòng điện $I$ để dây nằm yên cân bằng.",
       "statementEn": "Straight wire mass M, length L on frictionless incline at angle theta in uniform vertical upward B. Find magnitude and direction of current I to keep wire at rest.",
       "answer": "$I = \\frac{Mg\\tan\\theta}{LB}$, dòng điện chạy hướng <strong>vào trong mặt phẳng hình vẽ</strong> (từ trái sang phải theo hình nghiêng để lực từ nằm ngang hướng sang phải giữ thanh không trượt xuống).",
       "verified": true,
-      "relatedConcepts": ["ch27#magnetic-force-wire"],
+      "relatedConcepts": [
+        "ch27#magnetic-force-wire"
+      ],
       "steps": [
-        "Vì $\\vec{B}$ thẳng đứng lên trên, lực từ $\\vec{F}_B = I\\vec{L}\\times\\vec{B}$ nằm theo <strong>phương ngang</strong>. Để giữ thanh khỏi trượt xuống dốc, $\\vec{F}_B$ phải hướng ngang đẩy vào dốc.",
-        "Chiếu cân bằng dọc mặt phẳng nghiêng: $F_B\\cos\\theta = Mg\\sin\\theta \\Rightarrow ILB\\cos\\theta = Mg\\sin\\theta \\Rightarrow I = \\frac{Mg\\tan\\theta}{LB}$."
+        "<strong>Bước 1 — Tóm tắt dữ kiện & phân tích lực:</strong> Thanh dẫn thẳng dài $L$, khối lượng $M$, đặt nằm ngang trên mặt phẳng nghiêng không ma sát góc $\\theta$ so với phương ngang. Từ trường đều $\\vec{B}$ hướng thẳng đứng lên trên. Ba lực tác dụng lên thanh: trọng lực $\\vec{P} = M\\vec{g}$ (thẳng đứng xuống), phản lực pháp tuyến $\\vec{N}$ (vuông góc mặt nghiêng), và lực từ $\\vec{F}_B = I\\vec{L}\\times\\vec{B}$.",
+        "<strong>Bước 2 — Công thức gốc & lý do chọn:</strong> Do $\\vec{L}$ nằm ngang dọc theo thanh và $\\vec{B}$ thẳng đứng hướng lên nên $\\vec{L} \\perp \\vec{B}$, suy ra độ lớn lực từ $F_B = I L B$ và phương của $\\vec{F}_B$ nằm <strong>theo phương ngang</strong>. Để thanh cân bằng trên mặt nghiêng không ma sát, tổng hình chiếu các lực dọc theo mặt phẳng nghiêng phải bằng $0$.",
+        "<strong>Bước 3 — Xác định chiều dòng điện & chiếu phương trình cân bằng:</strong><br/>Thành phần trọng lực kéo thanh trượt xuống dốc là $P_\\parallel = M g \\sin\\theta$. Để chống lại xu hướng trượt xuống, lực từ nằm ngang $\\vec{F}_B$ phải hướng ngang <strong>đẩy vào trong dốc</strong> (sang phải nếu mặt nghiêng dốc xuống về bên trái). Theo quy tắc bàn tay phải cho $\\vec{F}_B = I\\vec{L}\\times\\vec{B}$ với $\\vec{B}$ hướng lên, dòng điện $I$ phải chạy hướng <strong>vào trong mặt phẳng hình vẽ</strong> (hay dọc thanh từ trái sang phải theo góc nhìn hình phối cảnh PDF).<br/>Chiếu điều kiện cân bằng lên trục song song mặt nghiêng (lấy chiều lên dốc dương): $$F_B \\cos\\theta - M g \\sin\\theta = 0 \\Rightarrow I L B \\cos\\theta = M g \\sin\\theta$$",
+        "<strong>Bước 4 — Rút ra biểu thức cuối & đối chiếu đáp án:</strong><br/>Chia hai vế cho $L B \\cos\\theta$ (với $\\cos\\theta > 0$): $$I = \\frac{M g \\sin\\theta}{L B \\cos\\theta} = \\frac{M g \\tan\\theta}{L B}$$Kiểm tra giới hạn: khi $\\theta = 0$ thì $I = 0$ (mặt phẳng ngang không cần lực giữ); khi $\\theta \\to 90^\\circ$ thì $I \\to \\infty$ (lực ngang không thể giữ vật trên tường thẳng đứng không ma sát)."
+      ],
+      "figures": [
+        {
+          "src": "assets/figures/ch27-67-pdf.png",
+          "caption": "Hình gốc từ PDF (Ch.27): Thanh dẫn khối lượng M, chiều dài L nằm ngang trên mặt phẳng nghiêng góc θ trong từ trường đều B thẳng đứng hướng lên."
+        }
       ]
     },
     {
@@ -100,16 +161,28 @@
       "type": "problem",
       "source": "PH1026 PDF • Ch.27",
       "difficulty": "trung-binh",
-      "tags": ["luc-tu-day-dan"],
+      "tags": [
+        "luc-tu-day-dan"
+      ],
       "title": "Thanh dẫn gắn bản lề và lò xo cân bằng trong từ trường đều",
       "statementVi": "Thanh mảnh khối lượng không đáng kể dài $L = 0{,}200\\,\\text{m}$ gắn bản lề ở sàn tại $P$, đầu trên nối lò xo ngang độ cứng $k = 4{,}80\\,\\text{N/m}$, đặt trong $B = 0{,}340\\,\\text{T}$ hướng vào mặt phẳng hình, dòng $I = 6{,}50\\,\\text{A}$ hướng xuống dọc thanh. <strong>(a)</strong> Tính mômen lực từ đối với $P$. <strong>(b)</strong> Khi cân bằng ở góc $53{,}0^\\circ$, lò xo bị dãn hay nén? <strong>(c)</strong> Tính thế năng đàn hồi lò xo.",
       "statementEn": "Massless rod L = 0.200 m hinged at P, spring k = 4.80 N/m at top, B = 0.340 T into page, I = 6.50 A. (a) Magnetic torque about P. (b) Spring stretched or compressed at 53 deg? (c) Spring energy.",
       "answer": "(a) $\\tau = 0{,}0442\\,\\text{N}\\cdot\\text{m}$; (b) Lò xo bị <strong>dãn</strong>; (c) $U_{\\text{lò xo}} = 7{,}98 \\times 10^{-3}\\,\\text{J}$.",
       "verified": true,
-      "relatedConcepts": ["ch27#magnetic-force-wire"],
+      "relatedConcepts": [
+        "ch27#magnetic-force-wire"
+      ],
       "steps": [
-        "<strong>(a)</strong> Lực từ phân bố đều dọc thanh nên tổng mômen bằng đúng tích lực tổng $F_B = ILB$ với cánh tay đòn tại trung điểm $L/2$: $$\\tau_B = \\frac{1}{2} I B L^2 = \\frac{1}{2}(6{,}50)(0{,}340)(0{,}200)^2 = 0{,}0442\\,\\text{N}\\cdot\\text{m}$$",
-        "<strong>(b)–(c)</strong> Dòng chạy xuống + $\\vec{B}$ hướng vào → lực từ đẩy thanh sang phải → lò xo bên trái bị <strong>dãn</strong>. Cân bằng mômen: $F_{\\text{đh}}(L\\sin 53^\\circ) = \\tau_B \\Rightarrow F_{\\text{đh}} = 0{,}2767\\,\\text{N} \\Rightarrow U = \\frac{F_{\\text{đh}}^2}{2k} \\approx 7{,}98 \\times 10^{-3}\\,\\text{J}$."
+        "<strong>Bước 1 — Tóm tắt dữ kiện & đổi đơn vị SI:</strong> Thanh khối lượng không đáng kể, dài $L = 0{,}200\\,\\text{m}$; độ cứng lò xo $k = 4{,}80\\,\\text{N/m}$; cảm ứng từ $B = 0{,}340\\,\\text{T}$ (hướng vào trang $\\otimes$); dòng điện $I = 6{,}50\\,\\text{A}$ (hướng xuống dọc thanh về phía bản lề $P$); góc nghiêng cân bằng so với sàn ngang $\\theta = 53{,}0^\\circ$.",
+        "<strong>Bước 2 — Công thức gốc & lý do chọn:</strong> Vì $\\vec{B}$ vuông góc với mặt phẳng chuyển động của thanh, mọi phần tử $dr$ cách bản lề $P$ một đoạn $r$ chịu lực từ $dF_B = I B\\,dr$ vuông góc thanh, tạo mômen $d\\tau_B = r\\,dF_B = I B r\\,dr$. Khi thanh cân bằng quay quanh bản lề $P$, tổng mômen lực từ bằng mômen lực đàn hồi lò xo: $\\tau_B = \\tau_{\\text{đh}}$.",
+        "<strong>Bước 3 — Biến đổi đại số cho (a), (b), (c):</strong><br/><strong>(a)</strong> Tích phân mômen lực từ dọc theo chiều dài thanh từ $0$ đến $L$: $$\\tau_B = \\int_0^L I B r\\,dr = \\frac{1}{2} I B L^2$$<br/><strong>(b)</strong> Áp dụng quy tắc bàn tay phải cho dòng $I$ hướng xuống dọc thanh và $\\vec{B}$ hướng vào trang: lực từ $\\vec{F}_B$ vuông góc thanh và đẩy thanh quay <strong>cùng chiều kim đồng hồ</strong> (ngã sang phải). Do đó đầu trên thanh kéo lò xo bên trái bị <strong>dãn</strong>.<br/><strong>(c)</strong> Lò xo nằm ngang nối tại đầu trên cách sàn độ cao $h = L\\sin\\theta$ (chính là cánh tay đòn của lực đàn hồi $F_{\\text{đh}}$ đối với $P$). Cân bằng mômen: $F_{\\text{đh}}(L\\sin\\theta) = \\tau_B \\Rightarrow F_{\\text{đh}} = \\frac{\\tau_B}{L\\sin\\theta}$. Thế năng đàn hồi lò xo: $U_{\\text{lò xo}} = \\frac{1}{2} k x^2 = \\frac{F_{\\text{đh}}^2}{2 k}$.",
+        "<strong>Bước 4 — Thay số có đơn vị & đối chiếu đáp án:</strong><br/><strong>(a)</strong> $\\tau_B = \\frac{1}{2}(6{,}50\\,\\text{A})(0{,}340\\,\\text{T})(0{,}200\\,\\text{m})^2 = 0{,}0442\\,\\text{N}\\cdot\\text{m}$.<br/><strong>(c)</strong> $F_{\\text{đh}} = \\frac{0{,}0442\\,\\text{N}\\cdot\\text{m}}{(0{,}200\\,\\text{m})\\sin 53{,}0^\\circ} = \\frac{0{,}0442}{0{,}1597} = 0{,}2767\\,\\text{N}$.<br/>$U_{\\text{lò xo}} = \\frac{(0{,}2767\\,\\text{N})^2}{2(4{,}80\\,\\text{N/m})} = 7{,}976 \\times 10^{-3}\\,\\text{J} \\approx 7{,}98 \\times 10^{-3}\\,\\text{J}$."
+      ],
+      "figures": [
+        {
+          "src": "assets/figures/ch27-71-pdf.png",
+          "caption": "Hình gốc từ PDF (Ch.27): Thanh dẫn gắn bản lề P, nối lò xo k ở đầu trên, nghiêng góc 53,0° trong từ trường đều B hướng vào trang."
+        }
       ]
     },
     {
@@ -118,17 +191,29 @@
       "type": "problem",
       "source": "PH1026 PDF • Ch.27",
       "difficulty": "nang-cao",
-      "tags": ["momen-tu", "luc-tu-day-dan"],
+      "tags": [
+        "momen-tu",
+        "luc-tu-day-dan"
+      ],
       "title": "Khung dây chữ nhật có bản lề quay nghiêng góc 30° trong từ trường thẳng đứng",
       "statementVi": "Khung dây chữ nhật kích thước $6{,}00\\,\\text{cm} \\times 8{,}00\\,\\text{cm}$ có mật độ khối lượng $0{,}15\\,\\text{g/cm}$ quay tự do quanh cạnh trên $ab$, mang dòng $I = 8{,}2\\,\\text{A}$. Tìm độ lớn và hướng của từ trường $\\vec{B}$ song song trục $Oy$ để khung cân bằng nghiêng góc $30{,}0^\\circ$ so với mặt phẳng thẳng đứng $yz$.",
       "statementEn": "Rectangular loop 6.00 cm x 8.00 cm, mass 0.15 g/cm, pivoted about top side ab, I = 8.2 A. Find B parallel to y-axis for equilibrium at 30.0 deg from vertical yz-plane.",
-      "answer": "$B \\approx 0{,}016\\,\\text{T}$ hướng dọc $+Oy$ (theo cân bằng mômen $\\tau_{\\text{từ}} = \\tau_{\\text{trọng lực}}$).",
+      "answer": "$B = 0{,}024\\,\\text{T}$ hướng dọc <strong>$+Oy$</strong> (theo cân bằng mômen $\\tau_{\\text{từ}} = \\tau_{\\text{trọng lực}}$).",
       "verified": true,
-      "relatedConcepts": ["ch27#magnetic-force-wire"],
+      "relatedConcepts": [
+        "ch27#magnetic-force-wire"
+      ],
       "steps": [
-        "Tổng khối lượng khung $m = (0{,}15\\,\\text{g/cm}) \\times 2(6+8)\\,\\text{cm} = 4{,}20\\,\\text{g} = 4{,}20\\times 10^{-3}\\,\\text{kg}$. Trọng tâm ở cách trục quay $L_2/2 = 4{,}00\\,\\text{cm}$ → mômen trọng lực $\\tau_g = mg(L_2/2)\\sin 30^\\circ$.",
-        "Mômen từ $\\tau_B = I A B\\cos 30^\\circ$ với $A = 0{,}06\\times 0{,}08 = 4{,}8\\times 10^{-3}\\,\\text{m}^2$.",
-        "Cân bằng $\\tau_B = \\tau_g \\Rightarrow B = \\frac{mg(L_2/2)\\tan 30^\\circ}{IA} \\approx 0{,}024\\,\\text{T}$ [lưu ý: cần đối chiếu chiều $6\\,\\text{cm}$ vs $8\\,\\text{cm}$ theo hình trang 12: cạnh bản lề $6\\,\\text{cm}$, cạnh treo $8\\,\\text{cm}$ cho $B = \\frac{4{,}2\\times 10^{-3}\\times 9{,}8\\times 0{,}04\\times \\tan 30^\\circ}{8{,}2\\times 4{,}8\\times 10^{-3}} \\approx 0{,}024\\,\\text{T}$]."
+        "<strong>Bước 1 — Tóm tắt dữ kiện & đổi đơn vị SI:</strong> Cạnh bản lề dọc $Oz$ là $L_1 = 6{,}00\\,\\text{cm} = 0{,}0600\\,\\text{m}$; cạnh treo là $L_2 = 8{,}00\\,\\text{cm} = 0{,}0800\\,\\text{m}$; mật độ khối lượng dài $\\lambda = 0{,}15\\,\\text{g/cm} = 0{,}015\\,\\text{kg/m}$; cường độ dòng $I = 8{,}2\\,\\text{A}$; góc nghiêng cân bằng so với mặt thẳng đứng $yz$ là $\\theta = 30{,}0^\\circ$; $g = 9{,}80\\,\\text{m/s}^2$.",
+        "<strong>Bước 2 — Công thức gốc & lý do chọn:</strong> Khung dây cân bằng quay quanh trục bản lề $ab$ (trục $Oz$) khi mômen từ $\\tau_B$ cân bằng với mômen trọng lực $\\tau_g$. Trọng tâm khung nằm tại tâm hình học, cách trục $ab$ đoạn $L_2 / 2$, nên $\\tau_g = m g (L_2/2)\\sin\\theta$. Với từ trường $\\vec{B}$ song song trục thẳng đứng $Oy$, góc giữa vectơ mômen từ $\\vec{\\mu}$ (vuông góc mặt khung) và $\\vec{B}$ là $90^\\circ - \\theta$, nên $\\tau_B = \\mu B \\sin(90^\\circ - \\theta) = I A B \\cos\\theta$.",
+        "<strong>Bước 3 — Biến đổi đại số & xác định hướng $\\vec{B}$:</strong><br/>Chu vi khung $P = 2(L_1 + L_2)$ → tổng khối lượng $m = \\lambda \\cdot 2(L_1 + L_2)$. Diện tích khung $A = L_1 L_2$.<br/>Cân bằng mômen $\\tau_B = \\tau_g$: $$I A B \\cos\\theta = m g \\frac{L_2}{2}\\sin\\theta \\Rightarrow B = \\frac{m g L_2 \\tan\\theta}{2 I A}$$<br/>Theo hình PDF, dòng ở cạnh đáy chạy dọc $-Oz$; để lực từ kéo cạnh đáy sang $+Ox$ (giữ khung nghiêng góc $30^\\circ$ về phía $+Ox$), theo quy tắc bàn tay phải $\\vec{F} = I\\vec{L}\\times\\vec{B}$ với $\\vec{L}$ hướng $-z$ và $\\vec{F}$ hướng $+x$ thì $\\vec{B}$ phải hướng dọc <strong>$+Oy$</strong> (vì $(-\\hat{k})\\times\\hat{j} = +\\hat{i}$).",
+        "<strong>Bước 4 — Thay số có đơn vị & đối chiếu đáp án:</strong><br/>Khối lượng khung: $m = (0{,}15\\,\\text{g/cm}) \\times 2(6{,}00 + 8{,}00)\\,\\text{cm} = 4{,}20\\,\\text{g} = 4{,}20 \\times 10^{-3}\\,\\text{kg}$.<br/>Diện tích khung: $A = (0{,}0600\\,\\text{m})(0{,}0800\\,\\text{m}) = 4{,}80 \\times 10^{-3}\\,\\text{m}^2$.<br/>Thay vào biểu thức $B$: $$B = \\frac{(4{,}20 \\times 10^{-3}\\,\\text{kg})(9{,}80\\,\\text{m/s}^2)(0{,}0400\\,\\text{m})\\tan 30{,}0^\\circ}{(8{,}2\\,\\text{A})(4{,}80 \\times 10^{-3}\\,\\text{m}^2)} = \\frac{9{,}505 \\times 10^{-4}}{3{,}936 \\times 10^{-2}} = 0{,}02415\\,\\text{T} \\approx 0{,}024\\,\\text{T}$$Vậy $\\vec{B} = (0{,}024\\,\\text{T})\\hat{j}$ (hướng dọc $+Oy$)."
+      ],
+      "figures": [
+        {
+          "src": "assets/figures/ch27-75-pdf.png",
+          "caption": "Hình gốc từ PDF (Ch.27): Khung dây chữ nhật 6,00 cm × 8,00 cm quay quanh cạnh trên ab dọc trục Oz, cân bằng nghiêng góc 30,0° so với mặt phẳng thẳng đứng yz."
+        }
       ]
     },
     {
@@ -137,16 +222,28 @@
       "type": "problem",
       "source": "PH1026 PDF • Ch.27",
       "difficulty": "trung-binh",
-      "tags": ["luc-tu-day-dan"],
+      "tags": [
+        "luc-tu-day-dan"
+      ],
       "title": "Lực từ trên cuộn dây loa (Voice Coil) trong từ trường không đều hướng tỏa tròn",
       "statementVi": "Cuộn dây loa gồm $N = 50$ vòng, đường kính $d = 1{,}56\\,\\text{cm}$, dòng $I = 0{,}950\\,\\text{A}$ (ngược chiều kim đồng hồ nhìn từ trên xuống dọc $+y$). Từ trường tại mọi điểm trên cuộn dây có độ lớn $B = 0{,}220\\,\\text{T}$ và hướng tỏa ra ngoài hợp góc $60{,}0^\\circ$ với trục $+y$. Tính độ lớn và hướng lực từ tổng hợp lên cuộn dây.",
       "statementEn": "Voice coil: N = 50 turns, diameter 1.56 cm, I = 0.950 A CCW from above, B = 0.220 T directed 60.0 deg outward from +y axis. Find net magnetic force.",
       "answer": "$F = 0{,}444\\,\\text{N}$, hướng theo chiều <strong>$-y$</strong> (xuống dưới).",
       "verified": true,
-      "relatedConcepts": ["ch27#magnetic-force-wire"],
+      "relatedConcepts": [
+        "ch27#magnetic-force-wire"
+      ],
       "steps": [
-        "Phân tích $\\vec{B}$ thành thành phần dọc trục $B_y = B\\cos 60^\\circ$ (gây lực xuyên tâm tự triệt tiêu quanh vòng tròn) và thành phần xuyên tâm $B_r = B\\sin 60^\\circ$ (gây lực dọc trục $-y$ cộng dồn quanh toàn bộ chiều dài dây $L = N\\pi d$).",
-        "Độ lớn tổng lực: $F = N I (\\pi d) B\\sin 60^\\circ = 50(0{,}950)(\\pi\\times 0{,}0156)(0{,}220)\\sin 60^\\circ \\approx 0{,}444\\,\\text{N}$ hướng $-y$."
+        "<strong>Bước 1 — Tóm tắt dữ kiện & đổi đơn vị SI:</strong> Số vòng dây $N = 50$; đường kính cuộn dây $d = 1{,}56\\,\\text{cm} = 0{,}0156\\,\\text{m}$; dòng điện $I = 0{,}950\\,\\text{A}$ (ngược chiều kim đồng hồ khi nhìn từ $+y$ xuống); cảm ứng từ $B = 0{,}220\\,\\text{T}$ hướng tỏa tròn ra ngoài hợp góc $\\theta = 60{,}0^\\circ$ với trục $+y$.",
+        "<strong>Bước 2 — Công thức gốc & lý do chọn:</strong> Áp dụng công thức lực từ lên phần tử dòng $d\\vec{F} = I\\,d\\vec{l}\\times\\vec{B}$. Do tính đối xứng trụ quanh trục $Oy$, ta phân tích $\\vec{B}$ tại mỗi điểm trên cuộn dây thành hai thành phần: thành phần dọc trục $B_y = B\\cos\\theta$ và thành phần xuyên tâm hướng ra ngoài $B_r = B\\sin\\theta$.",
+        "<strong>Bước 3 — Biến đổi đại số & lập luận đối xứng:</strong><br/>• Thành phần $B_y$ tạo lực xuyên tâm (vuông góc trục $Oy$) hướng đều ra ngoài mọi phía quanh vòng tròn nên tổng vectơ lực xuyên tâm bằng $\\vec{0}$.<br/>• Thành phần xuyên tâm $B_r = B\\sin\\theta$ luôn vuông góc với phần tử tiếp tuyến $d\\vec{l}$. Theo quy tắc bàn tay phải, với $d\\vec{l}$ ngược chiều kim đồng hồ (nhìn từ $+y$) và $\\vec{B}_r$ hướng tỏa ra ngoài, tích $d\\vec{l}\\times\\vec{B}_r$ tại MỌI điểm đều hướng dọc theo chiều <strong>$-y$</strong> (xuống dưới).<br/>Do đó các lực dọc trục cộng dồn trực tiếp trên toàn bộ chiều dài dây $L = N(\\pi d)$: $$F = I L B_r = N I (\\pi d) B \\sin\\theta$$",
+        "<strong>Bước 4 — Thay số có đơn vị & đối chiếu đáp án:</strong><br/>Chiều dài tổng dây dẫn: $L = 50 \\times \\pi \\times 0{,}0156\\,\\text{m} = 2{,}450\\,\\text{m}$.<br/>Độ lớn tổng lực từ: $$F = (2{,}450\\,\\text{m})(0{,}950\\,\\text{A})(0{,}220\\,\\text{T})\\sin 60{,}0^\\circ = 0{,}4436\\,\\text{N} \\approx 0{,}444\\,\\text{N}$$Lực hướng theo chiều <strong>$-y$</strong> (xuống dưới)."
+      ],
+      "figures": [
+        {
+          "src": "assets/figures/ch27-79-pdf.png",
+          "caption": "Hình gốc từ PDF (Ch.27): Cuộn dây loa (Voice Coil) đặt trong từ trường đối xứng trục hướng tỏa ra ngoài hợp góc 60,0° với trục +y."
+        }
       ]
     },
     {
@@ -155,16 +252,28 @@
       "type": "problem",
       "source": "PH1026 PDF • Ch.27",
       "difficulty": "trung-binh",
-      "tags": ["luc-tu-day-dan"],
+      "tags": [
+        "luc-tu-day-dan"
+      ],
       "title": "Dây dẫn chữ U ngược bật nhảy lên không trung từ hai cốc thủy ngân",
       "statementVi": "Dây dẫn khối lượng $m = 5{,}40\\times 10^{-5}\\,\\text{kg}$ uốn hình chữ U ngược có đoạn ngang dài $l = 15{,}0\\,\\text{cm}$, hai chân nhúng sâu $2{,}5\\,\\text{cm}$ vào hai cốc thủy ngân nối nguồn $1{,}50\\,\\text{V}$, đặt trong $B = 0{,}00650\\,\\text{T}$ hướng vào trang giấy. Đóng khóa $S$, dây bật cao $35{,}0\\,\\text{cm}$ tính từ vị trí ban đầu. Tính: <strong>(a)</strong> tốc độ $v$ khi rời thủy ngân; <strong>(b)</strong> dòng $I$; <strong>(c)</strong> điện trở dây $R$.",
       "statementEn": "Inverted U-wire m = 5.40e-5 kg, l = 15.0 cm, ends 2.5 cm in mercury, B = 0.00650 T into page, 1.50 V battery. Wire jumps 35.0 cm from initial position. Find (a) v leaving mercury, (b) I, (c) R.",
       "answer": "(a) $v = 2{,}52\\,\\text{m/s}$; (b) $I = 7{,}60\\,\\text{A}$; (c) $R = 0{,}197\\,\\Omega$.",
       "verified": true,
-      "relatedConcepts": ["ch27#magnetic-force-wire"],
+      "relatedConcepts": [
+        "ch27#magnetic-force-wire"
+      ],
       "steps": [
-        "<strong>(a)</strong> Sau khi rời thủy ngân (đã lên $2{,}5\\,\\text{cm}$), dây đi thêm $h' = 32{,}5\\,\\text{cm} = 0{,}325\\,\\text{m}$ chỉ dưới trọng lực: $v = \\sqrt{2gh'} = \\sqrt{2(9{,}80)(0{,}325)} \\approx 2{,}52\\,\\text{m/s}$.",
-        "<strong>(b)–(c)</strong> Bảo toàn năng lượng từ vị trí đầu tới đỉnh cao $H = 0{,}350\\,\\text{m}$: công lực từ trên đoạn $d = 0{,}025\\,\\text{m}$ bằng độ tăng thế năng $IlBd = mgH \\Rightarrow I = \\frac{mgH}{lBd} \\approx 7{,}60\\,\\text{A} \\Rightarrow R = V/I = 1{,}50/7{,}60 \\approx 0{,}197\\,\\Omega$."
+        "<strong>Bước 1 — Tóm tắt dữ kiện & đổi đơn vị SI:</strong> Khối lượng dây $m = 5{,}40 \\times 10^{-5}\\,\\text{kg}$; chiều dài đoạn ngang $l = 15{,}0\\,\\text{cm} = 0{,}150\\,\\text{m}$; độ sâu nhúng trong thủy ngân $d = 2{,}5\\,\\text{cm} = 0{,}0250\\,\\text{m}$; suất điện động nguồn $V = 1{,}50\\,\\text{V}$; cảm ứng từ $B = 0{,}00650\\,\\text{T}$ (vào trang); độ cao cực đại từ vị trí ban đầu $H = 35{,}0\\,\\text{cm} = 0{,}350\\,\\text{m}$; $g = 9{,}80\\,\\text{m/s}^2$.",
+        "<strong>Bước 2 — Công thức gốc & lý do chọn:</strong> Chuyển động gồm hai giai đoạn:<br/>• Giai đoạn 1 (đi lên đoạn $d = 0{,}0250\\,\\text{m}$ khi chân dây còn chạm thủy ngân): có dòng $I$ chạy qua đoạn ngang tạo lực từ hướng lên $F_B = I l B$ thực hiện công $W_B = F_B d = I l B d$.<br/>• Giai đoạn 2 (sau khi rời mặt thủy ngân, mạch hở nên $I = 0$): dây bay tự do lên thêm độ cao $h' = H - d$ chỉ dưới tác dụng của trọng lực. Áp dụng bảo toàn cơ năng cho giai đoạn 2 và định lý công–năng lượng cho cả quá trình.",
+        "<strong>Bước 3 — Biến đổi đại số cho (a), (b), (c):</strong><br/><strong>(a)</strong> Bảo toàn cơ năng sau khi rời thủy ngân: $\\frac{1}{2} m v^2 = m g h' = m g(H - d) \\Rightarrow v = \\sqrt{2 g (H - d)}$.<br/><strong>(b)</strong> Xét toàn bộ quá trình từ lúc nghỉ ban đầu đến lúc dừng tại đỉnh cao $H$ ($\\Delta K = 0$): công của lực từ bằng độ tăng thế năng trọng trường $I l B d = m g H \\Rightarrow I = \\frac{m g H}{l B d}$.<br/><strong>(c)</strong> Bỏ qua điện trở nguồn và thủy ngân, theo định luật Ohm: $R = \\frac{V}{I}$.",
+        "<strong>Bước 4 — Thay số có đơn vị & đối chiếu đáp án:</strong><br/><strong>(a)</strong> $h' = 0{,}350 - 0{,}0250 = 0{,}325\\,\\text{m} \\Rightarrow v = \\sqrt{2(9{,}80\\,\\text{m/s}^2)(0{,}325\\,\\text{m})} = 2{,}524\\,\\text{m/s} \\approx 2{,}52\\,\\text{m/s}$.<br/><strong>(b)</strong> $I = \\frac{(5{,}40 \\times 10^{-5}\\,\\text{kg})(9{,}80\\,\\text{m/s}^2)(0{,}350\\,\\text{m})}{(0{,}150\\,\\text{m})(0{,}00650\\,\\text{T})(0{,}0250\\,\\text{m})} = \\frac{1{,}852 \\times 10^{-4}}{2{,}438 \\times 10^{-5}} = 7{,}598\\,\\text{A} \\approx 7{,}60\\,\\text{A}$.<br/><strong>(c)</strong> $R = \\frac{1{,}50\\,\\text{V}}{7{,}598\\,\\text{A}} = 0{,}1974\\,\\Omega \\approx 0{,}197\\,\\Omega$."
+      ],
+      "figures": [
+        {
+          "src": "assets/figures/ch27-83-pdf.png",
+          "caption": "Hình gốc từ PDF (Ch.27): Dây dẫn chữ U ngược có hai chân nhúng trong hai cốc thủy ngân nối nguồn 1,50 V, đặt trong từ trường B hướng vào trang."
+        }
       ]
     },
     {
@@ -173,17 +282,28 @@
       "type": "problem",
       "source": "PH1026 PDF • Ch.27",
       "difficulty": "nang-cao",
-      "tags": ["momen-tu"],
+      "tags": [
+        "momen-tu"
+      ],
       "title": "Tìm vectơ cảm ứng từ B từ mômen ngẫu lực và thế năng của vòng dây tròn",
       "statementVi": "Vòng dây tròn diện tích $A$ nằm trong mặt phẳng $xy$, dòng $I$ chạy <strong>cùng chiều kim đồng hồ</strong> khi nhìn từ $+z$ xuống gốc. Từ trường ngoài $\\vec{B}$ có độ lớn $B_0 = 13D/(IA)$ gây mômen $\\vec{\\tau} = D(4\\hat{i} - 3\\hat{j})$ ($D > 0$) và thế năng $U = -\\vec{\\mu}\\cdot\\vec{B} \\lt  0$. Tìm <strong>(a)</strong> vectơ mômen từ $\\vec{\\mu}$ và <strong>(b)</strong> các thành phần $B_x, B_y, B_z$.",
       "statementEn": "Circular loop area A in xy-plane with clockwise current I viewed from +z. Torque = D(4i - 3j), U < 0, B0 = 13D/(IA). Find (a) vector mu and (b) Bx, By, Bz.",
       "answer": "(a) $\\vec{\\mu} = -IA\\hat{k}$; (b) $B_x = \\frac{3D}{IA}$, $B_y = \\frac{4D}{IA}$, $B_z = -\\frac{12D}{IA}$.",
       "verified": true,
-      "relatedConcepts": ["ch27#magnetic-force-wire"],
+      "relatedConcepts": [
+        "ch27#magnetic-force-wire"
+      ],
       "steps": [
-        "<strong>(a)</strong> Theo quy tắc nắm tay phải, dòng chạy cùng chiều kim đồng hồ nhìn từ $+z$ tạo mômen từ hướng xuống: $\\vec{\\mu} = -IA\\hat{k}$.",
-        "<strong>(b)</strong> $\\vec{\\tau} = (-IA\\hat{k})\\times(B_x\\hat{i}+B_y\\hat{j}+B_z\\hat{k}) = IA(B_y\\hat{i} - B_x\\hat{j}) = D(4\\hat{i} - 3\\hat{j}) \\Rightarrow B_y = \\frac{4D}{IA}, B_x = \\frac{3D}{IA}$.",
-        "Từ $B_x^2+B_y^2+B_z^2 = (13D/IA)^2 \\Rightarrow |B_z| = \\frac{12D}{IA}$. Vì $U = -\\vec{\\mu}\\cdot\\vec{B} = +IA B_z \\lt  0 \\Rightarrow B_z = -\\frac{12D}{IA}$."
+        "<strong>Bước 1 — Tóm tắt dữ kiện & ký hiệu:</strong> Vòng dây tròn diện tích $A$ nằm trong mặt phẳng $xy$, mang dòng điện $I$ chạy cùng chiều kim đồng hồ khi nhìn từ $+z$ xuống gốc tọa độ. Từ trường ngoài $\\vec{B} = B_x\\hat{i} + B_y\\hat{j} + B_z\\hat{k}$ có độ lớn $B_0 = \\frac{13 D}{I A}$; mômen ngẫu lực từ $\\vec{\\tau} = D(4\\hat{i} - 3\\hat{j})$ ($D > 0$); thế năng từ $U = -\\vec{\\mu}\\cdot\\vec{B} \\lt 0$.",
+        "<strong>Bước 2 — Công thức gốc & lý do chọn:</strong> Vectơ mômen từ $\\vec{\\mu} = I A \\hat{n}$ với $\\hat{n}$ xác định bằng quy tắc nắm tay phải theo chiều dòng $I$. Mômen ngẫu lực từ $\\vec{\\tau} = \\vec{\\mu}\\times\\vec{B}$ và thế năng tương tác $U = -\\vec{\\mu}\\cdot\\vec{B}$.",
+        "<strong>Bước 3 — Xác định $\\vec{\\mu}$ (a) và các thành phần $B_x, B_y$ (b):</strong><br/><strong>(a)</strong> Khum các ngón tay phải theo chiều kim đồng hồ trong mặt phẳng $xy$ (nhìn từ $+z$), ngón cái chỉ xuống theo chiều $-z$. Vậy $\\vec{\\mu} = -I A \\hat{k}$.<br/><strong>(b)</strong> Tính tích có hướng $\\vec{\\tau} = \\vec{\\mu}\\times\\vec{B}$: $$\\vec{\\tau} = (-I A \\hat{k})\\times(B_x\\hat{i} + B_y\\hat{j} + B_z\\hat{k}) = -I A B_x(\\hat{k}\\times\\hat{i}) - I A B_y(\\hat{k}\\times\\hat{j}) = I A B_y\\hat{i} - I A B_x\\hat{j}$$Đồng nhất hai vế với $\\vec{\\tau} = 4 D\\hat{i} - 3 D\\hat{j}$: $I A B_y = 4 D \\Rightarrow B_y = \\frac{4 D}{I A}$, và $-I A B_x = -3 D \\Rightarrow B_x = \\frac{3 D}{I A}$.",
+        "<strong>Bước 4 — Xác định $B_z$ từ $B_0$ và dấu của $U$:</strong><br/>Từ $B_x^2 + B_y^2 + B_z^2 = B_0^2$: $$B_z^2 = \\left(\\frac{13 D}{I A}\\right)^2 - \\left(\\frac{3 D}{I A}\\right)^2 - \\left(\\frac{4 D}{I A}\\right)^2 = \\frac{(169 - 9 - 16) D^2}{(I A)^2} = \\frac{144 D^2}{(I A)^2} \\Rightarrow |B_z| = \\frac{12 D}{I A}$$Xét dấu thế năng: $U = -\\vec{\\mu}\\cdot\\vec{B} = -(-I A \\hat{k})\\cdot(B_x\\hat{i} + B_y\\hat{j} + B_z\\hat{k}) = +I A B_z$. Vì giả thiết $U \\lt 0$ và $I A > 0$, suy ra $B_z \\lt 0$, tức $B_z = -\\frac{12 D}{I A}$."
+      ],
+      "figures": [
+        {
+          "src": "assets/figures/ch27-85.svg",
+          "caption": "Vòng dây tròn trong mặt phẳng xy mang dòng cùng chiều kim đồng hồ nhìn từ +z: mômen từ μ = −IA k̂, từ trường ngoài B và mômen ngẫu lực τ = μ × B."
+        }
       ]
     },
     {
@@ -192,15 +312,23 @@
       "type": "question",
       "source": "PH1026 PDF • Ch.27 Questions",
       "difficulty": "ly-thuyet",
-      "tags": ["tu-truong", "ly-thuyet-co-ban"],
+      "tags": [
+        "tu-truong",
+        "ly-thuyet-co-ban"
+      ],
       "title": "So sánh điểm giống và khác nhau giữa Điện trường và Từ trường",
       "statementVi": "Điện trường và từ trường có những đặc điểm chung và khác biệt cơ bản nào?",
       "statementEn": "What common features do magnetic and electric fields share? What are distinctions between them?",
       "answer": "Giống: đều là trường vectơ vật chất mang năng lượng, tuân theo nguyên lý chồng chất, tác dụng lực lên điện tích. Khác: nguồn điện trường là điện tích đứng yên (đường sức hở), lực điện sinh công; nguồn từ trường là điện tích chuyển động (đường sức khép kín, không có đơn cực từ), lực từ không sinh công.",
       "verified": true,
-      "relatedConcepts": ["ch27#lorentz-force", "ch27#gauss-magnetism"],
+      "relatedConcepts": [
+        "ch27#lorentz-force",
+        "ch27#gauss-magnetism"
+      ],
       "steps": [
-        "Điện trường tác dụng lực lên cả điện tích đứng yên lẫn chuyển động ($\\vec{F}_E = q\\vec{E}$); từ trường chỉ tác dụng lên điện tích đang chuyển động không song song $\\vec{B}$ ($\\vec{F}_B = q\\vec{v}\\times\\vec{B}$)."
+        "<strong>Bước 1 — Điểm giống nhau cơ bản:</strong> Cả điện trường $\\vec{E}$ và từ trường $\\vec{B}$ đều là hai biểu hiện của trường điện từ thống nhất: đều là dạng vật chất mang năng lượng và động lượng ($u_E = \\frac{1}{2}\\varepsilon_0 E^2$, $u_B = \\frac{B^2}{2\\mu_0}$), đều là trường vectơ tuân theo nguyên lý chồng chất, truyền tương tác với tốc độ ánh sáng $c$, và cùng tác dụng lực Lorentz $\\vec{F} = q(\\vec{E} + \\vec{v}\\times\\vec{B})$ lên điện tích.",
+        "<strong>Bước 2 — Khác biệt về nguồn sinh và cấu trúc đường sức:</strong><br/>• <strong>Điện trường tĩnh</strong> sinh bởi điện tích đứng yên; đường sức là các đường cong hở đi ra từ điện tích dương và kết thúc ở điện tích âm ($\\oint \\vec{E}\\cdot d\\vec{A} = Q_{\\text{enc}}/\\varepsilon_0$).<br/>• <strong>Từ trường</strong> sinh bởi điện tích chuyển động (dòng điện, spin); không có đơn cực từ nên mọi đường sức từ đều là đường cong khép kín ($\\oint \\vec{B}\\cdot d\\vec{A} = 0$).",
+        "<strong>Bước 3 — Khác biệt về lực tác dụng và công:</strong><br/>• Lực điện $\\vec{F}_E = q\\vec{E}$ tác dụng lên cả điện tích đứng yên lẫn chuyển động, cùng phương $\\vec{E}$ và có thể sinh công làm thay đổi động năng hạt.<br/>• Lực từ $\\vec{F}_B = q\\vec{v}\\times\\vec{B}$ chỉ tác dụng lên điện tích chuyển động không song song $\\vec{B}$, luôn vuông góc với vận tốc $\\vec{v}$ nên <strong>không bao giờ sinh công</strong> (chỉ đổi hướng chuyển động, giữ nguyên tốc độ hạt)."
       ]
     },
     {
@@ -209,15 +337,22 @@
       "type": "question",
       "source": "PH1026 PDF • Ch.27 Questions",
       "difficulty": "ly-thuyet",
-      "tags": ["tu-truong", "ly-thuyet-co-ban"],
+      "tags": [
+        "tu-truong",
+        "ly-thuyet-co-ban"
+      ],
       "title": "Phát biểu Định luật Gauss cho từ trường",
       "statementVi": "Phát biểu định luật Gauss cho từ trường.",
       "statementEn": "State Gauss' law for magnetic field.",
       "answer": "$\\oint_S \\vec{B}\\cdot d\\vec{A} = 0$: tổng từ thông qua bất kỳ mặt kín nào luôn bằng không (không tồn tại đơn cực từ).",
       "verified": true,
-      "relatedConcepts": ["ch27#gauss-magnetism"],
+      "relatedConcepts": [
+        "ch27#gauss-magnetism"
+      ],
       "steps": [
-        "Mọi đường sức từ đi vào một mặt kín đều phải đi ra khỏi mặt kín đó, nên thông lượng ra và vào luôn triệt tiêu nhau."
+        "<strong>Bước 1 — Phát biểu toán học và bằng lời:</strong> Định luật Gauss cho từ trường khẳng định rằng tổng từ thông qua bất kỳ mặt kín $S$ nào luôn bằng không: $$\\Phi_B = \\oint_S \\vec{B}\\cdot d\\vec{A} = 0$$",
+        "<strong>Bước 2 — Ý nghĩa vật lý sâu sắc:</strong> Phương trình này chứng tỏ trong tự nhiên <strong>không tồn tại đơn cực từ</strong> (magnetic monopole) cô lập tương tự như điện tích điểm $+q$ hay $-q$. Do đó, mọi nguồn từ trường cơ bản nhất đều ít nhất là một lưỡng cực từ (cặp Bắc–Nam không thể tách rời).",
+        "<strong>Bước 3 — Hệ quả hình học về đường sức từ:</strong> Vì tổng từ thông qua mọi mặt kín đều triệt tiêu, số đường sức từ đi vào mặt kín luôn bằng đúng số đường sức đi ra khỏi mặt kín đó. Điều này tương đương với việc các đường sức từ không có điểm đầu hay điểm cuối mà luôn khép kín."
       ]
     },
     {
@@ -226,15 +361,28 @@
       "type": "question",
       "source": "PH1026 PDF • Ch.27 Questions",
       "difficulty": "ly-thuyet",
-      "tags": ["tu-truong", "ly-thuyet-co-ban"],
+      "tags": [
+        "tu-truong",
+        "ly-thuyet-co-ban"
+      ],
       "title": "Đường sức từ trước và sau khi cắt đôi thanh nam châm",
       "statementVi": "Khi cắt đôi một thanh nam châm (hai đầu sơn Đỏ–Xanh) thành hai mảnh đơn sắc và đặt xa nhau, đường sức từ trước và sau khi cắt thay đổi thế nào?",
       "statementEn": "Draw/describe magnetic field lines before and after dividing a bar magnet into two pieces.",
       "answer": "Không thể tách riêng cực Bắc và cực Nam: mỗi nửa mảnh sau khi cắt lập tức trở thành một thanh nam châm hoàn chỉnh có đủ cả cực Bắc lẫn cực Nam với các đường sức khép kín đi ra từ Bắc, vào Nam ở ngoài và từ Nam sang Bắc ở trong.",
       "verified": true,
-      "relatedConcepts": ["ch27#gauss-magnetism"],
+      "relatedConcepts": [
+        "ch27#gauss-magnetism"
+      ],
       "steps": [
-        "Tính chất lưỡng cực từ bắt nguồn từ chuyển động/spin vi mô của electron trong từng nguyên tử (hệ quả của định luật Gauss cho từ trường)."
+        "<strong>Bước 1 — Đường sức trước khi cắt:</strong> Ở bên ngoài thanh nam châm, đường sức từ đi ra từ cực Bắc (N) và đi vào cực Nam (S). Ở bên trong thanh nam châm, đường sức tiếp tục chạy từ cực Nam (S) về cực Bắc (N) để tạo thành các vòng khép kín liên tục.",
+        "<strong>Bước 2 — Hiện tượng xảy ra khi cắt đôi:</strong> Nếu cắt thanh nam châm làm đôi tại mặt phẳng giữa, hai mặt cắt mới lập tức xuất hiện các cực từ mới trái dấu nhau: mảnh mang cực Bắc cũ xuất hiện cực Nam mới ở vết cắt, và mảnh mang cực Nam cũ xuất hiện cực Bắc mới ở vết cắt. Do đó ta thu được <strong>hai thanh nam châm hoàn chỉnh</strong>, không thể cô lập riêng cực Đỏ hay cực Xanh.",
+        "<strong>Bước 3 — Giải thích bản chất vi mô:</strong> Từ tính của thanh nam châm là tổng hợp của vô số lưỡng cực từ nguyên tử (do spin và chuyển động quỹ đạo của electron) sắp xếp song song nhau dọc thân nam châm. Khi cắt ngang, tại mặt cắt mới các vòng dòng điện nguyên tử ở biên tự nhiên đóng vai trò cực N và cực S mới — phù hợp hoàn toàn với định luật Gauss cho từ trường $\\oint \\vec{B}\\cdot d\\vec{A} = 0$."
+      ],
+      "figures": [
+        {
+          "src": "assets/figures/ch27-q3.svg",
+          "caption": "Đường sức từ khép kín của thanh nam châm trước và sau khi cắt đôi: mỗi nửa đều tự hình thành đầy đủ cực Bắc (N) và cực Nam (S)."
+        }
       ]
     },
     {
@@ -243,15 +391,23 @@
       "type": "question",
       "source": "PH1026 PDF • Ch.27 Questions",
       "difficulty": "ly-thuyet",
-      "tags": ["luc-lorentz", "chuyen-dong-hat-tich-dien", "ly-thuyet-co-ban"],
+      "tags": [
+        "luc-lorentz",
+        "chuyen-dong-hat-tich-dien",
+        "ly-thuyet-co-ban"
+      ],
       "title": "Lái lệch chùm hạt mang điện bằng điện trường hay từ trường tốt hơn?",
       "statementVi": "Một hạt mang điện có thể bị bẻ lệch quỹ đạo bằng điện trường hoặc từ trường. Trong kỹ thuật (như máy gia tốc, TV CRT lớn), cách nào ưu việt hơn và tại sao?",
       "statementEn": "A charged particle can be deflected either by an electric or magnetic field. Which way is better? Why?",
       "answer": "Với hạt tốc độ cao (như chùm electron trong CRT hoặc máy gia tốc), dùng <strong>từ trường</strong> ưu việt hơn vì lực từ $qvB$ tăng tỷ lệ với tốc độ $v$, không làm đổi động năng hạt và không cần điện áp cao dễ phóng điện đánh thủng.",
       "verified": true,
-      "relatedConcepts": ["ch27#lorentz-force"],
+      "relatedConcepts": [
+        "ch27#lorentz-force"
+      ],
       "steps": [
-        "Tỷ số lực từ / lực điện là $F_B / F_E = vB/E$. Khi $v \\sim 10^7$–$10^8\\,\\text{m/s}$, một từ trường nhỏ cỡ vài chục mT đã tạo lực tương đương điện trường hàng triệu V/m."
+        "<strong>Bước 1 — So sánh biểu thức lực điện và lực từ:</strong> Độ lớn lực điện tác dụng lên hạt mang điện $q$ là $F_E = |q|E$, còn độ lớn lực từ cực đại (khi $\\vec{v}\\perp\\vec{B}$) là $F_B = |q|vB$. Tỷ số giữa hai lực là: $$\\frac{F_B}{F_E} = \\frac{v B}{E}$$",
+        "<strong>Bước 2 — Đánh giá độ lớn trong thực tế kỹ thuật:</strong> Với các hạt tốc độ rất cao như chùm electron trong ống TV CRT ($v \\sim 10^7$–$10^8\\,\\text{m/s}$) hay proton trong máy gia tốc ($v \\approx c = 3 \\times 10^8\\,\\text{m/s}$), chỉ cần một từ trường vừa phải $B \\sim 0{,}01$–$1\\,\\text{T}$ đã tạo lực tương đương một điện trường khổng lồ $E = v B \\sim 10^6$–$10^8\\,\\text{V/m}$ — vốn vượt xa giới hạn đánh thủng điện môi và đòi hỏi điện áp cực kỳ nguy hiểm.",
+        "<strong>Bước 3 — Ưu điểm bảo toàn động năng & kết luận:</strong> Ngoài ra, lực từ luôn vuông góc với vận tốc nên không sinh công, giúp bẻ lái quỹ đạo hạt mà <strong>không làm thay đổi tốc độ hay động năng</strong> (tránh làm nhòe tiêu điểm trên màn hình CRT). Vì vậy, đối với hạt tốc độ cao trong kỹ thuật, lái lệch bằng <strong>từ trường</strong> ưu việt hơn hẳn."
       ]
     }
   ]

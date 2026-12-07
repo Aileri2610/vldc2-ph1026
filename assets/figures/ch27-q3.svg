@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 260" width="480" height="260">
+  <defs>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0F172A"/>
+    </marker>
+    <marker id="arr-axis" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563EB"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#DC2626"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#059669"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#D97706"/>
+    </marker>
+    <marker id="arr-violet" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#7C3AED"/>
+    </marker>
+    
+  </defs>
+  <style>
+    text { font-family: Inter, system-ui, -apple-system, sans-serif; fill: #0F172A; }
+    .lbl { font-size: 13px; font-weight: 600; }
+    .sub { font-size: 11.5px; fill: #334155; }
+    .math { font-size: 13px; font-style: italic; font-weight: 600; }
+  </style>
+  
+  <!-- Top: Before cutting -->
+  <text x="20" y="24" class="lbl">Trước khi cắt:</text>
+  <rect x="145" y="45" width="95" height="34" fill="#DC2626" fill-opacity="0.22" stroke="#DC2626" stroke-width="2"/>
+  <rect x="240" y="45" width="95" height="34" fill="#2563EB" fill-opacity="0.22" stroke="#2563EB" stroke-width="2"/>
+  <text x="184" y="67" class="lbl" fill="#DC2626">N</text>
+  <text x="281" y="67" class="lbl" fill="#2563EB">S</text>
+  <!-- Field lines -->
+  <path d="M 145 55 C 95 10, 385 10, 335 55" fill="none" stroke="#059669" stroke-width="1.8" marker-end="url(#arr-green)"/>
+  <path d="M 145 70 C 95 115, 385 115, 335 70" fill="none" stroke="#059669" stroke-width="1.8" marker-end="url(#arr-green)"/>
+  <line x1="280" y1="62" x2="195" y2="62" stroke="#059669" stroke-width="1.6" stroke-dasharray="4 2" marker-end="url(#arr-green)"/>
+  <!-- Cut line -->
+  <line x1="240" y1="30" x2="240" y2="95" stroke="#64748B" stroke-width="1.6" stroke-dasharray="5 3"/>
+
+  <!-- Bottom: After cutting -->
+  <text x="20" y="142" class="lbl">Sau khi cắt đôi (mỗi mảnh vẫn đủ N–S):</text>
+  <!-- Left piece -->
+  <rect x="70" y="175" width="60" height="32" fill="#DC2626" fill-opacity="0.22" stroke="#DC2626" stroke-width="2"/>
+  <rect x="130" y="175" width="60" height="32" fill="#2563EB" fill-opacity="0.22" stroke="#2563EB" stroke-width="2"/>
+  <text x="93" y="196" class="lbl" fill="#DC2626">N</text>
+  <text x="154" y="196" class="lbl" fill="#2563EB">S</text>
+  <path d="M 70 183 C 35 145, 225 145, 190 183" fill="none" stroke="#059669" stroke-width="1.6" marker-end="url(#arr-green)"/>
+  <path d="M 70 200 C 35 238, 225 238, 190 200" fill="none" stroke="#059669" stroke-width="1.6" marker-end="url(#arr-green)"/>
+
+  <!-- Right piece -->
+  <rect x="290" y="175" width="60" height="32" fill="#DC2626" fill-opacity="0.22" stroke="#DC2626" stroke-width="2"/>
+  <rect x="350" y="175" width="60" height="32" fill="#2563EB" fill-opacity="0.22" stroke="#2563EB" stroke-width="2"/>
+  <text x="313" y="196" class="lbl" fill="#DC2626">N</text>
+  <text x="374" y="196" class="lbl" fill="#2563EB">S</text>
+  <path d="M 290 183 C 255 145, 445 145, 410 183" fill="none" stroke="#059669" stroke-width="1.6" marker-end="url(#arr-green)"/>
+  <path d="M 290 200 C 255 238, 445 238, 410 200" fill="none" stroke="#059669" stroke-width="1.6" marker-end="url(#arr-green)"/>
+
+</svg>
