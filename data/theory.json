@@ -1,0 +1,538 @@
+{
+  "courseCode": "PH1026",
+  "semester": "20261",
+  "reducedTopics": [
+    {
+      "id": "rt-01",
+      "number": 1,
+      "part": "em",
+      "chapterIds": ["ch22"],
+      "titleEn": "Conductors and electrostatic equilibrium",
+      "titleVi": "Vật dẫn và trạng thái cân bằng tĩnh điện",
+      "questionA": {
+        "promptEn": "State the conditions for a charged conductor to be in electrostatic equilibrium. Explain how charges distribute and describe the electric field inside the conductor and at its surface. Using Gauss's law, derive the magnitude of the electric field just outside a charged conducting surface ($E = \\sigma / \\varepsilon_0$) and explain why $\\vec{E}$ must be perpendicular to the surface.",
+        "promptVi": "Nêu các điều kiện để một vật dẫn mang điện ở trạng thái cân bằng tĩnh điện. Giải thích sự phân bố điện tích và mô tả điện trường bên trong cũng như trên bề mặt vật dẫn. Dùng định luật Gauss, chứng minh độ lớn điện trường ngay sát ngoài bề mặt vật dẫn mang điện ($E = \\sigma / \\varepsilon_0$) và giải thích vì sao $\\vec{E}$ phải vuông góc với bề mặt.",
+        "answerEn": "1. **Conditions for electrostatic equilibrium**: (i) There is no net macroscopic motion of free charges anywhere inside or on the surface of the conductor; (ii) The electric field everywhere inside the conducting material is zero ($\\vec{E}_{\\text{in}} = \\vec{0}$); (iii) Any net charge resides exclusively on the outer surface (and on an inner cavity wall only if a charge is placed inside the cavity); (iv) Just outside the surface, $\\vec{E}$ is perpendicular to the surface; (v) The entire conductor is an equipotential volume ($V = \\text{const}$).\n\n2. **Charge distribution & interior field**: If $\\vec{E}_{\\text{in}} \\neq \\vec{0}$, free electrons would experience a force $\\vec{F} = -e\\vec{E}$ and accelerate until induced surface charges create a counter-field that cancels the applied field inside. By Gauss's law on any closed surface $S$ drawn entirely inside the conducting material, $\\Phi_E = \\oint_S \\vec{E}\\cdot d\\vec{A} = 0 \\Rightarrow q_{\\text{encl}} = 0$, so no excess charge can remain in the interior.\n\n3. **Why $\\vec{E}$ is perpendicular to the surface**: Suppose $\\vec{E}$ had a nonzero tangential component $E_\\parallel$ just outside (and by continuity of tangential $\\vec{E}$, inside) the surface. Free charges would move along the surface under $F_\\parallel = qE_\\parallel$, contradicting equilibrium. Hence $E_\\parallel = 0$, and $\\vec{E}$ is strictly normal to the surface.\n\n4. **Derivation of $E = \\sigma / \\varepsilon_0$ via Gauss's law**: Choose a tiny cylindrical Gaussian pillbox of base area $A$ intersecting the surface, with one flat cap just outside and the other flat cap inside the conductor. (i) Through the inner cap: $\\Phi_{\\text{in}} = 0$ because $\\vec{E}_{\\text{in}} = \\vec{0}$. (ii) Through the curved lateral wall: $\\Phi_{\\text{side}} = 0$ because $\\vec{E} \\perp \\text{surface}$ (parallel to the side wall, perpendicular to $d\\vec{A}$). (iii) Through the outer cap: $\\Phi_{\\text{out}} = EA$. Enclosed charge: $q_{\\text{encl}} = \\sigma A$. Applying Gauss's law: $EA = \\sigma A / \\varepsilon_0 \\Rightarrow E = \\sigma / \\varepsilon_0$.",
+        "answerVi": "1. **Các điều kiện cân bằng tĩnh điện**: (i) Không có chuyển động vĩ mô có hướng của các điện tích tự do trong vật dẫn hay trên bề mặt; (ii) Điện trường tại mọi điểm bên trong chất dẫn bằng không ($\\vec{E}_{\\text{in}} = \\vec{0}$); (iii) Mọi điện tích dư chỉ phân bố trên bề mặt ngoài của vật dẫn (chỉ xuất hiện trên vách hốc nếu bên trong hốc có điện tích); (iv) Ngay sát ngoài bề mặt, $\\vec{E}$ vuông góc với bề mặt; (v) Toàn bộ vật dẫn là một khối đẳng thế ($V = \\text{const}$).\n\n2. **Phân bố điện tích và điện trường bên trong**: Nếu $\\vec{E}_{\\text{in}} \\neq \\vec{0}$, các electron tự do chịu lực $\\vec{F} = -e\\vec{E}$ và sẽ dịch chuyển cho đến khi điện tích hưởng ứng trên bề mặt tạo ra điện trường ngược chiều triệt tiêu hoàn toàn điện trường ngoài bên trong. Theo định luật Gauss cho mặt kín $S$ bất kì nằm hoàn toàn trong lòng vật dẫn: $\\Phi_E = \\oint_S \\vec{E}\\cdot d\\vec{A} = 0 \\Rightarrow q_{\\text{encl}} = 0$, nên không có điện tích dư trong lòng vật dẫn.\n\n3. **Vì sao $\\vec{E}$ vuông góc với bề mặt**: Giả sử tồn tại thành phần tiếp tuyến $E_\\parallel \\neq 0$ ngay trên bề mặt. Các điện tích tự do sẽ chuyển động dọc theo bề mặt dưới tác dụng của lực tiếp tuyến $F_\\parallel = qE_\\parallel$, trái với giả thiết cân bằng tĩnh điện. Do đó $E_\\parallel = 0$, nghĩa là $\\vec{E}$ phải vuông góc với bề mặt.\n\n4. **Chứng minh $E = \\sigma / \\varepsilon_0$ bằng định luật Gauss**: Xét mặt Gauss là một hình trụ rất nhỏ (pillbox) có diện tích đáy $A$, xuyên qua bề mặt vật dẫn với một đáy nằm ngay sát ngoài và một đáy nằm trong lòng vật dẫn. (i) Qua đáy trong: $\\Phi_{\\text{in}} = 0$ do $\\vec{E}_{\\text{in}} = \\vec{0}$. (ii) Qua mặt bên: $\\Phi_{\\text{side}} = 0$ do $\\vec{E}$ song song với mặt bên (vuông góc với $d\\vec{A}$). (iii) Qua đáy ngoài: $\\Phi_{\\text{out}} = EA$. Điện tích bị bao: $q_{\\text{encl}} = \\sigma A$. Theo định luật Gauss: $EA = \\sigma A / \\varepsilon_0 \\Rightarrow E = \\sigma / \\varepsilon_0$.",
+        "keyFormulas": [
+          "$\\vec{E}_{\\text{in}} = \\vec{0}$",
+          "$\\oint_S \\vec{E}\\cdot d\\vec{A} = \\frac{q_{\\text{encl}}}{\\varepsilon_0}$",
+          "$E = \\frac{\\sigma}{\\varepsilon_0}$"
+        ]
+      },
+      "questionB": {
+        "promptEn": "Consider a conducting enclosure such as a Faraday cage, an MRI room, an aircraft fuselage, or electromagnetic shielding. Apply charge redistribution in conductors to explain the mechanism of electrostatic shielding. Discuss how conducting enclosures protect people and sensitive electronics from external electric fields and electromagnetic disturbances.",
+        "promptVi": "Xét một vỏ bọc bằng vật dẫn như lồng Faraday, phòng chụp MRI, thân máy bay hoặc vỏ chắn điện từ. Vận dụng sự phân bố lại điện tích trong vật dẫn để giải thích cơ chế màn chắn tĩnh điện. Thảo luận cách vỏ dẫn bảo vệ con người và thiết bị điện tử nhạy cảm khỏi điện trường ngoài và nhiễu điện từ.",
+        "answerEn": "1. **Mechanism of electrostatic shielding (charge redistribution)**: When a hollow conducting enclosure (cavity with no internal charges) is placed in an external electric field $\\vec{E}_{\\text{ext}}$, free electrons in the metal walls redistribute rapidly onto opposite sides of the *outer* surface. This induced surface charge creates an internal field $\\vec{E}_{\\text{ind}} = -\\vec{E}_{\\text{ext}}$ inside the metal wall, keeping $\\vec{E}_{\\text{wall}} = \\vec{0}$. Because the entire inner surface is part of the same equipotential conductor and encloses no free charge, the potential inside the empty cavity is constant ($V = \\text{const}$), and therefore $\\vec{E}_{\\text{cavity}} = -\\nabla V = \\vec{0}$.\n\n2. **Protection from lightning and high-voltage fields**: In an aircraft struck by lightning or a Faraday cage near a high-voltage discharge, current and excess charge flow strictly along the exterior conducting skin, keeping the interior electric field effectively zero and protecting passengers and avionics.\n\n3. **Shielding against time-varying EM disturbances (MRI rooms, electronics)**: For rapidly varying electromagnetic waves, a continuous high-conductivity enclosure reflects incident waves and induces opposing eddy currents within a thin *skin depth* $\\delta = \\sqrt{2 / (\\omega\\mu\\sigma)}$. As long as the wall thickness $t \\gg \\delta$ and any seams/apertures are much smaller than the wavelength $\\lambda$, external RF noise cannot enter (protecting MRI imaging precision) and internal signals cannot leak out.",
+        "answerVi": "1. **Cơ chế màn chắn tĩnh điện (phân bố lại điện tích)**: Khi đặt một vỏ dẫn rỗng (không chứa điện tích bên trong hốc) vào điện trường ngoài $\\vec{E}_{\\text{ext}}$, các electron tự do trong thành kim loại lập tức dịch chuyển và tích tụ ngược dấu ở hai phía đối diện của *bề mặt ngoài*. Điện tích hưởng ứng này sinh ra điện trường ngược chiều $\\vec{E}_{\\text{ind}} = -\\vec{E}_{\\text{ext}}$ bên trong thành dẫn, giữ cho $\\vec{E}_{\\text{wall}} = \\vec{0}$. Do toàn bộ bề mặt trong là mặt đẳng thế và không bao quanh điện tích nào, điện thế trong hốc rỗng là hằng số ($V = \\text{const}$), suy ra $\\vec{E}_{\\text{cavity}} = -\\nabla V = \\vec{0}$.\n\n2. **Bảo vệ trước sét và điện trường mạnh**: Khi máy bay bị sét đánh hoặc đứng trong lồng Faraday gần nguồn cao áp, dòng điện và điện tích dư chỉ chạy trên lớp vỏ kim loại bên ngoài; điện trường bên trong khoang gần như bằng không nên bảo vệ an toàn cho hành khách và thiết bị bay.\n\n3. **Chắn nhiễu điện từ biến thiên (phòng MRI, mạch điện tử)**: Với sóng điện từ tần số cao, vỏ dẫn liên tục phản xạ sóng tới và cảm ứng dòng điện xoáy ngược chiều trong lớp *độ sâu thấm* (skin depth) $\\delta = \\sqrt{2 / (\\omega\\mu\\sigma)}$. Khi bề dày vỏ $t \\gg \\delta$ và các khe hở rất nhỏ so với bước sóng $\\lambda$, nhiễu vô tuyến bên ngoài không thể lọt vào (đảm bảo độ chính xác của máy MRI) và bức xạ bên trong không thoát ra ngoài.",
+        "keyFormulas": [
+          "$\\vec{E}_{\\text{cavity}} = \\vec{0}$",
+          "$V_{\\text{conductor}} = \\text{const}$",
+          "$\\delta = \\sqrt{\\frac{2}{\\omega\\mu\\sigma}}$"
+        ]
+      },
+      "memorizeTips": [
+        "Nhớ 4 ý vàng của cân bằng tĩnh điện: E_in = 0, q dư ở mặt ngoài, E sát mặt vuông góc với mặt (E = σ/ε₀), toàn vật đẳng thế.",
+        "Chứng minh Gauss: vẽ hộp trụ pillbox, flux qua đáy trong = 0, mặt bên = 0, đáy ngoài = EA = σA/ε₀.",
+        "Lồng Faraday: tách biệt rõ trường tĩnh (phân bố lại điện tích làm E_hốc = 0) và sóng EM tần số cao (phản xạ + dòng xoáy + skin depth δ)."
+      ]
+    },
+    {
+      "id": "rt-02",
+      "number": 2,
+      "part": "em",
+      "chapterIds": ["ch23"],
+      "titleEn": "Electric potential, potential energy and the electric field–potential relationship",
+      "titleVi": "Điện thế, thế năng điện trường và mối liên hệ giữa điện trường – điện thế",
+      "questionA": {
+        "promptEn": "Explain the relationship between the work done by the electric force, electric potential energy $U$, and electric potential $V$, including the physical meaning of the minus sign in $W_{a\\to b} = -\\Delta U = -q_0\\Delta V$. State $E_x = -\\partial V/\\partial x$ and $\\vec{E} = -\\nabla V$ and explain the physical meaning of the potential gradient. Compare $V$ (scalar) and $\\vec{E}$ (vector) in superposition and explain the advantage of using $V$. Show that a conductor in electrostatic equilibrium is an equipotential.",
+        "promptVi": "Giải thích mối liên hệ giữa công của lực điện, thế năng điện trường $U$ và điện thế $V$, bao gồm ý nghĩa vật lý của dấu trừ trong $W_{a\\to b} = -\\Delta U = -q_0\\Delta V$. Nêu công thức $E_x = -\\partial V/\\partial x$ và $\\vec{E} = -\\nabla V$, giải thích ý nghĩa vật lý của gradient điện thế. So sánh $V$ (vô hướng) và $\\vec{E}$ (vectơ) khi chồng chất và nêu lợi thế khi dùng $V$. Chứng minh vật dẫn ở trạng thái cân bằng tĩnh điện là một khối đẳng thế.",
+        "answerEn": "1. **Work, potential energy, and electric potential**: Because the electrostatic force is conservative, the work done by the electric force when moving a test charge $q_0$ from $a$ to $b$ is path-independent and equals the decrease in potential energy: $W_{a\\to b} = U_a - U_b = -\\Delta U$. Dividing by $q_0$ defines electric potential $V = U/q_0$ (potential energy per unit charge, unit: V = J/C), giving $W_{a\\to b} = -q_0(V_b - V_a) = -q_0\\Delta V$. **Minus sign**: when the field does *positive* work ($W_{a\\to b} > 0$), the system *loses* potential energy ($\\Delta U \\lt 0$); for a positive charge, it naturally moves from higher $V$ to lower $V$.\n\n2. **Field–potential relation & potential gradient**: For an infinitesimal displacement $d\\vec{l}$, $dW = q_0\\vec{E}\\cdot d\\vec{l} = -q_0\\,dV \\Rightarrow dV = -\\vec{E}\\cdot d\\vec{l}$. In Cartesian coordinates, $E_x = -\\partial V/\\partial x$, $E_y = -\\partial V/\\partial y$, $E_z = -\\partial V/\\partial z$, or compactly $\\vec{E} = -\\nabla V$. **Physical meaning**: $\\nabla V$ points in the direction of steepest *increase* in potential; therefore $\\vec{E}$ points in the direction of steepest *decrease* in potential, with magnitude equal to the spatial rate of change of $V$.\n\n3. **Superposition: scalar $V$ vs vector $\\vec{E}$**: For discrete/continuous charge distributions, $V = \\sum k_e q_i / r_i$ adds *algebraically* (1 scalar integral), whereas $\\vec{E} = \\sum k_e q_i \\hat{r}_i / r_i^2$ requires *vector* decomposition into 3 components. **Advantage**: Computing scalar $V$ first and then taking $\\vec{E} = -\\nabla V$ is usually far simpler and less error-prone.\n\n4. **Conductor as an equipotential**: For any two points $a$ and $b$ inside or on the surface of a conductor in electrostatic equilibrium, $V_b - V_a = -\\int_a^b \\vec{E}\\cdot d\\vec{l}$. Along an interior path $\\vec{E} = \\vec{0}$, and along a surface path $E_\\parallel = 0$, so the integral is identically zero. Thus $V_b = V_a$ everywhere: the entire conductor is an equipotential volume and its surface is an equipotential surface.",
+        "answerVi": "1. **Công, thế năng và điện thế**: Do lực tĩnh điện là lực thế, công của lực điện khi dịch chuyển điện tích thử $q_0$ từ $a$ đến $b$ không phụ thuộc đường đi và bằng độ giảm thế năng: $W_{a\\to b} = U_a - U_b = -\\Delta U$. Chia cho $q_0$ ta được điện thế $V = U/q_0$ (thế năng trên một đơn vị điện tích, đơn vị V = J/C), do đó $W_{a\\to b} = -q_0(V_b - V_a) = -q_0\\Delta V$. **Ý nghĩa dấu trừ**: khi lực điện sinh công *dương* ($W_{a\\to b} > 0$), thế năng của hệ *giảm* ($\\Delta U \\lt 0$); điện tích dương tự dịch chuyển từ nơi có điện thế cao về nơi có điện thế thấp.\n\n2. **Liên hệ điện trường – điện thế và gradient**: Với dịch chuyển vô cùng bé $d\\vec{l}$, ta có $dW = q_0\\vec{E}\\cdot d\\vec{l} = -q_0\\,dV \\Rightarrow dV = -\\vec{E}\\cdot d\\vec{l}$. Trong tọa độ Descartes: $E_x = -\\partial V/\\partial x$, $E_y = -\\partial V/\\partial y$, $E_z = -\\partial V/\\partial z$, hay viết gọn $\\vec{E} = -\\nabla V$. **Ý nghĩa vật lý**: $\\nabla V$ hướng theo chiều điện thế *tăng* nhanh nhất; vì vậy $\\vec{E}$ hướng theo chiều điện thế *giảm* nhanh nhất và có độ lớn bằng tốc độ biến thiên của $V$ theo không gian.\n\n3. **Nguyên lý chồng chất: $V$ (vô hướng) so với $\\vec{E}$ (vectơ)**: Với hệ nhiều điện tích, $V = \\sum k_e q_i / r_i$ được cộng *đại số* (chỉ 1 tích phân vô hướng), trong khi $\\vec{E} = \\sum k_e q_i \\hat{r}_i / r_i^2$ phải cộng *vectơ* (tách 3 thành phần). **Lợi thế**: Tính $V$ trước rồi lấy đạo hàm $\\vec{E} = -\\nabla V$ đơn giản và ít nhầm dấu hơn nhiều.\n\n4. **Chứng minh vật dẫn là khối đẳng thế**: Với hai điểm $a, b$ bất kì bên trong hoặc trên bề mặt vật dẫn cân bằng tĩnh điện, $V_b - V_a = -\\int_a^b \\vec{E}\\cdot d\\vec{l}$. Dọc đường đi trong lòng vật dẫn có $\\vec{E} = \\vec{0}$, dọc trên bề mặt có $E_\\parallel = 0$, nên tích phân luôn bằng 0. Do đó $V_b = V_a$ tại mọi điểm: toàn vật là khối đẳng thế.",
+        "keyFormulas": [
+          "$W_{a\\to b} = -\\Delta U = -q_0\\Delta V$",
+          "$E_x = -\\frac{\\partial V}{\\partial x}, \\quad \\vec{E} = -\\nabla V$",
+          "$V_b - V_a = -\\int_a^b \\vec{E}\\cdot d\\vec{l} = 0$"
+        ]
+      },
+      "questionB": {
+        "promptEn": "Connect electric potential and electric field to biomedical and semiconductor devices: ECG, EEG, capacitive touchscreens, FETs, and flash memory oxide layers. Explain body-surface potential measurement in ECG/EEG. Explain capacitive touchscreen finger detection and distinguish it from direct potential measurement in ECG/EEG. Determine $E = \\Delta V / d$ across a thin oxide layer; analyze how oxide thickness and voltage affect $E$, electron tunnelling, leakage current, oxide breakdown, and the need for high-$\\kappa$ dielectrics.",
+        "promptVi": "Liên hệ điện thế và điện trường với thiết bị y sinh và bán dẫn: điện tâm đồ (ECG), điện não đồ (EEG), màn hình cảm ứng điện dung, transistor FET và lớp oxit trong bộ nhớ Flash. Giải thích phép đo điện thế bề mặt cơ thể trong ECG/EEG. Giải thích cơ chế phát hiện ngón tay của màn hình cảm ứng điện dung và phân biệt với phép đo trực tiếp điện thế ở ECG/EEG. Xác định $E = \\Delta V / d$ qua lớp oxit mỏng; phân tích ảnh hưởng của bề dày oxit và điện áp đến $E$, hiệu ứng xuyên hầm electron, dòng rò, đánh thủng oxit và sự cần thiết của điện môi hằng số điện môi cao (high-$\\kappa$).",
+        "answerEn": "1. **ECG & EEG (direct bio-potential measurement)**: Depolarization and repolarization of cardiac muscle cells (ECG) or cortical neurons (EEG) generate tiny ionic currents and dipole fields that propagate through conductive body tissue. Skin electrodes measure the *potential difference* $\\Delta V$ (mV scale for ECG, $\\mu$V scale for EEG) directly between reference points on the body surface.\n\n2. **Capacitive touchscreens vs ECG/EEG**: A capacitive touchscreen projects a weak AC electric field across a patterned grid of transparent electrodes (ITO). A conductive human finger introduces additional capacitance to ground ($\\Delta C$), distorting local field lines and changing the measured charge/capacitance at the touch coordinate. **Distinction**: ECG/EEG passively measure *intrinsic bio-electric potentials* generated by the body, whereas a capacitive touchscreen *actively supplies an electrical signal* and senses a *capacitance change* caused by the finger.\n\n3. **Thin oxide layer in FETs & Flash memory**: Modeling the gate oxide as a uniform parallel-plate insulator of thickness $d$ with voltage $\\Delta V$ across it gives $E = \\Delta V / d$. As devices scale down (smaller $d$), even a modest voltage ($\\sim 1\\text{–}10\\text{ V}$) produces huge fields ($E \\sim 10^8\\text{–}10^9\\text{ V/m}$).\n   - **Effect of thinner $d$ or higher $\\Delta V$**: $E$ increases sharply. In Flash memory, controlled *Fowler–Nordheim quantum tunnelling* uses high $E$ to inject/remove electrons into a floating gate to write/erase bits. In MOSFETs, however, unintended direct tunnelling causes *leakage current* and static power loss. If $E$ exceeds the dielectric breakdown strength ($E_{\\text{max}}$), the oxide breaks down permanently.\n   - **Need for high-$\\kappa$ dielectrics**: Since $C/A = \\kappa\\varepsilon_0 / d$, replacing $\\text{SiO}_2$ ($\\kappa \\approx 3.9$) with a high-$\\kappa$ material (e.g. $\\text{HfO}_2$, $\\kappa \\approx 25$) allows a *physically thicker* oxide layer while maintaining the same high gate capacitance—dramatically suppressing tunnelling leakage and delaying breakdown.",
+        "answerVi": "1. **ECG & EEG (đo trực tiếp điện thế sinh học)**: Sự khử cực và tái phân cực của tế bào cơ tim (ECG) hoặc nơ-ron vỏ não (EEG) tạo ra các dòng ion và điện trường lưỡng cực lan truyền qua mô dẫn điện của cơ thể. Các điện cực dán trên da đo trực tiếp *hiệu điện thế* $\\Delta V$ (cỡ mV với ECG, cỡ $\\mu$V với EEG) giữa các vị trí chuẩn trên bề mặt cơ thể.\n\n2. **Màn hình cảm ứng điện dung so với ECG/EEG**: Màn hình cảm ứng điện dung tạo một lưới điện trường xoay chiều yếu qua các điện cực trong suốt (ITO). Khi ngón tay dẫn điện chạm vào, nó nối thêm một điện dung ký sinh xuống đất ($\\Delta C$), làm biến dạng đường sức và thay đổi điện tích/điện dung tại tọa độ chạm. **Điểm khác biệt**: ECG/EEG đo thụ động *điện thế nội tại do cơ thể phát ra*, còn màn hình cảm ứng điện dung *chủ động cấp tín hiệu điện* và cảm nhận *sự thay đổi điện dung* do ngón tay gây ra.\n\n3. **Lớp oxit mỏng trong FET & bộ nhớ Flash**: Mô hình hóa lớp oxit cổng như điện môi phẳng đều dày $d$ dưới hiệu điện thế $\\Delta V$, ta có $E = \\Delta V / d$. Khi linh kiện thu nhỏ ($d$ rất nhỏ, cỡ vài nm), chỉ cần điện áp nhỏ ($1\\text{–}10\\text{ V}$) cũng tạo ra điện trường khổng lồ ($E \\sim 10^8\\text{–}10^9\\text{ V/m}$).\n   - **Tác động khi giảm $d$ hoặc tăng $\\Delta V$**: $E$ tăng mạnh. Trong bộ nhớ Flash, người ta chủ động dùng *hiệu ứng xuyên hầm lượng tử* (tunnelling) ở điện trường cao để đưa/rút electron qua lớp oxit khi ghi/xóa dữ liệu. Ngược lại, trong MOSFET, xuyên hầm không mong muốn gây *dòng rò* và tiêu hao công suất tĩnh. Nếu $E > E_{\\text{breakdown}}$, lớp oxit bị đánh thủng vĩnh viễn.\n   - **Vai trò của điện môi high-$\\kappa$**: Vì $C/A = \\kappa\\varepsilon_0 / d$, thay $\\text{SiO}_2$ ($\\kappa \\approx 3.9$) bằng vật liệu high-$\\kappa$ (như $\\text{HfO}_2$, $\\kappa \\approx 25$) giúp *tăng bề dày vật lý* $d$ trong khi vẫn giữ nguyên điện dung cổng cao—qua đó giảm mạnh dòng rò xuyên hầm và tăng độ bền đánh thủng.",
+        "keyFormulas": [
+          "$E = \\frac{\\Delta V}{d}$",
+          "$\\frac{C}{A} = \\frac{\\kappa\\varepsilon_0}{d}$"
+        ]
+      },
+      "memorizeTips": [
+        "Dấu trừ trong W = -ΔU = -q₀ΔV và E = -∇V: điện trường luôn chỉ theo chiều điện thế GIẢM nhanh nhất.",
+        "ECG/EEG đo ĐA (điện áp sinh học thụ động); cảm ứng điện dung phát tín hiệu và đo ΔC.",
+        "High-κ (HfO₂): giữ C/A lớn nhưng cho phép d dày hơn → giảm E, giảm xuyên hầm (leakage), chống đánh thủng."
+      ]
+    },
+    {
+      "id": "rt-03",
+      "number": 3,
+      "part": "em",
+      "chapterIds": ["ch24"],
+      "titleEn": "Capacitors and energy stored in electric fields",
+      "titleVi": "Tụ điện và năng lượng điện trường",
+      "questionA": {
+        "promptEn": "Consider a parallel-plate capacitor in vacuum with negligible edge effects. Derive the electrostatic energy density $u = \\frac{1}{2}\\varepsilon_0 E^2$ from $U = \\frac{1}{2}CV^2$. Explain the physical meaning of energy density and justify why the stored energy can be regarded as residing in the electric field itself.",
+        "promptVi": "Xét tụ điện phẳng đặt trong chân không, bỏ qua hiệu ứng mép. Chứng minh công thức mật độ năng lượng điện trường $u = \\frac{1}{2}\\varepsilon_0 E^2$ từ $U = \\frac{1}{2}CV^2$. Giải thích ý nghĩa vật lý của mật độ năng lượng và lập luận vì sao có thể coi năng lượng được lưu trữ ngay trong bản thân điện trường.",
+        "answerEn": "1. **Derivation of energy density $u$**: For a parallel-plate capacitor in vacuum with plate area $A$, separation $d$, and negligible edge effects:\n   - Capacitance: $C = \\frac{\\varepsilon_0 A}{d}$.\n   - Uniform electric field between plates: $E = \\frac{V}{d} \\Rightarrow V = Ed$.\n   - Total stored energy: $U = \\frac{1}{2}CV^2 = \\frac{1}{2}\\left(\\frac{\\varepsilon_0 A}{d}\\right)(Ed)^2 = \\frac{1}{2}\\varepsilon_0 E^2 (Ad)$.\n   - Since the volume occupied by the uniform electric field is $\\mathcal{V} = Ad$, the energy per unit volume (energy density) is:\n   $$u = \\frac{U}{Ad} = \\frac{1}{2}\\varepsilon_0 E^2$$\n\n2. **Physical meaning**: $u$ represents the electrostatic energy stored per unit volume ($\\text{J/m}^3$) at any point in vacuum where the electric field magnitude is $E$. Although derived for a parallel-plate capacitor, this local expression holds universally for *any* electric field configuration in vacuum (and becomes $u = \\frac{1}{2}\\kappa\\varepsilon_0 E^2$ in a linear isotropic dielectric).\n\n3. **Why energy is stored in the electric field**: When a capacitor is charged, external work is done to separate $+Q$ and $-Q$ against their mutual attraction, establishing $\\vec{E}$ in the space between the plates. Even more decisively, in time-varying electromagnetic waves (light, radio waves) propagating through empty space far away from any charges or conductors, energy continues to be transported through vacuum at speed $c$ via the oscillating $\\vec{E}$ and $\\vec{B}$ fields. This proves energy truly resides in the field itself, not merely on the metal plates.",
+        "answerVi": "1. **Chứng minh mật độ năng lượng $u$**: Với tụ điện phẳng trong chân không có diện tích bản $A$, khoảng cách hai bản $d$ và bỏ qua hiệu ứng mép:\n   - Điện dung: $C = \\frac{\\varepsilon_0 A}{d}$.\n   - Điện trường đều giữa hai bản: $E = \\frac{V}{d} \\Rightarrow V = Ed$.\n   - Năng lượng toàn phần của tụ: $U = \\frac{1}{2}CV^2 = \\frac{1}{2}\\left(\\frac{\\varepsilon_0 A}{d}\\right)(Ed)^2 = \\frac{1}{2}\\varepsilon_0 E^2 (Ad)$.\n   - Vì thể tích không gian chứa điện trường đều là $\\mathcal{V} = Ad$, mật độ năng lượng điện trường (năng lượng trên một đơn vị thể tích) là:\n   $$u = \\frac{U}{Ad} = \\frac{1}{2}\\varepsilon_0 E^2$$\n\n2. **Ý nghĩa vật lý**: $u$ là lượng năng lượng điện trường chứa trong một đơn vị thể tích không gian ($\\text{J/m}^3$) tại điểm có cường độ điện trường $E$. Tuy được suy ra từ tụ phẳng, công thức này đúng tổng quát cho mọi điện trường bất kì trong chân không (và trở thành $u = \\frac{1}{2}\\kappa\\varepsilon_0 E^2$ trong điện môi đẳng hướng tuyến tính).\n\n3. **Lý do năng lượng nằm trong điện trường**: Khi tích điện cho tụ, nguồn phải thực hiện công tách hai điện tích $+Q$ và $-Q$ ra xa nhau, tạo ra điện trường $\\vec{E}$ trong khoảng không giữa hai bản. Bằng chứng thuyết phục nhất là sóng điện từ (ánh sáng, sóng vô tuyến) truyền năng lượng qua chân không rất xa mọi điện tích và vật dẫn—điều này chứng tỏ năng lượng thực sự tồn tại ngay trong bản thân trường điện từ chứ không chỉ gắn trên các bản kim loại.",
+        "keyFormulas": [
+          "$U = \\frac{1}{2}CV^2 = \\frac{Q^2}{2C} = \\frac{1}{2}QV$",
+          "$C = \\frac{\\varepsilon_0 A}{d}, \\quad V = Ed$",
+          "$u = \\frac{U}{Ad} = \\frac{1}{2}\\varepsilon_0 E^2$"
+        ]
+      },
+      "questionB": {
+        "promptEn": "Consider supercapacitors in electric/hybrid vehicles and capacitors in DRAM memory cells. Compare supercapacitors with conventional rechargeable batteries (energy-storage mechanism, charge/discharge rate, energy density, cycle life). Explain why supercapacitors are suitable for rapid energy delivery/recovery, and explain how a capacitor stores binary information (0/1) in a DRAM cell.",
+        "promptVi": "Xét siêu tụ điện (supercapacitor) trong xe điện/xe hybrid và tụ điện trong ô nhớ DRAM. So sánh siêu tụ điện với pin sạc thông thường (cơ chế tích trữ năng lượng, tốc độ sạc/xả, mật độ năng lượng, tuổi thọ chu kỳ). Giải thích vì sao siêu tụ điện phù hợp cho việc cấp/thu hồi năng lượng nhanh và cách tụ điện lưu trữ thông tin nhị phân (0/1) trong ô nhớ DRAM.",
+        "answerEn": "1. **Supercapacitors vs rechargeable batteries**:\n   - **Mechanism**: Supercapacitors store energy *physically/electrostatically* in an electric double layer (and/or fast surface pseudocapacitance) using huge porous surface area $A$ and nanometer-scale charge separation $d$ ($C = \\kappa\\varepsilon_0 A/d$). Batteries store energy *chemically* via bulk redox reactions involving ion diffusion into electrodes.\n   - **Charge/discharge rate (power density)**: Supercapacitors charge/discharge in *seconds* (very high power density, low internal resistance). Batteries take *minutes to hours* (limited by chemical kinetics and heat).\n   - **Energy density**: Batteries store *much more* total energy per kg (typically $150\\text{–}300\\text{ Wh/kg}$) than supercapacitors ($\\sim 5\\text{–}15\\text{ Wh/kg}$).\n   - **Cycle life**: Supercapacitors endure $10^5\\text{–}10^6$ cycles with minimal degradation, versus $\\sim 10^3$ cycles for typical Li-ion batteries.\n\n2. **Why supercapacitors suit rapid energy delivery/recovery in EVs**: During regenerative braking, a vehicle must absorb a huge burst of kinetic energy in a few seconds; during hard acceleration, it demands high peak current. Supercapacitors handle these rapid power spikes efficiently, reducing stress and thermal degradation on the main battery.\n\n3. **DRAM binary storage (1T1C cell)**: Each Dynamic Random-Access Memory cell consists of one tiny transistor (access switch) and one microscopic capacitor. A **charged capacitor** ($V \\approx V_{\\text{DD}}$) represents logic **`1`**; a **discharged capacitor** ($V \\approx 0$) represents logic **`0`**. Because tiny leakage currents gradually drain the charge, the memory controller must periodically read and **refresh** the capacitors every few tens of milliseconds (hence *dynamic* RAM).",
+        "answerVi": "1. **So sánh siêu tụ điện và pin sạc thông thường**:\n   - **Cơ chế lưu trữ**: Siêu tụ điện tích trữ năng lượng *vật lý/tĩnh điện* (lớp điện kép với diện tích điện cực xốp $A$ cực lớn và khoảng cách $d$ cỡ nm). Pin sạc lưu trữ năng lượng *hóa học* nhờ phản ứng oxi hóa–khử trong khối điện cực.\n   - **Tốc độ sạc/xả (mật độ công suất)**: Siêu tụ điện sạc/xả chỉ trong *vài giây* (mật độ công suất rất cao). Pin cần *vài chục phút đến hàng giờ*.\n   - **Mật độ năng lượng**: Pin lưu trữ năng lượng trên mỗi kg *lớn hơn nhiều* ($150\\text{–}300\\text{ Wh/kg}$) so với siêu tụ ($5\\text{–}15\\text{ Wh/kg}$).\n   - **Tuổi thọ chu kỳ**: Siêu tụ chịu được $10^5\\text{–}10^6$ chu kỳ sạc/xả, cao hơn rất nhiều so với pin Li-ion ($\\sim 10^3$ chu kỳ).\n\n2. **Ứng dụng trong xe điện/hybrid**: Khi phanh tái sinh hoặc tăng tốc đột ngột, hệ thống cần thu/phát công suất cực đại trong thời gian rất ngắn. Siêu tụ hấp thụ và xả xung công suất nhanh với hiệu suất cao, giúp bảo vệ và kéo dài tuổi thọ cho bộ pin chính.\n\n3. **Lưu trữ bit 0/1 trong ô nhớ DRAM**: Mỗi ô nhớ DRAM (1T1C) gồm 1 transistor đóng vai trò công tắc truy cập và 1 tụ điện siêu nhỏ. Tụ **đầy điện** biểu diễn bit **`1`**, tụ **hết điện** biểu diễn bit **`0`**. Do luôn có dòng rò làm tụ tự phóng điện dần theo thời gian, DRAM phải được mạch điều khiển **làm tươi (refresh)** định kỳ sau vài chục mili-giây.",
+        "keyFormulas": [
+          "$C = \\frac{\\kappa\\varepsilon_0 A}{d}$",
+          "$U = \\frac{1}{2}CV^2$"
+        ]
+      },
+      "memorizeTips": [
+        "3 bước biến đổi: U = ½CV² → thay C = ε₀A/d và V = Ed → chia thể tích Ad ra u = ½ε₀E².",
+        "Siêu tụ: THẮNG ở công suất (sạc/xả nhanh), tuổi thọ chu kỳ; THUA pin ở mật độ năng lượng.",
+        "DRAM: 1 tụ = 1 bit (đầy điện = 1, cạn = 0), cần refresh vì dòng rò."
+      ]
+    },
+    {
+      "id": "rt-04",
+      "number": 4,
+      "part": "em",
+      "chapterIds": ["ch27"],
+      "titleEn": "Magnetic fields and magnetic forces",
+      "titleVi": "Từ trường và lực từ",
+      "questionA": {
+        "promptEn": "State the Lorentz force law $\\vec{F} = q(\\vec{E} + \\vec{v}\\times\\vec{B})$. Compare the effects of electric field $\\vec{E}$ and magnetic field $\\vec{B}$ on stationary and moving charges (direction, work done, change in kinetic energy). Consider two observers: one at rest in the lab frame and one moving with the charge. Explain qualitatively how they describe the electric and magnetic contributions differently.",
+        "promptVi": "Phát biểu công thức lực Lorentz $\\vec{F} = q(\\vec{E} + \\vec{v}\\times\\vec{B})$. So sánh tác dụng của điện trường $\\vec{E}$ và từ trường $\\vec{B}$ lên điện tích đứng yên và điện tích chuyển động (phương chiều, công thực hiện, biến thiên động năng). Xét hai người quan sát: một đứng yên trong hệ phòng thí nghiệm và một chuyển động cùng điện tích. Giải thích định tính cách hai người mô tả đóng góp điện và từ khác nhau như thế nào.",
+        "answerEn": "1. **Lorentz force**: A particle of charge $q$ moving with velocity $\\vec{v}$ in electric field $\\vec{E}$ and magnetic field $\\vec{B}$ experiences the total force $\\vec{F} = q(\\vec{E} + \\vec{v}\\times\\vec{B})$.\n\n2. **Comparison of $\\vec{E}$ and $\\vec{B}$**:\n   - **On a stationary charge ($\\vec{v} = \\vec{0}$)**: $\\vec{F}_E = q\\vec{E} \\neq \\vec{0}$ (accelerates the charge); $\\vec{F}_B = \\vec{0}$ (no magnetic force).\n   - **On a moving charge ($\\vec{v} \\neq \\vec{0}$)**: $\\vec{F}_E$ acts parallel/antiparallel to $\\vec{E}$, can do nonzero work $W_E = \\int q\\vec{E}\\cdot d\\vec{l}$, and changes the particle's *speed* and *kinetic energy*. By contrast, $\\vec{F}_B = q\\vec{v}\\times\\vec{B}$ is *always perpendicular* to $\\vec{v}$ (and $\\vec{B}$); therefore its instantaneous power is $P_B = \\vec{F}_B\\cdot\\vec{v} = 0$. The magnetic force does **zero work**, cannot change kinetic energy or speed, and only *deflects the direction* of $\\vec{v}$.\n\n3. **Two observers (relativity of $\\vec{E}$ and $\\vec{B}$)**:\n   - **Lab observer**: sees the charge moving with velocity $\\vec{v}$ through a region containing $\\vec{B}$ (and possibly $\\vec{E}$), and attributes the deflection/force to a combination of electric force $q\\vec{E}$ and magnetic force $q\\vec{v}\\times\\vec{B}$.\n   - **Comoving observer (moving with the charge)**: sees the charge instantaneously at rest ($\\vec{v}' = \\vec{0}$), so the *magnetic* force on the charge in this frame is strictly zero ($q\\vec{v}'\\times\\vec{B}' = \\vec{0}$). Yet the charge still experiences the same physical acceleration/deflection! Therefore, the comoving observer concludes there *must* be a transformed electric field $\\vec{E}'$ exerting a purely electric force $q\\vec{E}'$. This illustrates that $\\vec{E}$ and $\\vec{B}$ are two interdependent aspects of a single electromagnetic field tensor depending on the observer's frame of reference.",
+        "answerVi": "1. **Lực Lorentz**: Hạt mang điện tích $q$ chuyển động với vận tốc $\\vec{v}$ trong vùng có cả $\\vec{E}$ và $\\vec{B}$ chịu tổng lực $\\vec{F} = q(\\vec{E} + \\vec{v}\\times\\vec{B})$.\n\n2. **So sánh tác dụng của $\\vec{E}$ và $\\vec{B}$**:\n   - **Với điện tích đứng yên ($\\vec{v} = \\vec{0}$)**: $\\vec{F}_E = q\\vec{E} \\neq \\vec{0}$ (làm tăng tốc điện tích); $\\vec{F}_B = \\vec{0}$ (không có lực từ).\n   - **Với điện tích chuyển động ($\\vec{v} \\neq \\vec{0}$)**: $\\vec{F}_E$ song song/ngược song song với $\\vec{E}$, có thể sinh công và làm thay đổi *tốc độ* cũng như *động năng*. Ngược lại, $\\vec{F}_B = q\\vec{v}\\times\\vec{B}$ *luôn vuông góc* với $\\vec{v}$, nên công suất tức thời $P_B = \\vec{F}_B\\cdot\\vec{v} = 0$. Lực từ **không sinh công**, không đổi tốc độ/động năng, mà chỉ làm *lệch hướng* vận tốc.\n\n3. **Hai người quan sát (tính tương đối của $\\vec{E}$ và $\\vec{B}$)**:\n   - **Người quan sát trong phòng thí nghiệm**: thấy điện tích chuyển động với vận tốc $\\vec{v}$ và giải thích lực tác dụng gồm phần điện $q\\vec{E}$ và phần từ $q\\vec{v}\\times\\vec{B}$.\n   - **Người quan sát chuyển động cùng điện tích**: thấy điện tích đứng yên ($\\vec{v}' = \\vec{0}$), nên lực từ trong hệ quy chiếu này bằng không. Tuy nhiên, hạt vẫn bị gia tốc giống hệt về mặt vật lý, do đó người này kết luận có một *điện trường biến đổi* $\\vec{E}'$ gây ra lực thuần điện $q\\vec{E}'$. Điều này cho thấy $\\vec{E}$ và $\\vec{B}$ không tách rời mà là hai mặt của cùng một trường điện từ thống nhất phụ thuộc hệ quy chiếu.",
+        "keyFormulas": [
+          "$\\vec{F} = q(\\vec{E} + \\vec{v}\\times\\vec{B})$",
+          "$P_B = \\vec{F}_B\\cdot\\vec{v} = 0$"
+        ]
+      },
+      "questionB": {
+        "promptEn": "Consider a mass spectrometer. An ion of charge $q$ and mass $m$ enters a uniform magnetic field $\\vec{B}$ with velocity $\\vec{v} \\perp \\vec{B}$. Apply the Lorentz force and Newton's second law to derive the orbit radius $R = mv/(|q|B)$. Explain how this relation allows determining ion mass without a conventional balance.",
+        "promptVi": "Xét máy quang phổ khối (mass spectrometer). Một ion có điện tích $q$ và khối lượng $m$ đi vào từ trường đều $\\vec{B}$ với vận tốc $\\vec{v} \\perp \\vec{B}$. Áp dụng lực Lorentz và định luật II Newton để suy ra bán kính quỹ đạo $R = mv/(|q|B)$. Giải thích cách công thức này giúp xác định khối lượng ion mà không cần cân thông thường.",
+        "answerEn": "1. **Derivation of $R = mv/(|q|B)$**: Since $\\vec{v} \\perp \\vec{B}$, the magnetic force has constant magnitude $F_B = |q|vB$ and is always perpendicular to $\\vec{v}$ in the plane perpendicular to $\\vec{B}$. Because no work is done, speed $v$ stays constant, and $\\vec{F}_B$ acts strictly as the centripetal force producing uniform circular motion of radius $R$:\n   $$|q|vB = \\frac{mv^2}{R} \\implies R = \\frac{mv}{|q|B}$$\n\n2. **How a mass spectrometer determines ion mass**: Ions are first accelerated through a known potential difference $\\Delta V$ (giving $\\frac{1}{2}mv^2 = |q|\\Delta V$) and/or passed through a velocity selector ($v = E/B_0$) so that $v$ is precisely known. They then enter the uniform deflection magnetic field $B$, travel along a semicircular arc of diameter $D = 2R$, and hit a detector plate. Measuring $D = 2R$ directly yields the mass-to-charge ratio:\n   $$\\frac{m}{|q|} = \\frac{RB}{v} \\quad \\text{or} \\quad m = \\frac{|q|B^2 R^2}{2\\Delta V}$$\n   Heavier isotopes follow larger circles and strike farther from the entry slit, allowing atomic and molecular masses (and isotope abundances) to be measured with extreme precision without any mechanical balance.",
+        "answerVi": "1. **Chứng minh $R = mv/(|q|B)$**: Vì $\\vec{v} \\perp \\vec{B}$, lực từ có độ lớn không đổi $F_B = |q|vB$ và luôn vuông góc với $\\vec{v}$. Do lực từ không sinh công nên tốc độ $v$ không đổi; lực từ đóng vai trò hoàn toàn là lực hướng tâm gây ra chuyển động tròn đều bán kính $R$:\n   $$|q|vB = \\frac{mv^2}{R} \\implies R = \\frac{mv}{|q|B}$$\n\n2. **Cách xác định khối lượng ion**: Các ion được tăng tốc qua hiệu điện thế biết trước $\\Delta V$ (hoặc lọc qua bộ chọn vận tốc $v = E/B_0$) để biết chính xác tốc độ $v$, sau đó đi vào từ trường đều $B$ và chuyển động theo nửa đường tròn đường kính $D = 2R$ trước khi đập vào đầu dò. Đo vị trí vết đập (tức là đo $R$) cho phép suy ra tỉ số $m/|q| = RB/v$ (hoặc $m = |q|B^2 R^2 / (2\\Delta V)$). Các đồng vị nặng hơn có bán kính quỹ đạo lớn hơn và đập xa khe vào hơn, giúp đo khối lượng nguyên tử/phân tử cực kỳ chính xác mà không cần cân cơ học.",
+        "keyFormulas": [
+          "$|q|vB = \\frac{mv^2}{R} \\implies R = \\frac{mv}{|q|B}$",
+          "$m = \\frac{|q|B^2 R^2}{2\\Delta V}$"
+        ]
+      },
+      "memorizeTips": [
+        "Lực từ F_B = qv×B luôn vuông góc với v → không sinh công, không đổi tốc độ, chỉ bẻ cong quỹ đạo.",
+        "Người chuyển động cùng điện tích thấy v' = 0 → F_B' = 0 nhưng hạt vẫn tăng tốc → phải có điện trường E'.",
+        "Quang phổ khối: |q|vB = mv²/R ⇒ R = mv/(|q|B). Ion nặng hơn → R lớn hơn → tách đồng vị."
+      ]
+    },
+    {
+      "id": "rt-05",
+      "number": 5,
+      "part": "em",
+      "chapterIds": ["ch29"],
+      "titleEn": "Electromagnetic induction and eddy currents",
+      "titleVi": "Cảm ứng điện từ và dòng điện Foucault (Eddy)",
+      "questionA": {
+        "promptEn": "Compare the electrostatic field (produced by stationary charges) and the induced electric field (produced by a time-varying magnetic field): physical origin, field-line geometry (open vs closed), circulation $\\oint \\vec{E}\\cdot d\\vec{l}$, conservative vs non-conservative nature, and scalar potential representation. Use Faraday's law to explain why the induced electric field is non-conservative.",
+        "promptVi": "So sánh điện trường tĩnh (do điện tích đứng yên gây ra) và điện trường cảm ứng / xoáy (do từ trường biến thiên gây ra): nguồn gốc vật lý, dạng đường sức (hở hay kín), lưu số $\\oint \\vec{E}\\cdot d\\vec{l}$, tính bảo toàn hay không bảo toàn, và khả năng biểu diễn bằng thế vô hướng. Dùng định luật Faraday giải thích vì sao điện trường cảm ứng không phải trường bảo toàn.",
+        "answerEn": "1. **Comparison table**:\n   - **Origin**: Electrostatic $\\vec{E}_s$ comes from stationary electric charges; induced $\\vec{E}_{\\text{ind}}$ comes from a *time-varying magnetic field* ($\\partial\\vec{B}/\\partial t \\neq 0$).\n   - **Field lines**: $\\vec{E}_s$ has *open* lines starting on $+$ charges and ending on $-$ charges. $\\vec{E}_{\\text{ind}}$ has *closed loops* with no starting or ending points (vortex field).\n   - **Circulation**: $\\oint \\vec{E}_s\\cdot d\\vec{l} = 0$ around any closed path; $\\oint \\vec{E}_{\\text{ind}}\\cdot d\\vec{l} = -\\frac{d\\Phi_B}{dt} \\neq 0$.\n   - **Nature**: $\\vec{E}_s$ is *conservative* (work depends only on endpoints); $\\vec{E}_{\\text{ind}}$ is *non-conservative* (net nonzero work around a closed loop).\n   - **Scalar potential**: $\\vec{E}_s = -\\nabla V$ can be written in terms of a single-valued scalar potential $V$. $\\vec{E}_{\\text{ind}}$ *cannot* be represented by a single-valued scalar potential $V$.\n\n2. **Why induced $\\vec{E}$ is non-conservative (Faraday's law)**: By Faraday's law, the induced EMF around a stationary closed loop $C$ equals $\\varepsilon = \\oint_C \\vec{E}_{\\text{ind}}\\cdot d\\vec{l} = -\\frac{d\\Phi_B}{dt}$. Whenever the magnetic flux through the loop changes with time, a charge $q$ carried once around $C$ and returned to its starting point receives nonzero net work $W = q\\varepsilon = -q\\frac{d\\Phi_B}{dt} \\neq 0$. A conservative field must do zero work around every closed path; therefore the induced electric field is strictly non-conservative.",
+        "answerVi": "1. **So sánh hai loại điện trường**:\n   - **Nguồn gốc**: Điện trường tĩnh $\\vec{E}_s$ sinh ra bởi các điện tích đứng yên; điện trường cảm ứng $\\vec{E}_{\\text{ind}}$ sinh ra bởi *từ trường biến thiên theo thời gian* ($\\partial\\vec{B}/\\partial t \\neq 0$).\n   - **Đường sức**: $\\vec{E}_s$ có đường sức *hở* (đi ra từ điện tích $+$, đi vào điện tích $-$). $\\vec{E}_{\\text{ind}}$ có đường sức *khép kín* (trường xoáy, không có điểm đầu/cuối).\n   - **Lưu số**: $\\oint \\vec{E}_s\\cdot d\\vec{l} = 0$; còn $\\oint \\vec{E}_{\\text{ind}}\\cdot d\\vec{l} = -\\frac{d\\Phi_B}{dt} \\neq 0$.\n   - **Tính chất**: $\\vec{E}_s$ là *trường thế/bảo toàn* (công chỉ phụ thuộc điểm đầu–cuối); $\\vec{E}_{\\text{ind}}$ là *trường không bảo toàn*.\n   - **Biểu diễn thế vô hướng**: $\\vec{E}_s = -\\nabla V$ biểu diễn được bằng hàm điện thế đơn trị $V$; $\\vec{E}_{\\text{ind}}$ *không* thể biểu diễn bằng một hàm điện thế vô hướng đơn trị.\n\n2. **Giải thích bằng định luật Faraday**: Theo định luật Faraday, suất điện động cảm ứng dọc một đường cong kín $C$ là $\\varepsilon = \\oint_C \\vec{E}_{\\text{ind}}\\cdot d\\vec{l} = -\\frac{d\\Phi_B}{dt}$. Khi từ thông biến thiên, đưa điện tích $q$ đi một vòng kín quay về vị trí cũ sẽ sinh công $W = q\\varepsilon \\neq 0$. Vì trường bảo toàn luôn cho công bằng 0 trên mọi đường cong kín, điện trường cảm ứng là trường *không bảo toàn*.",
+        "keyFormulas": [
+          "$\\oint \\vec{E}_s\\cdot d\\vec{l} = 0$",
+          "$\\oint \\vec{E}_{\\text{ind}}\\cdot d\\vec{l} = -\\frac{d\\Phi_B}{dt}$"
+        ]
+      },
+      "questionB": {
+        "promptEn": "Consider eddy-current braking in high-speed trains. A conducting plate moves through a region of magnetic field $\\vec{B}$. Apply Faraday's and Lenz's laws to explain the formation of eddy currents and the resulting braking force. Analyze how magnetic field magnitude $B$ ($F \\propto B^2$) and speed $v$ ($F \\propto v$) affect braking force. Compare energy conversion in eddy-current braking versus regenerative braking in EVs.",
+        "promptVi": "Xét phanh dòng điện xoáy (eddy-current / Foucault) trên tàu cao tốc. Một tấm dẫn điện chuyển động qua vùng có từ trường $\\vec{B}$. Áp dụng định luật Faraday và Lenz để giải thích sự hình thành dòng Foucault và lực hãm sinh ra. Phân tích ảnh hưởng của độ lớn từ trường $B$ ($F \\propto B^2$) và tốc độ $v$ ($F \\propto v$) đến lực hãm. So sánh sự chuyển hóa năng lượng trong phanh Foucault và phanh tái sinh ở xe điện.",
+        "answerEn": "1. **Formation of eddy currents and braking force**: As a conducting plate moves at speed $v$ into or out of a localized magnetic field $\\vec{B}$, the magnetic flux through sections of the plate changes continuously. By **Faraday's law**, an induced EMF $\\varepsilon \\sim vBL$ drives circulating currents (**eddy currents**) in the metal with magnitude $I \\sim \\varepsilon / R \\sim vBL/R$. By **Lenz's law**, the direction of these loops opposes the change in flux; the Lorentz force $\\vec{F} = I\\vec{L}\\times\\vec{B}$ on the induced currents opposes the plate's motion, acting as a smooth, contactless **braking force**.\n\n2. **Scaling with $B$ and $v$**:\n   $$F \\sim ILB \\sim \\left(\\frac{vBL}{R}\\right)LB = \\frac{B^2 L^2}{R}\\,v$$\n   So **$F \\propto B^2$** (doubling $B$ quadruples braking force, making electromagnets very easy to modulate) and **$F \\propto v$** (viscous-like damping: strong at high speeds, automatically fading to zero at rest so a mechanical friction brake is still needed to hold the train stopped).\n\n3. **Energy conversion comparison**:\n   - **Eddy-current braking**: Kinetic energy $\\to$ electrical energy of eddy currents $\\to$ *dissipated as Joule heat* ($P = I^2R$) in the rail/rotor. No mechanical wear, but energy is wasted.\n   - **Regenerative braking (EVs)**: The traction motor runs as a generator: kinetic energy $\\to$ controlled electrical energy $\\to$ *stored back as chemical energy in the battery* (extending driving range).",
+        "answerVi": "1. **Hình thành dòng Foucault và lực hãm**: Khi tấm kim loại chuyển động với tốc độ $v$ đi vào/ra vùng từ trường $\\vec{B}$, từ thông xuyên qua các phần tử diện tích của tấm biến thiên. Theo **định luật Faraday**, xuất hiện suất điện động cảm ứng $\\varepsilon \\sim vBL$ tạo nên các **dòng điện xoáy (Foucault)** $I \\sim \\varepsilon/R \\sim vBL/R$. Theo **định luật Lenz**, các dòng này có chiều chống lại sự biến thiên từ thông; lực từ tác dụng lên chúng ngược chiều chuyển động, tạo thành **lực hãm không tiếp xúc** êm ái.\n\n2. **Sự phụ thuộc vào $B$ và $v$**:\n   $$F \\sim ILB \\sim \\left(\\frac{vBL}{R}\\right)LB = \\frac{B^2 L^2}{R}\\,v$$\n   Do đó **$F \\propto B^2$** (tăng $B$ gấp đôi thì lực hãm tăng gấp 4) và **$F \\propto v$** (tương tự lực cản nhớt: hãm rất mạnh ở tốc độ cao, tự giảm về 0 khi tàu sắp dừng nên vẫn cần phanh cơ để giữ tàu đứng yên).\n\n3. **So sánh chuyển hóa năng lượng**:\n   - **Phanh Foucault**: Động năng $\\to$ điện năng dòng xoáy $\\to$ *nhiệt năng Joule* ($P = I^2R$) tỏa ra ở ray/đĩa phanh (không mòn má phanh nhưng phí năng lượng).\n   - **Phanh tái sinh (xe điện)**: Động cơ chạy như máy phát: động năng $\\to$ điện năng $\\to$ *hóa năng tích trữ lại trong pin*, giúp tăng quãng đường di chuyển.",
+        "keyFormulas": [
+          "$\\varepsilon = -\\frac{d\\Phi_B}{dt}$",
+          "$F \\sim \\frac{B^2 L^2}{R}\\,v \\propto B^2 v$"
+        ]
+      },
+      "memorizeTips": [
+        "So sánh E tĩnh vs E cảm ứng: 5 cặp từ khóa — Nguồn gốc, Đường sức (hở/kín), Lưu số (0 / -dΦ/dt), Bảo toàn (có/không), Thế vô hướng (có/không).",
+        "Lực hãm Foucault tỉ lệ B²v (vì ε ~ vB, I ~ ε/R, F ~ IB).",
+        "Foucault → nhiệt Joule (mất mát); Tái sinh (EV) → nạp lại pin."
+      ]
+    },
+    {
+      "id": "rt-06",
+      "number": 6,
+      "part": "em",
+      "chapterIds": ["ch30"],
+      "titleEn": "RLC circuits and damped oscillations",
+      "titleVi": "Mạch RLC và dao động tắt dần",
+      "questionA": {
+        "promptEn": "Compare a source-free series RLC circuit with a damped mechanical harmonic oscillator (mass $m$, spring constant $k$, damping coefficient $b$). Establish the governing differential equations for both systems. Identify the exact parameter analogies ($q\\leftrightarrow x$, $i\\leftrightarrow v$, $L\\leftrightarrow m$, $R\\leftrightarrow b$, $1/C\\leftrightarrow k$). Explain the physical roles of $R$, $L$, and $C$.",
+        "promptVi": "So sánh mạch dao động RLC nối tiếp tự do (không nguồn) với con lắc lò xo dao động tắt dần (khối lượng $m$, độ cứng $k$, hệ số cản $b$). Thiết lập phương trình vi phân cho cả hai hệ. Nêu rõ các đại lượng tương đương ($q\\leftrightarrow x$, $i\\leftrightarrow v$, $L\\leftrightarrow m$, $R\\leftrightarrow b$, $1/C\\leftrightarrow k$). Giải thích vai trò vật lý của $R$, $L$ và $C$.",
+        "answerEn": "1. **Differential equations**:\n   - **Source-free series RLC circuit** (Kirchhoff's loop rule): $L\\frac{di}{dt} + Ri + \\frac{q}{C} = 0$. Since $i = \\frac{dq}{dt}$:\n   $$L\\frac{d^2q}{dt^2} + R\\frac{dq}{dt} + \\frac{1}{C}q = 0$$\n   - **Damped mechanical oscillator** (Newton's 2nd law): $m\\ddot{x} = -kx - b\\dot{x}$, i.e.:\n   $$m\\frac{d^2x}{dt^2} + b\\frac{dx}{dt} + kx = 0$$\n\n2. **Exact analogies**:\n   - Charge $q \\leftrightarrow$ displacement $x$\n   - Current $i = dq/dt \\leftrightarrow$ velocity $v = dx/dt$\n   - Inductance $L \\leftrightarrow$ mass $m$ (inertia)\n   - Resistance $R \\leftrightarrow$ damping coefficient $b$ (friction/drag)\n   - Inverse capacitance $1/C \\leftrightarrow$ spring constant $k$ (restoring stiffness)\n   - Magnetic energy $\\frac{1}{2}Li^2 \\leftrightarrow$ kinetic energy $\\frac{1}{2}mv^2$; electric energy $\\frac{q^2}{2C} \\leftrightarrow$ elastic potential energy $\\frac{1}{2}kx^2$.\n\n3. **Physical roles**:\n   - **$L$ (inductance)**: electromagnetic inertia; stores energy in the magnetic field ($\\frac{1}{2}Li^2$) and opposes sudden changes in current.\n   - **$C$ (capacitance)**: restoring element; stores energy in the electric field ($\\frac{q^2}{2C}$) and pushes charge back toward equilibrium.\n   - **$R$ (resistance)**: dissipative/damping element; converts electromagnetic energy irreversibly into Joule heat ($P = i^2 R$), causing the oscillation amplitude to decay exponentially as $e^{-Rt/(2L)}$.",
+        "answerVi": "1. **Thiết lập phương trình vi phân**:\n   - **Mạch RLC nối tiếp tự do** (định luật Kirchhoff 2): $L\\frac{di}{dt} + Ri + \\frac{q}{C} = 0$. Với $i = \\frac{dq}{dt}$:\n   $$L\\frac{d^2q}{dt^2} + R\\frac{dq}{dt} + \\frac{1}{C}q = 0$$\n   - **Con lắc lò xo dao động tắt dần** (định luật II Newton): $m\\ddot{x} = -kx - b\\dot{x}$, hay:\n   $$m\\frac{d^2x}{dt^2} + b\\frac{dx}{dt} + kx = 0$$\n\n2. **Bảng tương đương cơ – điện**:\n   - Điện tích $q \\leftrightarrow$ li độ $x$\n   - Dòng điện $i = dq/dt \\leftrightarrow$ vận tốc $v = dx/dt$\n   - Độ tự cảm $L \\leftrightarrow$ khối lượng $m$ (quán tính)\n   - Điện trở $R \\leftrightarrow$ hệ số cản $b$ (ma sát)\n   - Nghịch đảo điện dung $1/C \\leftrightarrow$ độ cứng lò xo $k$\n   - Năng lượng từ $\\frac{1}{2}Li^2 \\leftrightarrow$ động năng $\\frac{1}{2}mv^2$; năng lượng điện $\\frac{q^2}{2C} \\leftrightarrow$ thế năng đàn hồi $\\frac{1}{2}kx^2$.\n\n3. **Vai trò vật lý**:\n   - **$L$**: quán tính điện từ, lưu trữ năng lượng từ trường và chống lại sự biến thiên đột ngột của dòng điện.\n   - **$C$**: phần tử hồi phục, lưu trữ năng lượng điện trường và đẩy điện tích quay về vị trí cân bằng.\n   - **$R$**: phần tử tiêu tán/tắt dần, biến năng lượng điện từ thành nhiệt Joule ($P = i^2R$), làm biên độ giảm theo hàm mũ $e^{-Rt/(2L)}$.",
+        "keyFormulas": [
+          "$L\\ddot{q} + R\\dot{q} + \\frac{q}{C} = 0 \\iff m\\ddot{x} + b\\dot{x} + kx = 0$",
+          "$\\omega' = \\sqrt{\\frac{1}{LC} - \\left(\\frac{R}{2L}\\right)^2}$"
+        ]
+      },
+      "questionB": {
+        "promptEn": "Consider resonant circuits in radio receivers, 5G/6G communications, and superconducting quantum computers. Define the quality factor $Q = \\omega_0 L / R = \\omega_0 / \\Delta\\omega$ and explain its relation to energy dissipation, damping, and bandwidth. Analyze how increasing or decreasing $Q$ affects frequency selectivity, energy storage time, and response speed. Discuss why different applications require different $Q$ values.",
+        "promptVi": "Xét mạch cộng hưởng trong máy thu radio, thông tin 5G/6G và máy tính lượng tử siêu dẫn. Định nghĩa hệ số phẩm chất $Q = \\omega_0 L / R = \\omega_0 / \\Delta\\omega$ và giải thích mối liên hệ với sự tiêu tán năng lượng, mức tắt dần và băng thông. Phân tích tác động của việc tăng/giảm $Q$ đến độ chọn lọc tần số, thời gian lưu trữ năng lượng và tốc độ đáp ứng. Thảo luận vì sao các ứng dụng khác nhau cần giá trị $Q$ khác nhau.",
+        "answerEn": "1. **Quality factor $Q$**: For a series RLC circuit with natural angular frequency $\\omega_0 = 1/\\sqrt{LC}$ and half-power bandwidth $\\Delta\\omega = R/L$:\n   $$Q = \\frac{\\omega_0 L}{R} = \\frac{1}{R}\\sqrt{\\frac{L}{C}} = \\frac{\\omega_0}{\\Delta\\omega} = 2\\pi\\frac{E_{\\text{stored}}}{E_{\\text{lost per cycle}}}$$\n   A **high $Q$** means low resistance/dissipation, weak damping, and a very narrow bandwidth $\\Delta\\omega$.\n\n2. **Trade-offs of increasing vs decreasing $Q$**:\n   - **Higher $Q$**: sharper resonance peak $\\implies$ *higher frequency selectivity*, *longer energy storage time* ($\\tau = 2Q/\\omega_0$), but *slower transient response* (takes many cycles to ring up or die down) and narrower bandwidth.\n   - **Lower $Q$**: flatter resonance peak $\\implies$ *wider bandwidth* $\\Delta\\omega$, *faster transient response*, but weaker rejection of adjacent frequencies and faster energy loss.\n\n3. **Application-specific $Q$**:\n   - **Superconducting quantum cavities & atomic clocks**: require *ultra-high $Q$* ($10^5\\text{–}10^{10}$) to minimize energy loss and maximize coherence/storage time.\n   - **Radio tuners (narrowband filters)**: need *moderately high $Q$* to isolate one station from adjacent frequencies without clipping its audio sidebands.\n   - **5G/6G wideband systems & high-speed data links**: need *moderate/low $Q$* so the bandwidth $\\Delta\\omega = \\omega_0/Q$ is wide enough to carry high data rates and respond rapidly to modulated pulses.",
+        "answerVi": "1. **Hệ số phẩm chất $Q$**: Với mạch RLC nối tiếp có tần số góc riêng $\\omega_0 = 1/\\sqrt{LC}$ và băng thông nửa công suất $\\Delta\\omega = R/L$:\n   $$Q = \\frac{\\omega_0 L}{R} = \\frac{1}{R}\\sqrt{\\frac{L}{C}} = \\frac{\\omega_0}{\\Delta\\omega} = 2\\pi\\frac{E_{\\text{tích trữ}}}{E_{\\text{tiêu tán mỗi chu kỳ}}}$$\n   $Q$ **cao** nghĩa là tiêu tán năng lượng thấp, tắt dần chậm và băng thông $\\Delta\\omega$ rất hẹp.\n\n2. **Tác động khi tăng/giảm $Q$**:\n   - **Tăng $Q$**: đỉnh cộng hưởng nhọn hơn $\\implies$ *độ chọn lọc tần số cao*, *thời gian lưu trữ năng lượng dài* ($\\tau = 2Q/\\omega_0$), nhưng *tốc độ đáp ứng chậm* (cần nhiều chu kỳ để xác lập/tắt) và băng thông hẹp.\n   - **Giảm $Q$**: đỉnh rộng hơn $\\implies$ *băng thông lớn*, *đáp ứng nhanh*, nhưng kém chọn lọc tần số lân cận và mất năng lượng nhanh.\n\n3. **Yêu cầu $Q$ khác nhau theo ứng dụng**:\n   - **Buồng cộng hưởng siêu dẫn lượng tử**: cần *$Q$ cực cao* ($10^5\\text{–}10^{10}$) để tối thiểu hóa mất mát năng lượng và kéo dài thời gian kết hợp (coherence).\n   - **Mạch chọn kênh radio**: cần *$Q$ khá cao* để tách đúng một đài khỏi các đài lân cận mà không làm méo biên tần âm thanh.\n   - **Hệ thống 5G/6G băng rộng**: cần *$Q$ vừa/thấp* để băng thông $\\Delta\\omega = \\omega_0/Q$ đủ rộng cho tốc độ truyền dữ liệu cao và đáp ứng nhanh với xung điều chế.",
+        "keyFormulas": [
+          "$Q = \\frac{\\omega_0 L}{R} = \\frac{\\omega_0}{\\Delta\\omega} = \\frac{1}{R}\\sqrt{\\frac{L}{C}}$",
+          "$\\tau = \\frac{2Q}{\\omega_0}$"
+        ]
+      },
+      "memorizeTips": [
+        "Cặp tương đương: L↔m, R↔b, 1/C↔k, q↔x, i↔v.",
+        "Q cao = R nhỏ = lọc sắc nét + giữ năng lượng lâu, nhưng băng thông hẹp & đáp ứng chậm.",
+        "Lượng tử siêu dẫn → Q siêu cao; 5G/6G băng rộng → Q vừa/thấp."
+      ]
+    },
+    {
+      "id": "rt-07",
+      "number": 7,
+      "part": "th",
+      "chapterIds": ["ch18"],
+      "titleEn": "Kinetic-molecular model of an ideal gas and Maxwell speed distribution",
+      "titleVi": "Mô hình động học phân tử khí lý tưởng và phân bố tốc độ Maxwell",
+      "questionA": {
+        "promptEn": "State the basic assumptions of the kinetic-molecular model of an ideal gas. Explain the microscopic meaning of absolute temperature ($K_{\\text{tr,avg}} = \\frac{3}{2}kT$). Explain why thermal equilibrium yields a continuous Maxwell speed distribution rather than a single speed. Compare $v_{\\text{mp}} = \\sqrt{2kT/m}$ and $v_{\\text{rms}} = \\sqrt{3kT/m}$ and justify the ordering $v_{\\text{mp}} \\lt v_{\\text{avg}} \\lt v_{\\text{rms}}$.",
+        "promptVi": "Nêu các giả thiết cơ bản của mô hình động học phân tử khí lý tưởng. Giải thích ý nghĩa vi mô của nhiệt độ tuyệt đối ($K_{\\text{tr,avg}} = \\frac{3}{2}kT$). Giải thích vì sao trạng thái cân bằng nhiệt tạo ra phân bố tốc độ Maxwell liên tục thay vì một giá trị tốc độ duy nhất. So sánh $v_{\\text{mp}} = \\sqrt{2kT/m}$ và $v_{\\text{rms}} = \\sqrt{3kT/m}$, đồng thời chứng minh thứ tự $v_{\\text{mp}} \\lt v_{\\text{avg}} \\lt v_{\\text{rms}}$.",
+        "answerEn": "1. **Assumptions of the kinetic-molecular model**: (i) Huge number $N$ of identical molecules moving randomly in all directions; (ii) Molecular volume is negligible compared with container volume (point particles); (iii) Intermolecular forces are negligible except during brief, perfectly *elastic* collisions with each other and container walls; (iv) Motion obeys Newton's laws between collisions.\n\n2. **Microscopic meaning of absolute temperature**: Comparing $pV = NkT$ with kinetic pressure $pV = \\frac{2}{3}N K_{\\text{tr,avg}}$ yields:\n   $$K_{\\text{tr,avg}} = \\frac{1}{2}m\\overline{v^2} = \\frac{3}{2}kT$$\n   Absolute temperature $T$ is a direct macroscopic measure of the *average translational kinetic energy per molecule* (independent of molecular mass).\n\n3. **Why a continuous Maxwell speed distribution exists**: Although total energy is conserved, billions of random elastic collisions continually transfer kinetic energy between molecules (some speed up, others slow down). At thermal equilibrium, individual speeds fluctuate constantly, while the macroscopic *fraction* of molecules in each speed interval $[v, v+dv]$ settles into the stationary Maxwell–Boltzmann distribution:\n   $$f(v) = 4\\pi\\left(\\frac{m}{2\\pi kT}\\right)^{3/2} v^2 e^{-mv^2/(2kT)}$$\n\n4. **Comparing $v_{\\text{mp}}$, $v_{\\text{avg}}$, $v_{\\text{rms}}$**:\n   - **Most probable speed** ($df/dv = 0$, peak of curve): $v_{\\text{mp}} = \\sqrt{\\frac{2kT}{m}} \\approx 1.414\\sqrt{\\frac{kT}{m}}$.\n   - **Average speed** (mean of $v$, used in collision rate/effusion): $v_{\\text{avg}} = \\sqrt{\\frac{8kT}{\\pi m}} \\approx 1.596\\sqrt{\\frac{kT}{m}}$.\n   - **Root-mean-square speed** (represents average kinetic energy/pressure): $v_{\\text{rms}} = \\sqrt{\\frac{3kT}{m}} \\approx 1.732\\sqrt{\\frac{kT}{m}}$.\n   Because the distribution has a *right-skewed high-speed tail* (and squaring weights fast molecules more heavily), **$v_{\\text{mp}} \\lt v_{\\text{avg}} \\lt v_{\\text{rms}}$**.",
+        "answerVi": "1. **Giả thiết của mô hình động học phân tử**: (i) Số lượng phân tử $N$ rất lớn, chuyển động hỗn loạn mọi hướng; (ii) Thể tích riêng phân tử không đáng kể so với thể tích bình; (iii) Bỏ qua lực tương tác trừ lúc va chạm; (iv) Mọi va chạm giữa các phân tử và với thành bình là *va chạm đàn hồi*.\n\n2. **Ý nghĩa vi mô của nhiệt độ tuyệt đối**: Kết hợp $pV = NkT$ và $pV = \\frac{2}{3}NK_{\\text{tr,avg}}$:\n   $$K_{\\text{tr,avg}} = \\frac{1}{2}m\\overline{v^2} = \\frac{3}{2}kT$$\n   Nhiệt độ tuyệt đối $T$ tỉ lệ thuận với *động năng tịnh tiến trung bình của một phân tử* (không phụ thuộc khối lượng phân tử).\n\n3. **Vì sao tồn tại phân bố tốc độ Maxwell liên tục**: Dù tổng năng lượng không đổi, hàng tỉ va chạm đàn hồi ngẫu nhiên liên tục trao đổi động năng giữa các phân tử. Khi cân bằng nhiệt, tốc độ từng phân tử thay đổi không ngừng, còn *phân số* phân tử có tốc độ trong khoảng $[v, v+dv]$ ổn định theo hàm phân bố Maxwell–Boltzmann:\n   $$f(v) = 4\\pi\\left(\\frac{m}{2\\pi kT}\\right)^{3/2} v^2 e^{-mv^2/(2kT)}$$\n\n4. **So sánh 3 tốc độ đặc trưng**:\n   - **Tốc độ có xác suất lớn nhất** (đỉnh đồ thị): $v_{\\text{mp}} = \\sqrt{\\frac{2kT}{m}} \\approx 1.414\\sqrt{\\frac{kT}{m}}$.\n   - **Tốc độ trung bình** (dùng cho tần suất va chạm/thoát khí): $v_{\\text{avg}} = \\sqrt{\\frac{8kT}{\\pi m}} \\approx 1.596\\sqrt{\\frac{kT}{m}}$.\n   - **Tốc độ căn quân phương** (đại diện động năng trung bình/áp suất): $v_{\\text{rms}} = \\sqrt{\\frac{3kT}{m}} \\approx 1.732\\sqrt{\\frac{kT}{m}}$.\n   Vì đường cong bị *lệch phải* (đuôi tốc độ cao dài hơn) nên luôn có **$v_{\\text{mp}} \\lt v_{\\text{avg}} \\lt v_{\\text{rms}}$**.",
+        "keyFormulas": [
+          "$K_{\\text{tr,avg}} = \\frac{3}{2}kT$",
+          "$v_{\\text{mp}} \\lt v_{\\text{avg}} \\lt v_{\\text{rms}}$",
+          "$\\sqrt{2} : \\sqrt{8/\\pi} : \\sqrt{3} \\approx 1.414 : 1.596 : 1.732$"
+        ]
+      },
+      "questionB": {
+        "promptEn": "Consider vacuum leak detection, gaseous diffusion separation, and effusion through a small orifice. Explain why the effusion rate scales as $\\Phi \\propto n\\bar{v} \\propto P / \\sqrt{MT}$ and why lighter molecules effuse faster at the same $T$. Analyze the effects of $T$ and $M$ on effusion flux and leak-detector signal. Discuss why pressure alone is insufficient and why the Maxwell speed distribution (not a single speed) must be used.",
+        "promptVi": "Xét kỹ thuật dò rò rỉ chân không, tách đồng vị bằng khuếch tán khí và hiện tượng thoát khí (effusion) qua lỗ nhỏ. Giải thích vì sao tốc độ thoát khí tỉ lệ $\\Phi \\propto n\\bar{v} \\propto P / \\sqrt{MT}$ và vì sao phân tử nhẹ thoát nhanh hơn ở cùng nhiệt độ $T$. Phân tích ảnh hưởng của $T$ và $M$ đến thông lượng thoát khí và tín hiệu đầu dò. Thảo luận vì sao chỉ biết áp suất là không đủ và vì sao phải dùng phân bố Maxwell thay vì một tốc độ duy nhất.",
+        "answerEn": "1. **Effusion flux scaling**: From kinetic theory, the number of molecules per unit area per unit time striking a tiny orifice (diameter $\\ll$ mean free path) is:\n   $$\\Phi = \\frac{1}{4}n v_{\\text{avg}}$$\n   Substituting $n = P/(kT)$ and $v_{\\text{avg}} = \\sqrt{8RT/(\\pi M)}$ gives:\n   $$\\Phi = \\frac{P}{\\sqrt{2\\pi m k T}} \\propto \\frac{P}{\\sqrt{MT}}$$\n   At the same temperature $T$, all species share the same average kinetic energy $\\frac{3}{2}kT$, so lighter molecules (smaller $M$) have higher $v_{\\text{avg}} \\propto 1/\\sqrt{M}$ and effuse faster (**Graham's law**: $\\Phi_1/\\Phi_2 = \\sqrt{M_2/M_1}$).\n\n2. **Effect of $T$ and $M$**:\n   - **Smaller $M$**: higher flux $\\Phi$ and stronger leak-detector signal (that is why **helium** is widely used as a tracer gas in vacuum leak detection, and why $\\text{UF}_6$ isotopes are separated by repeated gaseous diffusion stages).\n   - **At fixed $P$, higher $T$**: density $n = P/(kT)$ decreases faster ($T^{-1}$) than $v_{\\text{avg}}$ increases ($T^{1/2}$), so $\\Phi \\propto T^{-1/2}$ *decreases*. (By contrast, at fixed *number density* $n$, higher $T$ increases $\\Phi \\propto T^{1/2}$.)\n\n3. **Why pressure alone is insufficient & Maxwell distribution is essential**: Two gases at the same pressure $P$ and temperature $T$ have the same number density $n$, but produce *very different* leak fluxes depending on $M$. Furthermore, processes like chemical activation, thermal ionization, or escape across a barrier depend on the *high-speed tail* of $f(v)$ — a single average speed misses the fraction of fast molecules that actually cross the threshold.",
+        "answerVi": "1. **Biểu thức thông lượng thoát khí (effusion)**: Theo thuyết động học chất khí, số phân tử đập vào một đơn vị diện tích lỗ nhỏ (đường kính $\\ll$ quãng đường tự do trung bình) trong một đơn vị thời gian là:\n   $$\\Phi = \\frac{1}{4}n v_{\\text{avg}}$$\n   Thay $n = P/(kT)$ và $v_{\\text{avg}} = \\sqrt{8RT/(\\pi M)}$ ta thu được:\n   $$\\Phi = \\frac{P}{\\sqrt{2\\pi m k T}} \\propto \\frac{P}{\\sqrt{MT}}$$\n   Ở cùng nhiệt độ $T$, mọi khí có cùng động năng trung bình $\\frac{3}{2}kT$, nên phân tử nhẹ hơn ($M$ nhỏ) có $v_{\\text{avg}}$ lớn hơn và thoát nhanh hơn (**định luật Graham**: $\\Phi_1/\\Phi_2 = \\sqrt{M_2/M_1}$).\n\n2. **Ảnh hưởng của $T$ và $M$**:\n   - **Giảm $M$**: tăng thông lượng $\\Phi$ và tín hiệu đầu dò (đó là lý do khí **Heli** được dùng để dò rò rỉ chân không và người ta tách đồng vị urani qua nhiều tầng khuếch tán).\n   - **Khi giữ $P$ không đổi và tăng $T$**: mật độ $n = P/(kT)$ giảm nhanh ($T^{-1}$) hơn so với $v_{\\text{avg}}$ tăng ($T^{1/2}$), nên $\\Phi \\propto T^{-1/2}$ *giảm*. (Ngược lại, nếu giữ *mật độ $n$* cố định, tăng $T$ làm $\\Phi \\propto T^{1/2}$ tăng.)\n\n3. **Tại sao chỉ biết áp suất là chưa đủ & cần phân bố Maxwell**: Hai khí khác nhau cùng $P$ và $T$ vẫn có thông lượng rò rỉ khác nhau do khác $M$. Ngoài ra, nhiều hiện tượng (phản ứng hóa học vượt rào thế, bay hơi, ion hóa) phụ thuộc vào *đuôi tốc độ cao* của phân bố Maxwell — dùng một tốc độ duy nhất sẽ bỏ sót các phân tử đủ nhanh vượt ngưỡng.",
+        "keyFormulas": [
+          "$\\Phi = \\frac{1}{4}n v_{\\text{avg}} = \\frac{P}{\\sqrt{2\\pi m k T}}$",
+          "$\\frac{\\Phi_1}{\\Phi_2} = \\sqrt{\\frac{M_2}{M_1}}$"
+        ]
+      },
+      "memorizeTips": [
+        "Thứ tự tốc độ: v_mp (√2) < v_avg (√8/π) < v_rms (√3) ≈ 1.414 < 1.596 < 1.732 √(kT/m).",
+        "Thoát khí Φ = ¼ n v_avg ∝ P / √(MT): nhẹ hơn (M nhỏ) thoát nhanh hơn (Heli dùng dò rò rỉ).",
+        "Cẩn thận câu bẫy: giữ P cố định mà tăng T thì Φ giảm (~1/√T); giữ n cố định mà tăng T thì Φ tăng (~√T)."
+      ]
+    },
+    {
+      "id": "rt-08",
+      "number": 8,
+      "part": "th",
+      "chapterIds": ["ch19"],
+      "titleEn": "First law of thermodynamics and thermodynamic processes",
+      "titleVi": "Định luật I nhiệt động lực học và các quá trình nhiệt động",
+      "questionA": {
+        "promptEn": "State the First Law of Thermodynamics $\\Delta U = Q - W$ as an energy-accounting principle with a clear sign convention ($Q>0$ into the system, $W>0$ done by the system). Analyze and compare reversible isothermal vs reversible adiabatic expansion of an ideal gas on a $PV$-diagram: energy source for work, why $T$ stays constant vs decreases, and compare their slopes ($|dP/dV|_{\\text{adia}} = \\gamma |dP/dV|_{\\text{iso}}$).",
+        "promptVi": "Phát biểu định luật I nhiệt động lực học $\\Delta U = Q - W$ như một nguyên lý bảo toàn năng lượng với quy ước dấu rõ ràng ($Q>0$ hệ nhận nhiệt, $W>0$ hệ sinh công). Phân tích và so sánh quá trình giãn nở thuận nghịch đẳng nhiệt và đoạn nhiệt của khí lý tưởng trên giản đồ $PV$: nguồn năng lượng sinh công, vì sao $T$ giữ không đổi hay giảm xuống, và so sánh độ dốc hai đường ($|dP/dV|_{\\text{adia}} = \\gamma |dP/dV|_{\\text{iso}}$).",
+        "answerEn": "1. **First Law of Thermodynamics**: $\\Delta U = Q - W$, where:\n   - $U$ is the internal energy (a **state function**: depends only on state, independent of path).\n   - $Q > 0$ when heat flows *into* the system ($Q \\lt 0$ when heat leaves).\n   - $W > 0$ when work is done *by* the system (expansion, $W = \\int P\\,dV$). Both $Q$ and $W$ are *path functions*.\n\n2. **Isothermal vs Adiabatic expansion on a $PV$-diagram**:\n   - **Reversible isothermal ($T = \\text{const}$)**: For an ideal gas, $U = U(T) \\Rightarrow \\Delta U = 0$. The First Law gives $W = Q = nRT\\ln(V_2/V_1) > 0$. *Energy source for work*: continuous heat absorption $Q$ from a thermal reservoir keeps $T$ constant. Curve equation: $PV = \\text{const}$.\n   - **Reversible adiabatic ($Q = 0$)**: No heat exchange with the surroundings. The First Law gives $W = -\\Delta U = -nC_V(T_2 - T_1) > 0$. *Energy source for work*: the gas expends its own **internal energy**, so $U$ drops and temperature **decreases** ($T_2 \\lt T_1$). Curve equation: $PV^\\gamma = \\text{const}$, where $\\gamma = C_P/C_V > 1$.\n\n3. **Comparison of slopes**:\n   - Isothermal: $PV = \\text{const} \\Rightarrow \\left(\\frac{dP}{dV}\\right)_{\\text{iso}} = -\\frac{P}{V}$.\n   - Adiabatic: $PV^\\gamma = \\text{const} \\Rightarrow \\left(\\frac{dP}{dV}\\right)_{\\text{adia}} = -\\gamma\\frac{P}{V} = \\gamma\\left(\\frac{dP}{dV}\\right)_{\\text{iso}}$.\n   Since $\\gamma > 1$, the adiabatic curve is **steeper** than the isothermal curve at any intersection point. Starting from the same $(P_1, V_1)$ and expanding to $V_2$, the adiabatic curve drops lower, so $P_{2,\\text{adia}} \\lt P_{2,\\text{iso}}$ and $W_{\\text{adia}} \\lt W_{\\text{iso}}$.",
+        "answerVi": "1. **Định luật I nhiệt động lực học**: $\\Delta U = Q - W$, trong đó:\n   - $U$ là nội năng (*hàm trạng thái*, chỉ phụ thuộc trạng thái đầu và cuối).\n   - $Q > 0$ khi hệ *nhận nhiệt* ($Q \\lt 0$ khi hệ tỏa nhiệt).\n   - $W > 0$ khi hệ *sinh công* (giãn nở, $W = \\int P\\,dV$). Cả $Q$ và $W$ đều là *hàm quá trình*.\n\n2. **So sánh giãn nở đẳng nhiệt và đoạn nhiệt trên giản đồ $PV$**:\n   - **Đẳng nhiệt ($T = \\text{const}$)**: Với khí lý tưởng $\\Delta U = 0 \\Rightarrow W = Q = nRT\\ln(V_2/V_1) > 0$. *Nguồn sinh công*: nhiệt lượng $Q$ nhận vào liên tục từ nguồn nhiệt ngoài giúp giữ $T$ không đổi. Phương trình đường cong: $PV = \\text{const}$.\n   - **Đoạn nhiệt ($Q = 0$)**: Không trao đổi nhiệt với môi trường. Theo định luật I: $W = -\\Delta U = -nC_V(T_2 - T_1) > 0$. *Nguồn sinh công*: khí tiêu tốn chính **nội năng** của mình, nên nội năng và nhiệt độ **giảm xuống** ($T_2 \\lt T_1$). Phương trình: $PV^\\gamma = \\text{const}$ ($\\gamma = C_P/C_V > 1$).\n\n3. **So sánh độ dốc hai đường**:\n   - Đẳng nhiệt: $\\left(\\frac{dP}{dV}\\right)_{\\text{iso}} = -\\frac{P}{V}$.\n   - Đoạn nhiệt: $\\left(\\frac{dP}{dV}\\right)_{\\text{adia}} = -\\gamma\\frac{P}{V} = \\gamma\\left(\\frac{dP}{dV}\\right)_{\\text{iso}}$.\n   Vì $\\gamma > 1$, đường đoạn nhiệt luôn **dốc hơn** đường đẳng nhiệt tại cùng một giao điểm. Khi cùng giãn từ $V_1$ đến $V_2$, đường đoạn nhiệt nằm dưới nên $P_{2,\\text{adia}} \\lt P_{2,\\text{iso}}$ và công sinh ra nhỏ hơn ($W_{\\text{adia}} \\lt W_{\\text{iso}}$).",
+        "keyFormulas": [
+          "$\\Delta U = Q - W$",
+          "$PV = \\text{const}, \\quad PV^\\gamma = \\text{const}$",
+          "$\\left|\\frac{dP}{dV}\\right|_{\\text{adia}} = \\gamma\\left|\\frac{dP}{dV}\\right|_{\\text{iso}}$"
+        ]
+      },
+      "questionB": {
+        "promptEn": "Apply the First Law to compressed-air systems, internal-combustion (IC) engines, and multistage compressors with intercooling. Explain why adiabatic compression raises temperature and why intercooling reduces required work input and outlet temperature. Analyze how process path, heat transfer, and compression ratio affect work and final state. Discuss the engineering trade-off between avoiding heat loss during engine expansion versus removing heat during intercooled compression.",
+        "promptVi": "Vận dụng định luật I NĐLH cho hệ khí nén, động cơ đốt trong (IC) và máy nén nhiều cấp có làm mát trung gian (intercooling). Giải thích vì sao nén đoạn nhiệt làm tăng nhiệt độ và vì sao làm mát trung gian giúp giảm công nén yêu cầu cũng như nhiệt độ đầu ra. Phân tích ảnh hưởng của quá trình, sự trao đổi nhiệt và tỉ số nén đến công và trạng thái cuối. Thảo luận sự đánh đổi kỹ thuật giữa việc tránh mất nhiệt khi giãn nở trong động cơ và việc chủ động tản nhiệt khi nén có làm mát trung gian.",
+        "answerEn": "1. **Why adiabatic compression raises $T$**: During compression, external work is done *on* the gas ($W \\lt 0$). With $Q = 0$, the First Law gives $\\Delta U = -W = |W| > 0$. Since $U$ increases, the gas temperature rises sharply ($T_2 = T_1 r^{\\gamma - 1}$, where $r = V_1/V_2$ is the compression ratio). Higher $r$ increases both outlet $T$ and required work input.\n\n2. **Why intercooling reduces compressor work**: On a $PV$-diagram, the work *input* equals the area under the compression curve. Because the adiabatic curve is steeper than the isothermal curve, single-stage adiabatic compression rises to a much higher pressure/temperature and encloses a *larger* area (more work needed). In **multistage compression with intercooling**, the gas is cooled back toward $T_1$ between stages (moving horizontally left at constant $P$ toward the lower isothermal curve). This lowers the final outlet temperature (preventing overheating/lubricant degradation) and significantly reduces total compression work — approaching the theoretical minimum isothermal work as the number of stages increases.\n\n3. **Engineering trade-off**:\n   - **During compression** (compressors): we *want to remove heat* (intercooling) to stay closer to an isotherm and minimize *work input*.\n   - **During power expansion** (IC engine power stroke): we *want to avoid heat loss* (keep expansion nearly adiabatic) so that more internal energy is converted directly into useful *work output* ($W = -\\Delta U$) instead of escaping as waste heat.",
+        "answerVi": "1. **Vì sao nén đoạn nhiệt làm tăng $T$**: Khi nén khí, môi trường thực hiện công *lên* khí ($W \\lt 0$). Do $Q = 0$, định luật I cho $\\Delta U = -W = |W| > 0$, nên nội năng và nhiệt độ khí tăng mạnh ($T_2 = T_1 r^{\\gamma - 1}$ với tỉ số nén $r = V_1/V_2$). Tỉ số nén $r$ càng lớn thì nhiệt độ cuối và công nén càng lớn.\n\n2. **Vì sao làm mát trung gian (intercooling) giảm công nén**: Trên giản đồ $PV$, công *cần cấp* bằng diện tích dưới đường nén. Vì đường đoạn nhiệt dốc hơn đường đẳng nhiệt, nén đoạn nhiệt một cấp đi lên cao hơn và bao diện tích lớn hơn (tốn nhiều công hơn). Khi **nén nhiều cấp có làm mát trung gian**, khí được làm nguội về gần $T_1$ giữa các cấp (kéo điểm trạng thái sang trái gần về đường đẳng nhiệt), nhờ đó hạ nhiệt độ đầu ra (bảo vệ máy/dầu bôi trơn) và giảm đáng kể tổng công nén.\n\n3. **Sự đánh đổi kỹ thuật**:\n   - **Khi nén khí** (máy nén): *chủ động tản nhiệt* (làm mát trung gian) để đường nén bám sát đẳng nhiệt, giúp tiết kiệm *công cấp vào*.\n   - **Khi giãn nở sinh công** (kỳ nổ của động cơ IC): *hạn chế tối đa thất thoát nhiệt* (giữ gần đoạn nhiệt) để nội năng chuyển hóa tối đa thành *công có ích* thay vì tỏa ra làm nóng vỏ máy.",
+        "keyFormulas": [
+          "$T_2 = T_1 r^{\\gamma - 1}$",
+          "$W_{\\text{iso}} \\lt W_{\\text{multi-stage}} \\lt W_{\\text{adia}}$ (magnitude of compression work)"
+        ]
+      },
+      "memorizeTips": [
+        "Quy ước dấu: ΔU = Q - W (Q > 0 nhận nhiệt, W > 0 sinh công).",
+        "Trên giản đồ PV, đường đoạn nhiệt DỐC HƠN đẳng nhiệt đúng γ lần (γ = C_P/C_V > 1).",
+        "Nén → thích tản nhiệt (intercooling) cho đỡ tốn công; Giãn nở sinh công → thích đoạn nhiệt cho đỡ mất công."
+      ]
+    }
+  ],
+  "classicTopics": [
+    {
+      "id": "ct-01",
+      "number": 1,
+      "part": "em",
+      "chapterIds": ["ch22"],
+      "titleEn": "Electric Flux and Gauss's Law",
+      "titleVi": "Thông lượng điện trường và Định luật Gauss",
+      "promptEn": "Define electric flux, state Gauss's law, and apply it to planar, spherical, and cylindrical symmetries.",
+      "promptVi": "Định nghĩa thông lượng điện trường, phát biểu định luật Gauss và áp dụng cho các đối xứng phẳng, cầu, trụ.",
+      "answerEn": "Electric flux through surface $S$ is $\\Phi_E = \\int_S \\vec{E}\\cdot d\\vec{A}$. Gauss's law states that the net flux through any closed surface equals the enclosed charge divided by $\\varepsilon_0$: $\\oint_S \\vec{E}\\cdot d\\vec{A} = Q_{\\text{encl}}/\\varepsilon_0$. Applications: (1) Infinite plane sheet: $E = \\sigma/(2\\varepsilon_0)$; (2) Uniform sphere/shell: outside $E = k_e Q/r^2$, inside shell $E=0$, inside solid sphere $E = k_e Q r/R^3$; (3) Infinite line/cylinder: outside $E = \\lambda/(2\\pi\\varepsilon_0 r)$.",
+      "answerVi": "Thông lượng điện trường qua mặt $S$ là $\\Phi_E = \\int_S \\vec{E}\\cdot d\\vec{A}$. Định luật Gauss: thông lượng qua mặt kín bất kì bằng tổng điện tích bên trong chia cho $\\varepsilon_0$: $\\oint_S \\vec{E}\\cdot d\\vec{A} = Q_{\\text{encl}}/\\varepsilon_0$. Ứng dụng: (1) Mặt phẳng vô hạn tích điện đều: $E = \\sigma/(2\\varepsilon_0)$; (2) Vỏ cầu/quả cầu tích điện đều: ngoài $E = k_e Q/r^2$, trong vỏ cầu $E = 0$, trong quả cầu đặc $E = k_e Q r/R^3$; (3) Dây thẳng/trụ dài vô hạn: ngoài $E = \\lambda/(2\\pi\\varepsilon_0 r)$.",
+      "keyFormulas": ["$\\Phi_E = \\oint \\vec{E}\\cdot d\\vec{A} = \\frac{Q_{\\text{encl}}}{\\varepsilon_0}$", "$E_{\\text{plane}} = \\frac{\\sigma}{2\\varepsilon_0}$", "$E_{\\text{line}} = \\frac{\\lambda}{2\\pi\\varepsilon_0 r}$"]
+    },
+    {
+      "id": "ct-02",
+      "number": 2,
+      "part": "em",
+      "chapterIds": ["ch22"],
+      "titleEn": "Charges on Conductors & Electrostatic Conditions",
+      "titleVi": "Điện tích trên vật dẫn và điều kiện tĩnh điện",
+      "promptEn": "State the properties of a conductor in electrostatic equilibrium, derive $E = \\sigma/\\varepsilon_0$, and explain charging by induction.",
+      "promptVi": "Nêu các tính chất của vật dẫn ở trạng thái cân bằng tĩnh điện, chứng minh $E = \\sigma/\\varepsilon_0$ và giải thích cách nhiễm điện do hưởng ứng.",
+      "answerEn": "Inside a conductor in electrostatic equilibrium, $\\vec{E}=0$ and net charge resides only on the surface; $V$ is constant throughout. Just outside the surface, $\\vec{E}$ is normal to the surface with magnitude $E = \\sigma/\\varepsilon_0$ (from a Gaussian pillbox). Charging by induction brings a charged rod near a neutral conductor (separating opposite charges), grounds the conductor briefly so like charges escape, removes the ground, and finally removes the rod.",
+      "answerVi": "Bên trong vật dẫn cân bằng tĩnh điện có $\\vec{E}=0$, điện tích dư chỉ nằm ở bề mặt ngoài, và toàn vật đẳng thế. Ngay sát ngoài bề mặt, $\\vec{E}$ vuông góc mặt với độ lớn $E = \\sigma/\\varepsilon_0$ (chứng minh bằng hộp Gauss pillbox). Nhiễm điện do hưởng ứng: đưa thanh mang điện lại gần vật dẫn trung hòa để tách điện tích trái dấu, nối đất tạm thời cho điện tích cùng dấu thoát đi, ngắt đất rồi rút thanh mang điện.",
+      "keyFormulas": ["$\\vec{E}_{\\text{in}} = \\vec{0}$", "$E_{\\text{surface}} = \\frac{\\sigma}{\\varepsilon_0}$"]
+    },
+    {
+      "id": "ct-03",
+      "number": 3,
+      "part": "em",
+      "chapterIds": ["ch23"],
+      "titleEn": "Electric Potential, Potential Energy & Equipotential Surfaces",
+      "titleVi": "Điện thế, thế năng điện trường và mặt đẳng thế",
+      "promptEn": "Define electric potential energy, electric potential, potential difference, and state the properties of equipotential surfaces.",
+      "promptVi": "Định nghĩa thế năng điện trường, điện thế, hiệu điện thế và nêu tính chất các mặt đẳng thế.",
+      "answerEn": "Change in potential energy: $\\Delta U = -W_{a\\to b} = -\\int_a^b \\vec{F}_e\\cdot d\\vec{l}$. Electric potential: $V = U/q_0$ (scalar, unit V). Potential difference: $V_b - V_a = -\\int_a^b \\vec{E}\\cdot d\\vec{l}$. Equipotential surfaces satisfy $V = \\text{const}$: (1) Zero work is done moving a charge along an equipotential; (2) $\\vec{E}$ is everywhere perpendicular to equipotentials and points toward decreasing $V$; (3) Equipotential surfaces never intersect.",
+      "answerVi": "Biến thiên thế năng: $\\Delta U = -W_{a\\to b} = -\\int_a^b \\vec{F}_e\\cdot d\\vec{l}$. Điện thế: $V = U/q_0$ (vô hướng, đơn vị V). Hiệu điện thế: $V_b - V_a = -\\int_a^b \\vec{E}\\cdot d\\vec{l}$. Tính chất mặt đẳng thế ($V = \\text{const}$): (1) Công dịch chuyển điện tích trên mặt đẳng thế bằng 0; (2) $\\vec{E}$ luôn vuông góc với mặt đẳng thế và hướng về phía $V$ giảm; (3) Các mặt đẳng thế không bao giờ cắt nhau.",
+      "keyFormulas": ["$V = \\frac{U}{q_0}$", "$V_b - V_a = -\\int_a^b \\vec{E}\\cdot d\\vec{l}$"]
+    },
+    {
+      "id": "ct-04",
+      "number": 4,
+      "part": "em",
+      "chapterIds": ["ch23"],
+      "titleEn": "Relations between E and V (Potential Gradient)",
+      "titleVi": "Mối liên hệ giữa E và V (Gradient điện thế)",
+      "promptEn": "Derive the differential relation $\\vec{E} = -\\nabla V$ from $dV = -\\vec{E}\\cdot d\\vec{l}$ and explain its physical meaning.",
+      "promptVi": "Suy ra hệ thức vi phân $\\vec{E} = -\\nabla V$ từ $dV = -\\vec{E}\\cdot d\\vec{l}$ và giải thích ý nghĩa vật lý.",
+      "answerEn": "Since $dV = -\\vec{E}\\cdot d\\vec{l} = -(E_x\\,dx + E_y\\,dy + E_z\\,dz)$ and mathematically $dV = \\frac{\\partial V}{\\partial x}dx + \\frac{\\partial V}{\\partial y}dy + \\frac{\\partial V}{\\partial z}dz$, matching coefficients yields $E_x = -\\partial V/\\partial x$, $E_y = -\\partial V/\\partial y$, $E_z = -\\partial V/\\partial z$, or $\\vec{E} = -\\nabla V$. The electric field points in the direction of steepest decrease of $V$.",
+      "answerVi": "Từ $dV = -\\vec{E}\\cdot d\\vec{l} = -(E_x\\,dx + E_y\\,dy + E_z\\,dz)$ và vi phân toàn phần $dV = \\frac{\\partial V}{\\partial x}dx + \\frac{\\partial V}{\\partial y}dy + \\frac{\\partial V}{\\partial z}dz$, đồng nhất hệ số ta có $\\vec{E} = -\\nabla V$. Vectơ cường độ điện trường hướng theo chiều điện thế giảm nhanh nhất.",
+      "keyFormulas": ["$\\vec{E} = -\\nabla V = -\\left(\\frac{\\partial V}{\\partial x}\\hat{i} + \\frac{\\partial V}{\\partial y}\\hat{j} + \\frac{\\partial V}{\\partial z}\\hat{k}\\right)$"]
+    },
+    {
+      "id": "ct-05",
+      "number": 5,
+      "part": "em",
+      "chapterIds": ["ch24"],
+      "titleEn": "Capacitors, Capacitance & Energy Storage",
+      "titleVi": "Tụ điện, điện dung và năng lượng điện trường",
+      "promptEn": "Define capacitance $C = Q/V$. Give formulas for parallel-plate and cylindrical capacitors, energy stored, and energy density $u = \\frac{1}{2}\\varepsilon_0 E^2$.",
+      "promptVi": "Định nghĩa điện dung $C = Q/V$. Viết công thức tụ phẳng, tụ trụ, năng lượng tụ điện và mật độ năng lượng $u = \\frac{1}{2}\\varepsilon_0 E^2$.",
+      "answerEn": "Capacitance is $C = Q/V$ (unit: F). Parallel-plate capacitor: $C = \\kappa\\varepsilon_0 A/d$. Cylindrical capacitor (length $L$, radii $a \\lt b$): $C = \\frac{2\\pi\\kappa\\varepsilon_0 L}{\\ln(b/a)}$. Stored energy: $U = \\frac{1}{2}CV^2 = \\frac{Q^2}{2C} = \\frac{1}{2}QV$. Energy density in vacuum: $u = \\frac{1}{2}\\varepsilon_0 E^2$ (with dielectric: $u = \\frac{1}{2}\\kappa\\varepsilon_0 E^2$).",
+      "answerVi": "Điện dung $C = Q/V$ (đơn vị F). Tụ phẳng: $C = \\kappa\\varepsilon_0 A/d$. Tụ trụ (dài $L$, bán kính $a \\lt b$): $C = \\frac{2\\pi\\kappa\\varepsilon_0 L}{\\ln(b/a)}$. Năng lượng: $U = \\frac{1}{2}CV^2 = \\frac{Q^2}{2C} = \\frac{1}{2}QV$. Mật độ năng lượng trong chân không: $u = \\frac{1}{2}\\varepsilon_0 E^2$ (trong điện môi: $\\frac{1}{2}\\kappa\\varepsilon_0 E^2$).",
+      "keyFormulas": ["$C_{\\text{plate}} = \\frac{\\kappa\\varepsilon_0 A}{d}$", "$C_{\\text{cyl}} = \\frac{2\\pi\\kappa\\varepsilon_0 L}{\\ln(b/a)}$", "$u = \\frac{1}{2}\\varepsilon_0 E^2$"]
+    },
+    {
+      "id": "ct-06",
+      "number": 6,
+      "part": "em",
+      "chapterIds": ["ch27"],
+      "titleEn": "Magnetic Field, Flux & Motion of Charged Particles",
+      "titleVi": "Từ trường, từ thông và chuyển động của hạt mang điện",
+      "promptEn": "State Gauss's law for magnetism ($\\oint \\vec{B}\\cdot d\\vec{A}=0$) and describe the motion of a charged particle in a uniform $\\vec{B}$ field.",
+      "promptVi": "Phát biểu định luật Gauss cho từ trường ($\\oint \\vec{B}\\cdot d\\vec{A}=0$) và mô tả chuyển động của hạt mang điện trong từ trường đều.",
+      "answerEn": "Magnetic field lines are always closed loops (no magnetic monopoles exist), so the net magnetic flux through any closed surface is zero: $\\oint \\vec{B}\\cdot d\\vec{A} = 0$. For a charge $q$ moving with $\\vec{v} \\perp \\vec{B}$, the Lorentz force provides centripetal force giving uniform circular motion with radius $R = mv/(|q|B)$ and cyclotron period $T = 2\\pi m/(|q|B)$ (independent of $v$). If $\\vec{v}$ has a component parallel to $\\vec{B}$, the path is a helix.",
+      "answerVi": "Đường sức từ luôn là đường cong kín (không tồn tại đơn cực từ), nên từ thông qua mọi mặt kín đều bằng 0: $\\oint \\vec{B}\\cdot d\\vec{A} = 0$. Với điện tích chuyển động $\\vec{v} \\perp \\vec{B}$, hạt chuyển động tròn đều với bán kính $R = mv/(|q|B)$ và chu kỳ cyclotron $T = 2\\pi m/(|q|B)$ (không phụ thuộc $v$). Nếu có thành phần vận tốc song song $\\vec{B}$, quỹ đạo là đường xoắn ốc.",
+      "keyFormulas": ["$\\oint \\vec{B}\\cdot d\\vec{A} = 0$", "$R = \\frac{mv}{|q|B}, \\quad T = \\frac{2\\pi m}{|q|B}$"]
+    },
+    {
+      "id": "ct-07",
+      "number": 7,
+      "part": "em",
+      "chapterIds": ["ch28"],
+      "titleEn": "Magnetic Force on Currents & Biot–Savart Law",
+      "titleVi": "Lực từ tác dụng lên dòng điện và Định luật Biot–Savart",
+      "promptEn": "Write the magnetic force on a current element and state the Biot–Savart law for a moving charge and a steady current element.",
+      "promptVi": "Viết biểu thức lực từ trên phần tử dòng điện và phát biểu định luật Biot–Savart cho điện tích chuyển động và dòng điện ổn định.",
+      "answerEn": "Force on a current-carrying wire element: $d\\vec{F} = I\\,d\\vec{l}\\times\\vec{B}$ (straight wire: $\\vec{F} = I\\vec{L}\\times\\vec{B}$). Biot–Savart law for a steady current element: $d\\vec{B} = \\frac{\\mu_0}{4\\pi}\\frac{I\\,d\\vec{l}\\times\\hat{r}}{r^2}$. For a point charge moving with velocity $\\vec{v}$: $\\vec{B} = \\frac{\\mu_0}{4\\pi}\\frac{q\\vec{v}\\times\\hat{r}}{r^2}$.",
+      "answerVi": "Lực từ tác dụng lên phần tử dòng điện: $d\\vec{F} = I\\,d\\vec{l}\\times\\vec{B}$ (đoạn thẳng: $\\vec{F} = I\\vec{L}\\times\\vec{B}$). Định luật Biot–Savart cho phần tử dòng điện: $d\\vec{B} = \\frac{\\mu_0}{4\\pi}\\frac{I\\,d\\vec{l}\\times\\hat{r}}{r^2}$. Cho điện tích điểm chuyển động: $\\vec{B} = \\frac{\\mu_0}{4\\pi}\\frac{q\\vec{v}\\times\\hat{r}}{r^2}$.",
+      "keyFormulas": ["$d\\vec{B} = \\frac{\\mu_0}{4\\pi}\\frac{I\\,d\\vec{l}\\times\\hat{r}}{r^2}$", "$\\vec{B} = \\frac{\\mu_0}{4\\pi}\\frac{q\\vec{v}\\times\\hat{r}}{r^2}$"]
+    },
+    {
+      "id": "ct-08",
+      "number": 8,
+      "part": "em",
+      "chapterIds": ["ch28"],
+      "titleEn": "Ampère's Law and Symmetric Applications",
+      "titleVi": "Định luật Ampère và các ứng dụng đối xứng",
+      "promptEn": "State Ampère's law and apply it to an infinite straight wire, an ideal solenoid, and a toroid.",
+      "promptVi": "Phát biểu định luật Ampère và áp dụng cho dây thẳng dài vô hạn, ống dây solenoid lý tưởng và xuyến từ (toroid).",
+      "answerEn": "Ampère's law: $\\oint \\vec{B}\\cdot d\\vec{l} = \\mu_0 I_{\\text{encl}}$. Applications: (1) Long straight wire: $B = \\frac{\\mu_0 I}{2\\pi r}$; (2) Ideal solenoid with $n = N/L$ turns per unit length: $B = \\mu_0 n I$ (inside, uniform); (3) Toroid of radius $r$ and $N$ turns: $B = \\frac{\\mu_0 N I}{2\\pi r}$ (inside the core, zero outside).",
+      "answerVi": "Định luật Ampère: $\\oint \\vec{B}\\cdot d\\vec{l} = \\mu_0 I_{\\text{encl}}$. Ứng dụng: (1) Dây thẳng dài vô hạn: $B = \\frac{\\mu_0 I}{2\\pi r}$; (2) Solenoid lý tưởng ($n = N/L$ vòng/m): $B = \\mu_0 n I$ (đều bên trong); (3) Toroid ($N$ vòng, bán kính $r$): $B = \\frac{\\mu_0 N I}{2\\pi r}$ (bên trong lõi, bằng 0 bên ngoài).",
+      "keyFormulas": ["$\\oint \\vec{B}\\cdot d\\vec{l} = \\mu_0 I_{\\text{encl}}$", "$B_{\\text{wire}} = \\frac{\\mu_0 I}{2\\pi r}$", "$B_{\\text{sol}} = \\mu_0 n I$"]
+    },
+    {
+      "id": "ct-09",
+      "number": 9,
+      "part": "em",
+      "chapterIds": ["ch29"],
+      "titleEn": "Faraday's Law & Lenz's Law",
+      "titleVi": "Định luật Faraday và Định luật Lenz",
+      "promptEn": "State Faraday's law of induction and Lenz's law, and explain how Lenz's law expresses conservation of energy.",
+      "promptVi": "Phát biểu định luật cảm ứng Faraday, định luật Lenz và giải thích vì sao định luật Lenz phù hợp với bảo toàn năng lượng.",
+      "answerEn": "Faraday's law: the induced EMF in a closed loop of $N$ turns equals the negative time rate of change of magnetic flux through the loop, $\\varepsilon = -N\\frac{d\\Phi_B}{dt}$. Lenz's law gives the meaning of the minus sign: the induced current creates a magnetic field that *opposes* the change in flux producing it. If it reinforced the change, current and kinetic energy would grow spontaneously without external work, violating conservation of energy.",
+      "answerVi": "Định luật Faraday: suất điện động cảm ứng trong khung dây $N$ vòng bằng tốc độ biến thiên âm của từ thông, $\\varepsilon = -N\\frac{d\\Phi_B}{dt}$. Định luật Lenz giải thích dấu trừ: dòng điện cảm ứng có chiều sao cho từ trường của nó *chống lại* sự biến thiên từ thông sinh ra nó. Nếu nó tăng cường sự biến thiên, năng lượng sẽ tự tăng vô hạn, trái với định luật bảo toàn năng lượng.",
+      "keyFormulas": ["$\\varepsilon = -N\\frac{d\\Phi_B}{dt}$"]
+    },
+    {
+      "id": "ct-10",
+      "number": 10,
+      "part": "em",
+      "chapterIds": ["ch29"],
+      "titleEn": "Motional EMF, Induced Electric Field & Eddy Currents",
+      "titleVi": "Suất điện động cảm ứng chuyển động, điện trường xoáy và dòng Foucault",
+      "promptEn": "Derive motional EMF $\\varepsilon = vBL$, contrast electrostatic vs induced electric fields, and explain eddy currents.",
+      "promptVi": "Chứng minh suất điện động chuyển động $\\varepsilon = vBL$, phân biệt điện trường tĩnh và điện trường xoáy, giải thích dòng Foucault.",
+      "answerEn": "For a conducting bar of length $L$ moving at velocity $v$ perpendicular to uniform $\\vec{B}$, magnetic force separates charges until $qE = qvB$, giving motional EMF $\\varepsilon = EL = vBL$. A time-varying $\\vec{B}$ creates a non-conservative induced electric field with closed lines ($\\oint \\vec{E}\\cdot d\\vec{l} = -d\\Phi_B/dt$). In bulk conductors, changing flux generates circulating **eddy currents**, used in induction heating and eddy-current brakes (laminated cores reduce unwanted losses in transformers).",
+      "answerVi": "Thanh dẫn dài $L$ chuyển động tốc độ $v$ vuông góc với $\\vec{B}$: lực từ tách điện tích cho đến khi $qE = qvB$, sinh suất điện động $\\varepsilon = vBL$. Từ trường biến thiên sinh điện trường cảm ứng (trường xoáy, không bảo toàn, $\\oint \\vec{E}\\cdot d\\vec{l} = -d\\Phi_B/dt$). Trong khối kim loại, từ thông biến thiên sinh **dòng điện Foucault** ứng dụng trong bếp từ, phanh điện từ (lõi thép lá mỏng giúp giảm hao phí trong máy biến áp).",
+      "keyFormulas": ["$\\varepsilon = vBL$", "$\\oint \\vec{E}\\cdot d\\vec{l} = -\\frac{d\\Phi_B}{dt}$"]
+    },
+    {
+      "id": "ct-11",
+      "number": 11,
+      "part": "em",
+      "chapterIds": ["ch30"],
+      "titleEn": "Mutual/Self-Inductance & Magnetic Field Energy",
+      "titleVi": "Hỗ cảm, tự cảm và năng lượng từ trường",
+      "promptEn": "Define mutual inductance $M$ and self-inductance $L$, and write the magnetic energy $U$ and energy density $u_B$.",
+      "promptVi": "Định nghĩa hệ số hỗ cảm $M$, hệ số tự cảm $L$, viết biểu thức năng lượng từ trường $U$ và mật độ năng lượng $u_B$.",
+      "answerEn": "Mutual inductance: $\\varepsilon_2 = -M\\frac{di_1}{dt}$ with $M = N_2\\Phi_{B2}/i_1$. Self-inductance: $\\varepsilon = -L\\frac{di}{dt}$ with $L = N\\Phi_B/i$ (ideal solenoid: $L = \\mu_0 n^2 A l$). Energy stored in an inductor: $U = \\frac{1}{2}LI^2$. Magnetic energy density in vacuum: $u_B = \\frac{B^2}{2\\mu_0}$.",
+      "answerVi": "Hỗ cảm: $\\varepsilon_2 = -M\\frac{di_1}{dt}$, $M = N_2\\Phi_{B2}/i_1$. Tự cảm: $\\varepsilon = -L\\frac{di}{dt}$, $L = N\\Phi_B/i$ (solenoid lý tưởng: $L = \\mu_0 n^2 Al$). Năng lượng tích trữ trong cuộn cảm: $U = \\frac{1}{2}LI^2$. Mật độ năng lượng từ trường trong chân không: $u_B = \\frac{B^2}{2\\mu_0}$.",
+      "keyFormulas": ["$\\varepsilon = -L\\frac{di}{dt}$", "$U = \\frac{1}{2}LI^2$", "$u_B = \\frac{B^2}{2\\mu_0}$"]
+    },
+    {
+      "id": "ct-12",
+      "number": 12,
+      "part": "em",
+      "chapterIds": ["ch30"],
+      "titleEn": "Series RLC Circuit & Damped Harmonic Motion",
+      "titleVi": "Mạch dao động RLC nối tiếp và dao động tắt dần",
+      "promptEn": "Write the solution criteria for underdamped, critically damped, and overdamped oscillations in a series RLC circuit.",
+      "promptVi": "Nêu điều kiện cho dao động tắt dần yếu (underdamped), tắt dần tới hạn (critically damped) và tắt dần mạnh (overdamped) trong mạch RLC.",
+      "answerEn": "From $L\\ddot{q} + R\\dot{q} + q/C = 0$, define $\\omega_0 = 1/\\sqrt{LC}$ and $R_c = 2\\sqrt{L/C}$. (1) **Underdamped** ($R \\lt R_c$): oscillatory decay with $\\omega' = \\sqrt{\\frac{1}{LC} - \\frac{R^2}{4L^2}}$; (2) **Critically damped** ($R = R_c$): fastest non-oscillatory return to zero; (3) **Overdamped** ($R > R_c$): slow exponential decay without oscillation.",
+      "answerVi": "Từ phương trình $L\\ddot{q} + R\\dot{q} + q/C = 0$, đặt $\\omega_0 = 1/\\sqrt{LC}$ và $R_c = 2\\sqrt{L/C}$. (1) **Tắt dần yếu** ($R \\lt R_c$): dao động tắt dần với $\\omega' = \\sqrt{\\frac{1}{LC} - \\frac{R^2}{4L^2}}$; (2) **Tới hạn** ($R = R_c$): trở về 0 nhanh nhất không dao động; (3) **Tắt dần mạnh** ($R > R_c$): tắt chậm, không dao động.",
+      "keyFormulas": ["$\\omega' = \\sqrt{\\frac{1}{LC} - \\frac{R^2}{4L^2}}$", "$R_c = 2\\sqrt{\\frac{L}{C}}$"]
+    },
+    {
+      "id": "ct-13",
+      "number": 13,
+      "part": "em",
+      "chapterIds": ["ch31-32"],
+      "titleEn": "Maxwell's Equations & Displacement Current",
+      "titleVi": "Hệ 4 phương trình Maxwell và dòng điện dịch",
+      "promptEn": "Write all four Maxwell's equations in integral form (including Maxwell's displacement current) and explain the unified EM field.",
+      "promptVi": "Viết hệ 4 phương trình Maxwell ở dạng tích phân (kể cả dòng điện dịch) và giải thích khái niệm trường điện từ thống nhất.",
+      "answerEn": "In vacuum: (1) Gauss for $\\vec{E}$: $\\oint \\vec{E}\\cdot d\\vec{A} = Q_{\\text{encl}}/\\varepsilon_0$; (2) Gauss for $\\vec{B}$: $\\oint \\vec{B}\\cdot d\\vec{A} = 0$; (3) Faraday: $\\oint \\vec{E}\\cdot d\\vec{l} = -d\\Phi_B/dt$; (4) Ampère–Maxwell: $\\oint \\vec{B}\\cdot d\\vec{l} = \\mu_0(I_c + \\varepsilon_0\\,d\\Phi_E/dt)$, where $I_d = \\varepsilon_0\\,d\\Phi_E/dt$ is displacement current. Time-varying $\\vec{B}$ generates $\\vec{E}$ and time-varying $\\vec{E}$ generates $\\vec{B}$, unifying electricity and magnetism into one electromagnetic field.",
+      "answerVi": "Trong chân không: (1) Gauss điện: $\\oint \\vec{E}\\cdot d\\vec{A} = Q_{\\text{encl}}/\\varepsilon_0$; (2) Gauss từ: $\\oint \\vec{B}\\cdot d\\vec{A} = 0$; (3) Faraday: $\\oint \\vec{E}\\cdot d\\vec{l} = -d\\Phi_B/dt$; (4) Ampère–Maxwell: $\\oint \\vec{B}\\cdot d\\vec{l} = \\mu_0(I_c + \\varepsilon_0\\,d\\Phi_E/dt)$, với dòng điện dịch $I_d = \\varepsilon_0\\,d\\Phi_E/dt$. Từ trường biến thiên sinh điện trường và điện trường biến thiên sinh từ trường, thống nhất thành một trường điện từ duy nhất.",
+      "keyFormulas": ["$I_d = \\varepsilon_0\\frac{d\\Phi_E}{dt}$", "$\\oint \\vec{B}\\cdot d\\vec{l} = \\mu_0\\left(I_c + \\varepsilon_0\\frac{d\\Phi_E}{dt}\\right)$"]
+    },
+    {
+      "id": "ct-14",
+      "number": 14,
+      "part": "em",
+      "chapterIds": ["ch31-32"],
+      "titleEn": "Electromagnetic Waves & Speed of Light",
+      "titleVi": "Sóng điện từ phẳng và tốc độ ánh sáng",
+      "promptEn": "State the properties of sinusoidal plane EM waves, polarization, the Poynting vector, and $c = 1/\\sqrt{\\varepsilon_0\\mu_0}$.",
+      "promptVi": "Nêu các tính chất của sóng điện từ phẳng hình sin, sự phân cực, vectơ Poynting và công thức tốc độ ánh sáng $c = 1/\\sqrt{\\varepsilon_0\\mu_0}$.",
+      "answerEn": "Plane EM waves are *transverse*: $\\vec{E} \\perp \\vec{B} \\perp \\vec{v}$, and $\\vec{E}\\times\\vec{B}$ points in the propagation direction. In vacuum they travel at $c = 1/\\sqrt{\\varepsilon_0\\mu_0} \\approx 3\\times 10^8\\text{ m/s}$, with $E = cB$ in phase at all points. Energy flux is given by the Poynting vector $\\vec{S} = \\frac{1}{\\mu_0}\\vec{E}\\times\\vec{B}$ (average intensity $I = S_{\\text{avg}} = \\frac{E_0 B_0}{2\\mu_0}$). Polarization is defined by the oscillation direction of $\\vec{E}$.",
+      "answerVi": "Sóng điện từ là *sóng ngang*: $\\vec{E} \\perp \\vec{B} \\perp \\vec{v}$ và $\\vec{E}\\times\\vec{B}$ cùng chiều truyền sóng. Trong chân không sóng truyền với tốc độ $c = 1/\\sqrt{\\varepsilon_0\\mu_0} \\approx 3\\times 10^8\\text{ m/s}$, $\\vec{E}$ và $\\vec{B}$ cùng pha với $E = cB$. Vectơ Poynting $\\vec{S} = \\frac{1}{\\mu_0}\\vec{E}\\times\\vec{B}$ (cường độ trung bình $I = \\frac{E_0 B_0}{2\\mu_0}$). Phương phân cực được quy ước theo phương dao động của $\\vec{E}$.",
+      "keyFormulas": ["$c = \\frac{1}{\\sqrt{\\varepsilon_0\\mu_0}}$", "$E = cB$", "$\\vec{S} = \\frac{1}{\\mu_0}\\vec{E}\\times\\vec{B}$"]
+    },
+    {
+      "id": "ct-15",
+      "number": 15,
+      "part": "th",
+      "chapterIds": ["ch18"],
+      "titleEn": "Kinetic-Molecular Model & Molecular Kinetic Energy",
+      "titleVi": "Mô hình động học phân tử và động năng tịnh tiến trung bình",
+      "promptEn": "Relate ideal gas pressure to molecular speed and prove $\\frac{1}{2}m\\overline{v^2} = \\frac{3}{2}kT$.",
+      "promptVi": "Liên hệ áp suất khí lý tưởng với tốc độ phân tử và chứng minh $\\frac{1}{2}m\\overline{v^2} = \\frac{3}{2}kT$.",
+      "answerEn": "From elastic collisions with container walls, pressure is $p = \\frac{1}{3}\\frac{N}{V}m\\overline{v^2} = \\frac{2}{3}\\frac{N}{V}K_{\\text{tr,avg}}$. Comparing with the ideal gas law $pV = NkT$ gives $K_{\\text{tr,avg}} = \\frac{1}{2}m\\overline{v^2} = \\frac{3}{2}kT$ and total translational internal energy $U = \\frac{3}{2}nRT$ (for monatomic ideal gas).",
+      "answerVi": "Từ va chạm đàn hồi lên thành bình: $p = \\frac{1}{3}\\frac{N}{V}m\\overline{v^2} = \\frac{2}{3}\\frac{N}{V}K_{\\text{tr,avg}}$. So sánh với $pV = NkT$ suy ra $K_{\\text{tr,avg}} = \\frac{1}{2}m\\overline{v^2} = \\frac{3}{2}kT$ và nội năng tịnh tiến $U = \\frac{3}{2}nRT$ (với khí đơn nguyên tử).",
+      "keyFormulas": ["$p = \\frac{1}{3}\\frac{N}{V}m\\overline{v^2}$", "$\\frac{1}{2}m\\overline{v^2} = \\frac{3}{2}kT$"]
+    },
+    {
+      "id": "ct-16",
+      "number": 16,
+      "part": "th",
+      "chapterIds": ["ch18"],
+      "titleEn": "Maxwell–Boltzmann Speed Distribution",
+      "titleVi": "Phân bố tốc độ Maxwell–Boltzmann",
+      "promptEn": "Write the Maxwell–Boltzmann speed distribution function $f(v)$ and compare $v_{\\text{mp}}$, $v_{\\text{avg}}$, $v_{\\text{rms}}$.",
+      "promptVi": "Viết hàm phân bố tốc độ Maxwell–Boltzmann $f(v)$ và so sánh $v_{\\text{mp}}$, $v_{\\text{avg}}$, $v_{\\text{rms}}$.",
+      "answerEn": "$f(v) = 4\\pi\\left(\\frac{m}{2\\pi kT}\\right)^{3/2} v^2 e^{-mv^2/(2kT)}$. Increasing $T$ (or decreasing $m$) shifts the peak to the right and flattens the curve while keeping total area $= 1$. Characteristic speeds satisfy $v_{\\text{mp}} = \\sqrt{2kT/m} \\lt v_{\\text{avg}} = \\sqrt{8kT/(\\pi m)} \\lt v_{\\text{rms}} = \\sqrt{3kT/m}$.",
+      "answerVi": "$f(v) = 4\\pi\\left(\\frac{m}{2\\pi kT}\\right)^{3/2} v^2 e^{-mv^2/(2kT)}$. Khi tăng $T$ (hoặc giảm $m$), đỉnh dịch sang phải và đường cong bè thấp hơn, diện tích dưới đường luôn bằng 1. Ta có $v_{\\text{mp}} \\lt v_{\\text{avg}} \\lt v_{\\text{rms}}$.",
+      "keyFormulas": ["$v_{\\text{mp}} = \\sqrt{\\frac{2kT}{m}}, \\; v_{\\text{avg}} = \\sqrt{\\frac{8kT}{\\pi m}}, \\; v_{\\text{rms}} = \\sqrt{\\frac{3kT}{m}}$"]
+    },
+    {
+      "id": "ct-17",
+      "number": 17,
+      "part": "th",
+      "chapterIds": ["ch19"],
+      "titleEn": "First Law & 4 Special Thermodynamic Processes",
+      "titleVi": "Định luật I NĐLH và 4 quá trình đặc biệt",
+      "promptEn": "Apply $\\Delta U = Q - W$ to adiabatic, isochoric, isobaric, and isothermal processes of an ideal gas.",
+      "promptVi": "Áp dụng $\\Delta U = Q - W$ cho 4 quá trình: đoạn nhiệt, đẳng tích, đẳng áp và đẳng nhiệt của khí lý tưởng.",
+      "answerEn": "(1) **Adiabatic** ($Q=0$): $W = -\\Delta U = -nC_V\\Delta T$, $PV^\\gamma = \\text{const}$; (2) **Isochoric** ($V=\\text{const}, W=0$): $Q = \\Delta U = nC_V\\Delta T$; (3) **Isobaric** ($P=\\text{const}$): $W = P\\Delta V = nR\\Delta T$, $Q = nC_P\\Delta T$; (4) **Isothermal** ($T=\\text{const}, \\Delta U=0$): $Q = W = nRT\\ln(V_2/V_1)$. Mayer's relation: $C_P - C_V = R$.",
+      "answerVi": "(1) **Đoạn nhiệt** ($Q=0$): $W = -\\Delta U = -nC_V\\Delta T$, $PV^\\gamma = \\text{const}$; (2) **Đẳng tích** ($W=0$): $Q = \\Delta U = nC_V\\Delta T$; (3) **Đẳng áp**: $W = P\\Delta V = nR\\Delta T$, $Q = nC_P\\Delta T$; (4) **Đẳng nhiệt** ($\\Delta U=0$): $Q = W = nRT\\ln(V_2/V_1)$. Hệ thức Mayer: $C_P - C_V = R$.",
+      "keyFormulas": ["$\\Delta U = Q - W$", "$C_P - C_V = R$"]
+    },
+    {
+      "id": "ct-18",
+      "number": 18,
+      "part": "th",
+      "chapterIds": ["ch20"],
+      "titleEn": "Second Law, Heat Engines & Carnot Cycle",
+      "titleVi": "Định luật II NĐLH, động cơ nhiệt và chu trình Carnot",
+      "promptEn": "State the Kelvin–Planck and Clausius statements of the Second Law, engine efficiency, and the Carnot efficiency.",
+      "promptVi": "Phát biểu định luật II theo Kelvin–Planck và Clausius, hiệu suất động cơ nhiệt và chu trình Carnot.",
+      "answerEn": "Kelvin–Planck: No cyclic engine can convert heat completely into work without rejecting heat to a colder reservoir. Clausius: Heat cannot flow spontaneously from a colder body to a hotter body without external work. Engine efficiency: $e = W/Q_H = 1 - |Q_C|/Q_H$. For a reversible Carnot cycle (2 isothermal + 2 adiabatic steps): $e_{\\text{Carnot}} = 1 - T_C/T_H$ (maximum possible efficiency between $T_H$ and $T_C$).",
+      "answerVi": "Kelvin–Planck: Không thể chế tạo động cơ hoạt động tuần hoàn biến đổi hoàn toàn nhiệt thành công mà không tỏa nhiệt cho nguồn lạnh. Clausius: Nhiệt không thể tự truyền từ vật lạnh sang vật nóng hơn. Hiệu suất động cơ: $e = W/Q_H = 1 - |Q_C|/Q_H$. Chu trình Carnot thuận nghịch (2 đẳng nhiệt + 2 đoạn nhiệt): $e_{\\text{Carnot}} = 1 - T_C/T_H$ (hiệu suất cực đại).",
+      "keyFormulas": ["$e = 1 - \\frac{|Q_C|}{Q_H}$", "$e_{\\text{Carnot}} = 1 - \\frac{T_C}{T_H}$"]
+    },
+    {
+      "id": "ct-19",
+      "number": 19,
+      "part": "th",
+      "chapterIds": ["ch20"],
+      "titleEn": "Entropy and the Second Law",
+      "titleVi": "Entropy và ý nghĩa của Định luật II NĐLH",
+      "promptEn": "Define entropy change $\\Delta S = \\int dQ_{\\text{rev}}/T$ and state the Second Law in terms of entropy.",
+      "promptVi": "Định nghĩa biến thiên entropy $\\Delta S = \\int dQ_{\\text{rev}}/T$ và phát biểu định luật II theo entropy.",
+      "answerEn": "Entropy $S$ is a state function with differential $dS = dQ_{\\text{rev}}/T$ (and statistical meaning $S = k\\ln\\Omega$). For any cyclic process, $\\oint dQ/T \\le 0$ (Clausius inequality). In an isolated system, $\\Delta S \\ge 0$: $\\Delta S = 0$ for reversible processes and $\\Delta S > 0$ for irreversible spontaneous processes (entropy determines the arrow of time).",
+      "answerVi": "Entropy $S$ là hàm trạng thái có vi phân $dS = dQ_{\\text{rev}}/T$ (ý nghĩa thống kê: $S = k\\ln\\Omega$). Với mọi hệ cô lập: $\\Delta S \\ge 0$ (dấu \"=\" cho quá trình thuận nghịch, dấu \">\" cho quá trình không thuận nghịch tự diễn biến). Entropy xác định chiều diễn biến tự nhiên của các quá trình nhiệt.",
+      "keyFormulas": ["$dS = \\frac{dQ_{\\text{rev}}}{T}$", "$\\Delta S_{\\text{isolated}} \\ge 0$"]
+    },
+    {
+      "id": "ct-20",
+      "number": 20,
+      "part": "th",
+      "chapterIds": ["ch20"],
+      "titleEn": "Real Gas & Van der Waals Equation",
+      "titleVi": "Khí thực và Phương trình Van der Waals",
+      "promptEn": "Contrast real gases with ideal gases, write the Van der Waals equation, and explain the critical point $(p_C, T_C)$.",
+      "promptVi": "Phân biệt khí thực với khí lý tưởng, viết phương trình Van der Waals và giải thích điểm tới hạn $(p_C, T_C)$.",
+      "answerEn": "Real gases deviate from ideal behavior at high pressure and low temperature because molecules have finite volume ($b$) and intermolecular attraction ($a$). Van der Waals equation: $\\left(p + \\frac{an^2}{V^2}\\right)(V - nb) = nRT$. Above the critical temperature $T_C$, a gas cannot be liquefied by pressure alone regardless of how high $p$ is; at the critical point $(p_C, V_C, T_C)$ liquid and vapor densities become identical.",
+      "answerVi": "Khí thực sai khác khí lý tưởng ở áp suất cao, nhiệt độ thấp do thể tích riêng phân tử ($b$) và lực hút giữa các phân tử ($a$). Phương trình Van der Waals: $\\left(p + \\frac{an^2}{V^2}\\right)(V - nb) = nRT$. Trên nhiệt độ tới hạn $T_C$, không thể hóa lỏng khí dù nén áp suất cao đến đâu; tại điểm tới hạn $(p_C, V_C, T_C)$ pha lỏng và pha khí trở nên đồng nhất.",
+      "keyFormulas": ["$\\left(p + \\frac{an^2}{V^2}\\right)(V - nb) = nRT$"]
+    }
+  ]
+}

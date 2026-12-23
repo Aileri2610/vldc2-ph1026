@@ -182,7 +182,7 @@
       const opts = (ex.options || [])
         .map(
           (opt, idx) => {
-            const letter = ['A', 'B', 'C', 'D'][idx] || String(idx + 1);
+            const letter = ['A', 'B', 'C', 'D', 'E'][idx] || String(idx + 1);
             return `
               <button type="button" class="mcq-option" data-mcq-id="${escapeHtml(ex.id)}" data-choice="${letter}" data-correct="${escapeHtml(ex.correctOption || '')}">
                 <span class="mcq-key">${letter}.</span>
@@ -224,7 +224,7 @@
 
     const mcqSectionHtml = mcqList.length
       ? `<div class="exercise-list" id="chapterMcqList">${mcqList.map(renderMcqCard).join('')}</div>`
-      : `<div class="viz-note-box"><strong>Chưa có câu hỏi trắc nghiệm cho Chương ${escapeHtml(chapter.number)}.</strong> Khi bạn gửi bộ đề trắc nghiệm, các câu hỏi của chương này sẽ được nạp vào <code>data/exercises/${escapeHtml(chapter.id)}.json</code> (với <code>"type": "mcq"</code>) và tự động hiển thị tại đây để làm bài tương tác A/B/C/D.</div>`;
+      : `<div class="viz-note-box"><strong>Chưa có câu hỏi trắc nghiệm cho Chương ${escapeHtml(chapter.number)}.</strong> Khi bạn gửi bộ đề trắc nghiệm, các câu hỏi của chương này sẽ được nạp vào <code>data/exercises/${escapeHtml(chapter.id)}.json</code> (với <code>"type": "mcq"</code>) và tự động hiển thị tại đây để làm bài tương tác A/B/C/D/E.</div>`;
 
     return `
       ${global.VLDC2Nav.renderLearningPath(meta, chMeta)}
@@ -411,7 +411,7 @@
       const opts = (ex.options || [])
         .map(
           (opt, idx) => {
-            const letter = ['A', 'B', 'C', 'D'][idx] || String(idx + 1);
+            const letter = ['A', 'B', 'C', 'D', 'E'][idx] || String(idx + 1);
             return `
               <button type="button" class="mcq-option" data-mcq-id="${escapeHtml(ex.id)}" data-choice="${letter}" data-correct="${escapeHtml(ex.correctOption || '')}">
                 <span class="mcq-key">${letter}.</span>
@@ -453,7 +453,7 @@
 
     const mcqSectionHtml = mcqList.length
       ? `<div class="exercise-list" id="chapterMcqList">${mcqList.map(renderMcqCard).join('')}</div>`
-      : `<div class="viz-note-box"><strong>Chưa có câu hỏi trắc nghiệm cho Chương ${escapeHtml(chapter.number)}.</strong> Khi bạn gửi bộ đề trắc nghiệm, các câu hỏi của chương này sẽ được nạp vào <code>data/exercises/${escapeHtml(chapter.id)}.json</code> (với <code>"type": "mcq"</code>) và tự động hiển thị tại đây để làm bài tương tác A/B/C/D.</div>`;
+      : `<div class="viz-note-box"><strong>Chưa có câu hỏi trắc nghiệm cho Chương ${escapeHtml(chapter.number)}.</strong> Khi bạn gửi bộ đề trắc nghiệm, các câu hỏi của chương này sẽ được nạp vào <code>data/exercises/${escapeHtml(chapter.id)}.json</code> (với <code>"type": "mcq"</code>) và tự động hiển thị tại đây để làm bài tương tác A/B/C/D/E.</div>`;
 
     return `
       ${global.VLDC2Nav.renderLearningPath(meta, chMeta)}
@@ -546,7 +546,7 @@
         <div class="exercise-subsection" id="sec-mcq">
           <div class="exercise-subsection-head">
             <h3>5.1. Đề trắc nghiệm (${mcqList.length} câu)</h3>
-            <span class="badge badge-accent">Chọn A / B / C / D</span>
+            <span class="badge badge-accent">Chọn A / B / C / D / E</span>
           </div>
           ${mcqSectionHtml}
         </div>

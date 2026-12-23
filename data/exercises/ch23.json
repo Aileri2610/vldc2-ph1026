@@ -379,6 +379,134 @@
         "<strong>Liên hệ toán học:</strong> Vectơ cường độ điện trường liên hệ với điện thế qua toán tử gradient: $\\vec{E} = -\\nabla V$ (tức $E_n = -\\frac{\\partial V}{\\partial n}$ theo phương pháp tuyến và $E_t = -\\frac{\\partial V}{\\partial s} = 0$ dọc theo mặt đẳng thế).",
         "<strong>Ba đặc điểm tại lân cận mặt đẳng thế:</strong> (1) Đường sức điện luôn <strong>vuông góc</strong> với mặt đẳng thế (vì $E_t = 0$); (2) Chiều của $\\vec{E}$ luôn hướng <strong>từ mặt đẳng thế cao sang mặt đẳng thế thấp</strong> (do dấu trừ trong $\\vec{E} = -\\nabla V$); (3) Với cùng một độ chênh $\\Delta V$, độ lớn $E \\approx |\\Delta V / \\Delta n|$ nên nơi nào các mặt đẳng thế xếp càng sít nhau thì cường độ điện trường $E$ càng mạnh."
       ]
+    },
+    {
+      "id": "mcq-11195",
+      "code": "MCQ Q7",
+      "type": "mcq",
+      "source": "Đề thi & đề cương PH1026 (HUST - Studeersnel)",
+      "difficulty": "trung-binh",
+      "tags": [
+        "dien-the",
+        "cong-luc-dien"
+      ],
+      "title": "Độ biến thiên thế năng tĩnh điện của hai điện tích điểm",
+      "statementVi": "Một điện tích $q_1 = 5{,}5 \\times 10^{-8}\\,\\text{C}$ được giữ cố định tại gốc tọa độ. Một điện tích thứ hai $q_2 = -2{,}3 \\times 10^{-8}\\,\\text{C}$ được di chuyển từ điểm có $x = 3{,}5\\,\\text{cm}$ (trên trục $Ox$) đến điểm có $y = 4{,}3\\,\\text{cm}$ (trên trục $Oy$). Độ biến thiên thế năng tĩnh điện $\\Delta U$ của hệ là:",
+      "statementEn": "A charge of 5.5x10^-8 C is fixed at the origin. A second charge of -2.3x10^-8 C is moved from x = 3.5 cm to y = 4.3 cm. The change in potential energy ΔU is:",
+      "options": [
+        "$3{,}1 \\times 10^{-3}\\,\\text{J}$",
+        "$-3{,}1 \\times 10^{-3}\\,\\text{J}$",
+        "$6{,}0 \\times 10^{-5}\\,\\text{J}$",
+        "$-6{,}0 \\times 10^{-5}\\,\\text{J}$",
+        "$0$"
+      ],
+      "correctOption": "C",
+      "answer": "$6{,}0 \\times 10^{-5}\\,\\text{J}$",
+      "verified": true,
+      "relatedConcepts": [
+        "ch23#electric-potential"
+      ],
+      "steps": [
+        "Thế năng tĩnh điện giữa hai điện tích điểm: $U = k_e \\frac{q_1 q_2}{r}$, với $k_e = 8{,}988 \\times 10^9\\,\\text{N}\\cdot\\text{m}^2/\\text{C}^2$.",
+        "Khoảng cách ban đầu $r_i = 0{,}035\\,\\text{m}$ và khoảng cách sau $r_f = 0{,}043\\,\\text{m}$.",
+        "Độ biến thiên thế năng: $\\Delta U = k_e q_1 q_2 \\left(\\frac{1}{r_f} - \\frac{1}{r_i}\\right) = (8{,}988 \\times 10^9)(5{,}5 \\times 10^{-8})(-2{,}3 \\times 10^{-8})\\left(\\frac{1}{0{,}043} - \\frac{1}{0{,}035}\\right)$.",
+        "Tính số: $\\Delta U \\approx (-1{,}137 \\times 10^{-5})(-5{,}316) \\approx +6{,}04 \\times 10^{-5}\\,\\text{J} \\approx 6{,}0 \\times 10^{-5}\\,\\text{J}$. Chọn <strong>C</strong>."
+      ]
+    },
+    {
+      "id": "mcq-11196",
+      "code": "MCQ Q8",
+      "type": "mcq",
+      "source": "Đề thi & đề cương PH1026 (HUST - Studeersnel)",
+      "difficulty": "co-ban",
+      "tags": [
+        "dien-the",
+        "cong-luc-dien"
+      ],
+      "title": "Động năng của ion oxy tăng tốc giữa hai bản phẳng song song",
+      "statementVi": "Hai bản phẳng kim loại lớn song song đặt cách nhau một khoảng $d$ có hiệu điện thế giữa hai bản là $V$. Một ion oxy mang điện tích $2e$ bắt đầu từ trạng thái nghỉ tại một bản và được tăng tốc sang bản kia. Động năng cuối cùng của ion khi tới bản đối diện là:",
+      "statementEn": "Two large parallel plates separated by distance d have potential difference V. An oxygen ion of charge 2e starts from rest at one plate and accelerates to the other. Its final kinetic energy is:",
+      "options": [
+        "$eV/2$",
+        "$eV/d$",
+        "$eVd$",
+        "$Vd/e$",
+        "$2eV$"
+      ],
+      "correctOption": "E",
+      "answer": "$2eV$",
+      "verified": true,
+      "relatedConcepts": [
+        "ch23#electric-potential"
+      ],
+      "steps": [
+        "Theo định lý động năng và bảo toàn năng lượng, công của lực điện chuyển hoàn toàn thành động năng: $K = q V$.",
+        "Với điện tích ion $q = 2e$, ta có $K = 2eV$ (không phụ thuộc khoảng cách $d$ khi đã biết $V$). Chọn <strong>E</strong>."
+      ]
+    },
+    {
+      "id": "mcq-11203",
+      "code": "MCQ Q15",
+      "type": "mcq",
+      "source": "Đề thi & đề cương PH1026 (HUST - Studeersnel)",
+      "difficulty": "co-ban",
+      "tags": [
+        "cong-luc-dien",
+        "dien-the"
+      ],
+      "title": "Công của điện trường khi electron chuyển động vuông góc với E",
+      "statementVi": "Một electron ($q = -1{,}6 \\times 10^{-19}\\,\\text{C}$) chuyển động một quãng đường $15\\,\\text{cm}$ theo phương vuông góc với một điện trường đều $E = 3{,}0\\,\\text{N/C}$. Công do điện trường thực hiện lên electron là:",
+      "statementEn": "An electron (q = -1.6x10^-19 C) moves 15 cm perpendicular to a uniform electric field E = 3.0 N/C. The work done by the electric field is:",
+      "options": [
+        "$4{,}8 \\times 10^{-20}\\,\\text{J}$",
+        "$-4{,}8 \\times 10^{-20}\\,\\text{J}$",
+        "$1{,}6 \\times 10^{-20}\\,\\text{J}$",
+        "$0\\,\\text{J}$",
+        "không có đáp án nào ở trên"
+      ],
+      "correctOption": "D",
+      "answer": "$0\\,\\text{J}$",
+      "verified": true,
+      "relatedConcepts": [
+        "ch23#electric-potential"
+      ],
+      "steps": [
+        "Công của lực điện: $W = \\vec{F} \\cdot \\vec{d} = q E d \\cos\\theta$.",
+        "Vì electron dịch chuyển vuông góc với $\\vec{E}$ ($\theta = 90^\\circ$, đi trên mặt đẳng thế), nên $\\cos 90^\\circ = 0 \\Rightarrow W = 0\\,\\text{J}$. Chọn <strong>D</strong>."
+      ]
+    },
+    {
+      "id": "mcq-11207",
+      "code": "MCQ Q19",
+      "type": "mcq",
+      "source": "Đề thi & đề cương PH1026 (HUST - Studeersnel)",
+      "difficulty": "co-ban",
+      "tags": [
+        "dien-the",
+        "nguyen-ly-chong-chat"
+      ],
+      "title": "Nguyên lý chồng chất điện thế tại trung điểm cạnh huyền",
+      "statementVi": "Ba điện tích $q_a, q_b, q_c$ đặt tại ba đỉnh của một tam giác vuông. Điện thế tổng hợp tại trung điểm cạnh huyền là $20\\,\\text{V}$. Nếu bỏ đi $q_a$ thì điện thế còn $15\\,\\text{V}$; nếu thay vào đó bỏ đi $q_b$ thì điện thế còn $12\\,\\text{V}$. Điện thế tại điểm đó sẽ là bao nhiêu nếu chỉ bỏ đi $q_c$?",
+      "statementEn": "Charges qa, qb, qc are at the corners of a right triangle; the electric potential at the midpoint of the hypotenuse is 20 V. Removing qa leaves 15 V; instead removing qb leaves 12 V. What is the potential if only qc is removed?",
+      "options": [
+        "$8\\,\\text{V}$",
+        "$5\\,\\text{V}$",
+        "$7\\,\\text{V}$",
+        "$13\\,\\text{V}$",
+        "$18\\,\\text{V}$"
+      ],
+      "correctOption": "D",
+      "answer": "$13\\,\\text{V}$",
+      "verified": true,
+      "relatedConcepts": [
+        "ch23#electric-potential"
+      ],
+      "steps": [
+        "Theo nguyên lý chồng chất điện thế: $V_a + V_b + V_c = 20\\,\\text{V}$.",
+        "Khi bỏ $q_a$: $V_b + V_c = 15\\,\\text{V} \\Rightarrow V_a = 20 - 15 = 5\\,\\text{V}$.",
+        "Khi bỏ $q_b$: $V_a + V_c = 12\\,\\text{V} \\Rightarrow V_b = 20 - 12 = 8\\,\\text{V}$.",
+        "Do đó, khi chỉ bỏ $q_c$: $V_a + V_b = 5 + 8 = 13\\,\\text{V}$. Chọn <strong>D</strong>."
+      ]
     }
   ]
 }

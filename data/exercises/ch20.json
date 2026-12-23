@@ -270,6 +270,36 @@
           "caption": "Đồ thị $p\\text{–}V$ chu trình Diesel gồm nén đoạn nhiệt ($a \\to b$), cháy đẳng áp ($b \\to c$), giãn đoạn nhiệt ($c \\to d$) và làm lạnh đẳng tích ($d \\to a$)."
         }
       ]
+    },
+    {
+      "id": "mcq-11214",
+      "code": "MCQ Q26",
+      "type": "mcq",
+      "source": "Đề thi & đề cương PH1026 (HUST - Studeersnel)",
+      "difficulty": "co-ban",
+      "tags": [
+        "nguyen-ly-2-ndlh"
+      ],
+      "title": "Nhiệt lượng thải ra môi trường của máy lạnh có COP = 4,0",
+      "statementVi": "Một máy lạnh có hệ số hiệu năng $K = \\text{COP} = 4{,}0$ lấy đi một nhiệt lượng $Q_C = 2{,}4 \\times 10^4\\,\\text{J}$ từ buồng lạnh bên trong. Nhiệt lượng $Q_H$ thải ra ngoài môi trường là:",
+      "statementEn": "A refrigerator with COP K = 4.0 removes Qc = 2.4x10^4 J from inside. How much energy Qh is sent to the environment?",
+      "options": [
+        "$9{,}6 \\times 10^4\\,\\text{J}$",
+        "$3{,}0 \\times 10^4\\,\\text{J}$",
+        "$1{,}8 \\times 10^4\\,\\text{J}$",
+        "$0{,}60 \\times 10^4\\,\\text{J}$",
+        "$7{,}2 \\times 10^3\\,\\text{J}$"
+      ],
+      "correctOption": "B",
+      "answer": "$3{,}0 \\times 10^4\\,\\text{J}$",
+      "verified": true,
+      "relatedConcepts": [
+        "ch20#refrigerators"
+      ],
+      "steps": [
+        "Từ định nghĩa hệ số hiệu năng của máy lạnh: $K = \\frac{Q_C}{W} \\Rightarrow W = \\frac{Q_C}{K} = \\frac{2{,}4 \\times 10^4}{4{,}0} = 0{,}60 \\times 10^4\\,\\text{J}$.",
+        "Theo bảo toàn năng lượng: $Q_H = Q_C + W = 2{,}4 \\times 10^4 + 0{,}60 \\times 10^4 = 3{,}0 \\times 10^4\\,\\text{J}$. Chọn <strong>B</strong>."
+      ]
     }
   ]
 }

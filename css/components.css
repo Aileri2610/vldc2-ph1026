@@ -1260,3 +1260,318 @@
   background: var(--warning-soft);
   border-color: color-mix(in srgb, var(--warning) 35%, transparent);
 }
+
+/* ==========================================================================
+   Theory Hub (theory.html) — Bilingual EN/VI, Memorization Mode, Progress
+   ========================================================================== */
+.theory-progress-wrap {
+  margin-top: 1.2rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.theory-progress-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.45rem;
+  font-size: 0.86rem;
+  color: var(--text-secondary);
+  margin-bottom: 0.45rem;
+}
+
+.theory-progress-sub {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.theory-toolbar {
+  margin-top: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.theory-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.theory-controls-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.65rem;
+}
+
+.theory-filter-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.theory-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+  margin-top: 1.25rem;
+}
+
+.theory-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: 1.25rem;
+  box-shadow: var(--shadow-sm);
+  scroll-margin-top: calc(var(--topbar-height) + 18px);
+  transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.theory-card.is-mastered {
+  border-color: color-mix(in srgb, var(--success) 50%, var(--border-subtle));
+  background: color-mix(in srgb, var(--success-soft) 24%, var(--bg-surface));
+}
+
+.theory-card.is-highlighted {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-soft-strong), var(--shadow-md);
+}
+
+.theory-card-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem;
+  margin-bottom: 0.65rem;
+}
+
+.theory-card-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.theory-card-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.theory-num {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--accent);
+  background: var(--accent-soft);
+  padding: 0.2rem 0.55rem;
+  border-radius: 6px;
+}
+
+.theory-ch-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.16rem 0.52rem;
+  border-radius: var(--radius-pill);
+  font-size: 0.74rem;
+  font-weight: 600;
+  background: var(--bg-subtle);
+  color: var(--text-secondary);
+  border: 1px solid var(--border-subtle);
+}
+
+.theory-ch-pill:hover {
+  background: var(--accent-soft);
+  color: var(--accent);
+  border-color: var(--accent-border);
+}
+
+.theory-title {
+  margin: 0 0 0.85rem;
+  font-size: 1.12rem;
+  line-height: 1.4;
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.theory-title .theory-lang-en {
+  font-size: 0.92rem;
+  font-weight: 500;
+  color: var(--text-muted);
+}
+
+.theory-subq {
+  margin-top: 0.95rem;
+  padding-top: 0.95rem;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.theory-subq-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-bottom: 0.65rem;
+}
+
+.theory-bilingual {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+
+.theory-bilingual.is-prompt .theory-lang {
+  background: var(--bg-subtle);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  padding: 0.75rem 0.85rem;
+  font-size: 0.9rem;
+}
+
+.theory-bilingual.is-answer .theory-lang {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-left: 3px solid var(--accent);
+  border-radius: var(--radius-sm);
+  padding: 0.8rem 0.9rem;
+  font-size: 0.9rem;
+  line-height: 1.6;
+  color: var(--text-secondary);
+}
+
+.theory-lang {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  min-width: 0;
+  overflow-x: auto;
+}
+
+.theory-lang-tag {
+  display: inline-flex;
+  align-self: flex-start;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  padding: 0.1rem 0.4rem;
+  border-radius: 4px;
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+.theory-lang-body p {
+  margin: 0 0 0.5rem;
+}
+
+.theory-lang-body p:last-child {
+  margin-bottom: 0;
+}
+
+.theory-answer-panel {
+  margin-top: 0.65rem;
+  padding: 0.85rem;
+  border-radius: var(--radius-md);
+  background: var(--bg-subtle);
+  border: 1px solid var(--border-subtle);
+}
+
+.theory-answer-panel[hidden] {
+  display: none;
+}
+
+.theory-formulas {
+  margin-top: 0.75rem;
+  padding-top: 0.65rem;
+  border-top: 1px dashed var(--border-strong);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.theory-formulas-label {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--text-muted);
+}
+
+.theory-formula-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.theory-formula-chip {
+  padding: 0.25rem 0.6rem;
+  border-radius: var(--radius-sm);
+  background: var(--bg-surface);
+  border: 1px solid var(--accent-border);
+  font-size: 0.88rem;
+}
+
+.theory-tips {
+  margin-top: 0.95rem;
+  padding: 0.8rem 0.95rem;
+  border-radius: var(--radius-md);
+  background: var(--warning-soft);
+  border: 1px solid color-mix(in srgb, var(--warning) 35%, transparent);
+  font-size: 0.88rem;
+  color: var(--text-primary);
+}
+
+.theory-tips-title {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 0.84rem;
+  color: var(--warning);
+  margin-bottom: 0.35rem;
+}
+
+.theory-tips ul {
+  margin: 0;
+  padding-left: 1.15rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+/* Language mode visibility rules */
+[data-lang-mode="en"] .theory-lang-vi {
+  display: none !important;
+}
+
+[data-lang-mode="vi"] .theory-lang-en {
+  display: none !important;
+}
+
+[data-lang-mode="en"] .theory-bilingual,
+[data-lang-mode="vi"] .theory-bilingual {
+  grid-template-columns: 1fr;
+}
+
+@media (max-width: 820px) {
+  .theory-bilingual {
+    grid-template-columns: 1fr;
+  }
+
+  .theory-card {
+    padding: 1rem;
+  }
+
+  .theory-tabs .btn {
+    width: 100%;
+    justify-content: flex-start;
+  }
+
+  .theory-controls-row {
+    align-items: flex-start;
+  }
+}

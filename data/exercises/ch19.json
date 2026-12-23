@@ -271,6 +271,68 @@
         "<strong>(b) Thay số có đơn vị & so sánh với khí lý tưởng:</strong> Tính các hằng số trung gian: $nRT = (1{,}80)(8{,}314)(300) = 4489{,}6\\,\\text{J}$; $nb = (1{,}80)(6{,}38 \\times 10^{-5}) = 1{,}148 \\times 10^{-4}\\,\\text{m}^3$; $an^2 = (0{,}554)(1{,}80)^2 = 1{,}795\\,\\text{J}\\cdot\\text{m}^3$.<br>• <em>(i) Theo Van der Waals:</em> $W_{\\text{VdW}} = 4489{,}6 \\ln\\left(\\frac{4{,}00 - 0{,}1148}{2{,}00 - 0{,}1148}\\right) + 1{,}795\\left(\\frac{1}{4{,}00 \\times 10^{-3}} - \\frac{1}{2{,}00 \\times 10^{-3}}\\right) = 4489{,}6 \\ln(2{,}0609) - 1{,}795(250) = 3246{,}8 - 448{,}7 \\approx 2798\\,\\text{J}$.<br>• <em>(ii) Theo khí lý tưởng ($a = 0, b = 0$):</em> $W_{\\text{lý tưởng}} = nRT\\ln(V_2/V_1) = 4489{,}6 \\ln 2 \\approx 3112\\,\\text{J}$.",
         "<strong>(c) Giải thích sự chênh lệch:</strong> $W_{\\text{lý tưởng}}$ lớn hơn $W_{\\text{VdW}}$ một lượng $314\\,\\text{J}$ ($\\approx 10\\%$). Tuy thể tích riêng phân tử $nb$ làm tăng nhẹ số hạng đầu (từ $3112\\,\\text{J}$ lên $3247\\,\\text{J}$), nhưng lực hút liên phân tử (hằng số $a$) kéo các phân tử lại gần nhau, làm giảm áp suất thực lên thành bình và tiêu tốn $449\\,\\text{J}$ công thắng lực hút khi giãn nở, nên tổng công sinh ra nhỏ hơn đáng kể."
       ]
+    },
+    {
+      "id": "mcq-11209",
+      "code": "MCQ Q21",
+      "type": "mcq",
+      "source": "Đề thi & đề cương PH1026 (HUST - Studeersnel)",
+      "difficulty": "co-ban",
+      "tags": [
+        "nguyen-ly-1-ndlh",
+        "dang-qua-trinh"
+      ],
+      "title": "Nội năng của khí đơn nguyên tử khi giãn nở đẳng áp tăng gấp đôi thể tích",
+      "statementVi": "Một lượng khí lý tưởng đơn nguyên tử giãn nở đẳng áp từ thể tích $V$ lên $2V$. Nếu nội năng ban đầu của khí là $U_0$, thì nội năng sau khi giãn nở là:",
+      "statementEn": "A monatomic ideal gas expands to 2V at constant pressure. If its initial internal energy is U0, after expansion its internal energy is:",
+      "options": [
+        "$U_0$",
+        "$2U_0$",
+        "$0{,}5U_0$",
+        "$4U_0$"
+      ],
+      "correctOption": "B",
+      "answer": "$2U_0$",
+      "verified": true,
+      "relatedConcepts": [
+        "ch19#internal-energy"
+      ],
+      "steps": [
+        "Quá trình đẳng áp ($P = \\text{const}$): từ phương trình trạng thái $PV = nRT$, khi $V \\to 2V$ thì $T \\to 2T$.",
+        "Nội năng khí lý tưởng đơn nguyên tử tỷ lệ thuận với nhiệt độ tuyệt đối ($U = \\frac{3}{2} n R T$), do đó $U' = 2U_0$. Chọn <strong>B</strong>."
+      ]
+    },
+    {
+      "id": "mcq-11211",
+      "code": "MCQ Q23",
+      "type": "mcq",
+      "source": "Đề thi & đề cương PH1026 (HUST - Studeersnel)",
+      "difficulty": "trung-binh",
+      "tags": [
+        "nguyen-ly-1-ndlh",
+        "dang-qua-trinh"
+      ],
+      "title": "Nhiệt lượng truyền vào khí trong quá trình đẳng tích của chu trình",
+      "statementVi": "Một lượng khí lý tưởng đơn nguyên tử ban đầu ở $(P_0, V_0, T_0)$ được đun nóng tới trạng thái A (đẳng tích tới nhiệt độ $2T_0$), sau đó giãn nở tới trạng thái B cũng ở nhiệt độ $2T_0$ của A, rồi đưa về trạng thái ban đầu. Với độ biến thiên nội năng $\\Delta U = \\frac{3}{2} P_0 V_0$ từ $T_0$ đến A, nhiệt lượng khí nhận vào trong quá trình từ $T_0$ đến A là:",
+      "statementEn": "An ideal gas at (P0, V0, T0) is heated to point A (isochoric to 2T0), allowed to expand to point B also at 2T0, and returned to its original condition. Given ΔU = 3P0V0/2 from T0 to A, how much heat enters the gas from T0 to A?",
+      "options": [
+        "$0$",
+        "$P_0 V_0 / 2$",
+        "$3 P_0 V_0 / 2$",
+        "$5 P_0 V_0 / 2$",
+        "$7 P_0 V_0 / 2$"
+      ],
+      "correctOption": "C",
+      "answer": "$3 P_0 V_0 / 2$",
+      "verified": true,
+      "relatedConcepts": [
+        "ch19#first-law"
+      ],
+      "steps": [
+        "Theo nguyên lý I nhiệt động lực học: $Q = \\Delta U + W$.",
+        "Trong đề gốc của ngân hàng Halliday/Resnick, nhánh từ trạng thái ban đầu $(P_0, V_0, T_0)$ lên A trên đồ thị $P$–$V$ (bị lược hình trong PDF) là quá trình <strong>đẳng tích</strong> ($V = V_0 = \\text{const}$), nên công $W = 0$.",
+        "Do đó toàn bộ nhiệt lượng truyền vào chuyển thành nội năng: $Q = \\Delta U = \\frac{3}{2} P_0 V_0$. Chọn <strong>C</strong>."
+      ]
     }
   ]
 }

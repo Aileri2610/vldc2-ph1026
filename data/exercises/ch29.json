@@ -401,6 +401,97 @@
         "<strong>Bước 2 — Điều kiện cân bằng lơ lửng trong thí nghiệm:</strong> Nhà vật lý Andre Geim (1997) đặt một chú ếch sống nhỏ vào lòng ống nam châm điện Bitter siêu mạnh tại Hà Lan ($B \\approx 16\\,\\text{T}$, gradient từ trường dọc trục đứng rất lớn). Lực đẩy nghịch từ hướng lên trên $F_{\\text{nghịch từ}} \\propto |\\chi_m| B \\left|\\frac{dB}{dz}\\right|$ tác dụng đồng đều lên từng phân tử nước trong cơ thể chú ếch và cân bằng đúng với trọng lực $mg$, giúp chú ếch bay lơ lửng êm ái giữa không trung mà không hề bị thương.",
         "<strong>Bước 3 — Ý nghĩa khoa học:</strong> Thí nghiệm minh họa sinh động tính nghịch từ phổ quát của vật chất hữu cơ và mang lại cho Andre Geim giải Ig Nobel Vật lý năm 2000 (trước khi ông đoạt giải Nobel Vật lý năm 2010 nhờ phát minh graphene)."
       ]
+    },
+    {
+      "id": "mcq-11215",
+      "code": "MCQ Q27",
+      "type": "mcq",
+      "source": "Đề thi & đề cương PH1026 (HUST - Studeersnel)",
+      "difficulty": "co-ban",
+      "tags": [
+        "cam-ung-dien-tu"
+      ],
+      "title": "Thay đổi từ trường để giữ nguyên từ thông khi giảm diện tích",
+      "statementVi": "Nếu diện tích của một cuộn dây phẳng giảm xuống còn $75\\%$ diện tích ban đầu, trong khi phương mặt phẳng cuộn dây và từ thông $\\Phi_B$ qua nó không đổi, thì độ lớn cảm ứng từ $B$ phải:",
+      "statementEn": "If the area of a coil reduces to 75% of its original value while the orientation and magnetic flux ΦB remain the same, the magnetic field must:",
+      "options": [
+        "tăng thêm $25\\%$",
+        "tăng thêm $33\\%$",
+        "tăng thêm $125\\%$",
+        "giảm đi $25\\%$",
+        "giữ nguyên không đổi"
+      ],
+      "correctOption": "B",
+      "answer": "tăng thêm $33\\%$",
+      "verified": true,
+      "relatedConcepts": [
+        "ch29#faradays-law"
+      ],
+      "steps": [
+        "Từ $\\Phi_B = B A \\cos\\theta = \\text{const}$, ta có $B' A' = B A$ với $A' = 0{,}75 A$.",
+        "Suy ra $B' = \\frac{B}{0{,}75} = \\frac{4}{3} B \\approx 1{,}333 B$, tức cảm ứng từ phải tăng thêm khoảng $33\\%$. Chọn <strong>B</strong>."
+      ]
+    },
+    {
+      "id": "mcq-11219",
+      "code": "MCQ Q31",
+      "type": "mcq",
+      "source": "Đề thi & đề cương PH1026 (HUST - Studeersnel)",
+      "difficulty": "trung-binh",
+      "tags": [
+        "cam-ung-dien-tu",
+        "dien-truong-xoay"
+      ],
+      "title": "Hệ quả tất yếu của định luật Faraday khi từ thông biến thiên",
+      "statementVi": "Nếu từ thông qua một vùng không gian biến thiên theo thời gian, thì điều nào sau đây <strong>bắt buộc phải đúng</strong>?",
+      "statementEn": "If the magnetic flux through a region changes with time:",
+      "options": [
+        "năng lượng bị tiêu tán dưới dạng nhiệt",
+        "một điện trường phải tồn tại tại mọi điểm trên biên của vùng đó",
+        "phải có dòng điện chạy quanh biên",
+        "một suất điện động (emf) phải tồn tại quanh đường biên của vùng đó",
+        "vùng không gian đó bị từ hóa"
+      ],
+      "correctOption": "D",
+      "answer": "một suất điện động (emf) phải tồn tại quanh đường biên của vùng đó.",
+      "verified": true,
+      "relatedConcepts": [
+        "ch29#faradays-law"
+      ],
+      "steps": [
+        "Theo định luật Faraday: $\\mathcal{E} = \\oint \\vec{E} \\cdot d\\vec{l} = -\\frac{d\\Phi_B}{dt} \\neq 0$.",
+        "Điều tất yếu là phải có <strong>suất điện động cảm ứng</strong> $\\mathcal{E}$ quanh đường biên kín của vùng. Dòng điện chỉ chạy nếu biên là mạch dẫn kín, và điện trường xoáy tại một vài điểm riêng lẻ trên biên vẫn có thể bằng không. Chọn <strong>D</strong>."
+      ]
+    },
+    {
+      "id": "mcq-11220",
+      "code": "MCQ Q32",
+      "type": "mcq",
+      "source": "Đề thi & đề cương PH1026 (HUST - Studeersnel)",
+      "difficulty": "co-ban",
+      "tags": [
+        "cam-ung-dien-tu"
+      ],
+      "title": "Suất điện động cảm ứng trung bình trong cuộn dây vuông 2500 vòng",
+      "statementVi": "Một cuộn dây hình vuông cạnh $2{,}0\\,\\text{cm}$ gồm $N = 2500$ vòng đặt vuông góc với từ trường. Trong $1{,}0\\,\\text{s}$, cảm ứng từ tăng đều từ $0$ lên $0{,}25\\,\\text{T}$. Suất điện động cảm ứng trung bình xuất hiện trong cuộn dây là:",
+      "statementEn": "A square coil of side 2.0 cm and N = 2500 turns is perpendicular to a magnetic field that increases from 0 to 0.25 T in 1.0 s. The average induced voltage is:",
+      "options": [
+        "$0{,}25\\,\\text{V}$",
+        "$0{,}12\\,\\text{V}$",
+        "$2{,}0\\,\\text{V}$",
+        "$2{,}5\\,\\text{V}$",
+        "$3{,}0\\,\\text{V}$"
+      ],
+      "correctOption": "A",
+      "answer": "$0{,}25\\,\\text{V}$",
+      "verified": true,
+      "relatedConcepts": [
+        "ch29#faradays-law"
+      ],
+      "steps": [
+        "Diện tích một vòng dây: $A = (0{,}020\\,\\text{m})^2 = 4{,}0 \\times 10^{-4}\\,\\text{m}^2$.",
+        "Suất điện động cảm ứng trung bình: $|\\mathcal{E}| = N A \\frac{\\Delta B}{\\Delta t} = 2500 \\times (4{,}0 \\times 10^{-4}) \\times \\frac{0{,}25}{1{,}0} = 0{,}25\\,\\text{V}$. Chọn <strong>A</strong>."
+      ]
     }
   ]
 }

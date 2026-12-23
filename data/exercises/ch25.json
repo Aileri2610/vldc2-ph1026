@@ -349,6 +349,318 @@
         "<strong>Bước 2 — Bản chất lực lạ ở từng loại nguồn:</strong><br/><strong>(a) Pin hóa học:</strong> Lực hóa học (tương tác điện từ vi mô ở cấp độ liên kết nguyên tử trong phản ứng oxy hóa – khử tại các điện cực và dung dịch điện phân) chuyển hóa năng thành điện năng.<br/><strong>(b) Máy phát điện:</strong> Lực từ Lorentz $\\vec{F}_B = q\\vec{v}\\times\\vec{B}$ tác dụng lên các electron tự do trong cuộn dây dẫn chuyển động cắt đường sức từ (kèm lực cơ học ngoài duy trì chuyển động quay).<br/><strong>(c) Tế bào quang điện:</strong> Năng lượng từ các photon ánh sáng hấp thụ làm giải phóng electron (hiệu ứng quang điện ngoài hoặc tách cặp electron–lỗ trống tại chuyển tiếp p–n trong pin mặt trời).",
         "<strong>Bước 3 — Kết luận:</strong> Trong cả ba trường hợp, công của lực lạ trên một đơn vị điện tích dương đi qua nguồn chính là suất điện động $\\mathcal{E} = A_{\\text{lạ}}/q$."
       ]
+    },
+    {
+      "id": "mcq-11191",
+      "code": "MCQ Q3",
+      "type": "mcq",
+      "source": "Đề thi & đề cương PH1026 (HUST - Studeersnel)",
+      "difficulty": "co-ban",
+      "tags": [
+        "dien-tro",
+        "suat-dien-dong"
+      ],
+      "title": "Hiệu điện thế trên nhánh điện trở mắc song song",
+      "statementVi": "Hai điện trở $3\\,\\Omega$ và $1{,}5\\,\\Omega$ được mắc song song với nhau, rồi mắc nối tiếp với một điện trở $4\\,\\Omega$ và nguồn điện có suất điện động $10\\,\\text{V}$ (bỏ qua điện trở trong). Hiệu điện thế giữa hai đầu điện trở $3\\,\\Omega$ là:",
+      "statementEn": "A 3-Ω and a 1.5-Ω resistor are connected in parallel, in series with a 4-Ω resistor and a 10-V emf. The potential difference across the 3-Ω resistor is:",
+      "options": [
+        "$2{,}0\\,\\text{V}$",
+        "$6{,}0\\,\\text{V}$",
+        "$8{,}0\\,\\text{V}$",
+        "$10\\,\\text{V}$",
+        "$12\\,\\text{V}$"
+      ],
+      "correctOption": "A",
+      "answer": "$2{,}0\\,\\text{V}$",
+      "verified": true,
+      "relatedConcepts": [
+        "ch25#ohms-law"
+      ],
+      "steps": [
+        "Điện trở tương đương của cụm song song: $R_p = \\frac{3 \\times 1{,}5}{3 + 1{,}5} = 1{,}0\\,\\Omega$.",
+        "Điện trở toàn mạch: $R_{\\text{tot}} = R_p + 4 = 5{,}0\\,\\Omega$.",
+        "Cường độ dòng điện mạch chính: $I = \\frac{10}{5{,}0} = 2{,}0\\,\\text{A}$.",
+        "Hiệu điện thế hai đầu cụm song song (cũng là hai đầu điện trở $3\\,\\Omega$): $V_p = I R_p = 2{,}0 \\times 1{,}0 = 2{,}0\\,\\text{V}$. Chọn <strong>A</strong>."
+      ]
+    },
+    {
+      "id": "mcq-11192",
+      "code": "MCQ Q4",
+      "type": "mcq",
+      "source": "Đề thi & đề cương PH1026 (HUST - Studeersnel)",
+      "difficulty": "co-ban",
+      "tags": [
+        "cong-suat-dien",
+        "dien-tro"
+      ],
+      "title": "Công suất tiêu thụ của điện trở phi tuyến",
+      "statementVi": "Khi tăng gấp đôi hiệu điện thế đặt vào hai đầu một điện trở phi tuyến thì cường độ dòng điện chạy qua nó tăng gấp ba. Công suất tiêu thụ trên điện trở này:",
+      "statementEn": "When the voltage across a non-ohmic resistor is doubled, the current triples. The power dissipated:",
+      "options": [
+        "không thể xác định được",
+        "giảm còn $2/3$ lần",
+        "tăng gấp $1{,}5$ lần",
+        "tăng gấp $6$ lần",
+        "tăng gấp $4{,}5$ lần"
+      ],
+      "correctOption": "D",
+      "answer": "tăng gấp $6$ lần.",
+      "verified": true,
+      "relatedConcepts": [
+        "ch25#electric-power"
+      ],
+      "steps": [
+        "Công thức công suất điện tổng quát luôn đúng kể cả với phần tử phi tuyến: $P = V I$.",
+        "Khi $V' = 2V$ và $I' = 3I$, ta có $P' = V' I' = (2V)(3I) = 6P$. Chọn <strong>D</strong>."
+      ]
+    },
+    {
+      "id": "mcq-11199",
+      "code": "MCQ Q11",
+      "type": "mcq",
+      "source": "Đề thi & đề cương PH1026 (HUST - Studeersnel)",
+      "difficulty": "co-ban",
+      "tags": [
+        "dien-tro"
+      ],
+      "title": "Tỷ số điện trở giữa dây đặc và ống rỗng cùng vật liệu",
+      "statementVi": "Dây đặc A và ống rỗng B được làm từ cùng một vật liệu và có cùng chiều dài. Dây đặc A có đường kính $1\\,\\text{m}$; ống rỗng B có đường kính trong $1\\,\\text{m}$ và đường kính ngoài $2\\,\\text{m}$. Tỷ số điện trở $R_A/R_B$ là:",
+      "statementEn": "Solid wire A and hollow tube B have the same material and length. Wire A has diameter 1 m; tube B has inside diameter 1 m and outside diameter 2 m. The ratio R_A/R_B is:",
+      "options": [
+        "$1$",
+        "$\\sqrt{2}$",
+        "$2$",
+        "$3$",
+        "$4$"
+      ],
+      "correctOption": "D",
+      "answer": "$3$",
+      "verified": true,
+      "relatedConcepts": [
+        "ch25#resistance-resistivity"
+      ],
+      "steps": [
+        "Vì $R = \\rho \\frac{L}{A}$ với cùng $\\rho$ và $L$, nên $\\frac{R_A}{R_B} = \\frac{A_B}{A_A}$.",
+        "Diện tích tiết diện: $A_A = \\frac{\\pi}{4}(1^2) = \\frac{\\pi}{4}\\,\\text{m}^2$ và $A_B = \\frac{\\pi}{4}(2^2 - 1^2) = \\frac{3\\pi}{4}\\,\\text{m}^2$.",
+        "Suy ra $\\frac{R_A}{R_B} = \\frac{3}{1} = 3$. Chọn <strong>D</strong>."
+      ]
+    },
+    {
+      "id": "mcq-11200",
+      "code": "MCQ Q12",
+      "type": "mcq",
+      "source": "Đề thi & đề cương PH1026 (HUST - Studeersnel)",
+      "difficulty": "co-ban",
+      "tags": [
+        "dong-dien",
+        "cong-suat-dien"
+      ],
+      "title": "Điện lượng chạy qua bóng đèn trong 12 giờ",
+      "statementVi": "Một bóng đèn loại $60\\,\\text{W} - 120\\,\\text{V}$ được bật sáng liên tục từ 2:00 PM đến 2:00 AM (12 giờ). Tổng điện lượng (tính bằng coulomb) đã chạy qua bóng đèn là:",
+      "statementEn": "A 60-W, 120-V lamp is on from 2:00 PM to 2:00 AM (12 hours). How many coulombs of charge pass through it?",
+      "options": [
+        "$150$",
+        "$3600$",
+        "$7200$",
+        "$18000$",
+        "$21600$"
+      ],
+      "correctOption": "E",
+      "answer": "$21600\\,\\text{C}$",
+      "verified": true,
+      "relatedConcepts": [
+        "ch25#electric-current"
+      ],
+      "steps": [
+        "Cường độ dòng điện định mức: $I = \\frac{P}{V} = \\frac{60}{120} = 0{,}5\\,\\text{A}$.",
+        "Thời gian chiếu sáng: $t = 12\\,\\text{h} = 12 \\times 3600 = 43200\\,\\text{s}$.",
+        "Điện lượng: $Q = I t = 0{,}5 \\times 43200 = 21600\\,\\text{C}$. Chọn <strong>E</strong>."
+      ]
+    },
+    {
+      "id": "mcq-11202",
+      "code": "MCQ Q14",
+      "type": "mcq",
+      "source": "Đề thi & đề cương PH1026 (HUST - Studeersnel)",
+      "difficulty": "co-ban",
+      "tags": [
+        "suat-dien-dong",
+        "dien-tro"
+      ],
+      "title": "Hai pin giống nhau mắc song song cấp điện cho điện trở ngoài",
+      "statementVi": "Hai pin giống hệt nhau, mỗi pin có suất điện động $\\mathcal{E} = 18\\,\\text{V}$ và điện trở trong $r = 1\\,\\Omega$, được mắc song song rồi nối vào một điện trở ngoài $R = 4\\,\\Omega$. Cường độ dòng điện chạy qua điện trở $4\\,\\Omega$ là:",
+      "statementEn": "Two identical batteries (emf = 18 V, r = 1 Ω) are connected in parallel across a 4-Ω resistor. The current in the 4-Ω resistor is:",
+      "options": [
+        "$1{,}0\\,\\text{A}$",
+        "$2{,}0\\,\\text{A}$",
+        "$4{,}0\\,\\text{A}$",
+        "$3{,}6\\,\\text{A}$",
+        "$7{,}2\\,\\text{A}$"
+      ],
+      "correctOption": "C",
+      "answer": "$4{,}0\\,\\text{A}$",
+      "verified": true,
+      "relatedConcepts": [
+        "ch25#emf-internal-resistance"
+      ],
+      "steps": [
+        "Với hai nguồn giống nhau mắc song song: $\\mathcal{E}_{\\text{eq}} = \\mathcal{E} = 18\\,\\text{V}$ và $r_{\\text{eq}} = \\frac{r}{2} = 0{,}5\\,\\Omega$.",
+        "Dòng điện qua điện trở ngoài $4\\,\\Omega$: $I = \\frac{\\mathcal{E}_{\\text{eq}}}{R + r_{\\text{eq}}} = \\frac{18}{4 + 0{,}5} = 4{,}0\\,\\text{A}$. Chọn <strong>C</strong>."
+      ]
+    },
+    {
+      "id": "mcq-11204",
+      "code": "MCQ Q16",
+      "type": "mcq",
+      "source": "Đề thi & đề cương PH1026 (HUST - Studeersnel)",
+      "difficulty": "co-ban",
+      "tags": [
+        "cong-suat-dien",
+        "dong-dien"
+      ],
+      "title": "Dòng điện đầu ra của máy phát điện tuabin hơi",
+      "statementVi": "Một tuabin hơi cung cấp công suất cơ học $4500\\,\\text{kW}$ cho một máy phát điện có hiệu suất $95\\%$ phát điện ở hiệu điện thế $3600\\,\\text{V}$. Cường độ dòng điện đầu ra của máy phát là:",
+      "statementEn": "A steam turbine delivers 4500 kW to a generator (95% efficiency) operating at 3600 V. The output current is:",
+      "options": [
+        "$0{,}66 \\times 10^3\\,\\text{A}$",
+        "$1{,}0 \\times 10^3\\,\\text{A}$",
+        "$1{,}2 \\times 10^3\\,\\text{A}$",
+        "$5{,}9 \\times 10^3\\,\\text{A}$",
+        "$6{,}2 \\times 10^3\\,\\text{A}$"
+      ],
+      "correctOption": "C",
+      "answer": "$1{,}2 \\times 10^3\\,\\text{A}$",
+      "verified": true,
+      "relatedConcepts": [
+        "ch25#electric-power"
+      ],
+      "steps": [
+        "Công suất điện đầu ra: $P_{\\text{out}} = 0{,}95 \\times 4500\\,\\text{kW} = 4275\\,\\text{kW} = 4{,}275 \\times 10^6\\,\\text{W}$.",
+        "Cường độ dòng điện: $I = \\frac{P_{\\text{out}}}{V} = \\frac{4{,}275 \\times 10^6}{3600} = 1187{,}5\\,\\text{A} \\approx 1{,}2 \\times 10^3\\,\\text{A}$. Chọn <strong>C</strong>."
+      ]
+    },
+    {
+      "id": "mcq-11205",
+      "code": "MCQ Q17",
+      "type": "mcq",
+      "source": "Đề thi & đề cương PH1026 (HUST - Studeersnel)",
+      "difficulty": "co-ban",
+      "tags": [
+        "suat-dien-dong"
+      ],
+      "title": "Điều kiện để hiệu điện thế hai cực pin lớn hơn suất điện động",
+      "statementVi": "Một ắc quy có suất điện động $\\mathcal{E} = 9\\,\\text{V}$ và điện trở trong $r = 2\\,\\Omega$. Hiệu điện thế giữa hai cực của ắc quy có thể lớn hơn $9\\,\\text{V}$ khi:",
+      "statementEn": "A battery has emf 9 V and internal resistance 2 Ω. The terminal potential difference can exceed 9 V when:",
+      "options": [
+        "nối với điện trở ngoài rất lớn",
+        "nối với điện trở ngoài rất nhỏ",
+        "dòng điện đi ra khỏi cực dương của ắc quy",
+        "dòng điện đi ra khỏi cực âm của ắc quy (đang được nạp điện)",
+        "cường độ dòng điện bằng không"
+      ],
+      "correctOption": "D",
+      "answer": "dòng điện đi ra khỏi cực âm của ắc quy (ắc quy đang được nạp điện).",
+      "verified": true,
+      "relatedConcepts": [
+        "ch25#emf-internal-resistance"
+      ],
+      "steps": [
+        "Khi ắc quy phát điện (dòng đi ra từ cực dương): $V_{ab} = \\mathcal{E} - I r \\lt \\mathcal{E}$.",
+        "Khi ắc quy được nạp điện (dòng đi vào cực dương, tức đi ra khỏi cực âm): $V_{ab} = \\mathcal{E} + I r > \\mathcal{E} = 9\\,\\text{V}$. Chọn <strong>D</strong>."
+      ]
+    },
+    {
+      "id": "mcq-11206",
+      "code": "MCQ Q18",
+      "type": "mcq",
+      "source": "Đề thi & đề cương PH1026 (HUST - Studeersnel)",
+      "difficulty": "co-ban",
+      "tags": [
+        "cong-suat-dien",
+        "dien-tro"
+      ],
+      "title": "Tỷ số công suất tỏa nhiệt của hai điện trở mắc song song",
+      "statementVi": "Hai điện trở có $R_1 = 2R_2$ được mắc song song vào cùng một nguồn điện. Tỷ số công suất tỏa nhiệt $P_1/P_2$ trên hai điện trở là:",
+      "statementEn": "Resistors with R1 = 2R2 are connected in parallel across a battery. The ratio of thermal power P1/P2 is:",
+      "options": [
+        "$1:4$",
+        "$1:2$",
+        "$1:1$",
+        "$2:1$",
+        "$4:1$"
+      ],
+      "correctOption": "B",
+      "answer": "$1:2$",
+      "verified": true,
+      "relatedConcepts": [
+        "ch25#electric-power"
+      ],
+      "steps": [
+        "Khi mắc song song, hai điện trở có cùng hiệu điện thế $V$.",
+        "Từ $P = \\frac{V^2}{R}$, ta có $\\frac{P_1}{P_2} = \\frac{R_2}{R_1} = \\frac{1}{2}$ (hay $1:2$). Chọn <strong>B</strong>."
+      ]
+    },
+    {
+      "id": "mcq-11210",
+      "code": "MCQ Q22",
+      "type": "mcq",
+      "source": "Đề thi & đề cương PH1026 (HUST - Studeersnel)",
+      "difficulty": "co-ban",
+      "tags": [
+        "tu-dien",
+        "ghep-tu"
+      ],
+      "title": "Cấu hình mạch RC có hằng số thời gian lớn nhất",
+      "statementVi": "Cho một điện trở $R$ và hai tụ điện khác nhau $C_1, C_2$. Để mạch RC có hằng số thời gian $\\tau = R C_{\\text{eq}}$ lớn nhất, ta cần mắc:",
+      "statementEn": "Given a resistor R and two different capacitors C1, C2, which RC circuit has the greatest time constant τ = RC?",
+      "options": [
+        "$R$ nối tiếp với cụm ($C_1$ nối tiếp $C_2$)",
+        "$R$ nối tiếp với cụm ($C_1$ song song $C_2$)",
+        "$R$ nối tiếp với tụ điện lớn hơn",
+        "$R$ nối tiếp với tụ điện nhỏ hơn",
+        "một cách mắc khác"
+      ],
+      "correctOption": "B",
+      "answer": "$R$ nối tiếp với cụm ($C_1$ song song $C_2$).",
+      "verified": true,
+      "relatedConcepts": [
+        "ch24#capacitors-series-parallel"
+      ],
+      "steps": [
+        "Hằng số thời gian mạch RC là $\\tau = R C_{\\text{eq}}$. Với $R$ không đổi, $\\tau$ lớn nhất khi $C_{\\text{eq}}$ lớn nhất.",
+        "Mắc song song cho $C_{\\text{eq}} = C_1 + C_2$, lớn hơn cả $C_1$, $C_2$ và điện dung nối tiếp $\\frac{C_1 C_2}{C_1 + C_2}$. Chọn <strong>B</strong>."
+      ]
+    },
+    {
+      "id": "mcq-11218",
+      "code": "MCQ Q30",
+      "type": "mcq",
+      "source": "Đề thi & đề cương PH1026 (HUST - Studeersnel)",
+      "difficulty": "co-ban",
+      "tags": [
+        "tu-dien",
+        "dong-dien"
+      ],
+      "title": "Phần trăm điện tích giảm đi sau 2 hằng số thời gian phóng điện",
+      "statementVi": "Một tụ điện đang phóng điện qua điện trở: sau $1$ hằng số thời gian ($t = \\tau$), điện tích trên tụ giảm đi $(1 - 1/e) \\approx 63\\%$. Sau $2$ hằng số thời gian ($t = 2\\tau$), điện tích trên tụ đã giảm đi khoảng bao nhiêu phần trăm?",
+      "statementEn": "A discharging capacitor loses (1 - 1/e) = 63% of its charge after 1 time constant. After 2 time constants, its charge is reduced by:",
+      "options": [
+        "$82\\%$",
+        "$86\\%$",
+        "$100\\%$",
+        "từ $90\\%$ đến $100\\%$"
+      ],
+      "correctOption": "B",
+      "answer": "$86\\%$",
+      "verified": true,
+      "relatedConcepts": [
+        "ch24#capacitance"
+      ],
+      "steps": [
+        "Điện tích còn lại sau thời gian $t$: $q(t) = Q_0 e^{-t/\\tau}$.",
+        "Tại $t = 2\\tau$: phần còn lại là $e^{-2} \\approx 0{,}1353 = 13{,}5\\%$.",
+        "Phần điện tích đã giảm đi: $1 - e^{-2} \\approx 0{,}8647 \\approx 86\\%$. Chọn <strong>B</strong>."
+      ]
     }
   ]
 }

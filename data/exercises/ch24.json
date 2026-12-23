@@ -268,6 +268,67 @@
           "caption": "Hình gốc PDF bài 24.71(71): tụ phẳng chứa hai lớp điện môi song song $K_1, K_2$, mỗi lớp dày $d/2$."
         }
       ]
+    },
+    {
+      "id": "mcq-11197",
+      "code": "MCQ Q9",
+      "type": "mcq",
+      "source": "Đề thi & đề cương PH1026 (HUST - Studeersnel)",
+      "difficulty": "co-ban",
+      "tags": [
+        "tu-dien"
+      ],
+      "title": "Cách làm tăng điện dung của tụ điện phẳng",
+      "statementVi": "Điện dung của một tụ điện phẳng có thể được làm tăng lên bằng cách:",
+      "statementEn": "The capacitance of a parallel-plate capacitor can be increased by:",
+      "options": [
+        "tăng điện tích trên hai bản tụ",
+        "giảm điện tích trên hai bản tụ",
+        "tăng khoảng cách giữa hai bản tụ",
+        "giảm khoảng cách giữa hai bản tụ",
+        "giảm diện tích hai bản tụ"
+      ],
+      "correctOption": "D",
+      "answer": "giảm khoảng cách giữa hai bản tụ.",
+      "verified": true,
+      "relatedConcepts": [
+        "ch24#capacitance"
+      ],
+      "steps": [
+        "Điện dung của tụ điện phẳng: $C = \\frac{\\varepsilon_0 K A}{d}$, chỉ phụ thuộc vào cấu tạo hình học và điện môi, không phụ thuộc điện tích $Q$.",
+        "Để tăng $C$, cần tăng diện tích $A$, tăng hằng số điện môi $K$, hoặc <strong>giảm khoảng cách $d$</strong> giữa hai bản tụ. Chọn <strong>D</strong>."
+      ]
+    },
+    {
+      "id": "mcq-11198",
+      "code": "MCQ Q10",
+      "type": "mcq",
+      "source": "Đề thi & đề cương PH1026 (HUST - Studeersnel)",
+      "difficulty": "co-ban",
+      "tags": [
+        "tu-dien",
+        "ghep-tu"
+      ],
+      "title": "Hai tụ điện mắc song song",
+      "statementVi": "Một tụ điện $2\\,\\mu\\text{F}$ và một tụ điện $1\\,\\mu\\text{F}$ được mắc song song vào một nguồn điện. So với tụ $1\\,\\mu\\text{F}$, tụ $2\\,\\mu\\text{F}$ có:",
+      "statementEn": "A 2-μF capacitor and a 1-μF capacitor are connected in parallel. The 2-μF capacitor has:",
+      "options": [
+        "điện tích gấp đôi tụ $1\\,\\mu\\text{F}$",
+        "điện tích bằng một nửa tụ $1\\,\\mu\\text{F}$",
+        "hiệu điện thế gấp đôi tụ $1\\,\\mu\\text{F}$",
+        "hiệu điện thế bằng một nửa tụ $1\\,\\mu\\text{F}$",
+        "không có đáp án nào đúng"
+      ],
+      "correctOption": "A",
+      "answer": "điện tích gấp đôi tụ $1\\,\\mu\\text{F}$.",
+      "verified": true,
+      "relatedConcepts": [
+        "ch24#capacitors-series-parallel"
+      ],
+      "steps": [
+        "Khi mắc song song, hai tụ có cùng hiệu điện thế: $V_1 = V_2 = V$.",
+        "Từ $Q = C V$, vì $C_2 = 2C_1$ nên $Q_2 = 2Q_1$. Chọn <strong>A</strong>."
+      ]
     }
   ]
 }

@@ -315,6 +315,37 @@
         "<strong>Bước 2 — Liên hệ bước sóng khi truyền qua môi trường:</strong> Tần số $f$ của sóng điện từ do nguồn phát quyết định và <strong>không thay đổi</strong> khi sóng truyền từ chân không vào cáp đồng trục. Áp dụng $\\lambda = v/f$ cho cả hai môi trường: $\\lambda_0 = c/f$ và $\\lambda = v/f$.",
         "<strong>Bước 3 — Suy ra tỷ số bước sóng & kết luận:</strong> Chia hai biểu thức (khử $f$): $$\\frac{\\lambda_0}{\\lambda} = \\frac{c}{v} = \\sqrt{K K_m} = \\sqrt{\\frac{\\varepsilon \\mu}{\\varepsilon_0 \\mu_0}}$$Thông thường lớp cách điện là chất phi từ ($K_m \\approx 1$), nên $\\lambda_0 / \\lambda \\approx \\sqrt{K}$ (bước sóng trong cáp ngắn hơn trong chân không $\\sqrt{K}$ lần)."
       ]
+    },
+    {
+      "id": "mcq-11213",
+      "code": "MCQ Q25",
+      "type": "mcq",
+      "source": "Đề thi & đề cương PH1026 (HUST - Studeersnel)",
+      "difficulty": "co-ban",
+      "tags": [
+        "song-dien-tu",
+        "poynting"
+      ],
+      "title": "Cường độ sóng ánh sáng từ biên độ từ trường B₀",
+      "statementVi": "Biên độ cảm ứng từ của một sóng ánh sáng hình sin là $B_0 = 3{,}3 \\times 10^{-7}\\,\\text{T}$. Cường độ trung bình $I = \\frac{c B_0^2}{2\\mu_0}$ của sóng ánh sáng này là:",
+      "statementEn": "The magnetic field amplitude in a sinusoidal light wave is B0 = 3.3x10^-7 T. Its intensity I = c B0^2 / (2μ0) is:",
+      "options": [
+        "$1{,}7 \\times 10^{-4}\\,\\text{W/m}^2$",
+        "$1{,}0 \\times 10^5\\,\\text{W/m}^2$",
+        "$27\\,\\text{W/m}^2$",
+        "$13\\,\\text{W/m}^2$",
+        "$1{,}2 \\times 10^{-3}\\,\\text{W/m}^2$"
+      ],
+      "correctOption": "D",
+      "answer": "$13\\,\\text{W/m}^2$",
+      "verified": true,
+      "relatedConcepts": [
+        "ch31-32#em-waves"
+      ],
+      "steps": [
+        "Sử dụng $c = 3{,}00 \\times 10^8\\,\\text{m/s}$ và $\\mu_0 = 4\\pi \\times 10^{-7}\\,\\text{T}\\cdot\\text{m/A}$.",
+        "Thay số: $I = \\frac{(3{,}00 \\times 10^8)(3{,}3 \\times 10^{-7})^2}{2 \\times 4\\pi \\times 10^{-7}} \\approx 13{,}0\\,\\text{W/m}^2$. Chọn <strong>D</strong>."
+      ]
     }
   ]
 }

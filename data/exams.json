@@ -3,38 +3,106 @@
     {
       "id": "exam-01",
       "code": "Đề mẫu 01",
-      "title": "Đề thi mẫu cuối kì số 1 (Điện tĩnh – Nhiệt động lực học I)",
-      "subtitle": "Gom kiến thức trọng tâm: 12 câu trắc nghiệm tổng hợp + Tự luận Ch.22 (Định luật Gauss) & Ch.19 (Chu trình p-V Nguyên lý I).",
+      "title": "Đề thi mẫu cuối kì số 1 (Điện tĩnh – Định luật Gauss)",
+      "subtitle": "Cấu trúc mới PH1026: 12 câu Trắc nghiệm tổng hợp + Tự luận Câu 1 (Lý thuyết rt-01 Phần A) & Câu 2 (Bài tập giải Ch.22 Định luật Gauss).",
       "durationMin": 90,
-      "mcqRefs": [],
-      "essayRefs": ["ch22:22.39", "ch19:19.63"]
+      "mcqRefs": [
+        "ch21:mcq-11190",
+        "ch22:mcq-11193",
+        "ch23:mcq-11195",
+        "ch24:mcq-11197",
+        "ch25:mcq-11191",
+        "ch25:mcq-11199",
+        "ch25:mcq-11202",
+        "ch27:mcq-11189",
+        "ch29:mcq-11215",
+        "ch30:mcq-11217",
+        "ch19:mcq-11209",
+        "ch20:mcq-11214"
+      ],
+      "theoryRef": {
+        "topicId": "rt-01",
+        "part": "A"
+      },
+      "essayRefs": ["ch22:22.39"]
     },
     {
       "id": "exam-02",
       "code": "Đề mẫu 02",
-      "title": "Đề thi mẫu cuối kì số 2 (Cảm ứng điện từ – Chu trình động cơ)",
-      "subtitle": "Gom kiến thức trọng tâm: 12 câu trắc nghiệm tổng hợp + Tự luận Ch.29 (Thanh trượt Faraday–Lenz) & Ch.20 (Chu trình Carnot / Stirling).",
+      "title": "Đề thi mẫu cuối kì số 2 (Từ trường – Mạch điện & LC)",
+      "subtitle": "Cấu trúc mới PH1026: 12 câu Trắc nghiệm tổng hợp + Tự luận Câu 1 (Lý thuyết rt-05 Phần B) & Câu 2 (Bài tập giải Ch.27 Lực từ trên thanh dẫn).",
       "durationMin": 90,
-      "mcqRefs": [],
-      "essayRefs": ["ch29:29.55", "ch20:20.49"]
+      "mcqRefs": [
+        "ch21:mcq-11201",
+        "ch22:mcq-11208",
+        "ch23:mcq-11196",
+        "ch24:mcq-11198",
+        "ch25:mcq-11192",
+        "ch25:mcq-11200",
+        "ch25:mcq-11205",
+        "ch27:mcq-11194",
+        "ch29:mcq-11219",
+        "ch31-32:mcq-11213",
+        "ch19:mcq-11211",
+        "ch20:mcq-11214"
+      ],
+      "theoryRef": {
+        "topicId": "rt-05",
+        "part": "B"
+      },
+      "essayRefs": ["ch27:27.67"]
     },
     {
       "id": "exam-03",
       "code": "Đề mẫu 03",
-      "title": "Đề thi mẫu cuối kì số 3 (Từ trường – Khí lý tưởng & Tụ điện)",
-      "subtitle": "Gom kiến thức trọng tâm: 12 câu trắc nghiệm tổng hợp + Tự luận Ch.27 (Hạt chuyển động xoắn ốc) & Ch.18 (Thuyết động học khí lý tưởng).",
+      "title": "Đề thi mẫu cuối kì số 3 (Cảm ứng điện từ – Sóng ĐT)",
+      "subtitle": "Cấu trúc mới PH1026: 12 câu Trắc nghiệm tổng hợp + Tự luận Câu 1 (Lý thuyết rt-07 Phần A) & Câu 2 (Bài tập giải Ch.29 Thanh trượt Faraday–Lenz).",
       "durationMin": 90,
-      "mcqRefs": [],
-      "essayRefs": ["ch27:27.61", "ch18:18.61"]
+      "mcqRefs": [
+        "ch21:mcq-11190",
+        "ch23:mcq-11203",
+        "ch23:mcq-11207",
+        "ch25:mcq-11204",
+        "ch25:mcq-11206",
+        "ch25:mcq-11210",
+        "ch25:mcq-11218",
+        "ch27:mcq-11212",
+        "ch27:mcq-11216",
+        "ch29:mcq-11220",
+        "ch30:mcq-11217",
+        "ch19:mcq-11209"
+      ],
+      "theoryRef": {
+        "topicId": "rt-07",
+        "part": "A"
+      },
+      "essayRefs": ["ch29:29.55"]
     },
     {
       "id": "exam-04",
       "code": "Đề mẫu 04",
-      "title": "Đề thi mẫu cuối kì số 4 (Mạch RLC & Sóng ĐT – Nguyên lý II)",
-      "subtitle": "Gom kiến thức trọng tâm: 12 câu trắc nghiệm tổng hợp + Tự luận Ch.31-32 (Mạch RLC nối tiếp) & Ch.20 (Chu trình Otto & Entropy).",
+      "title": "Đề thi mẫu cuối kì số 4 (Nhiệt động lực học & Tổng hợp)",
+      "subtitle": "Cấu trúc mới PH1026: 12 câu Trắc nghiệm tổng hợp + Tự luận Câu 1 (Lý thuyết rt-08 Phần B) & Câu 2 (Bài tập giải Ch.19 Chu trình khí O₂).",
       "durationMin": 90,
-      "mcqRefs": [],
-      "essayRefs": ["ch31-32:31.59", "ch20:20.53"]
+      "mcqRefs": [
+        "ch21:mcq-11201",
+        "ch22:mcq-11193",
+        "ch22:mcq-11208",
+        "ch23:mcq-11195",
+        "ch23:mcq-11207",
+        "ch24:mcq-11197",
+        "ch25:mcq-11191",
+        "ch25:mcq-11202",
+        "ch25:mcq-11218",
+        "ch27:mcq-11216",
+        "ch29:mcq-11220",
+        "ch19:mcq-11211"
+      ],
+      "theoryRef": {
+        "topicId": "rt-08",
+        "part": "B"
+      },
+      "essayRefs": ["ch19:19.63"]
     }
   ]
 }

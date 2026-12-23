@@ -471,6 +471,70 @@
         "<strong>Định nghĩa & bốn tính chất cốt lõi của đường sức điện:</strong> Đường sức điện là đường cong biểu diễn trực quan trường vectơ $\\vec{E}$ với 4 tính chất: (1) Tiếp tuyến tại mỗi điểm trùng với phương và chiều của $\\vec{E}$; (2) Xuất phát từ điện tích dương (hoặc từ vô cực) và kết thúc ở điện tích âm (hoặc ra vô cực), không bao giờ khép kín trong tĩnh điện; (3) Mật độ đường sức qua một đơn vị diện tích vuông góc tỷ lệ thuận với độ lớn $E$; (4) Hai đường sức không bao giờ cắt nhau (vì tại mỗi điểm $\\vec{E}$ chỉ có một hướng duy nhất).",
         "<strong>Đặc điểm đường sức của điện trường đều:</strong> Vì $\\vec{E}$ có phương, chiều và độ lớn không đổi tại mọi điểm trong không gian, nên hệ đường sức điện trường đều là <strong>tập hợp các đường thẳng song song, cùng chiều và cách đều nhau</strong>."
       ]
+    },
+    {
+      "id": "mcq-11190",
+      "code": "MCQ Q2",
+      "type": "mcq",
+      "source": "Đề thi & đề cương PH1026 (HUST - Studeersnel)",
+      "difficulty": "co-ban",
+      "tags": [
+        "dinh-luat-coulomb"
+      ],
+      "title": "Chia sẻ điện tích giữa ba quả cầu dẫn điện giống hệt nhau",
+      "statementVi": "Hai quả cầu dẫn điện nhỏ giống hệt nhau A và B mang cùng điện tích $q$. Một quả cầu dẫn điện thứ ba C giống hệt A và B, ban đầu trung hòa điện, được cho tiếp xúc với A, sau đó tiếp xúc với B, rồi đưa ra xa. Lực tĩnh điện ban đầu giữa A và B có độ lớn $F$, sau quá trình trên sẽ trở thành:",
+      "statementEn": "Two identical conducting spheres A and B carry equal charge q. A third identical uncharged sphere C touches A, then touches B, and is then removed. The original force F between A and B becomes:",
+      "options": [
+        "$F/2$",
+        "$F/4$",
+        "$3F/8$",
+        "$F/16$",
+        "$0$"
+      ],
+      "correctOption": "C",
+      "answer": "$3F/8$",
+      "verified": true,
+      "relatedConcepts": [
+        "ch21#coulomb-law"
+      ],
+      "steps": [
+        "Ban đầu: $q_A = q$, $q_B = q$, $q_C = 0$. Lực Coulomb ban đầu: $F = k_e \\frac{q^2}{r^2}$.",
+        "Khi C tiếp xúc với A (hai quả cầu giống hệt nhau), điện tích chia đều: $q_A' = q_C' = \\frac{q + 0}{2} = \\frac{q}{2}$.",
+        "Khi C tiếp xúc với B, điện tích tiếp tục chia đều: $q_B' = q_C'' = \\frac{q + q/2}{2} = \\frac{3q}{4}$.",
+        "Lực mới giữa A và B: $F' = k_e \\frac{q_A' q_B'}{r^2} = \\frac{1}{2} \\cdot \\frac{3}{4} \\cdot k_e \\frac{q^2}{r^2} = \\frac{3}{8}F$. Chọn <strong>C</strong>."
+      ]
+    },
+    {
+      "id": "mcq-11201",
+      "code": "MCQ Q13",
+      "type": "mcq",
+      "source": "Đề thi & đề cương PH1026 (HUST - Studeersnel)",
+      "difficulty": "co-ban",
+      "tags": [
+        "dien-truong",
+        "nguyen-ly-chong-chat"
+      ],
+      "title": "Triệt tiêu điện trường tại đỉnh thứ ba của tam giác đều",
+      "statementVi": "Hai hạt điểm mang cùng điện tích được đặt tại hai đỉnh của một tam giác đều. Một hạt mang điện thứ ba được đặt sao cho cường độ điện trường tổng hợp tại đỉnh thứ ba của tam giác bằng không. Hạt thứ ba này phải:",
+      "statementEn": "Two point particles with the same charge are placed at two vertices of an equilateral triangle. A third charged particle is placed so that the electric field at the third vertex is zero. The third particle must:",
+      "options": [
+        "nằm trên đường trung trực của đoạn thẳng nối hai điện tích đầu",
+        "nằm trên đoạn thẳng nối hai điện tích đầu",
+        "có cùng điện tích với hai hạt đầu",
+        "có cùng độ lớn điện tích với hai hạt đầu, có thể khác dấu",
+        "nằm tại tâm của tam giác đều"
+      ],
+      "correctOption": "A",
+      "answer": "nằm trên đường trung trực của đoạn thẳng nối hai điện tích đầu.",
+      "verified": true,
+      "relatedConcepts": [
+        "ch21#electric-field"
+      ],
+      "steps": [
+        "Do tính đối xứng của tam giác đều và hai điện tích ban đầu bằng nhau ($q_1 = q_2$), vectơ điện trường tổng hợp $\\vec{E}_{12} = \\vec{E}_1 + \\vec{E}_2$ tại đỉnh thứ ba có phương dọc theo đường trung trực của cạnh nối $q_1$ và $q_2$.",
+        "Để $\\vec{E}_{12} + \\vec{E}_3 = \\vec{0}$, vectơ $\\vec{E}_3$ phải ngược phương với $\\vec{E}_{12}$, tức là hạt thứ ba bắt buộc phải nằm trên đường trung trực đó (độ lớn và dấu của $q_3$ phụ thuộc vào khoảng cách đặt nó).",
+        "Chọn <strong>A</strong>."
+      ]
     }
   ]
 }

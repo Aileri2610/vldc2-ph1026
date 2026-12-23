@@ -221,12 +221,28 @@
             )
             .join('');
 
+          const isMcq = ex.type === 'mcq';
+          const mcqOptionsHtml = isMcq
+            ? `<div class="mcq-options">${(ex.options || [])
+                .map((opt, idx) => {
+                  const letter = ['A', 'B', 'C', 'D', 'E'][idx] || String(idx + 1);
+                  return `
+                    <button type="button" class="mcq-option" data-mcq-id="${escapeHtml(ex.chapterId)}-${escapeHtml(ex.id)}" data-choice="${letter}" data-correct="${escapeHtml(ex.correctOption || '')}">
+                      <span class="mcq-key">${letter}.</span>
+                      <span>${opt}</span>
+                    </button>
+                  `;
+                })
+                .join('')}</div>`
+            : '';
+
           return `
-            <article class="exercise-card ${isDone ? 'is-solved' : ''}">
+            <article class="exercise-card ${isDone ? 'is-solved' : ''}" data-type="${escapeHtml(ex.type || 'problem')}">
               <div class="exercise-head">
                 <div class="exercise-head-left">
                   <a class="badge badge-neutral" href="chapter.html?id=${encodeURIComponent(ex.chapterId)}#ex-${encodeURIComponent(ex.id)}" style="border-left:3px solid ${escapeHtml(ex.chapterAccent)}">Ch.${escapeHtml(ex.chapterNumber)}</a>
                   <span class="exercise-code">${escapeHtml(ex.code)}</span>
+                  ${isMcq ? '<span class="badge badge-accent">Trắc nghiệm</span>' : ''}
                   <span class="badge ${diff.cls}">${escapeHtml(diff.label)}</span>
                 </div>
                 <label class="done-toggle">
@@ -238,6 +254,7 @@
               <div class="exercise-statement">${ex.statementVi}</div>
               ${ex.pdfNote ? `<p class="formula-notes"><strong>Lưu ý đề PDF:</strong> ${ex.pdfNote}</p>` : ''}
               ${renderExerciseFigures(ex)}
+              ${mcqOptionsHtml}
               <div class="exercise-tags">
                 ${(ex.tags || [])
                   .map(
@@ -253,7 +270,7 @@
                 </div>
               </div>
               <div class="solution-panel" id="bank-sol-${escapeHtml(ex.chapterId)}-${escapeHtml(ex.id)}" hidden>
-                <div class="answer-highlight"><strong>Đáp án:</strong> ${ex.answer}</div>
+                <div class="answer-highlight"><strong>Đáp án${isMcq ? ' đúng' : ''}:</strong> ${isMcq ? `${escapeHtml(ex.correctOption || '')} — ` : ''}${ex.answer}</div>
                 <ol class="solution-steps">${stepsHtml}</ol>
               </div>
             </article>
@@ -262,6 +279,26 @@
         .join('');
 
       renderMathIn(listEl);
+
+      listEl.querySelectorAll('.mcq-option').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const mcqId = btn.getAttribute('data-mcq-id');
+          const choice = btn.getAttribute('data-choice');
+          const correct = btn.getAttribute('data-correct');
+          const siblings = listEl.querySelectorAll(`.mcq-option[data-mcq-id="${mcqId}"]`);
+          siblings.forEach((b) => b.classList.remove('is-selected', 'is-correct', 'is-wrong'));
+          if (correct) {
+            btn.classList.add(choice === correct ? 'is-correct' : 'is-wrong');
+            if (choice !== correct) {
+              siblings.forEach((b) => {
+                if (b.getAttribute('data-choice') === correct) b.classList.add('is-correct');
+              });
+            }
+          } else {
+            btn.classList.add('is-selected');
+          }
+        });
+      });
 
       listEl.querySelectorAll('[data-toggle-sol]').forEach((btn) => {
         btn.addEventListener('click', () => {

@@ -393,6 +393,69 @@
         "<strong>Điều kiện nghiệm đúng:</strong> Nếu lực Coulomb tuân theo quy luật tổng quát $E(r) = \\frac{k q}{r^n}$, thông lượng qua mặt cầu bán kính $r$ sẽ là $\\Phi_E = E(r)\\cdot 4\\pi r^2 = 4\\pi k q \\, r^{2-n}$. Chỉ duy nhất khi $n = 2$ (định luật nghịch đảo bình phương) thì thừa số $r^{2-n} = r^0 = 1$ mới triệt tiêu để thông lượng độc lập với bán kính $r$ và hình dạng mặt kín.",
         "<strong>Kết luận:</strong> Nếu lực Coulomb không tỷ lệ nghịch với bình phương khoảng cách ($n \\neq 2$), thông lượng sẽ phụ thuộc kích thước và hình dạng mặt bao quanh điện tích nên <strong>định luật Gauss không còn đúng</strong>."
       ]
+    },
+    {
+      "id": "mcq-11193",
+      "code": "MCQ Q5",
+      "type": "mcq",
+      "source": "Đề thi & đề cương PH1026 (HUST - Studeersnel)",
+      "difficulty": "co-ban",
+      "tags": [
+        "dinh-luat-gauss",
+        "thong-luong-dien"
+      ],
+      "title": "Thông lượng điện trường qua một mặt của hình lập phương",
+      "statementVi": "Một điện tích điểm $q$ được đặt tại tâm của một mặt Gauss hình lập phương. Thông lượng điện trường gửi qua <strong>một mặt bất kỳ</strong> của hình lập phương là:",
+      "statementEn": "A point charge q is placed at the center of a cubic Gaussian surface. The electric flux through any one face of the cube is:",
+      "options": [
+        "$q/\\varepsilon_0$",
+        "$q/(4\\pi\\varepsilon_0)$",
+        "$q/(3\\varepsilon_0)$",
+        "$q/(6\\varepsilon_0)$",
+        "$q/(12\\varepsilon_0)$"
+      ],
+      "correctOption": "D",
+      "answer": "$q/(6\\varepsilon_0)$",
+      "verified": true,
+      "relatedConcepts": [
+        "ch22#gauss-law"
+      ],
+      "steps": [
+        "Theo định luật Gauss, tổng thông lượng điện trường qua cả mặt kín hình lập phương là $\\Phi_{\\text{tot}} = \\frac{q}{\\varepsilon_0}$.",
+        "Vì điện tích $q$ đặt tại tâm đối xứng của hình lập phương có 6 mặt giống hệt nhau, thông lượng qua mỗi mặt bằng nhau: $\\Phi_{\\text{mặt}} = \\frac{\\Phi_{\\text{tot}}}{6} = \\frac{q}{6\\varepsilon_0}$. Chọn <strong>D</strong>."
+      ]
+    },
+    {
+      "id": "mcq-11208",
+      "code": "MCQ Q20",
+      "type": "mcq",
+      "source": "Đề thi & đề cương PH1026 (HUST - Studeersnel)",
+      "difficulty": "co-ban",
+      "tags": [
+        "dinh-luat-gauss",
+        "can-bang-tinh-dien"
+      ],
+      "title": "Điện tích trên mặt ngoài của vỏ cầu kim loại rỗng",
+      "statementVi": "Một quả cầu kim loại rỗng ban đầu không mang điện, bán kính $5\\,\\text{cm}$, có đặt một vật nhỏ mang điện tích $+10\\,\\mu\\text{C}$ tại tâm. Điện tích trên <strong>mặt ngoài</strong> của vỏ cầu kim loại là:",
+      "statementEn": "An initially uncharged hollow metallic sphere of radius 5 cm has a small object with charge +10 μC at its center. The charge on the outside surface of the sphere is:",
+      "options": [
+        "$0$",
+        "$-10\\,\\mu\\text{C}$",
+        "$+4000\\,\\mu\\text{C}$",
+        "$+10\\,\\mu\\text{C}$",
+        "$+24\\,\\mu\\text{C}$"
+      ],
+      "correctOption": "D",
+      "answer": "$+10\\,\\mu\\text{C}$",
+      "verified": true,
+      "relatedConcepts": [
+        "ch22#gauss-law"
+      ],
+      "steps": [
+        "Xét mặt Gauss nằm hoàn toàn bên trong phần kim loại của vỏ cầu: do cân bằng tĩnh điện nên $E = 0 \\Rightarrow \\Phi = 0 \\Rightarrow q_{\\text{enc}} = 0$.",
+        "Suy ra điện tích hưởng ứng trên mặt trong của vỏ cầu là $q_{\\text{in}} = -10\\,\\mu\\text{C}$.",
+        "Vì vỏ cầu ban đầu trung hòa điện ($q_{\\text{in}} + q_{\\text{out}} = 0$), nên điện tích trên mặt ngoài là $q_{\\text{out}} = +10\\,\\mu\\text{C}$. Chọn <strong>D</strong>."
+      ]
     }
   ]
 }

@@ -6,6 +6,7 @@
   const cache = {
     meta: null,
     exams: null,
+    theory: null,
     chapters: {},
     exercises: {}
   };
@@ -116,9 +117,20 @@
     }
   }
 
+  async function loadTheory() {
+    if (cache.theory) return cache.theory;
+    try {
+      cache.theory = await fetchJsonWithFallback('data/theory.json', (b) => b.theory);
+      return cache.theory;
+    } catch (_) {
+      return { reducedTopics: [], classicTopics: [] };
+    }
+  }
+
   global.VLDC2Data = {
     loadMeta,
     loadExams,
+    loadTheory,
     loadChapter,
     loadExercises,
     loadAllAvailableExercises,

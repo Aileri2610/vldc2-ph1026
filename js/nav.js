@@ -47,6 +47,10 @@
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
           <span class="topbar-link-text">Bài tập</span>
         </a>
+        <a class="topbar-link ${activePage === 'theory' ? 'is-active' : ''}" href="theory.html" title="Lý thuyết ôn thi trọng tâm & đề cương cổ điển">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+          <span class="topbar-link-text">Lý thuyết thi</span>
+        </a>
         <a class="topbar-link ${activePage === 'exams' ? 'is-active' : ''}" href="exams.html" title="Đề thi mẫu cuối kì (12 TN + 2 TL)">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
           <span class="topbar-link-text">Đề thi mẫu</span>
@@ -147,6 +151,13 @@
       <div class="sidebar-group">
         <div class="sidebar-group-title">Ôn thi cuối kì</div>
         <ul class="nav-list">
+          <li>
+            <a class="nav-item-link ${activeChapterId === '__theory__' ? 'is-active' : ''}" href="theory.html">
+              <span class="nav-dot" style="background:#0D9488"></span>
+              <span class="nav-label">Lý thuyết thi</span>
+              <span class="nav-status">8 + 20</span>
+            </a>
+          </li>
           <li>
             <a class="nav-item-link ${activeChapterId === '__exams__' ? 'is-active' : ''}" href="exams.html">
               <span class="nav-dot" style="background:#7C3AED"></span>

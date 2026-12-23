@@ -409,6 +409,129 @@
         "<strong>Bước 2 — Đánh giá độ lớn trong thực tế kỹ thuật:</strong> Với các hạt tốc độ rất cao như chùm electron trong ống TV CRT ($v \\sim 10^7$–$10^8\\,\\text{m/s}$) hay proton trong máy gia tốc ($v \\approx c = 3 \\times 10^8\\,\\text{m/s}$), chỉ cần một từ trường vừa phải $B \\sim 0{,}01$–$1\\,\\text{T}$ đã tạo lực tương đương một điện trường khổng lồ $E = v B \\sim 10^6$–$10^8\\,\\text{V/m}$ — vốn vượt xa giới hạn đánh thủng điện môi và đòi hỏi điện áp cực kỳ nguy hiểm.",
         "<strong>Bước 3 — Ưu điểm bảo toàn động năng & kết luận:</strong> Ngoài ra, lực từ luôn vuông góc với vận tốc nên không sinh công, giúp bẻ lái quỹ đạo hạt mà <strong>không làm thay đổi tốc độ hay động năng</strong> (tránh làm nhòe tiêu điểm trên màn hình CRT). Vì vậy, đối với hạt tốc độ cao trong kỹ thuật, lái lệch bằng <strong>từ trường</strong> ưu việt hơn hẳn."
       ]
+    },
+    {
+      "id": "mcq-11189",
+      "code": "MCQ Q1",
+      "type": "mcq",
+      "source": "Đề thi & đề cương PH1026 (HUST - Studeersnel)",
+      "difficulty": "co-ban",
+      "tags": [
+        "luc-lorentz",
+        "tu-truong"
+      ],
+      "title": "Quỹ đạo của proton bay vuông góc vào từ trường đều",
+      "statementVi": "Một proton ($q_p = 1{,}6 \\times 10^{-19}\\,\\text{C},\\, m_p = 1{,}67 \\times 10^{-27}\\,\\text{kg}$) bay với vận tốc $v = 3{,}0 \\times 10^5\\,\\text{m/s}$ vuông góc với một từ trường đều $B = 0{,}20\\,\\text{T}$. Proton sẽ chuyển động theo:",
+      "statementEn": "A proton with v = 3.0x10^5 m/s enters perpendicular to a uniform B = 0.20 T (qp = 1.6x10^-19 C, mp = 1.67x10^-27 kg). It moves in:",
+      "options": [
+        "đường thẳng",
+        "đường tròn bán kính $R = 1{,}6\\,\\text{cm}$",
+        "đường tròn bán kính $R = 3{,}1\\,\\text{cm}$",
+        "đường tròn bán kính $R = 0{,}78\\,\\text{cm}$",
+        "đường xoắn ốc"
+      ],
+      "correctOption": "B",
+      "answer": "đường tròn bán kính $R = 1{,}6\\,\\text{cm}$.",
+      "verified": true,
+      "relatedConcepts": [
+        "ch27#magnetic-force"
+      ],
+      "steps": [
+        "Khi $\\vec{v} \\perp \\vec{B}$, lực Lorentz đóng vai trò lực hướng tâm nên quỹ đạo là đường tròn.",
+        "Bán kính quỹ đạo: $R = \\frac{m_p v}{q_p B} = \\frac{(1{,}67 \\times 10^{-27})(3{,}0 \\times 10^5)}{(1{,}6 \\times 10^{-19})(0{,}20)} \\approx 0{,}0157\\,\\text{m} \\approx 1{,}6\\,\\text{cm}$. Chọn <strong>B</strong>."
+      ]
+    },
+    {
+      "id": "mcq-11194",
+      "code": "MCQ Q6",
+      "type": "mcq",
+      "source": "Đề thi & đề cương PH1026 (HUST - Studeersnel)",
+      "difficulty": "co-ban",
+      "tags": [
+        "luc-tu-day-dan",
+        "tu-truong"
+      ],
+      "title": "Tổng lực từ tác dụng lên khung dây vuông trong từ trường đều",
+      "statementVi": "Một dòng điện $I$ chạy theo chiều kim đồng hồ trong một khung dây hình vuông cạnh $L$ nằm trong mặt phẳng trang giấy. Một từ trường đều $\\vec{B}$ nằm trong mặt phẳng giấy và hướng sang phải. Độ lớn của <strong>lực từ tổng hợp</strong> tác dụng lên toàn bộ khung dây là:",
+      "statementEn": "A clockwise current I flows in a square loop of side L in the plane of the page; a uniform magnetic field B points to the right. The net magnetic force on the loop is:",
+      "options": [
+        "$2ILB$",
+        "$ILB$",
+        "$IBL^2$",
+        "$0$",
+        "không có đáp án nào đúng"
+      ],
+      "correctOption": "D",
+      "answer": "$0$",
+      "verified": true,
+      "relatedConcepts": [
+        "ch27#magnetic-force-wire"
+      ],
+      "steps": [
+        "Trong từ trường đều, tổng lực từ tác dụng lên bất kỳ vòng dây kín nào mang dòng điện đều bằng không: $\\vec{F}_{\\text{net}} = I \\oint d\\vec{l} \\times \\vec{B} = \\vec{0}$.",
+        "(Cụ thể: lực trên cạnh trái và cạnh phải ngược chiều nhau, cùng độ lớn $ILB$ nên triệt tiêu nhau — chỉ gây ra ngẫu lực/mômen quay khung.) Chọn <strong>D</strong>."
+      ]
+    },
+    {
+      "id": "mcq-11212",
+      "code": "MCQ Q24",
+      "type": "mcq",
+      "source": "Đề thi & đề cương PH1026 (HUST - Studeersnel)",
+      "difficulty": "co-ban",
+      "tags": [
+        "luc-lorentz",
+        "tu-truong"
+      ],
+      "title": "Sự phụ thuộc của năng lượng cực đại trong cyclotron vào bán kính R",
+      "statementVi": "Trong một máy gia tốc cyclotron với từ trường $B$ và tần số cho trước, nếu bán kính quỹ đạo cuối cùng là $R$ thì động năng cuối cùng của hạt tỷ lệ thuận với:",
+      "statementEn": "In a cyclotron with a given magnetic field B and frequency, if the final orbit radius is R, the final particle energy is proportional to:",
+      "options": [
+        "$1/R$",
+        "$R$",
+        "$R^2$",
+        "$R^3$",
+        "$R^4$"
+      ],
+      "correctOption": "C",
+      "answer": "$R^2$",
+      "verified": true,
+      "relatedConcepts": [
+        "ch27#magnetic-force"
+      ],
+      "steps": [
+        "Từ điều kiện lực Lorentz bằng lực hướng tâm: $q v B = \\frac{m v^2}{R} \\Rightarrow v = \\frac{q B R}{m}$.",
+        "Động năng cực đại: $K = \\frac{1}{2} m v^2 = \\frac{q^2 B^2 R^2}{2m} \\propto R^2$. Chọn <strong>C</strong>."
+      ]
+    },
+    {
+      "id": "mcq-11216",
+      "code": "MCQ Q28",
+      "type": "mcq",
+      "source": "Đề thi & đề cương PH1026 (HUST - Studeersnel)",
+      "difficulty": "co-ban",
+      "tags": [
+        "luc-lorentz"
+      ],
+      "title": "Độ lớn lực từ tác dụng lên proton chuyển động xiên góc",
+      "statementVi": "Một proton chuyển động với vận tốc $v = 3{,}8 \\times 10^6\\,\\text{m/s}$ hợp góc $70^\\circ$ so với từ trường đều $B = 0{,}25 \\times 10^{-4}\\,\\text{T}$. Độ lớn lực từ tác dụng lên proton là:",
+      "statementEn": "A proton moves at v = 3.8x10^6 m/s at 70° to a uniform magnetic field B = 0.25x10^-4 T. The magnitude of the magnetic force is:",
+      "options": [
+        "$5{,}1 \\times 10^{-18}\\,\\text{N}$",
+        "$9{,}0 \\times 10^{-18}\\,\\text{N}$",
+        "$1{,}4 \\times 10^{-17}\\,\\text{N}$",
+        "$2{,}3 \\times 10^{-17}\\,\\text{N}$",
+        "$6{,}0 \\times 10^{-17}\\,\\text{N}$"
+      ],
+      "correctOption": "C",
+      "answer": "$1{,}4 \\times 10^{-17}\\,\\text{N}$",
+      "verified": true,
+      "relatedConcepts": [
+        "ch27#magnetic-force"
+      ],
+      "steps": [
+        "Áp dụng công thức lực Lorentz: $F = q v B \\sin\\theta$.",
+        "Thay số: $F = (1{,}6 \\times 10^{-19})(3{,}8 \\times 10^6)(0{,}25 \\times 10^{-4})\\sin 70^\\circ \\approx 1{,}43 \\times 10^{-17}\\,\\text{N} \\approx 1{,}4 \\times 10^{-17}\\,\\text{N}$. Chọn <strong>C</strong>."
+      ]
     }
   ]
 }
