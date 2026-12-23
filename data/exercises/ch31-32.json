@@ -346,6 +346,69 @@
         "Sử dụng $c = 3{,}00 \\times 10^8\\,\\text{m/s}$ và $\\mu_0 = 4\\pi \\times 10^{-7}\\,\\text{T}\\cdot\\text{m/A}$.",
         "Thay số: $I = \\frac{(3{,}00 \\times 10^8)(3{,}3 \\times 10^{-7})^2}{2 \\times 4\\pi \\times 10^{-7}} \\approx 13{,}0\\,\\text{W/m}^2$. Chọn <strong>D</strong>."
       ]
+    },
+    {
+      "id": "mcq-adv-01",
+      "code": "TN-NC 31.1",
+      "type": "mcq",
+      "source": "Trắc nghiệm nâng cao tự soạn (mức ≥ Assignment PH1026)",
+      "difficulty": "nang-cao",
+      "tags": [
+        "mach-rlc",
+        "cong-suat-dien"
+      ],
+      "title": "Góc lệch pha và công suất trung bình trong mạch RLC xoay chiều",
+      "statementVi": "Một mạch RLC nối tiếp gồm $R = 40{,}0\\,\\Omega$, $L = 0{,}250\\,\\text{H}$, $C = 65{,}0\\,\\mu\\text{F}$ được mắc vào nguồn điện xoay chiều có điện áp hiệu dụng $V_{\\text{rms}} = 120\\,\\text{V}$ và tần số $f = 50{,}0\\,\\text{Hz}$. Góc lệch pha $\\phi$ (điện áp so với dòng điện) và công suất tiêu thụ trung bình $P_{\\text{avg}}$ của mạch lần lượt là:",
+      "options": [
+        "$\\phi = +36{,}5^\\circ;\\; P_{\\text{avg}} = 233\\,\\text{W}$",
+        "$\\phi = -36{,}5^\\circ;\\; P_{\\text{avg}} = 233\\,\\text{W}$",
+        "$\\phi = +36{,}5^\\circ;\\; P_{\\text{avg}} = 290\\,\\text{W}$",
+        "$\\phi = +53{,}5^\\circ;\\; P_{\\text{avg}} = 186\\,\\text{W}$",
+        "$\\phi = +36{,}5^\\circ;\\; P_{\\text{avg}} = 360\\,\\text{W}$"
+      ],
+      "correctOption": "A",
+      "answer": "$\\phi = +36{,}5^\\circ;\\; P_{\\text{avg}} = 233\\,\\text{W}$",
+      "verified": true,
+      "relatedConcepts": [
+        "ch31-32#rlc-ac"
+      ],
+      "steps": [
+        "Tần số góc $\\omega = 2\\pi f = 100\\pi \\approx 314{,}2\\,\\text{rad/s}$. Cảm kháng $X_L = \\omega L \\approx 78{,}54\\,\\Omega$ và dung kháng $X_C = \\frac{1}{\\omega C} \\approx 48{,}97\\,\\Omega$.",
+        "Tổng trở mạch: $Z = \\sqrt{R^2 + (X_L - X_C)^2} = \\sqrt{40{,}0^2 + (29{,}57)^2} \\approx 49{,}74\\,\\Omega$.",
+        "Vì $X_L > X_C$ nên điện áp sớm pha hơn dòng điện: $\\tan\\phi = \\frac{X_L - X_C}{R} = \\frac{29{,}57}{40{,}0} \\Rightarrow \\phi \\approx +36{,}5^\\circ$.",
+        "Công suất trung bình: $P_{\\text{avg}} = V_{\\text{rms}} I_{\\text{rms}} \\cos\\phi = \\frac{V_{\\text{rms}}^2 R}{Z^2} = \\frac{120^2 \\cdot 40{,}0}{49{,}74^2} \\approx 233\\,\\text{W}$. Chọn <strong>A</strong>."
+      ]
+    },
+    {
+      "id": "mcq-adv-02",
+      "code": "TN-NC 31.2",
+      "type": "mcq",
+      "source": "Trắc nghiệm nâng cao tự soạn (mức ≥ Assignment PH1026)",
+      "difficulty": "nang-cao",
+      "tags": [
+        "song-dien-tu",
+        "poynting"
+      ],
+      "title": "Biên độ điện trường và áp suất bức xạ của chùm laser lên gương phản xạ hoàn toàn",
+      "statementVi": "Một chùm tia laser có công suất trung bình $P = 20{,}0\\,\\text{W}$ và tiết diện tròn bán kính $r = 1{,}00\\,\\text{mm}$ chiếu vuông góc lên một gương phản xạ hoàn toàn. Cho $c = 3{,}00 \\times 10^8\\,\\text{m/s}$ và $\\varepsilon_0 = 8{,}85 \\times 10^{-12}\\,\\text{F/m}$. Biên độ điện trường $E_0$ của chùm tia và áp suất bức xạ $p_r$ tác dụng lên gương lần lượt là:",
+      "options": [
+        "$E_0 = 4{,}90 \\times 10^4\\,\\text{V/m};\\; p_r = 21{,}2\\,\\text{mPa}$",
+        "$E_0 = 6{,}93 \\times 10^4\\,\\text{V/m};\\; p_r = 42{,}4\\,\\text{mPa}$",
+        "$E_0 = 6{,}93 \\times 10^4\\,\\text{V/m};\\; p_r = 21{,}2\\,\\text{mPa}$",
+        "$E_0 = 3{,}46 \\times 10^4\\,\\text{V/m};\\; p_r = 42{,}4\\,\\text{mPa}$",
+        "$E_0 = 9{,}79 \\times 10^4\\,\\text{V/m};\\; p_r = 84{,}9\\,\\text{mPa}$"
+      ],
+      "correctOption": "B",
+      "answer": "$E_0 = 6{,}93 \\times 10^4\\,\\text{V/m};\\; p_r = 42{,}4\\,\\text{mPa}$",
+      "verified": true,
+      "relatedConcepts": [
+        "ch31-32#poynting-vector"
+      ],
+      "steps": [
+        "Cường độ chùm sáng: $I = \\frac{P}{\\pi r^2} = \\frac{20{,}0}{\\pi(1{,}00 \\times 10^{-3})^2} \\approx 6{,}366 \\times 10^6\\,\\text{W/m}^2$.",
+        "Liên hệ giữa cường độ và biên độ điện trường: $I = \\frac{1}{2}\\varepsilon_0 c E_0^2 \\Rightarrow E_0 = \\sqrt{\\frac{2I}{\\varepsilon_0 c}} = \\sqrt{\\frac{2(6{,}366 \\times 10^6)}{(8{,}85 \\times 10^{-12})(3{,}00 \\times 10^8)}} \\approx 6{,}93 \\times 10^4\\,\\text{V/m}$.",
+        "Do gương phản xạ hoàn toàn, áp suất bức xạ gấp đôi trường hợp hấp thụ hoàn toàn: $p_r = \\frac{2I}{c} = \\frac{2(6{,}366 \\times 10^6)}{3{,}00 \\times 10^8} \\approx 4{,}24 \\times 10^{-2}\\,\\text{Pa} = 42{,}4\\,\\text{mPa}$. Chọn <strong>B</strong>."
+      ]
     }
   ]
 }

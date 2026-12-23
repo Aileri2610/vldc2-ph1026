@@ -456,6 +456,80 @@
         "Suy ra điện tích hưởng ứng trên mặt trong của vỏ cầu là $q_{\\text{in}} = -10\\,\\mu\\text{C}$.",
         "Vì vỏ cầu ban đầu trung hòa điện ($q_{\\text{in}} + q_{\\text{out}} = 0$), nên điện tích trên mặt ngoài là $q_{\\text{out}} = +10\\,\\mu\\text{C}$. Chọn <strong>D</strong>."
       ]
+    },
+    {
+      "id": "mcq-adv-01",
+      "code": "TN-NC 22.1",
+      "type": "mcq",
+      "source": "Trắc nghiệm nâng cao tự soạn (mức ≥ Assignment PH1026)",
+      "difficulty": "nang-cao",
+      "tags": [
+        "dinh-luat-gauss",
+        "phan-bo-lien-tuc"
+      ],
+      "title": "Điện trường bên trong quả cầu cách điện có mật độ điện tích khối không đều",
+      "statementVi": "Một quả cầu đặc cách điện bán kính $R$ mang tổng điện tích dương $Q$ với mật độ điện tích khối đối xứng cầu $\\rho(r) = \\alpha r^2$ khi $r \\le R$ (và $\\rho(r) = 0$ khi $r > R$), trong đó $\\alpha > 0$ là hằng số. Biểu thức độ lớn cường độ điện trường $E(r)$ bên trong quả cầu ($r \\lt R$) theo $Q, R$ và tỉ số $E(R/2)/E(R)$ lần lượt là:",
+      "options": [
+        "$E(r) = \\dfrac{k_e Q r}{R^3}$ và $\\dfrac{E(R/2)}{E(R)} = \\dfrac{1}{2}$",
+        "$E(r) = \\dfrac{k_e Q r^2}{R^4}$ và $\\dfrac{E(R/2)}{E(R)} = \\dfrac{1}{4}$",
+        "$E(r) = \\dfrac{k_e Q r^3}{R^5}$ và $\\dfrac{E(R/2)}{E(R)} = \\dfrac{1}{8}$",
+        "$E(r) = \\dfrac{k_e Q r^5}{R^5}$ và $\\dfrac{E(R/2)}{E(R)} = \\dfrac{1}{32}$",
+        "$E(r) = \\dfrac{3k_e Q r^3}{5R^5}$ và $\\dfrac{E(R/2)}{E(R)} = \\dfrac{3}{40}$"
+      ],
+      "correctOption": "C",
+      "answer": "$E(r) = \\dfrac{k_e Q r^3}{R^5}$ và $\\dfrac{E(R/2)}{E(R)} = \\dfrac{1}{8}$",
+      "verified": true,
+      "relatedConcepts": [
+        "ch22#gauss-law"
+      ],
+      "steps": [
+        "Tổng điện tích $Q$ của quả cầu được tính bằng tích phân theo các lớp vỏ cầu mỏng $dV = 4\\pi r^2\\,dr$:",
+        "$$Q = \\int_0^R \\alpha r^2 (4\\pi r^2\\,dr) = 4\\pi\\alpha\\int_0^R r^4\\,dr = \\frac{4\\pi\\alpha R^5}{5} \\implies \\alpha = \\frac{5Q}{4\\pi R^5}$$",
+        "Xét mặt Gauss hình cầu đồng tâm bán kính $r \\lt R$. Điện tích chứa trong mặt Gauss:",
+        "$$q_{\\text{enc}}(r) = \\int_0^r \\alpha r'^2 (4\\pi r'^2\\,dr') = \\frac{4\\pi\\alpha r^5}{5} = Q\\left(\\frac{r}{R}\\right)^5$$",
+        "Áp dụng định luật Gauss $E(r)\\cdot 4\\pi r^2 = \\dfrac{q_{\\text{enc}}(r)}{\\varepsilon_0}$:",
+        "$$E(r) = \\frac{Q r^5}{4\\pi\\varepsilon_0 r^2 R^5} = \\frac{k_e Q r^3}{R^5}$$",
+        "Tại mặt cầu $r = R$, $E(R) = \\dfrac{k_e Q}{R^2}$. Suy ra tỉ số:",
+        "$$\\frac{E(R/2)}{E(R)} = \\left(\\frac{R/2}{R}\\right)^3 = \\frac{1}{8}$$",
+        "Chọn <strong>C</strong>."
+      ]
+    },
+    {
+      "id": "mcq-adv-02",
+      "code": "TN-NC 22.2",
+      "type": "mcq",
+      "source": "Trắc nghiệm nâng cao tự soạn (mức ≥ Assignment PH1026)",
+      "difficulty": "nang-cao",
+      "tags": [
+        "dinh-luat-gauss",
+        "can-bang-tinh-dien",
+        "thong-luong-dien"
+      ],
+      "title": "Vỏ cầu dẫn điện dày có điện tích điểm đặt trong hốc cầu",
+      "statementVi": "Một vỏ cầu dẫn điện dày có bán kính trong $a = 10\\,\\text{cm}$ và bán kính ngoài $b = 20\\,\\text{cm}$ mang điện tích tổng cộng $Q_{\\text{vỏ}} = +6{,}0\\,\\mu\\text{C}$. Tại tâm hốc cầu rỗng, người ta đặt thêm một điện tích điểm $q = -2{,}0\\,\\mu\\text{C}$. Ở trạng thái cân bằng tĩnh điện, mật độ điện tích mặt trong $\\sigma_{\\text{in}}$, mật độ điện tích mặt ngoài $\\sigma_{\\text{out}}$ và độ lớn cường độ điện trường $E$ tại điểm cách tâm $r = 30\\,\\text{cm}$ lần lượt là:",
+      "options": [
+        "$\\sigma_{\\text{in}} \\approx +15{,}9\\,\\mu\\text{C/m}^2$, $\\sigma_{\\text{out}} \\approx +7{,}96\\,\\mu\\text{C/m}^2$, $E \\approx 4{,}00 \\times 10^5\\,\\text{N/C}$",
+        "$\\sigma_{\\text{in}} \\approx -15{,}9\\,\\mu\\text{C/m}^2$, $\\sigma_{\\text{out}} \\approx +15{,}9\\,\\mu\\text{C/m}^2$, $E \\approx 8{,}00 \\times 10^5\\,\\text{N/C}$",
+        "$\\sigma_{\\text{in}} \\approx +15{,}9\\,\\mu\\text{C/m}^2$, $\\sigma_{\\text{out}} \\approx +11{,}9\\,\\mu\\text{C/m}^2$, $E \\approx 6{,}00 \\times 10^5\\,\\text{N/C}$",
+        "$\\sigma_{\\text{in}} = 0$, $\\sigma_{\\text{out}} \\approx +11{,}9\\,\\mu\\text{C/m}^2$, $E \\approx 4{,}00 \\times 10^5\\,\\text{N/C}$",
+        "$\\sigma_{\\text{in}} \\approx +7{,}96\\,\\mu\\text{C/m}^2$, $\\sigma_{\\text{out}} \\approx +15{,}9\\,\\mu\\text{C/m}^2$, $E \\approx 4{,}00 \\times 10^5\\,\\text{N/C}$"
+      ],
+      "correctOption": "A",
+      "answer": "$\\sigma_{\\text{in}} \\approx +15{,}9\\,\\mu\\text{C/m}^2$, $\\sigma_{\\text{out}} \\approx +7{,}96\\,\\mu\\text{C/m}^2$, $E \\approx 4{,}00 \\times 10^5\\,\\text{N/C}$",
+      "verified": true,
+      "relatedConcepts": [
+        "ch22#conductors-electrostatic-equilibrium"
+      ],
+      "steps": [
+        "Bên trong phần kim loại ($a \\lt r \\lt b$), điện trường bằng $0$. Chọn mặt Gauss hình cầu bán kính $r$ nằm trong lòng vật dẫn: $q_{\\text{enc}} = q + q_{\\text{in}} = 0 \\implies q_{\\text{in}} = -q = +2{,}0\\,\\mu\\text{C}$.",
+        "Do bảo toàn điện tích trên vỏ dẫn: $q_{\\text{out}} = Q_{\\text{vỏ}} - q_{\\text{in}} = 6{,}0 - 2{,}0 = +4{,}0\\,\\mu\\text{C}$.",
+        "Mật độ điện tích mặt trong và mặt ngoài:",
+        "$$\\sigma_{\\text{in}} = \\frac{q_{\\text{in}}}{4\\pi a^2} = \\frac{2{,}0 \\times 10^{-6}}{4\\pi(0{,}10)^2} \\approx +15{,}92\\,\\mu\\text{C/m}^2$$",
+        "$$\\sigma_{\\text{out}} = \\frac{q_{\\text{out}}}{4\\pi b^2} = \\frac{4{,}0 \\times 10^{-6}}{4\\pi(0{,}20)^2} \\approx +7{,}96\\,\\mu\\text{C/m}^2$$",
+        "Tại $r = 0{,}30\\,\\text{m} > b$, tổng điện tích bao bởi mặt Gauss là $q_{\\text{tot}} = q + Q_{\\text{vỏ}} = -2{,}0 + 6{,}0 = +4{,}0\\,\\mu\\text{C}$.",
+        "$$E(0{,}30) = \\frac{k_e |q_{\\text{tot}}|}{r^2} = \\frac{8{,}99 \\times 10^9 \\times 4{,}0 \\times 10^{-6}}{(0{,}30)^2} \\approx 4{,}00 \\times 10^5\\,\\text{N/C}$$",
+        "Chọn <strong>A</strong>."
+      ]
     }
   ]
 }

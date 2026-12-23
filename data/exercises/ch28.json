@@ -369,6 +369,72 @@
         "<strong>Bước 2 — Quy trình đo với ít dụng cụ nhất (thước, cân, đồng hồ bấm giờ):</strong><br/>• Đo khối lượng $m$ và chiều dài $L$ của kim la bàn → ước lượng mômen quán tính thanh mảnh quay quanh tâm $I_{\\text{qt}} \\approx \\frac{1}{12} m L^2$.<br/>• Kéo lệch nhẹ kim khỏi hướng Bắc–Nam và dùng đồng hồ bấm giờ đo thời gian $10$ chu kỳ dao động để tính chính xác chu kỳ $T$.<br/>• Nếu chưa biết $B_{\\text{ngang}}$ tại phòng thí nghiệm, đặt một dây dẫn thẳng dài mang dòng $I$ đã biết ngay phía trên song song với kim ở khoảng cách $r$, đo góc lệch cân bằng $\\theta$ của kim để suy ra $B_{\\text{ngang}} = \\frac{B_{\\text{dây}}}{\\tan\\theta} = \\frac{\\mu_0 I}{2\\pi r \\tan\\theta}$.",
         "<strong>Bước 3 — Kết luận:</strong> Thay $I_{\\text{qt}}, T, B_{\\text{ngang}}$ vào công thức trên thu được giá trị mômen từ $\\mu$ của kim la bàn."
       ]
+    },
+    {
+      "id": "mcq-adv-01",
+      "code": "TN-NC 28.1",
+      "type": "mcq",
+      "source": "Trắc nghiệm nâng cao tự soạn (mức ≥ Assignment PH1026)",
+      "difficulty": "nang-cao",
+      "tags": [
+        "dinh-luat-ampere",
+        "phan-bo-lien-tuc",
+        "tu-truong"
+      ],
+      "title": "Từ trường trong dây dẫn trụ có mật độ dòng không đều J(r) = αr",
+      "statementVi": "Một dây dẫn hình trụ dài bán kính $R = 4{,}00\\,\\text{mm}$ mang dòng điện tổng cộng $I = 12{,}0\\,\\text{A}$ phân bố theo mật độ dòng không đều $J(r) = \\alpha r$ (với $0 \\le r \\le R$). Độ lớn cảm ứng từ $B(R/2)$ tại $r = R/2$ và tỉ số $B(R/2)/B(R)$ lần lượt là:",
+      "options": [
+        "$0{,}300\\,\\text{mT};\\; 1/2$",
+        "$0{,}150\\,\\text{mT};\\; 1/4$",
+        "$0{,}075\\,\\text{mT};\\; 1/8$",
+        "$0{,}600\\,\\text{mT};\\; 1$",
+        "$0{,}212\\,\\text{mT};\\; 1/(2\\sqrt{2})$"
+      ],
+      "correctOption": "B",
+      "answer": "$0{,}150\\,\\text{mT};\\; 1/4$",
+      "verified": true,
+      "relatedConcepts": [
+        "ch28#amperes-law"
+      ],
+      "steps": [
+        "Dòng điện toàn phần: $I = \\int_0^R J(r)\\,2\\pi r\\,dr = \\int_0^R 2\\pi\\alpha r^2\\,dr = \\frac{2\\pi\\alpha R^3}{3} \\Rightarrow \\alpha = \\frac{3I}{2\\pi R^3}$.",
+        "Dòng điện xuyên qua vòng Ampère bán kính $r \\lt R$: $I_{\\text{enc}}(r) = \\int_0^r 2\\pi\\alpha r'^2\\,dr' = I\\left(\\frac{r}{R}\\right)^3$.",
+        "Áp dụng định luật Ampère $B(r)\\cdot 2\\pi r = \\mu_0 I_{\\text{enc}}(r)$ ta được $B(r) = \\frac{\\mu_0 I r^2}{2\\pi R^3} = B(R)\\left(\\frac{r}{R}\\right)^2$.",
+        "Tại $r = R$: $B(R) = \\frac{\\mu_0 I}{2\\pi R} = \\frac{2 \\times 10^{-7} \\cdot 12{,}0}{4{,}00 \\times 10^{-3}} = 0{,}600\\,\\text{mT}$. Do đó $\\frac{B(R/2)}{B(R)} = \\left(\\frac{1}{2}\\right)^2 = \\frac{1}{4}$ và $B(R/2) = 0{,}150\\,\\text{mT}$. Chọn <strong>B</strong>."
+      ]
+    },
+    {
+      "id": "mcq-adv-02",
+      "code": "TN-NC 28.2",
+      "type": "mcq",
+      "source": "Trắc nghiệm nâng cao tự soạn (mức ≥ Assignment PH1026)",
+      "difficulty": "nang-cao",
+      "tags": [
+        "biot-savart",
+        "nguyen-ly-chong-chat",
+        "tu-truong"
+      ],
+      "title": "Cảm ứng từ tại tâm vòng dây gồm hai cung tròn đồng tâm",
+      "statementVi": "Một mạch dây kín nằm trong mặt phẳng giấy gồm hai đoạn thẳng hướng tâm và hai cung tròn đồng tâm tại $O$ có bán kính $R_1 = 5{,}00\\,\\text{cm}$ và $R_2 = 10{,}0\\,\\text{cm}$, cùng chắn góc ở tâm $\\theta = 120^\\circ$. Khi có dòng điện $I = 6{,}00\\,\\text{A}$ chạy trong mạch, độ lớn cảm ứng từ tại $O$ là:",
+      "options": [
+        "$6{,}28\\,\\mu\\text{T}$",
+        "$12{,}6\\,\\mu\\text{T}$",
+        "$25{,}1\\,\\mu\\text{T}$",
+        "$37{,}7\\,\\mu\\text{T}$",
+        "$18{,}8\\,\\mu\\text{T}$"
+      ],
+      "correctOption": "B",
+      "answer": "$12{,}6\\,\\mu\\text{T}$",
+      "verified": true,
+      "relatedConcepts": [
+        "ch28#biot-savart"
+      ],
+      "steps": [
+        "Hai đoạn thẳng hướng tâm có $d\\vec{l} \\parallel \\vec{r}$ nên đóng góp cảm ứng từ tại $O$ bằng $0$.",
+        "Hai cung tròn đồng tâm có dòng điện chạy ngược chiều nhau nên vectơ cảm ứng từ tại $O$ ngược chiều nhau; góc chắn $\\theta = 120^\\circ = \\frac{2\\pi}{3}\\,\\text{rad}$.",
+        "Theo định luật Biot–Savart và nguyên lí chồng chất: $B = \\frac{\\mu_0 I \\theta}{4\\pi}\\left(\\frac{1}{R_1} - \\frac{1}{R_2}\\right) = 10^{-7} \\cdot 6{,}00 \\cdot \\frac{2\\pi}{3}\\left(\\frac{1}{0{,}050} - \\frac{1}{0{,}100}\\right)$.",
+        "Suy ra $B = 4\\pi \\times 10^{-7} \\cdot 10 \\approx 1{,}257 \\times 10^{-5}\\,\\text{T} \\approx 12{,}6\\,\\mu\\text{T}$. Chọn <strong>B</strong>."
+      ]
     }
   ]
 }

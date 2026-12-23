@@ -532,6 +532,72 @@
         "Áp dụng công thức lực Lorentz: $F = q v B \\sin\\theta$.",
         "Thay số: $F = (1{,}6 \\times 10^{-19})(3{,}8 \\times 10^6)(0{,}25 \\times 10^{-4})\\sin 70^\\circ \\approx 1{,}43 \\times 10^{-17}\\,\\text{N} \\approx 1{,}4 \\times 10^{-17}\\,\\text{N}$. Chọn <strong>C</strong>."
       ]
+    },
+    {
+      "id": "mcq-adv-01",
+      "code": "TN-NC 27.1",
+      "type": "mcq",
+      "source": "Trắc nghiệm nâng cao tự soạn (mức ≥ Assignment PH1026)",
+      "difficulty": "nang-cao",
+      "tags": [
+        "luc-lorentz",
+        "chuyen-dong-hat-tich-dien",
+        "tu-truong"
+      ],
+      "title": "Chuyển động xoắn ốc của proton trong từ trường đều",
+      "statementVi": "Một proton ($q_p = 1{,}60 \\times 10^{-19}\\,\\text{C}$, $m_p = 1{,}67 \\times 10^{-27}\\,\\text{kg}$) bay vào một từ trường đều $B = 0{,}250\\,\\text{T}$ với vận tốc $v = 4{,}00 \\times 10^5\\,\\text{m/s}$ hợp với $\\vec{B}$ một góc $\\theta = 60^\\circ$. Bán kính $R$ và bước xoắn $p$ của quỹ đạo xoắn ốc lần lượt là:",
+      "options": [
+        "$R = 1{,}45\\,\\text{cm};\\; p = 5{,}25\\,\\text{cm}$",
+        "$R = 0{,}835\\,\\text{cm};\\; p = 9{,}09\\,\\text{cm}$",
+        "$R = 1{,}67\\,\\text{cm};\\; p = 5{,}25\\,\\text{cm}$",
+        "$R = 1{,}45\\,\\text{cm};\\; p = 2{,}62\\,\\text{cm}$",
+        "$R = 2{,}89\\,\\text{cm};\\; p = 10{,}5\\,\\text{cm}$"
+      ],
+      "correctOption": "A",
+      "answer": "$R = 1{,}45\\,\\text{cm};\\; p = 5{,}25\\,\\text{cm}$",
+      "verified": true,
+      "relatedConcepts": [
+        "ch27#magnetic-force"
+      ],
+      "steps": [
+        "Phân tích vận tốc thành hai thành phần: $v_\\perp = v\\sin 60^\\circ = 4{,}00 \\times 10^5 \\cdot \\frac{\\sqrt{3}}{2} \\approx 3{,}464 \\times 10^5\\,\\text{m/s}$ và $v_\\parallel = v\\cos 60^\\circ = 2{,}00 \\times 10^5\\,\\text{m/s}$.",
+        "Bán kính quỹ đạo tròn (do thành phần $v_\\perp$): $R = \\frac{m_p v_\\perp}{q_p B} = \\frac{(1{,}67 \\times 10^{-27})(3{,}464 \\times 10^5)}{(1{,}60 \\times 10^{-19})(0{,}250)} \\approx 0{,}01446\\,\\text{m} \\approx 1{,}45\\,\\text{cm}$.",
+        "Chu kì quay: $T = \\frac{2\\pi m_p}{q_p B} = \\frac{2\\pi (1{,}67 \\times 10^{-27})}{(1{,}60 \\times 10^{-19})(0{,}250)} \\approx 2{,}623 \\times 10^{-7}\\,\\text{s}$.",
+        "Bước xoắn: $p = v_\\parallel T = (2{,}00 \\times 10^5)(2{,}623 \\times 10^{-7}) \\approx 0{,}05246\\,\\text{m} \\approx 5{,}25\\,\\text{cm}$. Chọn <strong>A</strong>."
+      ]
+    },
+    {
+      "id": "mcq-adv-02",
+      "code": "TN-NC 27.2",
+      "type": "mcq",
+      "source": "Trắc nghiệm nâng cao tự soạn (mức ≥ Assignment PH1026)",
+      "difficulty": "nang-cao",
+      "tags": [
+        "chuyen-dong-hat-tich-dien",
+        "luc-lorentz",
+        "tu-truong"
+      ],
+      "title": "Khoảng cách hai vạch đồng vị clo trong khối phổ kế",
+      "statementVi": "Hai ion đồng vị đơn điện tích ${}^{35}\\text{Cl}^+$ ($m_1 = 35u$) và ${}^{37}\\text{Cl}^+$ ($m_2 = 37u$) được tăng tốc từ trạng thái nghỉ qua cùng một hiệu điện thế $\\Delta V = 2{,}00\\,\\text{kV}$, rồi bay vuông góc vào một từ trường đều $B = 0{,}500\\,\\text{T}$. Cho $u = 1{,}66 \\times 10^{-27}\\,\\text{kg}$ và $e = 1{,}60 \\times 10^{-19}\\,\\text{C}$. Khoảng cách $\\Delta d = 2(R_2 - R_1)$ giữa hai vết va chạm trên tấm dò sau nửa vòng tròn là:",
+      "options": [
+        "$2{,}15\\,\\text{mm}$",
+        "$4{,}30\\,\\text{mm}$",
+        "$8{,}60\\,\\text{mm}$",
+        "$1{,}52\\,\\text{mm}$",
+        "$6{,}08\\,\\text{mm}$"
+      ],
+      "correctOption": "B",
+      "answer": "$4{,}30\\,\\text{mm}$",
+      "verified": true,
+      "relatedConcepts": [
+        "ch27#magnetic-force"
+      ],
+      "steps": [
+        "Định lí động năng khi tăng tốc: $\\frac{1}{2}mv^2 = e\\Delta V \\Rightarrow v = \\sqrt{\\frac{2e\\Delta V}{m}}$.",
+        "Bán kính quỹ đạo tròn trong từ trường đều: $R = \\frac{mv}{eB} = \\frac{1}{B}\\sqrt{\\frac{2m\\Delta V}{e}}$.",
+        "Tính từng bán kính: $R_1 = \\frac{1}{0{,}500}\\sqrt{\\frac{2(35 \\times 1{,}66 \\times 10^{-27})(2000)}{1{,}60 \\times 10^{-19}}} \\approx 0{,}07622\\,\\text{m}$ và $R_2 = R_1\\sqrt{\\frac{37}{35}} \\approx 0{,}07837\\,\\text{m}$.",
+        "Khoảng cách giữa hai vạch: $\\Delta d = 2(R_2 - R_1) = 2(0{,}07837 - 0{,}07622) \\approx 4{,}30 \\times 10^{-3}\\,\\text{m} = 4{,}30\\,\\text{mm}$. Chọn <strong>B</strong>."
+      ]
     }
   ]
 }

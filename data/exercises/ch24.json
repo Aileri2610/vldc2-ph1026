@@ -329,6 +329,83 @@
         "Khi mắc song song, hai tụ có cùng hiệu điện thế: $V_1 = V_2 = V$.",
         "Từ $Q = C V$, vì $C_2 = 2C_1$ nên $Q_2 = 2Q_1$. Chọn <strong>A</strong>."
       ]
+    },
+    {
+      "id": "mcq-adv-01",
+      "code": "TN-NC 24.1",
+      "type": "mcq",
+      "source": "Trắc nghiệm nâng cao tự soạn (mức ≥ Assignment PH1026)",
+      "difficulty": "nang-cao",
+      "tags": [
+        "tu-dien",
+        "dien-moi",
+        "ghep-tu",
+        "nang-luong-dien-truong"
+      ],
+      "title": "Tụ phẳng lấp nửa diện tích bằng điện môi khi giữ nguồn nối vs ngắt nguồn",
+      "statementVi": "Một tụ điện phẳng không khí có điện dung ban đầu $C_0 = 20\\,\\mu\\text{F}$, diện tích bản $A$, khoảng cách giữa hai bản $d$, được tích điện bởi nguồn hiệu điện thế $V_0 = 100\\,\\text{V}$. Sau đó người ta đưa một tấm điện môi có hằng số điện môi $K = 4{,}0$, bề dày $d$ và diện tích $A/2$ vào lấp kín đúng một nửa bên trái của khoảng không gian giữa hai bản tụ. Gọi $U_{\\text{nối}}$ là năng lượng của tụ khi vẫn giữ nguồn nối trong lúc đưa điện môi vào, và $U_{\\text{ngắt}}$ là năng lượng của tụ nếu ngắt nguồn trước khi đưa điện môi vào. Điện dung mới $C$ của tụ và tỉ số $U_{\\text{nối}}/U_{\\text{ngắt}}$ lần lượt là:",
+      "options": [
+        "$C = 32\\,\\mu\\text{F}$ và $U_{\\text{nối}}/U_{\\text{ngắt}} = 2{,}56$",
+        "$C = 50\\,\\mu\\text{F}$ và $U_{\\text{nối}}/U_{\\text{ngắt}} = 2{,}50$",
+        "$C = 50\\,\\mu\\text{F}$ và $U_{\\text{nối}}/U_{\\text{ngắt}} = 6{,}25$",
+        "$C = 40\\,\\mu\\text{F}$ và $U_{\\text{nối}}/U_{\\text{ngắt}} = 4{,}00$",
+        "$C = 80\\,\\mu\\text{F}$ và $U_{\\text{nối}}/U_{\\text{ngắt}} = 16{,}0$"
+      ],
+      "correctOption": "C",
+      "answer": "$C = 50\\,\\mu\\text{F}$ và $U_{\\text{nối}}/U_{\\text{ngắt}} = 6{,}25$",
+      "verified": true,
+      "relatedConcepts": [
+        "ch24#dielectrics-energy"
+      ],
+      "steps": [
+        "Tấm điện môi có bề dày đúng bằng $d$ và diện tích $A/2$ chia tụ ban đầu thành hai tụ ghép <strong>song song</strong> (cùng hiệu điện thế $V$):",
+        "$$C = C_{\\text{kk}} + C_{\\text{dm}} = \\frac{\\varepsilon_0 (A/2)}{d} + \\frac{K\\varepsilon_0 (A/2)}{d} = \\frac{1 + K}{2}C_0$$",
+        "Thay $K = 4{,}0$ và $C_0 = 20\\,\\mu\\text{F}$: $C = \\dfrac{1+4{,}0}{2}(20) = 2{,}5\\,C_0 = 50\\,\\mu\\text{F}$.",
+        "Năng lượng ban đầu: $U_0 = \\dfrac{1}{2}C_0 V_0^2 = \\dfrac{1}{2}(20\\times 10^{-6})(100)^2 = 0{,}10\\,\\text{J}$.",
+        "Khi <strong>giữ nguồn nối</strong> ($V = V_0$ không đổi): $U_{\\text{nối}} = \\dfrac{1}{2}C V_0^2 = \\dfrac{C}{C_0}U_0 = 2{,}5\\,U_0 = 0{,}25\\,\\text{J}$.",
+        "Khi <strong>ngắt nguồn</strong> ($Q = Q_0 = C_0 V_0$ không đổi): $U_{\\text{ngắt}} = \\dfrac{Q_0^2}{2C} = \\dfrac{C_0}{C}U_0 = \\dfrac{U_0}{2{,}5} = 0{,}04\\,\\text{J}$.",
+        "Suy ra tỉ số: $\\dfrac{U_{\\text{nối}}}{U_{\\text{ngắt}}} = \\left(\\dfrac{C}{C_0}\\right)^2 = (2{,}5)^2 = 6{,}25$.",
+        "Chọn <strong>C</strong>."
+      ]
+    },
+    {
+      "id": "mcq-adv-02",
+      "code": "TN-NC 24.2",
+      "type": "mcq",
+      "source": "Trắc nghiệm nâng cao tự soạn (mức ≥ Assignment PH1026)",
+      "difficulty": "nang-cao",
+      "tags": [
+        "tu-dien",
+        "ghep-tu",
+        "nang-luong-dien-truong"
+      ],
+      "title": "Nối song song hai tụ đã tích điện ngược cực: hiệu điện thế cuối và năng lượng tỏa nhiệt",
+      "statementVi": "Tụ điện $C_1 = 6{,}0\\,\\mu\\text{F}$ được tích điện đến hiệu điện thế $V_1 = 80\\,\\text{V}$, và tụ điện $C_2 = 12{,}0\\,\\mu\\text{F}$ được tích điện đến hiệu điện thế $V_2 = 20\\,\\text{V}$. Ngắt cả hai tụ khỏi nguồn rồi nối song song hai tụ ngược cực nhau (bản dương của $C_1$ nối với bản âm của $C_2$ và ngược lại). Hiệu điện thế chung $V_f$ sau khi cân bằng và phần năng lượng điện trường bị mất (chuyển thành nhiệt/bức xạ) $\\Delta U = U_i - U_f$ lần lượt là:",
+      "options": [
+        "$V_f = 40{,}0\\,\\text{V}$ và $\\Delta U = 7{,}2\\,\\text{mJ}$",
+        "$V_f \\approx 13{,}3\\,\\text{V}$ và $\\Delta U = 10{,}0\\,\\text{mJ}$",
+        "$V_f = 40{,}0\\,\\text{V}$ và $\\Delta U = 14{,}4\\,\\text{mJ}$",
+        "$V_f \\approx 13{,}3\\,\\text{V}$ và $\\Delta U = 20{,}0\\,\\text{mJ}$",
+        "$V_f = 50{,}0\\,\\text{V}$ và $\\Delta U = 20{,}0\\,\\text{mJ}$"
+      ],
+      "correctOption": "D",
+      "answer": "$V_f \\approx 13{,}3\\,\\text{V}$ và $\\Delta U = 20{,}0\\,\\text{mJ}$",
+      "verified": true,
+      "relatedConcepts": [
+        "ch24#capacitor-energy"
+      ],
+      "steps": [
+        "Điện tích ban đầu trên từng tụ:",
+        "$$Q_1 = C_1 V_1 = 6{,}0 \\times 80 = 480\\,\\mu\\text{C}, \\qquad Q_2 = C_2 V_2 = 12{,}0 \\times 20 = 240\\,\\mu\\text{C}$$",
+        "Khi nối ngược cực, điện tích tổng cộng trên cặp bản nối chung bằng hiệu hai điện tích:",
+        "$$Q_{\\text{net}} = |Q_1 - Q_2| = 480 - 240 = 240\\,\\mu\\text{C}$$",
+        "Điện dung tương đương: $C_{\\text{eq}} = C_1 + C_2 = 18{,}0\\,\\mu\\text{F}$. Hiệu điện thế cuối cùng:",
+        "$$V_f = \\frac{Q_{\\text{net}}}{C_{\\text{eq}}} = \\frac{240}{18{,}0} = \\frac{40}{3} \\approx 13{,}3\\,\\text{V}$$",
+        "Năng lượng điện trường ban đầu và lúc sau:",
+        "$$U_i = \\frac{1}{2}C_1 V_1^2 + \\frac{1}{2}C_2 V_2^2 = \\frac{1}{2}(6)(6400) + \\frac{1}{2}(12)(400) = 21{,}6\\,\\text{mJ}$$",
+        "$$U_f = \\frac{1}{2}C_{\\text{eq}} V_f^2 = \\frac{1}{2}(18)\\left(\\frac{40}{3}\\right)^2 = 1{,}6\\,\\text{mJ}$$",
+        "Năng lượng bị mất: $\\Delta U = U_i - U_f = 21{,}6 - 1{,}6 = 20{,}0\\,\\text{mJ}$ (kiểm chứng nhanh: $\\Delta U = \\dfrac{1}{2}\\dfrac{C_1 C_2}{C_1+C_2}(V_1+V_2)^2 = 20{,}0\\,\\text{mJ}$). Chọn <strong>D</strong>."
+      ]
     }
   ]
 }

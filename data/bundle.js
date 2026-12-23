@@ -353,7 +353,9 @@
         "topicId": "rt-01",
         "part": "A"
       },
-      "essayRefs": ["ch22:22.39"]
+      "essayRefs": [
+        "ch22:22.39"
+      ]
     },
     {
       "id": "exam-02",
@@ -379,7 +381,9 @@
         "topicId": "rt-05",
         "part": "B"
       },
-      "essayRefs": ["ch27:27.67"]
+      "essayRefs": [
+        "ch27:27.67"
+      ]
     },
     {
       "id": "exam-03",
@@ -405,7 +409,9 @@
         "topicId": "rt-07",
         "part": "A"
       },
-      "essayRefs": ["ch29:29.55"]
+      "essayRefs": [
+        "ch29:29.55"
+      ]
     },
     {
       "id": "exam-04",
@@ -431,7 +437,65 @@
         "topicId": "rt-08",
         "part": "B"
       },
-      "essayRefs": ["ch19:19.63"]
+      "essayRefs": [
+        "ch19:19.63"
+      ]
+    },
+    {
+      "id": "exam-05",
+      "code": "Đề nâng cao 05",
+      "title": "Đề thi mẫu nâng cao 05 — Điện từ học & Nhiệt học (Độ khó ≥ Assignment)",
+      "subtitle": "Cấu trúc PH1026 nâng cao: 12 câu Trắc nghiệm mức ≥ Assignment + Tự luận Câu 1 (Lý thuyết rt-02 Phần B) & Câu 2 (Bài tập giải Ch.23 CRT).",
+      "durationMin": 90,
+      "mcqRefs": [
+        "ch21:mcq-adv-01",
+        "ch22:mcq-adv-01",
+        "ch23:mcq-adv-01",
+        "ch24:mcq-adv-01",
+        "ch25:mcq-adv-01",
+        "ch27:mcq-adv-01",
+        "ch28:mcq-adv-01",
+        "ch29:mcq-adv-01",
+        "ch30:mcq-adv-01",
+        "ch31-32:mcq-adv-01",
+        "ch18:mcq-adv-01",
+        "ch19:mcq-adv-01"
+      ],
+      "theoryRef": {
+        "topicId": "rt-02",
+        "part": "B"
+      },
+      "essayRefs": [
+        "ch23:23.59"
+      ]
+    },
+    {
+      "id": "exam-06",
+      "code": "Đề nâng cao 06",
+      "title": "Đề thi mẫu nâng cao 06 — Tổng hợp chuyên sâu PH1026",
+      "subtitle": "Cấu trúc PH1026 nâng cao: 12 câu Trắc nghiệm mức ≥ Assignment + Tự luận Câu 1 (Lý thuyết rt-06 Phần B) & Câu 2 (Bài tập giải Ch.20 Chu trình Diesel).",
+      "durationMin": 90,
+      "mcqRefs": [
+        "ch21:mcq-adv-02",
+        "ch22:mcq-adv-02",
+        "ch23:mcq-adv-02",
+        "ch24:mcq-adv-02",
+        "ch25:mcq-adv-02",
+        "ch27:mcq-adv-02",
+        "ch28:mcq-adv-02",
+        "ch29:mcq-adv-02",
+        "ch30:mcq-adv-02",
+        "ch31-32:mcq-adv-02",
+        "ch18:mcq-adv-02",
+        "ch20:mcq-adv-02"
+      ],
+      "theoryRef": {
+        "topicId": "rt-06",
+        "part": "B"
+      },
+      "essayRefs": [
+        "ch20:20.63"
+      ]
     }
   ]
 }
@@ -2787,6 +2851,69 @@
         "<strong>Biến đổi đại số:</strong> Thay $p_{\\text{hơi}} = p_{\\text{bh}}(16{,}0^\\circ\\text{C})$ vào định nghĩa độ ẩm tương đối: $\\text{RH} = \\frac{p_{\\text{bh}}(16{,}0^\\circ\\text{C})}{p_{\\text{bh}}(30{,}0^\\circ\\text{C})} \\times 100\\%$.",
         "<strong>Thay số có đơn vị & đối chiếu đáp án:</strong> $\\text{RH} = \\frac{1{,}81 \\times 10^3\\,\\text{Pa}}{4{,}25 \\times 10^3\\,\\text{Pa}} \\times 100\\% = 0{,}4259 \\times 100\\% \\approx 42{,}6\\%$."
       ]
+    },
+    {
+      "id": "mcq-adv-01",
+      "code": "TN-NC 18.1",
+      "type": "mcq",
+      "source": "Trắc nghiệm nâng cao tự soạn (mức ≥ Assignment PH1026)",
+      "difficulty": "nang-cao",
+      "tags": [
+        "thuyet-dong-hoc",
+        "khi-ly-tuong"
+      ],
+      "title": "Phân bố tốc độ Maxwell của khí N₂: tỉ số v_rms/v_mp và điều kiện tăng gấp đôi v_rms",
+      "statementVi": "Khí nitơ ($\\text{N}_2$, $M = 28{,}0\\,\\text{g/mol}$) ở nhiệt độ $T = 300\\,\\text{K}$. Cho $R = 8{,}314\\,\\text{J/(mol}\\cdot\\text{K)}$. Giá trị tốc độ căn quân phương $v_{\\text{rms}}$ ở $300\\,\\text{K}$, tỉ số $v_{\\text{rms}}/v_{\\text{mp}}$ và nhiệt độ $T'$ cần thiết để tăng gấp đôi $v_{\\text{rms}}$ lần lượt là:",
+      "options": [
+        "$517\\,\\text{m/s};\\; 1{,}225;\\; 600\\,\\text{K}$",
+        "$517\\,\\text{m/s};\\; 1{,}225;\\; 1200\\,\\text{K}$",
+        "$422\\,\\text{m/s};\\; 1{,}225;\\; 1200\\,\\text{K}$",
+        "$517\\,\\text{m/s};\\; 1{,}128;\\; 1200\\,\\text{K}$",
+        "$517\\,\\text{m/s};\\; 1{,}414;\\; 600\\,\\text{K}$"
+      ],
+      "correctOption": "B",
+      "answer": "$517\\,\\text{m/s};\\; 1{,}225;\\; 1200\\,\\text{K}$",
+      "verified": true,
+      "relatedConcepts": [
+        "ch18#maxwell-distribution"
+      ],
+      "steps": [
+        "Tốc độ căn quân phương: $v_{\\text{rms}} = \\sqrt{\\frac{3RT}{M}} = \\sqrt{\\frac{3(8{,}314)(300)}{0{,}0280}} \\approx 517\\,\\text{m/s}$.",
+        "Tốc độ có xác suất cực đại: $v_{\\text{mp}} = \\sqrt{\\frac{2RT}{M}}$, suy ra tỉ số $\\frac{v_{\\text{rms}}}{v_{\\text{mp}}} = \\sqrt{\\frac{3}{2}} \\approx 1{,}225$.",
+        "Vì $v_{\\text{rms}} \\propto \\sqrt{T}$, để $v_{\\text{rms}}$ tăng gấp $2$ lần thì nhiệt độ tuyệt đối phải tăng gấp $4$ lần: $T' = 4T = 1200\\,\\text{K}$. Chọn <strong>B</strong>."
+      ]
+    },
+    {
+      "id": "mcq-adv-02",
+      "code": "TN-NC 18.2",
+      "type": "mcq",
+      "source": "Trắc nghiệm nâng cao tự soạn (mức ≥ Assignment PH1026)",
+      "difficulty": "nang-cao",
+      "tags": [
+        "thuyet-dong-hoc",
+        "khi-ly-tuong"
+      ],
+      "title": "Quãng đường tự do trung bình của phân tử O₂ và sự phụ thuộc vào áp suất",
+      "statementVi": "Xem phân tử oxy ($\\text{O}_2$) là các quả cầu cứng có đường kính hiệu dụng $d = 3{,}60 \\times 10^{-10}\\,\\text{m}$ ở áp suất $P = 1{,}01 \\times 10^5\\,\\text{Pa}$ và nhiệt độ $T = 300\\,\\text{K}$ ($k_B = 1{,}38 \\times 10^{-23}\\,\\text{J/K}$). Quãng đường tự do trung bình $\\lambda$ của phân tử $\\text{O}_2$ ở trạng thái này và khi tăng gấp đôi áp suất ở nhiệt độ không đổi lần lượt là:",
+      "options": [
+        "$71{,}2\\,\\text{nm}$ và $142\\,\\text{nm}$",
+        "$71{,}2\\,\\text{nm}$ và $35{,}6\\,\\text{nm}$",
+        "$101\\,\\text{nm}$ và $50{,}3\\,\\text{nm}$",
+        "$35{,}6\\,\\text{nm}$ và $17{,}8\\,\\text{nm}$",
+        "$71{,}2\\,\\text{nm}$ và $71{,}2\\,\\text{nm}$"
+      ],
+      "correctOption": "B",
+      "answer": "$71{,}2\\,\\text{nm}$ và $35{,}6\\,\\text{nm}$",
+      "verified": true,
+      "relatedConcepts": [
+        "ch18#mean-free-path"
+      ],
+      "steps": [
+        "Từ phương trình khí lý tưởng $P = nk_B T$, mật độ phân tử là $n = \\frac{P}{k_B T}$.",
+        "Quãng đường tự do trung bình: $\\lambda = \\frac{1}{\\sqrt{2}\\pi d^2 n} = \\frac{k_B T}{\\sqrt{2}\\pi d^2 P}$.",
+        "Thay số: $\\lambda = \\frac{(1{,}38 \\times 10^{-23})(300)}{\\sqrt{2}\\pi (3{,}60 \\times 10^{-10})^2 (1{,}01 \\times 10^5)} \\approx 7{,}12 \\times 10^{-8}\\,\\text{m} = 71{,}2\\,\\text{nm}$.",
+        "Ở $T$ không đổi, $\\lambda \\propto 1/P$. Khi áp suất tăng gấp đôi thì $\\lambda' = \\lambda/2 = 35{,}6\\,\\text{nm}$. Chọn <strong>B</strong>."
+      ]
     }
   ]
 }
@@ -3126,6 +3253,72 @@
         "Trong đề gốc của ngân hàng Halliday/Resnick, nhánh từ trạng thái ban đầu $(P_0, V_0, T_0)$ lên A trên đồ thị $P$–$V$ (bị lược hình trong PDF) là quá trình <strong>đẳng tích</strong> ($V = V_0 = \\text{const}$), nên công $W = 0$.",
         "Do đó toàn bộ nhiệt lượng truyền vào chuyển thành nội năng: $Q = \\Delta U = \\frac{3}{2} P_0 V_0$. Chọn <strong>C</strong>."
       ]
+    },
+    {
+      "id": "mcq-adv-01",
+      "code": "TN-NC 19.1",
+      "type": "mcq",
+      "source": "Trắc nghiệm nâng cao tự soạn (mức ≥ Assignment PH1026)",
+      "difficulty": "nang-cao",
+      "tags": [
+        "nguyen-ly-1-ndlh",
+        "dang-qua-trinh",
+        "khi-ly-tuong"
+      ],
+      "title": "Giãn nở đoạn nhiệt thuận nghịch của khí lý tưởng lưỡng nguyên tử",
+      "statementVi": "Một lượng $n = 1{,}50\\,\\text{mol}$ khí lý tưởng lưỡng nguyên tử ($\\gamma = 1{,}40$) giãn nở đoạn nhiệt thuận nghịch từ trạng thái đầu có $T_1 = 400\\,\\text{K}$, $V_1 = 10{,}0\\,\\text{L}$ đến thể tích $V_2 = 25{,}0\\,\\text{L}$. Cho $R = 8{,}314\\,\\text{J/(mol}\\cdot\\text{K)}$. Nhiệt độ cuối $T_2$ và công $W$ do khí sinh ra lần lượt là:",
+      "options": [
+        "$T_2 = 277\\,\\text{K};\\; W = 3{,}83\\,\\text{kJ}$",
+        "$T_2 = 160\\,\\text{K};\\; W = 7{,}48\\,\\text{kJ}$",
+        "$T_2 = 277\\,\\text{K};\\; W = 2{,}30\\,\\text{kJ}$",
+        "$T_2 = 315\\,\\text{K};\\; W = 2{,}65\\,\\text{kJ}$",
+        "$T_2 = 277\\,\\text{K};\\; W = 4{,}57\\,\\text{kJ}$"
+      ],
+      "correctOption": "A",
+      "answer": "$T_2 = 277\\,\\text{K};\\; W = 3{,}83\\,\\text{kJ}$",
+      "verified": true,
+      "relatedConcepts": [
+        "ch19#adiabatic-process"
+      ],
+      "steps": [
+        "Phương trình đoạn nhiệt: $T_1 V_1^{\\gamma - 1} = T_2 V_2^{\\gamma - 1} \\Rightarrow T_2 = T_1\\left(\\frac{V_1}{V_2}\\right)^{\\gamma - 1}$.",
+        "Thay số: $T_2 = 400\\left(\\frac{10{,}0}{25{,}0}\\right)^{0{,}40} \\approx 277{,}3\\,\\text{K}$.",
+        "Vì $Q = 0$, công do khí sinh ra bằng độ giảm nội năng: $W = -\\Delta U = \\frac{nR(T_1 - T_2)}{\\gamma - 1}$.",
+        "Tính số: $W = \\frac{1{,}50 \\cdot 8{,}314 \\cdot (400 - 277{,}26)}{0{,}40} \\approx 3827\\,\\text{J} \\approx 3{,}83\\,\\text{kJ}$. Chọn <strong>A</strong>."
+      ]
+    },
+    {
+      "id": "mcq-adv-02",
+      "code": "TN-NC 19.2",
+      "type": "mcq",
+      "source": "Trắc nghiệm nâng cao tự soạn (mức ≥ Assignment PH1026)",
+      "difficulty": "nang-cao",
+      "tags": [
+        "nguyen-ly-1-ndlh",
+        "dang-qua-trinh",
+        "khi-ly-tuong"
+      ],
+      "title": "Công toàn phần và nhiệt lượng thu vào trong chu trình chữ nhật (khí đơn nguyên tử)",
+      "statementVi": "Một mol khí lý tưởng đơn nguyên tử ($C_V = \\frac{3}{2}R$, $C_p = \\frac{5}{2}R$) thực hiện chu trình chữ nhật thuận chiều kim đồng hồ trên giản đồ $p\\text{–}V$: $(1 \\to 2)$ giãn đẳng áp tại $p_1 = 2{,}00 \\times 10^5\\,\\text{Pa}$ từ $V_1 = 0{,}010\\,\\text{m}^3$ đến $V_2 = 0{,}030\\,\\text{m}^3$; $(2 \\to 3)$ làm lạnh đẳng tích xuống $p_3 = 1{,}00 \\times 10^5\\,\\text{Pa}$; $(3 \\to 4)$ nén đẳng áp về $V_1$; $(4 \\to 1)$ nung nóng đẳng tích về $p_1$. Công toàn phần $W_{\\text{net}}$ và tổng nhiệt lượng khí nhận vào $Q_{\\text{in}}$ trong một chu trình là:",
+      "options": [
+        "$W_{\\text{net}} = 2{,}00\\,\\text{kJ};\\; Q_{\\text{in}} = 10{,}0\\,\\text{kJ}$",
+        "$W_{\\text{net}} = 2{,}00\\,\\text{kJ};\\; Q_{\\text{in}} = 11{,}5\\,\\text{kJ}$",
+        "$W_{\\text{net}} = 4{,}00\\,\\text{kJ};\\; Q_{\\text{in}} = 11{,}5\\,\\text{kJ}$",
+        "$W_{\\text{net}} = 2{,}00\\,\\text{kJ};\\; Q_{\\text{in}} = 12{,}5\\,\\text{kJ}$",
+        "$W_{\\text{net}} = 1{,}50\\,\\text{kJ};\\; Q_{\\text{in}} = 11{,}5\\,\\text{kJ}$"
+      ],
+      "correctOption": "B",
+      "answer": "$W_{\\text{net}} = 2{,}00\\,\\text{kJ};\\; Q_{\\text{in}} = 11{,}5\\,\\text{kJ}$",
+      "verified": true,
+      "relatedConcepts": [
+        "ch19#cyclic-processes"
+      ],
+      "steps": [
+        "Công toàn phần bằng diện tích hình chữ nhật: $W_{\\text{net}} = (p_1 - p_3)(V_2 - V_1) = (1{,}00 \\times 10^5)(0{,}020) = 2000\\,\\text{J} = 2{,}00\\,\\text{kJ}$.",
+        "Khí chỉ nhận nhiệt trong hai quá trình tăng nhiệt độ: $(4 \\to 1)$ đẳng tích và $(1 \\to 2)$ đẳng áp.",
+        "Nhiệt lượng trên $(4 \\to 1)$: $Q_{41} = nC_V\\Delta T = \\frac{3}{2}(p_1 - p_3)V_1 = \\frac{3}{2}(1{,}00 \\times 10^5)(0{,}010) = 1500\\,\\text{J} = 1{,}50\\,\\text{kJ}$.",
+        "Nhiệt lượng trên $(1 \\to 2)$: $Q_{12} = nC_p\\Delta T = \\frac{5}{2}p_1(V_2 - V_1) = \\frac{5}{2}(2{,}00 \\times 10^5)(0{,}020) = 10\\,000\\,\\text{J} = 10{,}0\\,\\text{kJ}$. Tổng $Q_{\\text{in}} = 1{,}50 + 10{,}0 = 11{,}5\\,\\text{kJ}$. Chọn <strong>B</strong>."
+      ]
     }
   ]
 }
@@ -3431,6 +3624,70 @@
       "steps": [
         "Từ định nghĩa hệ số hiệu năng của máy lạnh: $K = \\frac{Q_C}{W} \\Rightarrow W = \\frac{Q_C}{K} = \\frac{2{,}4 \\times 10^4}{4{,}0} = 0{,}60 \\times 10^4\\,\\text{J}$.",
         "Theo bảo toàn năng lượng: $Q_H = Q_C + W = 2{,}4 \\times 10^4 + 0{,}60 \\times 10^4 = 3{,}0 \\times 10^4\\,\\text{J}$. Chọn <strong>B</strong>."
+      ]
+    },
+    {
+      "id": "mcq-adv-01",
+      "code": "TN-NC 20.1",
+      "type": "mcq",
+      "source": "Trắc nghiệm nâng cao tự soạn (mức ≥ Assignment PH1026)",
+      "difficulty": "nang-cao",
+      "tags": [
+        "chu-trinh-carnot",
+        "nguyen-ly-2-ndlh"
+      ],
+      "title": "Động cơ Carnot kéo máy lạnh Carnot giữa cùng hai nguồn nhiệt",
+      "statementVi": "Một động cơ Carnot hoạt động giữa hai nguồn nhiệt $T_H = 500\\,\\text{K}$ và $T_C = 300\\,\\text{K}$, nhận nhiệt lượng $Q_{H,1} = 1500\\,\\text{J}$ mỗi chu trình. Toàn bộ công $W$ do động cơ sinh ra được dùng để chạy một máy lạnh Carnot làm việc giữa cùng hai nguồn nhiệt trên. Nhiệt lượng $Q_{C,2}$ mà máy lạnh lấy từ nguồn lạnh và nhiệt lượng $Q_{H,2}$ máy lạnh thải ra nguồn nóng mỗi chu trình lần lượt là:",
+      "options": [
+        "$Q_{C,2} = 600\\,\\text{J};\\; Q_{H,2} = 1200\\,\\text{J}$",
+        "$Q_{C,2} = 900\\,\\text{J};\\; Q_{H,2} = 1500\\,\\text{J}$",
+        "$Q_{C,2} = 900\\,\\text{J};\\; Q_{H,2} = 1200\\,\\text{J}$",
+        "$Q_{C,2} = 1500\\,\\text{J};\\; Q_{H,2} = 2100\\,\\text{J}$",
+        "$Q_{C,2} = 750\\,\\text{J};\\; Q_{H,2} = 1350\\,\\text{J}$"
+      ],
+      "correctOption": "B",
+      "answer": "$Q_{C,2} = 900\\,\\text{J};\\; Q_{H,2} = 1500\\,\\text{J}$",
+      "verified": true,
+      "relatedConcepts": [
+        "ch20#carnot-engine"
+      ],
+      "steps": [
+        "Hiệu suất động cơ Carnot: $\\eta = 1 - \\frac{T_C}{T_H} = 1 - \\frac{300}{500} = 0{,}40$.",
+        "Công sinh ra mỗi chu trình: $W = \\eta Q_{H,1} = 0{,}40 \\times 1500 = 600\\,\\text{J}$.",
+        "Hệ số hiệu năng của máy lạnh Carnot: $K_C = \\frac{T_C}{T_H - T_C} = \\frac{300}{500 - 300} = 1{,}50$.",
+        "Nhiệt lượng lấy từ nguồn lạnh: $Q_{C,2} = K_C W = 1{,}50 \\times 600 = 900\\,\\text{J}$. Nhiệt lượng thải ra nguồn nóng: $Q_{H,2} = Q_{C,2} + W = 900 + 600 = 1500\\,\\text{J}$. Chọn <strong>B</strong>."
+      ]
+    },
+    {
+      "id": "mcq-adv-02",
+      "code": "TN-NC 20.2",
+      "type": "mcq",
+      "source": "Trắc nghiệm nâng cao tự soạn (mức ≥ Assignment PH1026)",
+      "difficulty": "nang-cao",
+      "tags": [
+        "entropy",
+        "nguyen-ly-2-ndlh"
+      ],
+      "title": "Biến thiên entropy khi trộn hai khối nước ở nhiệt độ khác nhau",
+      "statementVi": "Trộn $m_1 = 0{,}400\\,\\text{kg}$ nước ở $T_1 = 290\\,\\text{K}$ với $m_2 = 0{,}600\\,\\text{kg}$ nước ở $T_2 = 340\\,\\text{K}$ trong một nhiệt lượng kế cách nhiệt hoàn toàn. Cho nhiệt dung riêng của nước $c = 4186\\,\\text{J/(kg}\\cdot\\text{K)}$. Nhiệt độ cân bằng $T_f$ và biến thiên entropy tổng cộng $\\Delta S_{\\text{total}}$ của hệ lần lượt là:",
+      "options": [
+        "$T_f = 315\\,\\text{K};\\; \\Delta S_{\\text{total}} = 12{,}6\\,\\text{J/K}$",
+        "$T_f = 320\\,\\text{K};\\; \\Delta S_{\\text{total}} = 12{,}6\\,\\text{J/K}$",
+        "$T_f = 320\\,\\text{K};\\; \\Delta S_{\\text{total}} = 0$",
+        "$T_f = 320\\,\\text{K};\\; \\Delta S_{\\text{total}} = 25{,}1\\,\\text{J/K}$",
+        "$T_f = 320\\,\\text{K};\\; \\Delta S_{\\text{total}} = -12{,}6\\,\\text{J/K}$"
+      ],
+      "correctOption": "B",
+      "answer": "$T_f = 320\\,\\text{K};\\; \\Delta S_{\\text{total}} = 12{,}6\\,\\text{J/K}$",
+      "verified": true,
+      "relatedConcepts": [
+        "ch20#entropy"
+      ],
+      "steps": [
+        "Phương trình cân bằng nhiệt: $m_1 c(T_f - T_1) + m_2 c(T_f - T_2) = 0 \\Rightarrow T_f = \\frac{m_1 T_1 + m_2 T_2}{m_1 + m_2} = \\frac{0{,}400(290) + 0{,}600(340)}{1{,}00} = 320\\,\\text{K}$.",
+        "Biến thiên entropy của khối nước lạnh: $\\Delta S_1 = m_1 c \\ln\\left(\\frac{T_f}{T_1}\\right) = 0{,}400 \\cdot 4186 \\cdot \\ln\\left(\\frac{320}{290}\\right) \\approx +164{,}83\\,\\text{J/K}$.",
+        "Biến thiên entropy của khối nước nóng: $\\Delta S_2 = m_2 c \\ln\\left(\\frac{T_f}{T_2}\\right) = 0{,}600 \\cdot 4186 \\cdot \\ln\\left(\\frac{320}{340}\\right) \\approx -152{,}26\\,\\text{J/K}$.",
+        "Tổng biến thiên entropy: $\\Delta S_{\\text{total}} = \\Delta S_1 + \\Delta S_2 = 164{,}83 - 152{,}26 \\approx +12{,}6\\,\\text{J/K} > 0$ (quá trình không thuận nghịch). Chọn <strong>B</strong>."
       ]
     }
   ]
@@ -3973,6 +4230,84 @@
         "Để $\\vec{E}_{12} + \\vec{E}_3 = \\vec{0}$, vectơ $\\vec{E}_3$ phải ngược phương với $\\vec{E}_{12}$, tức là hạt thứ ba bắt buộc phải nằm trên đường trung trực đó (độ lớn và dấu của $q_3$ phụ thuộc vào khoảng cách đặt nó).",
         "Chọn <strong>A</strong>."
       ]
+    },
+    {
+      "id": "mcq-adv-01",
+      "code": "TN-NC 21.1",
+      "type": "mcq",
+      "source": "Trắc nghiệm nâng cao tự soạn (mức ≥ Assignment PH1026)",
+      "difficulty": "nang-cao",
+      "tags": [
+        "dien-truong",
+        "phan-bo-lien-tuc",
+        "nguyen-ly-chong-chat"
+      ],
+      "title": "Điện trường của thanh tích điện đều hữu hạn tại điểm trên đường vuông góc ở đầu mút",
+      "statementVi": "Một thanh mảnh cách điện dài $L$ nằm dọc theo trục $Ox$ từ $x = 0$ đến $x = L$, mang điện tích dương $Q$ phân bố đều (mật độ điện tích dài $\\lambda = Q/L$). Xét điểm $P$ nằm trên trục $Oy$ có tọa độ $(0, L)$. Tỉ số độ lớn hai thành phần $|E_x|/|E_y|$ và độ lớn cường độ điện trường $|\\vec{E}|$ tại $P$ lần lượt là:",
+      "options": [
+        "$\\dfrac{1}{\\sqrt{2}}$ và $\\dfrac{k_e Q}{L^2}$",
+        "$\\sqrt{2} - 1$ và $\\dfrac{k_e Q}{L^2}\\sqrt{2 - \\sqrt{2}}$",
+        "$\\sqrt{2} - 1$ và $\\dfrac{k_e Q}{L^2}\\sqrt{2}$",
+        "$1$ và $\\dfrac{k_e Q}{\\sqrt{2}\\,L^2}$",
+        "$\\sqrt{2} + 1$ và $\\dfrac{k_e Q}{L^2}\\sqrt{2 + \\sqrt{2}}$"
+      ],
+      "correctOption": "B",
+      "answer": "$\\sqrt{2} - 1$ và $\\dfrac{k_e Q}{L^2}\\sqrt{2 - \\sqrt{2}}$",
+      "verified": true,
+      "relatedConcepts": [
+        "ch21#continuous-charge"
+      ],
+      "steps": [
+        "Chọn phần tử vi phân $dq = \\lambda\\,dx$ tại vị trí $(x, 0)$. Vectơ từ $dq$ đến điểm $P(0, a)$ là $\\vec{r} = (-x, a)$ với $r = \\sqrt{x^2 + a^2}$.",
+        "Hai thành phần điện trường vi phân tại $P$:",
+        "$$dE_x = -k_e\\lambda\\,\\frac{x\\,dx}{(x^2 + a^2)^{3/2}}, \\qquad dE_y = k_e\\lambda\\,\\frac{a\\,dx}{(x^2 + a^2)^{3/2}}$$",
+        "Tích phân từ $x = 0$ đến $x = L$:",
+        "$$E_x = -k_e\\lambda\\left[\\frac{-1}{\\sqrt{x^2+a^2}}\\right]_0^L = -k_e\\lambda\\left(\\frac{1}{a} - \\frac{1}{\\sqrt{L^2+a^2}}\\right)$$",
+        "$$E_y = k_e\\lambda a\\left[\\frac{x}{a^2\\sqrt{x^2+a^2}}\\right]_0^L = k_e\\lambda\\,\\frac{L}{a\\sqrt{L^2+a^2}}$$",
+        "Thay $a = L$, $\\lambda = Q/L$ và $\\sqrt{L^2+a^2} = L\\sqrt{2}$:",
+        "$$|E_x| = \\frac{k_e Q}{L^2}\\left(1 - \\frac{1}{\\sqrt{2}}\\right) = \\frac{k_e Q}{L^2}\\,\\frac{\\sqrt{2}-1}{\\sqrt{2}}, \\qquad |E_y| = \\frac{k_e Q}{L^2}\\,\\frac{1}{\\sqrt{2}}$$",
+        "Suy ra tỉ số $\\dfrac{|E_x|}{|E_y|} = \\sqrt{2} - 1 \\approx 0{,}414$.",
+        "Độ lớn cường độ điện trường tổng hợp:",
+        "$$|\\vec{E}| = \\sqrt{E_x^2 + E_y^2} = \\frac{k_e Q}{L^2}\\sqrt{\\frac{(\\sqrt{2}-1)^2 + 1}{2}} = \\frac{k_e Q}{L^2}\\sqrt{\\frac{4 - 2\\sqrt{2}}{2}} = \\frac{k_e Q}{L^2}\\sqrt{2 - \\sqrt{2}}$$",
+        "Chọn <strong>B</strong>."
+      ]
+    },
+    {
+      "id": "mcq-adv-02",
+      "code": "TN-NC 21.2",
+      "type": "mcq",
+      "source": "Trắc nghiệm nâng cao tự soạn (mức ≥ Assignment PH1026)",
+      "difficulty": "nang-cao",
+      "tags": [
+        "dien-truong",
+        "dao-dong-dieu-hoa",
+        "dinh-luat-coulomb"
+      ],
+      "title": "Dao động nhỏ của lưỡng cực điện trong điện trường đều",
+      "statementVi": "Một lưỡng cực điện gồm hai điện tích điểm $+q$ và $-q$ ($q = 4{,}0\\,\\mu\\text{C}$) gắn ở hai đầu một thanh cứng nhẹ cách điện dài $d = 2{,}0\\,\\text{cm}$. Mỗi điện tích gắn kèm một chất điểm khối lượng $m = 5{,}0\\,\\text{g}$. Lưỡng cực có thể quay tự do không ma sát quanh trục đi qua trung điểm thanh trong một điện trường đều $E = 2{,}0 \\times 10^4\\,\\text{N/C}$. Kéo lưỡng cực lệch khỏi vị trí cân bằng bền một góc rất nhỏ rồi thả nhẹ. Tần số góc $\\omega$ và chu kỳ $T$ của dao động nhỏ là:",
+      "options": [
+        "$\\omega = 20{,}0\\,\\text{rad/s}$ và $T \\approx 0{,}314\\,\\text{s}$",
+        "$\\omega \\approx 28{,}3\\,\\text{rad/s}$ và $T \\approx 0{,}222\\,\\text{s}$",
+        "$\\omega \\approx 56{,}6\\,\\text{rad/s}$ và $T \\approx 0{,}111\\,\\text{s}$",
+        "$\\omega = 40{,}0\\,\\text{rad/s}$ và $T \\approx 0{,}157\\,\\text{s}$",
+        "$\\omega = 1600\\,\\text{rad/s}$ và $T \\approx 0{,}0039\\,\\text{s}$"
+      ],
+      "correctOption": "D",
+      "answer": "$\\omega = 40{,}0\\,\\text{rad/s}$ và $T \\approx 0{,}157\\,\\text{s}$",
+      "verified": true,
+      "relatedConcepts": [
+        "ch21#electric-dipole"
+      ],
+      "steps": [
+        "Độ lớn mômen lưỡng cực điện: $p = qd = (4{,}0 \\times 10^{-6})(0{,}020) = 8{,}0 \\times 10^{-8}\\,\\text{C}\\cdot\\text{m}$.",
+        "Mômen quán tính của hệ hai chất điểm đối với trục quay qua trung điểm thanh:",
+        "$$I = 2m\\left(\\frac{d}{2}\\right)^2 = \\frac{1}{2}md^2 = \\frac{1}{2}(5{,}0 \\times 10^{-3})(0{,}020)^2 = 1{,}0 \\times 10^{-6}\\,\\text{kg}\\cdot\\text{m}^2$$",
+        "Khi lệch góc nhỏ $\\theta$, mômen lực hồi phục là $\\tau = -pE\\sin\\theta \\approx -pE\\theta$. Phương trình chuyển động quay:",
+        "$$I\\frac{d^2\\theta}{dt^2} + pE\\,\\theta = 0 \\implies \\omega = \\sqrt{\\frac{pE}{I}}$$",
+        "Thay số: $\\omega = \\sqrt{\\dfrac{(8{,}0 \\times 10^{-8})(2{,}0 \\times 10^4)}{1{,}0 \\times 10^{-6}}} = \\sqrt{1600} = 40{,}0\\,\\text{rad/s}$.",
+        "Chu kỳ dao động nhỏ: $T = \\dfrac{2\\pi}{\\omega} = \\dfrac{2\\pi}{40} = \\dfrac{\\pi}{20} \\approx 0{,}157\\,\\text{s}$.",
+        "Chọn <strong>D</strong>."
+      ]
     }
   ]
 }
@@ -4434,6 +4769,80 @@
         "Xét mặt Gauss nằm hoàn toàn bên trong phần kim loại của vỏ cầu: do cân bằng tĩnh điện nên $E = 0 \\Rightarrow \\Phi = 0 \\Rightarrow q_{\\text{enc}} = 0$.",
         "Suy ra điện tích hưởng ứng trên mặt trong của vỏ cầu là $q_{\\text{in}} = -10\\,\\mu\\text{C}$.",
         "Vì vỏ cầu ban đầu trung hòa điện ($q_{\\text{in}} + q_{\\text{out}} = 0$), nên điện tích trên mặt ngoài là $q_{\\text{out}} = +10\\,\\mu\\text{C}$. Chọn <strong>D</strong>."
+      ]
+    },
+    {
+      "id": "mcq-adv-01",
+      "code": "TN-NC 22.1",
+      "type": "mcq",
+      "source": "Trắc nghiệm nâng cao tự soạn (mức ≥ Assignment PH1026)",
+      "difficulty": "nang-cao",
+      "tags": [
+        "dinh-luat-gauss",
+        "phan-bo-lien-tuc"
+      ],
+      "title": "Điện trường bên trong quả cầu cách điện có mật độ điện tích khối không đều",
+      "statementVi": "Một quả cầu đặc cách điện bán kính $R$ mang tổng điện tích dương $Q$ với mật độ điện tích khối đối xứng cầu $\\rho(r) = \\alpha r^2$ khi $r \\le R$ (và $\\rho(r) = 0$ khi $r > R$), trong đó $\\alpha > 0$ là hằng số. Biểu thức độ lớn cường độ điện trường $E(r)$ bên trong quả cầu ($r \\lt R$) theo $Q, R$ và tỉ số $E(R/2)/E(R)$ lần lượt là:",
+      "options": [
+        "$E(r) = \\dfrac{k_e Q r}{R^3}$ và $\\dfrac{E(R/2)}{E(R)} = \\dfrac{1}{2}$",
+        "$E(r) = \\dfrac{k_e Q r^2}{R^4}$ và $\\dfrac{E(R/2)}{E(R)} = \\dfrac{1}{4}$",
+        "$E(r) = \\dfrac{k_e Q r^3}{R^5}$ và $\\dfrac{E(R/2)}{E(R)} = \\dfrac{1}{8}$",
+        "$E(r) = \\dfrac{k_e Q r^5}{R^5}$ và $\\dfrac{E(R/2)}{E(R)} = \\dfrac{1}{32}$",
+        "$E(r) = \\dfrac{3k_e Q r^3}{5R^5}$ và $\\dfrac{E(R/2)}{E(R)} = \\dfrac{3}{40}$"
+      ],
+      "correctOption": "C",
+      "answer": "$E(r) = \\dfrac{k_e Q r^3}{R^5}$ và $\\dfrac{E(R/2)}{E(R)} = \\dfrac{1}{8}$",
+      "verified": true,
+      "relatedConcepts": [
+        "ch22#gauss-law"
+      ],
+      "steps": [
+        "Tổng điện tích $Q$ của quả cầu được tính bằng tích phân theo các lớp vỏ cầu mỏng $dV = 4\\pi r^2\\,dr$:",
+        "$$Q = \\int_0^R \\alpha r^2 (4\\pi r^2\\,dr) = 4\\pi\\alpha\\int_0^R r^4\\,dr = \\frac{4\\pi\\alpha R^5}{5} \\implies \\alpha = \\frac{5Q}{4\\pi R^5}$$",
+        "Xét mặt Gauss hình cầu đồng tâm bán kính $r \\lt R$. Điện tích chứa trong mặt Gauss:",
+        "$$q_{\\text{enc}}(r) = \\int_0^r \\alpha r'^2 (4\\pi r'^2\\,dr') = \\frac{4\\pi\\alpha r^5}{5} = Q\\left(\\frac{r}{R}\\right)^5$$",
+        "Áp dụng định luật Gauss $E(r)\\cdot 4\\pi r^2 = \\dfrac{q_{\\text{enc}}(r)}{\\varepsilon_0}$:",
+        "$$E(r) = \\frac{Q r^5}{4\\pi\\varepsilon_0 r^2 R^5} = \\frac{k_e Q r^3}{R^5}$$",
+        "Tại mặt cầu $r = R$, $E(R) = \\dfrac{k_e Q}{R^2}$. Suy ra tỉ số:",
+        "$$\\frac{E(R/2)}{E(R)} = \\left(\\frac{R/2}{R}\\right)^3 = \\frac{1}{8}$$",
+        "Chọn <strong>C</strong>."
+      ]
+    },
+    {
+      "id": "mcq-adv-02",
+      "code": "TN-NC 22.2",
+      "type": "mcq",
+      "source": "Trắc nghiệm nâng cao tự soạn (mức ≥ Assignment PH1026)",
+      "difficulty": "nang-cao",
+      "tags": [
+        "dinh-luat-gauss",
+        "can-bang-tinh-dien",
+        "thong-luong-dien"
+      ],
+      "title": "Vỏ cầu dẫn điện dày có điện tích điểm đặt trong hốc cầu",
+      "statementVi": "Một vỏ cầu dẫn điện dày có bán kính trong $a = 10\\,\\text{cm}$ và bán kính ngoài $b = 20\\,\\text{cm}$ mang điện tích tổng cộng $Q_{\\text{vỏ}} = +6{,}0\\,\\mu\\text{C}$. Tại tâm hốc cầu rỗng, người ta đặt thêm một điện tích điểm $q = -2{,}0\\,\\mu\\text{C}$. Ở trạng thái cân bằng tĩnh điện, mật độ điện tích mặt trong $\\sigma_{\\text{in}}$, mật độ điện tích mặt ngoài $\\sigma_{\\text{out}}$ và độ lớn cường độ điện trường $E$ tại điểm cách tâm $r = 30\\,\\text{cm}$ lần lượt là:",
+      "options": [
+        "$\\sigma_{\\text{in}} \\approx +15{,}9\\,\\mu\\text{C/m}^2$, $\\sigma_{\\text{out}} \\approx +7{,}96\\,\\mu\\text{C/m}^2$, $E \\approx 4{,}00 \\times 10^5\\,\\text{N/C}$",
+        "$\\sigma_{\\text{in}} \\approx -15{,}9\\,\\mu\\text{C/m}^2$, $\\sigma_{\\text{out}} \\approx +15{,}9\\,\\mu\\text{C/m}^2$, $E \\approx 8{,}00 \\times 10^5\\,\\text{N/C}$",
+        "$\\sigma_{\\text{in}} \\approx +15{,}9\\,\\mu\\text{C/m}^2$, $\\sigma_{\\text{out}} \\approx +11{,}9\\,\\mu\\text{C/m}^2$, $E \\approx 6{,}00 \\times 10^5\\,\\text{N/C}$",
+        "$\\sigma_{\\text{in}} = 0$, $\\sigma_{\\text{out}} \\approx +11{,}9\\,\\mu\\text{C/m}^2$, $E \\approx 4{,}00 \\times 10^5\\,\\text{N/C}$",
+        "$\\sigma_{\\text{in}} \\approx +7{,}96\\,\\mu\\text{C/m}^2$, $\\sigma_{\\text{out}} \\approx +15{,}9\\,\\mu\\text{C/m}^2$, $E \\approx 4{,}00 \\times 10^5\\,\\text{N/C}$"
+      ],
+      "correctOption": "A",
+      "answer": "$\\sigma_{\\text{in}} \\approx +15{,}9\\,\\mu\\text{C/m}^2$, $\\sigma_{\\text{out}} \\approx +7{,}96\\,\\mu\\text{C/m}^2$, $E \\approx 4{,}00 \\times 10^5\\,\\text{N/C}$",
+      "verified": true,
+      "relatedConcepts": [
+        "ch22#conductors-electrostatic-equilibrium"
+      ],
+      "steps": [
+        "Bên trong phần kim loại ($a \\lt r \\lt b$), điện trường bằng $0$. Chọn mặt Gauss hình cầu bán kính $r$ nằm trong lòng vật dẫn: $q_{\\text{enc}} = q + q_{\\text{in}} = 0 \\implies q_{\\text{in}} = -q = +2{,}0\\,\\mu\\text{C}$.",
+        "Do bảo toàn điện tích trên vỏ dẫn: $q_{\\text{out}} = Q_{\\text{vỏ}} - q_{\\text{in}} = 6{,}0 - 2{,}0 = +4{,}0\\,\\mu\\text{C}$.",
+        "Mật độ điện tích mặt trong và mặt ngoài:",
+        "$$\\sigma_{\\text{in}} = \\frac{q_{\\text{in}}}{4\\pi a^2} = \\frac{2{,}0 \\times 10^{-6}}{4\\pi(0{,}10)^2} \\approx +15{,}92\\,\\mu\\text{C/m}^2$$",
+        "$$\\sigma_{\\text{out}} = \\frac{q_{\\text{out}}}{4\\pi b^2} = \\frac{4{,}0 \\times 10^{-6}}{4\\pi(0{,}20)^2} \\approx +7{,}96\\,\\mu\\text{C/m}^2$$",
+        "Tại $r = 0{,}30\\,\\text{m} > b$, tổng điện tích bao bởi mặt Gauss là $q_{\\text{tot}} = q + Q_{\\text{vỏ}} = -2{,}0 + 6{,}0 = +4{,}0\\,\\mu\\text{C}$.",
+        "$$E(0{,}30) = \\frac{k_e |q_{\\text{tot}}|}{r^2} = \\frac{8{,}99 \\times 10^9 \\times 4{,}0 \\times 10^{-6}}{(0{,}30)^2} \\approx 4{,}00 \\times 10^5\\,\\text{N/C}$$",
+        "Chọn <strong>A</strong>."
       ]
     }
   ]
@@ -4948,6 +5357,80 @@
         "Khi bỏ $q_b$: $V_a + V_c = 12\\,\\text{V} \\Rightarrow V_b = 20 - 12 = 8\\,\\text{V}$.",
         "Do đó, khi chỉ bỏ $q_c$: $V_a + V_b = 5 + 8 = 13\\,\\text{V}$. Chọn <strong>D</strong>."
       ]
+    },
+    {
+      "id": "mcq-adv-01",
+      "code": "TN-NC 23.1",
+      "type": "mcq",
+      "source": "Trắc nghiệm nâng cao tự soạn (mức ≥ Assignment PH1026)",
+      "difficulty": "nang-cao",
+      "tags": [
+        "dien-the",
+        "dien-truong",
+        "chuyen-dong-hat-tich-dien"
+      ],
+      "title": "Tìm cường độ điện trường và gia tốc hạt tích điện từ hàm điện thế $V(x,y,z)$",
+      "statementVi": "Trong một vùng không gian, điện thế được cho bởi biểu thức $V(x,y,z) = Ax^2 - Bxy + Cz^2$ (với $V$ tính bằng V và $x, y, z$ tính bằng m), trong đó $A = 3{,}0\\,\\text{V/m}^2$, $B = 4{,}0\\,\\text{V/m}^2$ và $C = 2{,}0\\,\\text{V/m}^2$. Một hạt có khối lượng $m = 2{,}0 \\times 10^{-10}\\,\\text{kg}$ và điện tích $q = -5{,}0 \\times 10^{-9}\\,\\text{C}$ được đặt tại điểm $P(1{,}0\\,\\text{m};\\; 2{,}0\\,\\text{m};\\; 1{,}5\\,\\text{m})$. Độ lớn cường độ điện trường $|\\vec{E}|$ và độ lớn gia tốc $|\\vec{a}|$ của hạt tại $P$ lần lượt là:",
+      "options": [
+        "$|\\vec{E}| \\approx 15{,}7\\,\\text{V/m}$ và $|\\vec{a}| \\approx 394\\,\\text{m/s}^2$",
+        "$|\\vec{E}| \\approx 7{,}21\\,\\text{V/m}$ và $|\\vec{a}| \\approx 180\\,\\text{m/s}^2$",
+        "$|\\vec{E}| \\approx 6{,}32\\,\\text{V/m}$ và $|\\vec{a}| \\approx 158\\,\\text{m/s}^2$",
+        "$|\\vec{E}| \\approx 10{,}8\\,\\text{V/m}$ và $|\\vec{a}| \\approx 270\\,\\text{m/s}^2$",
+        "$|\\vec{E}| \\approx 7{,}48\\,\\text{V/m}$ và $|\\vec{a}| \\approx 187\\,\\text{m/s}^2$"
+      ],
+      "correctOption": "E",
+      "answer": "$|\\vec{E}| \\approx 7{,}48\\,\\text{V/m}$ và $|\\vec{a}| \\approx 187\\,\\text{m/s}^2$",
+      "verified": true,
+      "relatedConcepts": [
+        "ch23#potential-gradient"
+      ],
+      "steps": [
+        "Sử dụng mối liên hệ $\\vec{E} = -\\nabla V = \\left(-\\dfrac{\\partial V}{\\partial x}, -\\dfrac{\\partial V}{\\partial y}, -\\dfrac{\\partial V}{\\partial z}\\right)$:",
+        "$$E_x = -(2Ax - By) = -(6x - 4y), \\qquad E_y = -(-Bx) = 4x, \\qquad E_z = -2Cz = -4z$$",
+        "Thay tọa độ $P(1{,}0;\\; 2{,}0;\\; 1{,}5)$:",
+        "$$E_x = -(6(1{,}0) - 4(2{,}0)) = +2{,}0\\,\\text{V/m}, \\quad E_y = +4{,}0\\,\\text{V/m}, \\quad E_z = -6{,}0\\,\\text{V/m}$$",
+        "Độ lớn cường độ điện trường tại $P$:",
+        "$$|\\vec{E}| = \\sqrt{2{,}0^2 + 4{,}0^2 + (-6{,}0)^2} = \\sqrt{56} = 2\\sqrt{14} \\approx 7{,}48\\,\\text{V/m}$$",
+        "Độ lớn gia tốc của hạt mang điện (chịu lực $\\vec{F} = q\\vec{E}$):",
+        "$$|\\vec{a}| = \\frac{|q|\\,|\\vec{E}|}{m} = \\frac{(5{,}0 \\times 10^{-9})\\sqrt{56}}{2{,}0 \\times 10^{-10}} = 25\\sqrt{56} \\approx 187{,}1\\,\\text{m/s}^2$$",
+        "Chọn <strong>E</strong>."
+      ]
+    },
+    {
+      "id": "mcq-adv-02",
+      "code": "TN-NC 23.2",
+      "type": "mcq",
+      "source": "Trắc nghiệm nâng cao tự soạn (mức ≥ Assignment PH1026)",
+      "difficulty": "nang-cao",
+      "tags": [
+        "dien-the",
+        "can-bang-tinh-dien",
+        "dien-truong"
+      ],
+      "title": "Hai quả cầu dẫn điện nối bằng dây mảnh: phân bố lại điện tích và tỉ số điện trường mặt",
+      "statementVi": "Hai quả cầu dẫn điện cô lập có bán kính $R_1 = 4{,}0\\,\\text{cm}$ và $R_2 = 12{,}0\\,\\text{cm}$ đặt rất xa nhau. Ban đầu quả cầu 1 tích điện $Q_1 = +16{,}0\\,\\mu\\text{C}$, quả cầu 2 trung hòa điện. Nối hai quả cầu bằng một dây dẫn mảnh dài cho đến khi đạt cân bằng tĩnh điện. Điện tích cuối cùng $(q_1, q_2)$ trên hai quả cầu và tỉ số độ lớn cường độ điện trường trên bề mặt $E_1/E_2$ lần lượt là:",
+      "options": [
+        "$q_1 = 8{,}0\\,\\mu\\text{C},\\; q_2 = 8{,}0\\,\\mu\\text{C}$ và $E_1/E_2 = 9$",
+        "$q_1 = 4{,}0\\,\\mu\\text{C},\\; q_2 = 12{,}0\\,\\mu\\text{C}$ và $E_1/E_2 = 3$",
+        "$q_1 = 12{,}0\\,\\mu\\text{C},\\; q_2 = 4{,}0\\,\\mu\\text{C}$ và $E_1/E_2 = 27$",
+        "$q_1 = 4{,}0\\,\\mu\\text{C},\\; q_2 = 12{,}0\\,\\mu\\text{C}$ và $E_1/E_2 = 1/3$",
+        "$q_1 = 1{,}6\\,\\mu\\text{C},\\; q_2 = 14{,}4\\,\\mu\\text{C}$ và $E_1/E_2 = 1$"
+      ],
+      "correctOption": "B",
+      "answer": "$q_1 = 4{,}0\\,\\mu\\text{C},\\; q_2 = 12{,}0\\,\\mu\\text{C}$ và $E_1/E_2 = 3$",
+      "verified": true,
+      "relatedConcepts": [
+        "ch23#equipotential-conductors"
+      ],
+      "steps": [
+        "Khi nối hai quả cầu ở rất xa nhau bằng dây dẫn mảnh, điện tích bảo toàn và điện thế hai quả cầu bằng nhau (bỏ qua điện tích trên dây):",
+        "$$q_1 + q_2 = Q_1 = 16{,}0\\,\\mu\\text{C}, \\qquad V_1 = V_2 \\iff \\frac{k_e q_1}{R_1} = \\frac{k_e q_2}{R_2}$$",
+        "Suy ra $\\dfrac{q_1}{q_2} = \\dfrac{R_1}{R_2} = \\dfrac{4{,}0}{12{,}0} = \\dfrac{1}{3}$.",
+        "Giải hệ: $q_1 = \\dfrac{1}{4}(16{,}0) = 4{,}0\\,\\mu\\text{C}$ và $q_2 = 12{,}0\\,\\mu\\text{C}$.",
+        "Cường độ điện trường sát bề mặt mỗi quả cầu là $E_1 = \\dfrac{k_e q_1}{R_1^2}$ và $E_2 = \\dfrac{k_e q_2}{R_2^2}$. Do đó:",
+        "$$\\frac{E_1}{E_2} = \\frac{q_1}{q_2}\\cdot\\frac{R_2^2}{R_1^2} = \\frac{R_1}{R_2}\\cdot\\frac{R_2^2}{R_1^2} = \\frac{R_2}{R_1} = \\frac{12{,}0}{4{,}0} = 3$$",
+        "Nhận xét: Quả cầu bán kính càng nhỏ thì điện trường sát bề mặt càng mạnh (nguyên lý mũi nhọn/cột thu lôi). Chọn <strong>B</strong>."
+      ]
     }
   ]
 }
@@ -5282,6 +5765,83 @@
       "steps": [
         "Khi mắc song song, hai tụ có cùng hiệu điện thế: $V_1 = V_2 = V$.",
         "Từ $Q = C V$, vì $C_2 = 2C_1$ nên $Q_2 = 2Q_1$. Chọn <strong>A</strong>."
+      ]
+    },
+    {
+      "id": "mcq-adv-01",
+      "code": "TN-NC 24.1",
+      "type": "mcq",
+      "source": "Trắc nghiệm nâng cao tự soạn (mức ≥ Assignment PH1026)",
+      "difficulty": "nang-cao",
+      "tags": [
+        "tu-dien",
+        "dien-moi",
+        "ghep-tu",
+        "nang-luong-dien-truong"
+      ],
+      "title": "Tụ phẳng lấp nửa diện tích bằng điện môi khi giữ nguồn nối vs ngắt nguồn",
+      "statementVi": "Một tụ điện phẳng không khí có điện dung ban đầu $C_0 = 20\\,\\mu\\text{F}$, diện tích bản $A$, khoảng cách giữa hai bản $d$, được tích điện bởi nguồn hiệu điện thế $V_0 = 100\\,\\text{V}$. Sau đó người ta đưa một tấm điện môi có hằng số điện môi $K = 4{,}0$, bề dày $d$ và diện tích $A/2$ vào lấp kín đúng một nửa bên trái của khoảng không gian giữa hai bản tụ. Gọi $U_{\\text{nối}}$ là năng lượng của tụ khi vẫn giữ nguồn nối trong lúc đưa điện môi vào, và $U_{\\text{ngắt}}$ là năng lượng của tụ nếu ngắt nguồn trước khi đưa điện môi vào. Điện dung mới $C$ của tụ và tỉ số $U_{\\text{nối}}/U_{\\text{ngắt}}$ lần lượt là:",
+      "options": [
+        "$C = 32\\,\\mu\\text{F}$ và $U_{\\text{nối}}/U_{\\text{ngắt}} = 2{,}56$",
+        "$C = 50\\,\\mu\\text{F}$ và $U_{\\text{nối}}/U_{\\text{ngắt}} = 2{,}50$",
+        "$C = 50\\,\\mu\\text{F}$ và $U_{\\text{nối}}/U_{\\text{ngắt}} = 6{,}25$",
+        "$C = 40\\,\\mu\\text{F}$ và $U_{\\text{nối}}/U_{\\text{ngắt}} = 4{,}00$",
+        "$C = 80\\,\\mu\\text{F}$ và $U_{\\text{nối}}/U_{\\text{ngắt}} = 16{,}0$"
+      ],
+      "correctOption": "C",
+      "answer": "$C = 50\\,\\mu\\text{F}$ và $U_{\\text{nối}}/U_{\\text{ngắt}} = 6{,}25$",
+      "verified": true,
+      "relatedConcepts": [
+        "ch24#dielectrics-energy"
+      ],
+      "steps": [
+        "Tấm điện môi có bề dày đúng bằng $d$ và diện tích $A/2$ chia tụ ban đầu thành hai tụ ghép <strong>song song</strong> (cùng hiệu điện thế $V$):",
+        "$$C = C_{\\text{kk}} + C_{\\text{dm}} = \\frac{\\varepsilon_0 (A/2)}{d} + \\frac{K\\varepsilon_0 (A/2)}{d} = \\frac{1 + K}{2}C_0$$",
+        "Thay $K = 4{,}0$ và $C_0 = 20\\,\\mu\\text{F}$: $C = \\dfrac{1+4{,}0}{2}(20) = 2{,}5\\,C_0 = 50\\,\\mu\\text{F}$.",
+        "Năng lượng ban đầu: $U_0 = \\dfrac{1}{2}C_0 V_0^2 = \\dfrac{1}{2}(20\\times 10^{-6})(100)^2 = 0{,}10\\,\\text{J}$.",
+        "Khi <strong>giữ nguồn nối</strong> ($V = V_0$ không đổi): $U_{\\text{nối}} = \\dfrac{1}{2}C V_0^2 = \\dfrac{C}{C_0}U_0 = 2{,}5\\,U_0 = 0{,}25\\,\\text{J}$.",
+        "Khi <strong>ngắt nguồn</strong> ($Q = Q_0 = C_0 V_0$ không đổi): $U_{\\text{ngắt}} = \\dfrac{Q_0^2}{2C} = \\dfrac{C_0}{C}U_0 = \\dfrac{U_0}{2{,}5} = 0{,}04\\,\\text{J}$.",
+        "Suy ra tỉ số: $\\dfrac{U_{\\text{nối}}}{U_{\\text{ngắt}}} = \\left(\\dfrac{C}{C_0}\\right)^2 = (2{,}5)^2 = 6{,}25$.",
+        "Chọn <strong>C</strong>."
+      ]
+    },
+    {
+      "id": "mcq-adv-02",
+      "code": "TN-NC 24.2",
+      "type": "mcq",
+      "source": "Trắc nghiệm nâng cao tự soạn (mức ≥ Assignment PH1026)",
+      "difficulty": "nang-cao",
+      "tags": [
+        "tu-dien",
+        "ghep-tu",
+        "nang-luong-dien-truong"
+      ],
+      "title": "Nối song song hai tụ đã tích điện ngược cực: hiệu điện thế cuối và năng lượng tỏa nhiệt",
+      "statementVi": "Tụ điện $C_1 = 6{,}0\\,\\mu\\text{F}$ được tích điện đến hiệu điện thế $V_1 = 80\\,\\text{V}$, và tụ điện $C_2 = 12{,}0\\,\\mu\\text{F}$ được tích điện đến hiệu điện thế $V_2 = 20\\,\\text{V}$. Ngắt cả hai tụ khỏi nguồn rồi nối song song hai tụ ngược cực nhau (bản dương của $C_1$ nối với bản âm của $C_2$ và ngược lại). Hiệu điện thế chung $V_f$ sau khi cân bằng và phần năng lượng điện trường bị mất (chuyển thành nhiệt/bức xạ) $\\Delta U = U_i - U_f$ lần lượt là:",
+      "options": [
+        "$V_f = 40{,}0\\,\\text{V}$ và $\\Delta U = 7{,}2\\,\\text{mJ}$",
+        "$V_f \\approx 13{,}3\\,\\text{V}$ và $\\Delta U = 10{,}0\\,\\text{mJ}$",
+        "$V_f = 40{,}0\\,\\text{V}$ và $\\Delta U = 14{,}4\\,\\text{mJ}$",
+        "$V_f \\approx 13{,}3\\,\\text{V}$ và $\\Delta U = 20{,}0\\,\\text{mJ}$",
+        "$V_f = 50{,}0\\,\\text{V}$ và $\\Delta U = 20{,}0\\,\\text{mJ}$"
+      ],
+      "correctOption": "D",
+      "answer": "$V_f \\approx 13{,}3\\,\\text{V}$ và $\\Delta U = 20{,}0\\,\\text{mJ}$",
+      "verified": true,
+      "relatedConcepts": [
+        "ch24#capacitor-energy"
+      ],
+      "steps": [
+        "Điện tích ban đầu trên từng tụ:",
+        "$$Q_1 = C_1 V_1 = 6{,}0 \\times 80 = 480\\,\\mu\\text{C}, \\qquad Q_2 = C_2 V_2 = 12{,}0 \\times 20 = 240\\,\\mu\\text{C}$$",
+        "Khi nối ngược cực, điện tích tổng cộng trên cặp bản nối chung bằng hiệu hai điện tích:",
+        "$$Q_{\\text{net}} = |Q_1 - Q_2| = 480 - 240 = 240\\,\\mu\\text{C}$$",
+        "Điện dung tương đương: $C_{\\text{eq}} = C_1 + C_2 = 18{,}0\\,\\mu\\text{F}$. Hiệu điện thế cuối cùng:",
+        "$$V_f = \\frac{Q_{\\text{net}}}{C_{\\text{eq}}} = \\frac{240}{18{,}0} = \\frac{40}{3} \\approx 13{,}3\\,\\text{V}$$",
+        "Năng lượng điện trường ban đầu và lúc sau:",
+        "$$U_i = \\frac{1}{2}C_1 V_1^2 + \\frac{1}{2}C_2 V_2^2 = \\frac{1}{2}(6)(6400) + \\frac{1}{2}(12)(400) = 21{,}6\\,\\text{mJ}$$",
+        "$$U_f = \\frac{1}{2}C_{\\text{eq}} V_f^2 = \\frac{1}{2}(18)\\left(\\frac{40}{3}\\right)^2 = 1{,}6\\,\\text{mJ}$$",
+        "Năng lượng bị mất: $\\Delta U = U_i - U_f = 21{,}6 - 1{,}6 = 20{,}0\\,\\text{mJ}$ (kiểm chứng nhanh: $\\Delta U = \\dfrac{1}{2}\\dfrac{C_1 C_2}{C_1+C_2}(V_1+V_2)^2 = 20{,}0\\,\\text{mJ}$). Chọn <strong>D</strong>."
       ]
     }
   ]
@@ -5950,6 +6510,83 @@
         "Tại $t = 2\\tau$: phần còn lại là $e^{-2} \\approx 0{,}1353 = 13{,}5\\%$.",
         "Phần điện tích đã giảm đi: $1 - e^{-2} \\approx 0{,}8647 \\approx 86\\%$. Chọn <strong>B</strong>."
       ]
+    },
+    {
+      "id": "mcq-adv-01",
+      "code": "TN-NC 25.1",
+      "type": "mcq",
+      "source": "Trắc nghiệm nâng cao tự soạn (mức ≥ Assignment PH1026)",
+      "difficulty": "nang-cao",
+      "tags": [
+        "dien-tro",
+        "dong-dien",
+        "phan-bo-lien-tuc"
+      ],
+      "title": "Điện trở của khối hình nón cụt dẫn điện bằng tích phân lát cắt",
+      "statementVi": "Một điện trở đặc hình nón cụt tròn xoay làm bằng vật liệu đồng nhất có điện trở suất $\\rho = 1{,}5 \\times 10^{-5}\\,\\Omega\\cdot\\text{m}$, chiều dài trục $L = 20\\,\\text{cm}$, bán kính hai mặt đáy lần lượt là $r_1 = 2{,}0\\,\\text{mm}$ và $r_2 = 5{,}0\\,\\text{mm}$. Dòng điện chạy dọc theo trục giữa hai mặt đáy phẳng. Điện trở $R$ của khối nón cụt xấp xỉ bằng:",
+      "options": [
+        "$0{,}0955\\,\\Omega$",
+        "$0{,}0780\\,\\Omega$",
+        "$0{,}0659\\,\\Omega$",
+        "$0{,}239\\,\\Omega$",
+        "$0{,}0382\\,\\Omega$"
+      ],
+      "correctOption": "A",
+      "answer": "$0{,}0955\\,\\Omega$",
+      "verified": true,
+      "relatedConcepts": [
+        "ch25#resistance-resistivity"
+      ],
+      "steps": [
+        "Chọn trục $Ox$ dọc theo trục nón cụt với $x = 0$ tại đáy nhỏ ($r_1$) và $x = L$ tại đáy lớn ($r_2$). Bán kính tiết diện ngang tại tọa độ $x$:",
+        "$$r(x) = r_1 + \\frac{r_2 - r_1}{L}x \\implies dr = \\frac{r_2 - r_1}{L}dx$$",
+        "Chia khối thành các lát trụ mỏng bề dày $dx$ ghép nối tiếp, mỗi lát có điện trở $dR = \\dfrac{\\rho\\,dx}{\\pi[r(x)]^2}$. Tích phân theo toàn bộ chiều dài:",
+        "$$R = \\int_0^L \\frac{\\rho\\,dx}{\\pi [r(x)]^2} = \\frac{\\rho L}{\\pi(r_2 - r_1)}\\int_{r_1}^{r_2} \\frac{dr}{r^2} = \\frac{\\rho L}{\\pi(r_2 - r_1)}\\left(\\frac{1}{r_1} - \\frac{1}{r_2}\\right) = \\frac{\\rho L}{\\pi r_1 r_2}$$",
+        "Thay số ($L = 0{,}20\\,\\text{m}$, $r_1 = 2{,}0\\times 10^{-3}\\,\\text{m}$, $r_2 = 5{,}0\\times 10^{-3}\\,\\text{m}$):",
+        "$$R = \\frac{(1{,}5 \\times 10^{-5})(0{,}20)}{\\pi (2{,}0 \\times 10^{-3})(5{,}0 \\times 10^{-3})} = \\frac{0{,}30}{\\pi} \\approx 0{,}0955\\,\\Omega$$",
+        "Lưu ý: không thể lấy bán kính trung bình cộng ($0{,}0780\\,\\Omega$) vì $R$ tỉ lệ nghịch với $r^2$. Chọn <strong>A</strong>."
+      ]
+    },
+    {
+      "id": "mcq-adv-02",
+      "code": "TN-NC 25.2",
+      "type": "mcq",
+      "source": "Trắc nghiệm nâng cao tự soạn (mức ≥ Assignment PH1026)",
+      "difficulty": "nang-cao",
+      "tags": [
+        "dong-dien",
+        "dien-tro",
+        "suat-dien-dong",
+        "tu-dien"
+      ],
+      "title": "Mạch RC đa nhánh: dòng điện quá độ, xác lập và thời gian đạt 25% năng lượng cực đại",
+      "statementVi": "Một mạch điện gồm nguồn lý tưởng có suất điện động $\\mathcal{E} = 12\\,\\text{V}$ mắc nối tiếp với điện trở $R_1 = 2{,}0\\,\\text{k}\\Omega$ và một nhánh song song gồm điện trở $R_2 = 6{,}0\\,\\text{k}\\Omega$ với tụ điện $C = 50\\,\\mu\\text{F}$ ban đầu chưa tích điện. Đóng khóa $K$ tại $t = 0$. Dòng điện qua nguồn $I_0$ ngay sau khi đóng khóa ($t = 0^+$), dòng điện xác lập $I_\\infty$ ($t \\to \\infty$), và thời gian $t_1$ để năng lượng điện trường trên tụ đạt $25\\%$ giá trị xác lập cực đại $U_\\infty$ lần lượt là:",
+      "options": [
+        "$I_0 = 6{,}0\\,\\text{mA}$, $I_\\infty = 1{,}5\\,\\text{mA}$, $t_1 \\approx 21{,}6\\,\\text{ms}$",
+        "$I_0 = 1{,}5\\,\\text{mA}$, $I_\\infty = 6{,}0\\,\\text{mA}$, $t_1 \\approx 52{,}0\\,\\text{ms}$",
+        "$I_0 = 6{,}0\\,\\text{mA}$, $I_\\infty = 1{,}5\\,\\text{mA}$, $t_1 \\approx 69{,}3\\,\\text{ms}$",
+        "$I_0 = 6{,}0\\,\\text{mA}$, $I_\\infty = 1{,}5\\,\\text{mA}$, $t_1 \\approx 277\\,\\text{ms}$",
+        "$I_0 = 6{,}0\\,\\text{mA}$, $I_\\infty = 1{,}5\\,\\text{mA}$, $t_1 \\approx 52{,}0\\,\\text{ms}$"
+      ],
+      "correctOption": "E",
+      "answer": "$I_0 = 6{,}0\\,\\text{mA}$, $I_\\infty = 1{,}5\\,\\text{mA}$, $t_1 \\approx 52{,}0\\,\\text{ms}$",
+      "verified": true,
+      "relatedConcepts": [
+        "ch25#rc-circuits"
+      ],
+      "steps": [
+        "Tại $t = 0^+$, tụ chưa tích điện đóng vai trò dây nối tắt $R_2$, nên dòng điện qua nguồn:",
+        "$$I_0 = \\frac{\\mathcal{E}}{R_1} = \\frac{12}{2000} = 6{,}0\\,\\text{mA}$$",
+        "Ở trạng thái xác lập ($t \\to \\infty$), tụ đã nạp đầy nên đóng vai trò mạch hở, dòng điện qua nguồn:",
+        "$$I_\\infty = \\frac{\\mathcal{E}}{R_1 + R_2} = \\frac{12}{2000 + 6000} = 1{,}5\\,\\text{mA}$$",
+        "Điện trở tương đương Thévenin nhìn từ hai đầu tụ (khi nối tắt nguồn lý tưởng $\\mathcal{E}$) là $R_1 \\parallel R_2$:",
+        "$$R_{\\text{th}} = \\frac{R_1 R_2}{R_1 + R_2} = \\frac{2{,}0 \\times 6{,}0}{2{,}0 + 6{,}0} = 1{,}5\\,\\text{k}\\Omega = 1500\\,\\Omega$$",
+        "Hằng số thời gian của mạch: $\\tau = R_{\\text{th}} C = 1500 \\times (50 \\times 10^{-6}) = 0{,}075\\,\\text{s} = 75\\,\\text{ms}$.",
+        "Điện áp và năng lượng trên tụ theo thời gian: $V_C(t) = V_\\infty(1 - e^{-t/\\tau}) \\implies U(t) = U_\\infty(1 - e^{-t/\\tau})^2$.",
+        "Điều kiện $U(t_1) = 0{,}25\\,U_\\infty \\implies 1 - e^{-t_1/\\tau} = \\sqrt{0{,}25} = 0{,}5 \\implies e^{-t_1/\\tau} = 0{,}5$:",
+        "$$t_1 = \\tau\\ln 2 = 75\\,\\text{ms} \\times \\ln 2 \\approx 52{,}0\\,\\text{ms}$$",
+        "Lưu ý: tránh nhầm $25\\%$ năng lượng với $25\\%$ điện tích ($21{,}6\\,\\text{ms}$). Chọn <strong>E</strong>."
+      ]
     }
   ]
 }
@@ -6488,6 +7125,72 @@
         "Áp dụng công thức lực Lorentz: $F = q v B \\sin\\theta$.",
         "Thay số: $F = (1{,}6 \\times 10^{-19})(3{,}8 \\times 10^6)(0{,}25 \\times 10^{-4})\\sin 70^\\circ \\approx 1{,}43 \\times 10^{-17}\\,\\text{N} \\approx 1{,}4 \\times 10^{-17}\\,\\text{N}$. Chọn <strong>C</strong>."
       ]
+    },
+    {
+      "id": "mcq-adv-01",
+      "code": "TN-NC 27.1",
+      "type": "mcq",
+      "source": "Trắc nghiệm nâng cao tự soạn (mức ≥ Assignment PH1026)",
+      "difficulty": "nang-cao",
+      "tags": [
+        "luc-lorentz",
+        "chuyen-dong-hat-tich-dien",
+        "tu-truong"
+      ],
+      "title": "Chuyển động xoắn ốc của proton trong từ trường đều",
+      "statementVi": "Một proton ($q_p = 1{,}60 \\times 10^{-19}\\,\\text{C}$, $m_p = 1{,}67 \\times 10^{-27}\\,\\text{kg}$) bay vào một từ trường đều $B = 0{,}250\\,\\text{T}$ với vận tốc $v = 4{,}00 \\times 10^5\\,\\text{m/s}$ hợp với $\\vec{B}$ một góc $\\theta = 60^\\circ$. Bán kính $R$ và bước xoắn $p$ của quỹ đạo xoắn ốc lần lượt là:",
+      "options": [
+        "$R = 1{,}45\\,\\text{cm};\\; p = 5{,}25\\,\\text{cm}$",
+        "$R = 0{,}835\\,\\text{cm};\\; p = 9{,}09\\,\\text{cm}$",
+        "$R = 1{,}67\\,\\text{cm};\\; p = 5{,}25\\,\\text{cm}$",
+        "$R = 1{,}45\\,\\text{cm};\\; p = 2{,}62\\,\\text{cm}$",
+        "$R = 2{,}89\\,\\text{cm};\\; p = 10{,}5\\,\\text{cm}$"
+      ],
+      "correctOption": "A",
+      "answer": "$R = 1{,}45\\,\\text{cm};\\; p = 5{,}25\\,\\text{cm}$",
+      "verified": true,
+      "relatedConcepts": [
+        "ch27#magnetic-force"
+      ],
+      "steps": [
+        "Phân tích vận tốc thành hai thành phần: $v_\\perp = v\\sin 60^\\circ = 4{,}00 \\times 10^5 \\cdot \\frac{\\sqrt{3}}{2} \\approx 3{,}464 \\times 10^5\\,\\text{m/s}$ và $v_\\parallel = v\\cos 60^\\circ = 2{,}00 \\times 10^5\\,\\text{m/s}$.",
+        "Bán kính quỹ đạo tròn (do thành phần $v_\\perp$): $R = \\frac{m_p v_\\perp}{q_p B} = \\frac{(1{,}67 \\times 10^{-27})(3{,}464 \\times 10^5)}{(1{,}60 \\times 10^{-19})(0{,}250)} \\approx 0{,}01446\\,\\text{m} \\approx 1{,}45\\,\\text{cm}$.",
+        "Chu kì quay: $T = \\frac{2\\pi m_p}{q_p B} = \\frac{2\\pi (1{,}67 \\times 10^{-27})}{(1{,}60 \\times 10^{-19})(0{,}250)} \\approx 2{,}623 \\times 10^{-7}\\,\\text{s}$.",
+        "Bước xoắn: $p = v_\\parallel T = (2{,}00 \\times 10^5)(2{,}623 \\times 10^{-7}) \\approx 0{,}05246\\,\\text{m} \\approx 5{,}25\\,\\text{cm}$. Chọn <strong>A</strong>."
+      ]
+    },
+    {
+      "id": "mcq-adv-02",
+      "code": "TN-NC 27.2",
+      "type": "mcq",
+      "source": "Trắc nghiệm nâng cao tự soạn (mức ≥ Assignment PH1026)",
+      "difficulty": "nang-cao",
+      "tags": [
+        "chuyen-dong-hat-tich-dien",
+        "luc-lorentz",
+        "tu-truong"
+      ],
+      "title": "Khoảng cách hai vạch đồng vị clo trong khối phổ kế",
+      "statementVi": "Hai ion đồng vị đơn điện tích ${}^{35}\\text{Cl}^+$ ($m_1 = 35u$) và ${}^{37}\\text{Cl}^+$ ($m_2 = 37u$) được tăng tốc từ trạng thái nghỉ qua cùng một hiệu điện thế $\\Delta V = 2{,}00\\,\\text{kV}$, rồi bay vuông góc vào một từ trường đều $B = 0{,}500\\,\\text{T}$. Cho $u = 1{,}66 \\times 10^{-27}\\,\\text{kg}$ và $e = 1{,}60 \\times 10^{-19}\\,\\text{C}$. Khoảng cách $\\Delta d = 2(R_2 - R_1)$ giữa hai vết va chạm trên tấm dò sau nửa vòng tròn là:",
+      "options": [
+        "$2{,}15\\,\\text{mm}$",
+        "$4{,}30\\,\\text{mm}$",
+        "$8{,}60\\,\\text{mm}$",
+        "$1{,}52\\,\\text{mm}$",
+        "$6{,}08\\,\\text{mm}$"
+      ],
+      "correctOption": "B",
+      "answer": "$4{,}30\\,\\text{mm}$",
+      "verified": true,
+      "relatedConcepts": [
+        "ch27#magnetic-force"
+      ],
+      "steps": [
+        "Định lí động năng khi tăng tốc: $\\frac{1}{2}mv^2 = e\\Delta V \\Rightarrow v = \\sqrt{\\frac{2e\\Delta V}{m}}$.",
+        "Bán kính quỹ đạo tròn trong từ trường đều: $R = \\frac{mv}{eB} = \\frac{1}{B}\\sqrt{\\frac{2m\\Delta V}{e}}$.",
+        "Tính từng bán kính: $R_1 = \\frac{1}{0{,}500}\\sqrt{\\frac{2(35 \\times 1{,}66 \\times 10^{-27})(2000)}{1{,}60 \\times 10^{-19}}} \\approx 0{,}07622\\,\\text{m}$ và $R_2 = R_1\\sqrt{\\frac{37}{35}} \\approx 0{,}07837\\,\\text{m}$.",
+        "Khoảng cách giữa hai vạch: $\\Delta d = 2(R_2 - R_1) = 2(0{,}07837 - 0{,}07622) \\approx 4{,}30 \\times 10^{-3}\\,\\text{m} = 4{,}30\\,\\text{mm}$. Chọn <strong>B</strong>."
+      ]
     }
   ]
 }
@@ -6863,9 +7566,76 @@
         "<strong>Bước 2 — Quy trình đo với ít dụng cụ nhất (thước, cân, đồng hồ bấm giờ):</strong><br/>• Đo khối lượng $m$ và chiều dài $L$ của kim la bàn → ước lượng mômen quán tính thanh mảnh quay quanh tâm $I_{\\text{qt}} \\approx \\frac{1}{12} m L^2$.<br/>• Kéo lệch nhẹ kim khỏi hướng Bắc–Nam và dùng đồng hồ bấm giờ đo thời gian $10$ chu kỳ dao động để tính chính xác chu kỳ $T$.<br/>• Nếu chưa biết $B_{\\text{ngang}}$ tại phòng thí nghiệm, đặt một dây dẫn thẳng dài mang dòng $I$ đã biết ngay phía trên song song với kim ở khoảng cách $r$, đo góc lệch cân bằng $\\theta$ của kim để suy ra $B_{\\text{ngang}} = \\frac{B_{\\text{dây}}}{\\tan\\theta} = \\frac{\\mu_0 I}{2\\pi r \\tan\\theta}$.",
         "<strong>Bước 3 — Kết luận:</strong> Thay $I_{\\text{qt}}, T, B_{\\text{ngang}}$ vào công thức trên thu được giá trị mômen từ $\\mu$ của kim la bàn."
       ]
+    },
+    {
+      "id": "mcq-adv-01",
+      "code": "TN-NC 28.1",
+      "type": "mcq",
+      "source": "Trắc nghiệm nâng cao tự soạn (mức ≥ Assignment PH1026)",
+      "difficulty": "nang-cao",
+      "tags": [
+        "dinh-luat-ampere",
+        "phan-bo-lien-tuc",
+        "tu-truong"
+      ],
+      "title": "Từ trường trong dây dẫn trụ có mật độ dòng không đều J(r) = αr",
+      "statementVi": "Một dây dẫn hình trụ dài bán kính $R = 4{,}00\\,\\text{mm}$ mang dòng điện tổng cộng $I = 12{,}0\\,\\text{A}$ phân bố theo mật độ dòng không đều $J(r) = \\alpha r$ (với $0 \\le r \\le R$). Độ lớn cảm ứng từ $B(R/2)$ tại $r = R/2$ và tỉ số $B(R/2)/B(R)$ lần lượt là:",
+      "options": [
+        "$0{,}300\\,\\text{mT};\\; 1/2$",
+        "$0{,}150\\,\\text{mT};\\; 1/4$",
+        "$0{,}075\\,\\text{mT};\\; 1/8$",
+        "$0{,}600\\,\\text{mT};\\; 1$",
+        "$0{,}212\\,\\text{mT};\\; 1/(2\\sqrt{2})$"
+      ],
+      "correctOption": "B",
+      "answer": "$0{,}150\\,\\text{mT};\\; 1/4$",
+      "verified": true,
+      "relatedConcepts": [
+        "ch28#amperes-law"
+      ],
+      "steps": [
+        "Dòng điện toàn phần: $I = \\int_0^R J(r)\\,2\\pi r\\,dr = \\int_0^R 2\\pi\\alpha r^2\\,dr = \\frac{2\\pi\\alpha R^3}{3} \\Rightarrow \\alpha = \\frac{3I}{2\\pi R^3}$.",
+        "Dòng điện xuyên qua vòng Ampère bán kính $r \\lt R$: $I_{\\text{enc}}(r) = \\int_0^r 2\\pi\\alpha r'^2\\,dr' = I\\left(\\frac{r}{R}\\right)^3$.",
+        "Áp dụng định luật Ampère $B(r)\\cdot 2\\pi r = \\mu_0 I_{\\text{enc}}(r)$ ta được $B(r) = \\frac{\\mu_0 I r^2}{2\\pi R^3} = B(R)\\left(\\frac{r}{R}\\right)^2$.",
+        "Tại $r = R$: $B(R) = \\frac{\\mu_0 I}{2\\pi R} = \\frac{2 \\times 10^{-7} \\cdot 12{,}0}{4{,}00 \\times 10^{-3}} = 0{,}600\\,\\text{mT}$. Do đó $\\frac{B(R/2)}{B(R)} = \\left(\\frac{1}{2}\\right)^2 = \\frac{1}{4}$ và $B(R/2) = 0{,}150\\,\\text{mT}$. Chọn <strong>B</strong>."
+      ]
+    },
+    {
+      "id": "mcq-adv-02",
+      "code": "TN-NC 28.2",
+      "type": "mcq",
+      "source": "Trắc nghiệm nâng cao tự soạn (mức ≥ Assignment PH1026)",
+      "difficulty": "nang-cao",
+      "tags": [
+        "biot-savart",
+        "nguyen-ly-chong-chat",
+        "tu-truong"
+      ],
+      "title": "Cảm ứng từ tại tâm vòng dây gồm hai cung tròn đồng tâm",
+      "statementVi": "Một mạch dây kín nằm trong mặt phẳng giấy gồm hai đoạn thẳng hướng tâm và hai cung tròn đồng tâm tại $O$ có bán kính $R_1 = 5{,}00\\,\\text{cm}$ và $R_2 = 10{,}0\\,\\text{cm}$, cùng chắn góc ở tâm $\\theta = 120^\\circ$. Khi có dòng điện $I = 6{,}00\\,\\text{A}$ chạy trong mạch, độ lớn cảm ứng từ tại $O$ là:",
+      "options": [
+        "$6{,}28\\,\\mu\\text{T}$",
+        "$12{,}6\\,\\mu\\text{T}$",
+        "$25{,}1\\,\\mu\\text{T}$",
+        "$37{,}7\\,\\mu\\text{T}$",
+        "$18{,}8\\,\\mu\\text{T}$"
+      ],
+      "correctOption": "B",
+      "answer": "$12{,}6\\,\\mu\\text{T}$",
+      "verified": true,
+      "relatedConcepts": [
+        "ch28#biot-savart"
+      ],
+      "steps": [
+        "Hai đoạn thẳng hướng tâm có $d\\vec{l} \\parallel \\vec{r}$ nên đóng góp cảm ứng từ tại $O$ bằng $0$.",
+        "Hai cung tròn đồng tâm có dòng điện chạy ngược chiều nhau nên vectơ cảm ứng từ tại $O$ ngược chiều nhau; góc chắn $\\theta = 120^\\circ = \\frac{2\\pi}{3}\\,\\text{rad}$.",
+        "Theo định luật Biot–Savart và nguyên lí chồng chất: $B = \\frac{\\mu_0 I \\theta}{4\\pi}\\left(\\frac{1}{R_1} - \\frac{1}{R_2}\\right) = 10^{-7} \\cdot 6{,}00 \\cdot \\frac{2\\pi}{3}\\left(\\frac{1}{0{,}050} - \\frac{1}{0{,}100}\\right)$.",
+        "Suy ra $B = 4\\pi \\times 10^{-7} \\cdot 10 \\approx 1{,}257 \\times 10^{-5}\\,\\text{T} \\approx 12{,}6\\,\\mu\\text{T}$. Chọn <strong>B</strong>."
+      ]
     }
   ]
-},
+}
+,
       "ch29": {
   "chapterId": "ch29",
   "sourceFile": "Assignments of Physics II - PH1026 - All - for printing.pdf",
@@ -7360,6 +8130,72 @@
         "Diện tích một vòng dây: $A = (0{,}020\\,\\text{m})^2 = 4{,}0 \\times 10^{-4}\\,\\text{m}^2$.",
         "Suất điện động cảm ứng trung bình: $|\\mathcal{E}| = N A \\frac{\\Delta B}{\\Delta t} = 2500 \\times (4{,}0 \\times 10^{-4}) \\times \\frac{0{,}25}{1{,}0} = 0{,}25\\,\\text{V}$. Chọn <strong>A</strong>."
       ]
+    },
+    {
+      "id": "mcq-adv-01",
+      "code": "TN-NC 29.1",
+      "type": "mcq",
+      "source": "Trắc nghiệm nâng cao tự soạn (mức ≥ Assignment PH1026)",
+      "difficulty": "nang-cao",
+      "tags": [
+        "cam-ung-dien-tu",
+        "suat-dien-dong-chuyen-dong",
+        "quy-tac-lenz"
+      ],
+      "title": "Vận tốc giới hạn và công suất nhiệt của thanh dẫn rơi trên ray thẳng đứng",
+      "statementVi": "Một thanh dẫn khối lượng $m = 0{,}200\\,\\text{kg}$, chiều dài $L = 0{,}500\\,\\text{m}$, điện trở không đáng kể trượt không ma sát theo phương thẳng đứng dọc hai thanh ray song song nối nhau ở đỉnh bằng điện trở $R = 2{,}00\\,\\Omega$. Toàn bộ hệ đặt trong từ trường đều nằm ngang $B = 0{,}800\\,\\text{T}$ vuông góc với mặt phẳng ray. Lấy $g = 9{,}80\\,\\text{m/s}^2$. Vận tốc giới hạn $v_t$ của thanh và công suất tỏa nhiệt trên $R$ khi đạt $v_t$ là:",
+      "options": [
+        "$v_t = 12{,}3\\,\\text{m/s};\\; P = 24{,}0\\,\\text{W}$",
+        "$v_t = 24{,}5\\,\\text{m/s};\\; P = 48{,}0\\,\\text{W}$",
+        "$v_t = 49{,}0\\,\\text{m/s};\\; P = 96{,}0\\,\\text{W}$",
+        "$v_t = 24{,}5\\,\\text{m/s};\\; P = 24{,}0\\,\\text{W}$",
+        "$v_t = 19{,}6\\,\\text{m/s};\\; P = 38{,}4\\,\\text{W}$"
+      ],
+      "correctOption": "B",
+      "answer": "$v_t = 24{,}5\\,\\text{m/s};\\; P = 48{,}0\\,\\text{W}$",
+      "verified": true,
+      "relatedConcepts": [
+        "ch29#motional-emf"
+      ],
+      "steps": [
+        "Khi thanh rơi với vận tốc $v$, suất điện động cảm ứng là $\\mathcal{E} = BLv$, dòng điện cảm ứng $I = \\frac{BLv}{R}$.",
+        "Theo định luật Lenz, lực từ hướng lên có độ lớn $F_B = BIL = \\frac{B^2 L^2 v}{R}$.",
+        "Thanh đạt vận tốc giới hạn khi $F_B = mg \\Rightarrow v_t = \\frac{mgR}{B^2 L^2} = \\frac{0{,}200 \\cdot 9{,}80 \\cdot 2{,}00}{(0{,}800)^2(0{,}500)^2} = \\frac{3{,}92}{0{,}160} = 24{,}5\\,\\text{m/s}$.",
+        "Công suất tỏa nhiệt trên điện trở ở vận tốc giới hạn bằng công suất trọng lực: $P = mgv_t = 0{,}200 \\cdot 9{,}80 \\cdot 24{,}5 \\approx 48{,}0\\,\\text{W}$. Chọn <strong>B</strong>."
+      ]
+    },
+    {
+      "id": "mcq-adv-02",
+      "code": "TN-NC 29.2",
+      "type": "mcq",
+      "source": "Trắc nghiệm nâng cao tự soạn (mức ≥ Assignment PH1026)",
+      "difficulty": "nang-cao",
+      "tags": [
+        "dien-truong-xoay",
+        "cam-ung-dien-tu",
+        "tu-truong"
+      ],
+      "title": "Điện trường xoáy cảm ứng bên trong và bên ngoài ống dây solenoid",
+      "statementVi": "Bên trong một ống dây solenoid dài vô hạn bán kính $R = 4{,}00\\,\\text{cm}$, cảm ứng từ đều dọc trục đang tăng đều với tốc độ $\\frac{dB}{dt} = 0{,}500\\,\\text{T/s}$. Độ lớn điện trường xoáy cảm ứng $E_1$ tại $r_1 = 2{,}00\\,\\text{cm}$ ($r_1 \\lt R$) và $E_2$ tại $r_2 = 10{,}0\\,\\text{cm}$ ($r_2 > R$) lần lượt là:",
+      "options": [
+        "$E_1 = 5{,}00\\,\\text{mV/m};\\; E_2 = 25{,}0\\,\\text{mV/m}$",
+        "$E_1 = 5{,}00\\,\\text{mV/m};\\; E_2 = 4{,}00\\,\\text{mV/m}$",
+        "$E_1 = 10{,}0\\,\\text{mV/m};\\; E_2 = 4{,}00\\,\\text{mV/m}$",
+        "$E_1 = 5{,}00\\,\\text{mV/m};\\; E_2 = 0$",
+        "$E_1 = 2{,}50\\,\\text{mV/m};\\; E_2 = 2{,}00\\,\\text{mV/m}$"
+      ],
+      "correctOption": "B",
+      "answer": "$E_1 = 5{,}00\\,\\text{mV/m};\\; E_2 = 4{,}00\\,\\text{mV/m}$",
+      "verified": true,
+      "relatedConcepts": [
+        "ch29#induced-electric-field"
+      ],
+      "steps": [
+        "Theo định luật Faraday dạng tích phân: $\\oint \\vec{E}\\cdot d\\vec{l} = -\\frac{d\\Phi_B}{dt}$. Do đối xứng trụ, $E(r)\\cdot 2\\pi r = \\left|\\frac{d\\Phi_B}{dt}\\right|$.",
+        "Bên trong ống dây ($r_1 = 2{,}00\\,\\text{cm} \\lt R$): $E_1 = \\frac{r_1}{2}\\frac{dB}{dt} = \\frac{0{,}0200}{2}(0{,}500) = 5{,}00 \\times 10^{-3}\\,\\text{V/m} = 5{,}00\\,\\text{mV/m}$.",
+        "Bên ngoài ống dây ($r_2 = 10{,}0\\,\\text{cm} > R$): từ thông chỉ tồn tại trong vùng $r \\le R$, nên $E_2 \\cdot 2\\pi r_2 = \\pi R^2 \\frac{dB}{dt} \\Rightarrow E_2 = \\frac{R^2}{2r_2}\\frac{dB}{dt}$.",
+        "Thay số: $E_2 = \\frac{(0{,}0400)^2}{2(0{,}100)}(0{,}500) = 4{,}00 \\times 10^{-3}\\,\\text{V/m} = 4{,}00\\,\\text{mV/m}$. Chọn <strong>B</strong>."
+      ]
     }
   ]
 }
@@ -7823,6 +8659,72 @@
         "Vì $U_C = \\frac{1}{2} C V_C^2$ và $U_{\\max} = \\frac{1}{2} C V_{\\max}^2$, nên $\\frac{V_C}{V_{\\max}} = \\sqrt{\\frac{U_C}{U_{\\max}}} = \\sqrt{\\frac{40}{360}} = \\frac{1}{3}$.",
         "Suy ra $|\\mathcal{E}_L| = V_C = \\frac{15}{3} = 5\\,\\text{V}$. Chọn <strong>B</strong>."
       ]
+    },
+    {
+      "id": "mcq-adv-01",
+      "code": "TN-NC 30.1",
+      "type": "mcq",
+      "source": "Trắc nghiệm nâng cao tự soạn (mức ≥ Assignment PH1026)",
+      "difficulty": "nang-cao",
+      "tags": [
+        "mach-rl",
+        "nang-luong-tu-truong",
+        "do-tu-cam"
+      ],
+      "title": "Thời gian để năng lượng từ trường trong mạch RL đạt 25% giá trị cực đại",
+      "statementVi": "Một mạch điện RL nối tiếp gồm điện trở $R = 20{,}0\\,\\Omega$, cuộn cảm $L = 0{,}400\\,\\text{H}$ và nguồn một chiều $\\mathcal{E} = 12{,}0\\,\\text{V}$. Đóng khóa K tại $t = 0$. Thời gian để năng lượng từ trường $U_B$ tích lũy trong cuộn cảm đạt $25\\%$ giá trị cực đại ở trạng thái xác lập là:",
+      "options": [
+        "$5{,}75\\,\\text{ms}$",
+        "$13{,}9\\,\\text{ms}$",
+        "$20{,}0\\,\\text{ms}$",
+        "$27{,}7\\,\\text{ms}$",
+        "$40{,}0\\,\\text{ms}$"
+      ],
+      "correctOption": "B",
+      "answer": "$13{,}9\\,\\text{ms}$",
+      "verified": true,
+      "relatedConcepts": [
+        "ch30#rl-circuit"
+      ],
+      "steps": [
+        "Hằng số thời gian của mạch RL: $\\tau = \\frac{L}{R} = \\frac{0{,}400}{20{,}0} = 0{,}0200\\,\\text{s} = 20{,}0\\,\\text{ms}$.",
+        "Dòng điện tăng theo quy luật $I(t) = I_{\\max}(1 - e^{-t/\\tau})$, nên năng lượng từ trường là $U_B(t) = \\frac{1}{2}LI^2 = U_{B,\\max}(1 - e^{-t/\\tau})^2$.",
+        "Điều kiện $U_B(t) = 0{,}25\\,U_{B,\\max}$ cho $(1 - e^{-t/\\tau})^2 = 0{,}25 \\Rightarrow 1 - e^{-t/\\tau} = 0{,}5 \\Rightarrow e^{-t/\\tau} = 0{,}5$.",
+        "Suy ra $t = \\tau\\ln 2 = 20{,}0 \\times 0{,}6931 \\approx 13{,}9\\,\\text{ms}$. Chọn <strong>B</strong>."
+      ]
+    },
+    {
+      "id": "mcq-adv-02",
+      "code": "TN-NC 30.2",
+      "type": "mcq",
+      "source": "Trắc nghiệm nâng cao tự soạn (mức ≥ Assignment PH1026)",
+      "difficulty": "nang-cao",
+      "tags": [
+        "mach-lc",
+        "do-tu-cam",
+        "tu-dien"
+      ],
+      "title": "Tần số góc tắt dần và điện trở tới hạn của mạch RLC dao động tự do",
+      "statementVi": "Một mạch RLC nối tiếp gồm $L = 50{,}0\\,\\text{mH}$, $C = 20{,}0\\,\\mu\\text{F}$ và $R = 60{,}0\\,\\Omega$. Tụ điện được tích điện ban đầu rồi cho phóng qua mạch. Tần số góc dao động tắt dần $\\omega'$ và điện trở tới hạn $R_c$ (mà khi $R \\ge R_c$ mạch ngừng dao động) lần lượt là:",
+      "options": [
+        "$\\omega' = 1000\\,\\text{rad/s};\\; R_c = 100\\,\\Omega$",
+        "$\\omega' = 800\\,\\text{rad/s};\\; R_c = 100\\,\\Omega$",
+        "$\\omega' = 800\\,\\text{rad/s};\\; R_c = 50{,}0\\,\\Omega$",
+        "$\\omega' = 600\\,\\text{rad/s};\\; R_c = 100\\,\\Omega$",
+        "$\\omega' = 800\\,\\text{rad/s};\\; R_c = 200\\,\\Omega$"
+      ],
+      "correctOption": "B",
+      "answer": "$\\omega' = 800\\,\\text{rad/s};\\; R_c = 100\\,\\Omega$",
+      "verified": true,
+      "relatedConcepts": [
+        "ch30#lc-oscillations"
+      ],
+      "steps": [
+        "Tần số góc riêng của mạch LC lý tưởng: $\\omega_0 = \\frac{1}{\\sqrt{LC}} = \\frac{1}{\\sqrt{0{,}0500 \\times 20{,}0 \\times 10^{-6}}} = 1000\\,\\text{rad/s}$.",
+        "Hệ số tắt dần: $\\beta = \\frac{R}{2L} = \\frac{60{,}0}{2 \\times 0{,}0500} = 600\\,\\text{s}^{-1}$.",
+        "Tần số góc dao động tắt dần: $\\omega' = \\sqrt{\\omega_0^2 - \\beta^2} = \\sqrt{1000^2 - 600^2} = 800\\,\\text{rad/s}$.",
+        "Điều kiện tắt dần tới hạn $\\beta = \\omega_0$ cho $R_c = 2\\sqrt{\\frac{L}{C}} = 2\\sqrt{\\frac{0{,}0500}{20{,}0 \\times 10^{-6}}} = 100\\,\\Omega$. Chọn <strong>B</strong>."
+      ]
     }
   ]
 }
@@ -8174,6 +9076,69 @@
       "steps": [
         "Sử dụng $c = 3{,}00 \\times 10^8\\,\\text{m/s}$ và $\\mu_0 = 4\\pi \\times 10^{-7}\\,\\text{T}\\cdot\\text{m/A}$.",
         "Thay số: $I = \\frac{(3{,}00 \\times 10^8)(3{,}3 \\times 10^{-7})^2}{2 \\times 4\\pi \\times 10^{-7}} \\approx 13{,}0\\,\\text{W/m}^2$. Chọn <strong>D</strong>."
+      ]
+    },
+    {
+      "id": "mcq-adv-01",
+      "code": "TN-NC 31.1",
+      "type": "mcq",
+      "source": "Trắc nghiệm nâng cao tự soạn (mức ≥ Assignment PH1026)",
+      "difficulty": "nang-cao",
+      "tags": [
+        "mach-rlc",
+        "cong-suat-dien"
+      ],
+      "title": "Góc lệch pha và công suất trung bình trong mạch RLC xoay chiều",
+      "statementVi": "Một mạch RLC nối tiếp gồm $R = 40{,}0\\,\\Omega$, $L = 0{,}250\\,\\text{H}$, $C = 65{,}0\\,\\mu\\text{F}$ được mắc vào nguồn điện xoay chiều có điện áp hiệu dụng $V_{\\text{rms}} = 120\\,\\text{V}$ và tần số $f = 50{,}0\\,\\text{Hz}$. Góc lệch pha $\\phi$ (điện áp so với dòng điện) và công suất tiêu thụ trung bình $P_{\\text{avg}}$ của mạch lần lượt là:",
+      "options": [
+        "$\\phi = +36{,}5^\\circ;\\; P_{\\text{avg}} = 233\\,\\text{W}$",
+        "$\\phi = -36{,}5^\\circ;\\; P_{\\text{avg}} = 233\\,\\text{W}$",
+        "$\\phi = +36{,}5^\\circ;\\; P_{\\text{avg}} = 290\\,\\text{W}$",
+        "$\\phi = +53{,}5^\\circ;\\; P_{\\text{avg}} = 186\\,\\text{W}$",
+        "$\\phi = +36{,}5^\\circ;\\; P_{\\text{avg}} = 360\\,\\text{W}$"
+      ],
+      "correctOption": "A",
+      "answer": "$\\phi = +36{,}5^\\circ;\\; P_{\\text{avg}} = 233\\,\\text{W}$",
+      "verified": true,
+      "relatedConcepts": [
+        "ch31-32#rlc-ac"
+      ],
+      "steps": [
+        "Tần số góc $\\omega = 2\\pi f = 100\\pi \\approx 314{,}2\\,\\text{rad/s}$. Cảm kháng $X_L = \\omega L \\approx 78{,}54\\,\\Omega$ và dung kháng $X_C = \\frac{1}{\\omega C} \\approx 48{,}97\\,\\Omega$.",
+        "Tổng trở mạch: $Z = \\sqrt{R^2 + (X_L - X_C)^2} = \\sqrt{40{,}0^2 + (29{,}57)^2} \\approx 49{,}74\\,\\Omega$.",
+        "Vì $X_L > X_C$ nên điện áp sớm pha hơn dòng điện: $\\tan\\phi = \\frac{X_L - X_C}{R} = \\frac{29{,}57}{40{,}0} \\Rightarrow \\phi \\approx +36{,}5^\\circ$.",
+        "Công suất trung bình: $P_{\\text{avg}} = V_{\\text{rms}} I_{\\text{rms}} \\cos\\phi = \\frac{V_{\\text{rms}}^2 R}{Z^2} = \\frac{120^2 \\cdot 40{,}0}{49{,}74^2} \\approx 233\\,\\text{W}$. Chọn <strong>A</strong>."
+      ]
+    },
+    {
+      "id": "mcq-adv-02",
+      "code": "TN-NC 31.2",
+      "type": "mcq",
+      "source": "Trắc nghiệm nâng cao tự soạn (mức ≥ Assignment PH1026)",
+      "difficulty": "nang-cao",
+      "tags": [
+        "song-dien-tu",
+        "poynting"
+      ],
+      "title": "Biên độ điện trường và áp suất bức xạ của chùm laser lên gương phản xạ hoàn toàn",
+      "statementVi": "Một chùm tia laser có công suất trung bình $P = 20{,}0\\,\\text{W}$ và tiết diện tròn bán kính $r = 1{,}00\\,\\text{mm}$ chiếu vuông góc lên một gương phản xạ hoàn toàn. Cho $c = 3{,}00 \\times 10^8\\,\\text{m/s}$ và $\\varepsilon_0 = 8{,}85 \\times 10^{-12}\\,\\text{F/m}$. Biên độ điện trường $E_0$ của chùm tia và áp suất bức xạ $p_r$ tác dụng lên gương lần lượt là:",
+      "options": [
+        "$E_0 = 4{,}90 \\times 10^4\\,\\text{V/m};\\; p_r = 21{,}2\\,\\text{mPa}$",
+        "$E_0 = 6{,}93 \\times 10^4\\,\\text{V/m};\\; p_r = 42{,}4\\,\\text{mPa}$",
+        "$E_0 = 6{,}93 \\times 10^4\\,\\text{V/m};\\; p_r = 21{,}2\\,\\text{mPa}$",
+        "$E_0 = 3{,}46 \\times 10^4\\,\\text{V/m};\\; p_r = 42{,}4\\,\\text{mPa}$",
+        "$E_0 = 9{,}79 \\times 10^4\\,\\text{V/m};\\; p_r = 84{,}9\\,\\text{mPa}$"
+      ],
+      "correctOption": "B",
+      "answer": "$E_0 = 6{,}93 \\times 10^4\\,\\text{V/m};\\; p_r = 42{,}4\\,\\text{mPa}$",
+      "verified": true,
+      "relatedConcepts": [
+        "ch31-32#poynting-vector"
+      ],
+      "steps": [
+        "Cường độ chùm sáng: $I = \\frac{P}{\\pi r^2} = \\frac{20{,}0}{\\pi(1{,}00 \\times 10^{-3})^2} \\approx 6{,}366 \\times 10^6\\,\\text{W/m}^2$.",
+        "Liên hệ giữa cường độ và biên độ điện trường: $I = \\frac{1}{2}\\varepsilon_0 c E_0^2 \\Rightarrow E_0 = \\sqrt{\\frac{2I}{\\varepsilon_0 c}} = \\sqrt{\\frac{2(6{,}366 \\times 10^6)}{(8{,}85 \\times 10^{-12})(3{,}00 \\times 10^8)}} \\approx 6{,}93 \\times 10^4\\,\\text{V/m}$.",
+        "Do gương phản xạ hoàn toàn, áp suất bức xạ gấp đôi trường hợp hấp thụ hoàn toàn: $p_r = \\frac{2I}{c} = \\frac{2(6{,}366 \\times 10^6)}{3{,}00 \\times 10^8} \\approx 4{,}24 \\times 10^{-2}\\,\\text{Pa} = 42{,}4\\,\\text{mPa}$. Chọn <strong>B</strong>."
       ]
     }
   ]

@@ -333,6 +333,72 @@
         "Trong đề gốc của ngân hàng Halliday/Resnick, nhánh từ trạng thái ban đầu $(P_0, V_0, T_0)$ lên A trên đồ thị $P$–$V$ (bị lược hình trong PDF) là quá trình <strong>đẳng tích</strong> ($V = V_0 = \\text{const}$), nên công $W = 0$.",
         "Do đó toàn bộ nhiệt lượng truyền vào chuyển thành nội năng: $Q = \\Delta U = \\frac{3}{2} P_0 V_0$. Chọn <strong>C</strong>."
       ]
+    },
+    {
+      "id": "mcq-adv-01",
+      "code": "TN-NC 19.1",
+      "type": "mcq",
+      "source": "Trắc nghiệm nâng cao tự soạn (mức ≥ Assignment PH1026)",
+      "difficulty": "nang-cao",
+      "tags": [
+        "nguyen-ly-1-ndlh",
+        "dang-qua-trinh",
+        "khi-ly-tuong"
+      ],
+      "title": "Giãn nở đoạn nhiệt thuận nghịch của khí lý tưởng lưỡng nguyên tử",
+      "statementVi": "Một lượng $n = 1{,}50\\,\\text{mol}$ khí lý tưởng lưỡng nguyên tử ($\\gamma = 1{,}40$) giãn nở đoạn nhiệt thuận nghịch từ trạng thái đầu có $T_1 = 400\\,\\text{K}$, $V_1 = 10{,}0\\,\\text{L}$ đến thể tích $V_2 = 25{,}0\\,\\text{L}$. Cho $R = 8{,}314\\,\\text{J/(mol}\\cdot\\text{K)}$. Nhiệt độ cuối $T_2$ và công $W$ do khí sinh ra lần lượt là:",
+      "options": [
+        "$T_2 = 277\\,\\text{K};\\; W = 3{,}83\\,\\text{kJ}$",
+        "$T_2 = 160\\,\\text{K};\\; W = 7{,}48\\,\\text{kJ}$",
+        "$T_2 = 277\\,\\text{K};\\; W = 2{,}30\\,\\text{kJ}$",
+        "$T_2 = 315\\,\\text{K};\\; W = 2{,}65\\,\\text{kJ}$",
+        "$T_2 = 277\\,\\text{K};\\; W = 4{,}57\\,\\text{kJ}$"
+      ],
+      "correctOption": "A",
+      "answer": "$T_2 = 277\\,\\text{K};\\; W = 3{,}83\\,\\text{kJ}$",
+      "verified": true,
+      "relatedConcepts": [
+        "ch19#adiabatic-process"
+      ],
+      "steps": [
+        "Phương trình đoạn nhiệt: $T_1 V_1^{\\gamma - 1} = T_2 V_2^{\\gamma - 1} \\Rightarrow T_2 = T_1\\left(\\frac{V_1}{V_2}\\right)^{\\gamma - 1}$.",
+        "Thay số: $T_2 = 400\\left(\\frac{10{,}0}{25{,}0}\\right)^{0{,}40} \\approx 277{,}3\\,\\text{K}$.",
+        "Vì $Q = 0$, công do khí sinh ra bằng độ giảm nội năng: $W = -\\Delta U = \\frac{nR(T_1 - T_2)}{\\gamma - 1}$.",
+        "Tính số: $W = \\frac{1{,}50 \\cdot 8{,}314 \\cdot (400 - 277{,}26)}{0{,}40} \\approx 3827\\,\\text{J} \\approx 3{,}83\\,\\text{kJ}$. Chọn <strong>A</strong>."
+      ]
+    },
+    {
+      "id": "mcq-adv-02",
+      "code": "TN-NC 19.2",
+      "type": "mcq",
+      "source": "Trắc nghiệm nâng cao tự soạn (mức ≥ Assignment PH1026)",
+      "difficulty": "nang-cao",
+      "tags": [
+        "nguyen-ly-1-ndlh",
+        "dang-qua-trinh",
+        "khi-ly-tuong"
+      ],
+      "title": "Công toàn phần và nhiệt lượng thu vào trong chu trình chữ nhật (khí đơn nguyên tử)",
+      "statementVi": "Một mol khí lý tưởng đơn nguyên tử ($C_V = \\frac{3}{2}R$, $C_p = \\frac{5}{2}R$) thực hiện chu trình chữ nhật thuận chiều kim đồng hồ trên giản đồ $p\\text{–}V$: $(1 \\to 2)$ giãn đẳng áp tại $p_1 = 2{,}00 \\times 10^5\\,\\text{Pa}$ từ $V_1 = 0{,}010\\,\\text{m}^3$ đến $V_2 = 0{,}030\\,\\text{m}^3$; $(2 \\to 3)$ làm lạnh đẳng tích xuống $p_3 = 1{,}00 \\times 10^5\\,\\text{Pa}$; $(3 \\to 4)$ nén đẳng áp về $V_1$; $(4 \\to 1)$ nung nóng đẳng tích về $p_1$. Công toàn phần $W_{\\text{net}}$ và tổng nhiệt lượng khí nhận vào $Q_{\\text{in}}$ trong một chu trình là:",
+      "options": [
+        "$W_{\\text{net}} = 2{,}00\\,\\text{kJ};\\; Q_{\\text{in}} = 10{,}0\\,\\text{kJ}$",
+        "$W_{\\text{net}} = 2{,}00\\,\\text{kJ};\\; Q_{\\text{in}} = 11{,}5\\,\\text{kJ}$",
+        "$W_{\\text{net}} = 4{,}00\\,\\text{kJ};\\; Q_{\\text{in}} = 11{,}5\\,\\text{kJ}$",
+        "$W_{\\text{net}} = 2{,}00\\,\\text{kJ};\\; Q_{\\text{in}} = 12{,}5\\,\\text{kJ}$",
+        "$W_{\\text{net}} = 1{,}50\\,\\text{kJ};\\; Q_{\\text{in}} = 11{,}5\\,\\text{kJ}$"
+      ],
+      "correctOption": "B",
+      "answer": "$W_{\\text{net}} = 2{,}00\\,\\text{kJ};\\; Q_{\\text{in}} = 11{,}5\\,\\text{kJ}$",
+      "verified": true,
+      "relatedConcepts": [
+        "ch19#cyclic-processes"
+      ],
+      "steps": [
+        "Công toàn phần bằng diện tích hình chữ nhật: $W_{\\text{net}} = (p_1 - p_3)(V_2 - V_1) = (1{,}00 \\times 10^5)(0{,}020) = 2000\\,\\text{J} = 2{,}00\\,\\text{kJ}$.",
+        "Khí chỉ nhận nhiệt trong hai quá trình tăng nhiệt độ: $(4 \\to 1)$ đẳng tích và $(1 \\to 2)$ đẳng áp.",
+        "Nhiệt lượng trên $(4 \\to 1)$: $Q_{41} = nC_V\\Delta T = \\frac{3}{2}(p_1 - p_3)V_1 = \\frac{3}{2}(1{,}00 \\times 10^5)(0{,}010) = 1500\\,\\text{J} = 1{,}50\\,\\text{kJ}$.",
+        "Nhiệt lượng trên $(1 \\to 2)$: $Q_{12} = nC_p\\Delta T = \\frac{5}{2}p_1(V_2 - V_1) = \\frac{5}{2}(2{,}00 \\times 10^5)(0{,}020) = 10\\,000\\,\\text{J} = 10{,}0\\,\\text{kJ}$. Tổng $Q_{\\text{in}} = 1{,}50 + 10{,}0 = 11{,}5\\,\\text{kJ}$. Chọn <strong>B</strong>."
+      ]
     }
   ]
 }

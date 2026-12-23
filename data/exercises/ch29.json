@@ -492,6 +492,72 @@
         "Diện tích một vòng dây: $A = (0{,}020\\,\\text{m})^2 = 4{,}0 \\times 10^{-4}\\,\\text{m}^2$.",
         "Suất điện động cảm ứng trung bình: $|\\mathcal{E}| = N A \\frac{\\Delta B}{\\Delta t} = 2500 \\times (4{,}0 \\times 10^{-4}) \\times \\frac{0{,}25}{1{,}0} = 0{,}25\\,\\text{V}$. Chọn <strong>A</strong>."
       ]
+    },
+    {
+      "id": "mcq-adv-01",
+      "code": "TN-NC 29.1",
+      "type": "mcq",
+      "source": "Trắc nghiệm nâng cao tự soạn (mức ≥ Assignment PH1026)",
+      "difficulty": "nang-cao",
+      "tags": [
+        "cam-ung-dien-tu",
+        "suat-dien-dong-chuyen-dong",
+        "quy-tac-lenz"
+      ],
+      "title": "Vận tốc giới hạn và công suất nhiệt của thanh dẫn rơi trên ray thẳng đứng",
+      "statementVi": "Một thanh dẫn khối lượng $m = 0{,}200\\,\\text{kg}$, chiều dài $L = 0{,}500\\,\\text{m}$, điện trở không đáng kể trượt không ma sát theo phương thẳng đứng dọc hai thanh ray song song nối nhau ở đỉnh bằng điện trở $R = 2{,}00\\,\\Omega$. Toàn bộ hệ đặt trong từ trường đều nằm ngang $B = 0{,}800\\,\\text{T}$ vuông góc với mặt phẳng ray. Lấy $g = 9{,}80\\,\\text{m/s}^2$. Vận tốc giới hạn $v_t$ của thanh và công suất tỏa nhiệt trên $R$ khi đạt $v_t$ là:",
+      "options": [
+        "$v_t = 12{,}3\\,\\text{m/s};\\; P = 24{,}0\\,\\text{W}$",
+        "$v_t = 24{,}5\\,\\text{m/s};\\; P = 48{,}0\\,\\text{W}$",
+        "$v_t = 49{,}0\\,\\text{m/s};\\; P = 96{,}0\\,\\text{W}$",
+        "$v_t = 24{,}5\\,\\text{m/s};\\; P = 24{,}0\\,\\text{W}$",
+        "$v_t = 19{,}6\\,\\text{m/s};\\; P = 38{,}4\\,\\text{W}$"
+      ],
+      "correctOption": "B",
+      "answer": "$v_t = 24{,}5\\,\\text{m/s};\\; P = 48{,}0\\,\\text{W}$",
+      "verified": true,
+      "relatedConcepts": [
+        "ch29#motional-emf"
+      ],
+      "steps": [
+        "Khi thanh rơi với vận tốc $v$, suất điện động cảm ứng là $\\mathcal{E} = BLv$, dòng điện cảm ứng $I = \\frac{BLv}{R}$.",
+        "Theo định luật Lenz, lực từ hướng lên có độ lớn $F_B = BIL = \\frac{B^2 L^2 v}{R}$.",
+        "Thanh đạt vận tốc giới hạn khi $F_B = mg \\Rightarrow v_t = \\frac{mgR}{B^2 L^2} = \\frac{0{,}200 \\cdot 9{,}80 \\cdot 2{,}00}{(0{,}800)^2(0{,}500)^2} = \\frac{3{,}92}{0{,}160} = 24{,}5\\,\\text{m/s}$.",
+        "Công suất tỏa nhiệt trên điện trở ở vận tốc giới hạn bằng công suất trọng lực: $P = mgv_t = 0{,}200 \\cdot 9{,}80 \\cdot 24{,}5 \\approx 48{,}0\\,\\text{W}$. Chọn <strong>B</strong>."
+      ]
+    },
+    {
+      "id": "mcq-adv-02",
+      "code": "TN-NC 29.2",
+      "type": "mcq",
+      "source": "Trắc nghiệm nâng cao tự soạn (mức ≥ Assignment PH1026)",
+      "difficulty": "nang-cao",
+      "tags": [
+        "dien-truong-xoay",
+        "cam-ung-dien-tu",
+        "tu-truong"
+      ],
+      "title": "Điện trường xoáy cảm ứng bên trong và bên ngoài ống dây solenoid",
+      "statementVi": "Bên trong một ống dây solenoid dài vô hạn bán kính $R = 4{,}00\\,\\text{cm}$, cảm ứng từ đều dọc trục đang tăng đều với tốc độ $\\frac{dB}{dt} = 0{,}500\\,\\text{T/s}$. Độ lớn điện trường xoáy cảm ứng $E_1$ tại $r_1 = 2{,}00\\,\\text{cm}$ ($r_1 \\lt R$) và $E_2$ tại $r_2 = 10{,}0\\,\\text{cm}$ ($r_2 > R$) lần lượt là:",
+      "options": [
+        "$E_1 = 5{,}00\\,\\text{mV/m};\\; E_2 = 25{,}0\\,\\text{mV/m}$",
+        "$E_1 = 5{,}00\\,\\text{mV/m};\\; E_2 = 4{,}00\\,\\text{mV/m}$",
+        "$E_1 = 10{,}0\\,\\text{mV/m};\\; E_2 = 4{,}00\\,\\text{mV/m}$",
+        "$E_1 = 5{,}00\\,\\text{mV/m};\\; E_2 = 0$",
+        "$E_1 = 2{,}50\\,\\text{mV/m};\\; E_2 = 2{,}00\\,\\text{mV/m}$"
+      ],
+      "correctOption": "B",
+      "answer": "$E_1 = 5{,}00\\,\\text{mV/m};\\; E_2 = 4{,}00\\,\\text{mV/m}$",
+      "verified": true,
+      "relatedConcepts": [
+        "ch29#induced-electric-field"
+      ],
+      "steps": [
+        "Theo định luật Faraday dạng tích phân: $\\oint \\vec{E}\\cdot d\\vec{l} = -\\frac{d\\Phi_B}{dt}$. Do đối xứng trụ, $E(r)\\cdot 2\\pi r = \\left|\\frac{d\\Phi_B}{dt}\\right|$.",
+        "Bên trong ống dây ($r_1 = 2{,}00\\,\\text{cm} \\lt R$): $E_1 = \\frac{r_1}{2}\\frac{dB}{dt} = \\frac{0{,}0200}{2}(0{,}500) = 5{,}00 \\times 10^{-3}\\,\\text{V/m} = 5{,}00\\,\\text{mV/m}$.",
+        "Bên ngoài ống dây ($r_2 = 10{,}0\\,\\text{cm} > R$): từ thông chỉ tồn tại trong vùng $r \\le R$, nên $E_2 \\cdot 2\\pi r_2 = \\pi R^2 \\frac{dB}{dt} \\Rightarrow E_2 = \\frac{R^2}{2r_2}\\frac{dB}{dt}$.",
+        "Thay số: $E_2 = \\frac{(0{,}0400)^2}{2(0{,}100)}(0{,}500) = 4{,}00 \\times 10^{-3}\\,\\text{V/m} = 4{,}00\\,\\text{mV/m}$. Chọn <strong>B</strong>."
+      ]
     }
   ]
 }

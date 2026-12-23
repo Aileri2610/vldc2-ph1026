@@ -300,6 +300,70 @@
         "Từ định nghĩa hệ số hiệu năng của máy lạnh: $K = \\frac{Q_C}{W} \\Rightarrow W = \\frac{Q_C}{K} = \\frac{2{,}4 \\times 10^4}{4{,}0} = 0{,}60 \\times 10^4\\,\\text{J}$.",
         "Theo bảo toàn năng lượng: $Q_H = Q_C + W = 2{,}4 \\times 10^4 + 0{,}60 \\times 10^4 = 3{,}0 \\times 10^4\\,\\text{J}$. Chọn <strong>B</strong>."
       ]
+    },
+    {
+      "id": "mcq-adv-01",
+      "code": "TN-NC 20.1",
+      "type": "mcq",
+      "source": "Trắc nghiệm nâng cao tự soạn (mức ≥ Assignment PH1026)",
+      "difficulty": "nang-cao",
+      "tags": [
+        "chu-trinh-carnot",
+        "nguyen-ly-2-ndlh"
+      ],
+      "title": "Động cơ Carnot kéo máy lạnh Carnot giữa cùng hai nguồn nhiệt",
+      "statementVi": "Một động cơ Carnot hoạt động giữa hai nguồn nhiệt $T_H = 500\\,\\text{K}$ và $T_C = 300\\,\\text{K}$, nhận nhiệt lượng $Q_{H,1} = 1500\\,\\text{J}$ mỗi chu trình. Toàn bộ công $W$ do động cơ sinh ra được dùng để chạy một máy lạnh Carnot làm việc giữa cùng hai nguồn nhiệt trên. Nhiệt lượng $Q_{C,2}$ mà máy lạnh lấy từ nguồn lạnh và nhiệt lượng $Q_{H,2}$ máy lạnh thải ra nguồn nóng mỗi chu trình lần lượt là:",
+      "options": [
+        "$Q_{C,2} = 600\\,\\text{J};\\; Q_{H,2} = 1200\\,\\text{J}$",
+        "$Q_{C,2} = 900\\,\\text{J};\\; Q_{H,2} = 1500\\,\\text{J}$",
+        "$Q_{C,2} = 900\\,\\text{J};\\; Q_{H,2} = 1200\\,\\text{J}$",
+        "$Q_{C,2} = 1500\\,\\text{J};\\; Q_{H,2} = 2100\\,\\text{J}$",
+        "$Q_{C,2} = 750\\,\\text{J};\\; Q_{H,2} = 1350\\,\\text{J}$"
+      ],
+      "correctOption": "B",
+      "answer": "$Q_{C,2} = 900\\,\\text{J};\\; Q_{H,2} = 1500\\,\\text{J}$",
+      "verified": true,
+      "relatedConcepts": [
+        "ch20#carnot-engine"
+      ],
+      "steps": [
+        "Hiệu suất động cơ Carnot: $\\eta = 1 - \\frac{T_C}{T_H} = 1 - \\frac{300}{500} = 0{,}40$.",
+        "Công sinh ra mỗi chu trình: $W = \\eta Q_{H,1} = 0{,}40 \\times 1500 = 600\\,\\text{J}$.",
+        "Hệ số hiệu năng của máy lạnh Carnot: $K_C = \\frac{T_C}{T_H - T_C} = \\frac{300}{500 - 300} = 1{,}50$.",
+        "Nhiệt lượng lấy từ nguồn lạnh: $Q_{C,2} = K_C W = 1{,}50 \\times 600 = 900\\,\\text{J}$. Nhiệt lượng thải ra nguồn nóng: $Q_{H,2} = Q_{C,2} + W = 900 + 600 = 1500\\,\\text{J}$. Chọn <strong>B</strong>."
+      ]
+    },
+    {
+      "id": "mcq-adv-02",
+      "code": "TN-NC 20.2",
+      "type": "mcq",
+      "source": "Trắc nghiệm nâng cao tự soạn (mức ≥ Assignment PH1026)",
+      "difficulty": "nang-cao",
+      "tags": [
+        "entropy",
+        "nguyen-ly-2-ndlh"
+      ],
+      "title": "Biến thiên entropy khi trộn hai khối nước ở nhiệt độ khác nhau",
+      "statementVi": "Trộn $m_1 = 0{,}400\\,\\text{kg}$ nước ở $T_1 = 290\\,\\text{K}$ với $m_2 = 0{,}600\\,\\text{kg}$ nước ở $T_2 = 340\\,\\text{K}$ trong một nhiệt lượng kế cách nhiệt hoàn toàn. Cho nhiệt dung riêng của nước $c = 4186\\,\\text{J/(kg}\\cdot\\text{K)}$. Nhiệt độ cân bằng $T_f$ và biến thiên entropy tổng cộng $\\Delta S_{\\text{total}}$ của hệ lần lượt là:",
+      "options": [
+        "$T_f = 315\\,\\text{K};\\; \\Delta S_{\\text{total}} = 12{,}6\\,\\text{J/K}$",
+        "$T_f = 320\\,\\text{K};\\; \\Delta S_{\\text{total}} = 12{,}6\\,\\text{J/K}$",
+        "$T_f = 320\\,\\text{K};\\; \\Delta S_{\\text{total}} = 0$",
+        "$T_f = 320\\,\\text{K};\\; \\Delta S_{\\text{total}} = 25{,}1\\,\\text{J/K}$",
+        "$T_f = 320\\,\\text{K};\\; \\Delta S_{\\text{total}} = -12{,}6\\,\\text{J/K}$"
+      ],
+      "correctOption": "B",
+      "answer": "$T_f = 320\\,\\text{K};\\; \\Delta S_{\\text{total}} = 12{,}6\\,\\text{J/K}$",
+      "verified": true,
+      "relatedConcepts": [
+        "ch20#entropy"
+      ],
+      "steps": [
+        "Phương trình cân bằng nhiệt: $m_1 c(T_f - T_1) + m_2 c(T_f - T_2) = 0 \\Rightarrow T_f = \\frac{m_1 T_1 + m_2 T_2}{m_1 + m_2} = \\frac{0{,}400(290) + 0{,}600(340)}{1{,}00} = 320\\,\\text{K}$.",
+        "Biến thiên entropy của khối nước lạnh: $\\Delta S_1 = m_1 c \\ln\\left(\\frac{T_f}{T_1}\\right) = 0{,}400 \\cdot 4186 \\cdot \\ln\\left(\\frac{320}{290}\\right) \\approx +164{,}83\\,\\text{J/K}$.",
+        "Biến thiên entropy của khối nước nóng: $\\Delta S_2 = m_2 c \\ln\\left(\\frac{T_f}{T_2}\\right) = 0{,}600 \\cdot 4186 \\cdot \\ln\\left(\\frac{320}{340}\\right) \\approx -152{,}26\\,\\text{J/K}$.",
+        "Tổng biến thiên entropy: $\\Delta S_{\\text{total}} = \\Delta S_1 + \\Delta S_2 = 164{,}83 - 152{,}26 \\approx +12{,}6\\,\\text{J/K} > 0$ (quá trình không thuận nghịch). Chọn <strong>B</strong>."
+      ]
     }
   ]
 }

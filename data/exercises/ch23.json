@@ -507,6 +507,80 @@
         "Khi bỏ $q_b$: $V_a + V_c = 12\\,\\text{V} \\Rightarrow V_b = 20 - 12 = 8\\,\\text{V}$.",
         "Do đó, khi chỉ bỏ $q_c$: $V_a + V_b = 5 + 8 = 13\\,\\text{V}$. Chọn <strong>D</strong>."
       ]
+    },
+    {
+      "id": "mcq-adv-01",
+      "code": "TN-NC 23.1",
+      "type": "mcq",
+      "source": "Trắc nghiệm nâng cao tự soạn (mức ≥ Assignment PH1026)",
+      "difficulty": "nang-cao",
+      "tags": [
+        "dien-the",
+        "dien-truong",
+        "chuyen-dong-hat-tich-dien"
+      ],
+      "title": "Tìm cường độ điện trường và gia tốc hạt tích điện từ hàm điện thế $V(x,y,z)$",
+      "statementVi": "Trong một vùng không gian, điện thế được cho bởi biểu thức $V(x,y,z) = Ax^2 - Bxy + Cz^2$ (với $V$ tính bằng V và $x, y, z$ tính bằng m), trong đó $A = 3{,}0\\,\\text{V/m}^2$, $B = 4{,}0\\,\\text{V/m}^2$ và $C = 2{,}0\\,\\text{V/m}^2$. Một hạt có khối lượng $m = 2{,}0 \\times 10^{-10}\\,\\text{kg}$ và điện tích $q = -5{,}0 \\times 10^{-9}\\,\\text{C}$ được đặt tại điểm $P(1{,}0\\,\\text{m};\\; 2{,}0\\,\\text{m};\\; 1{,}5\\,\\text{m})$. Độ lớn cường độ điện trường $|\\vec{E}|$ và độ lớn gia tốc $|\\vec{a}|$ của hạt tại $P$ lần lượt là:",
+      "options": [
+        "$|\\vec{E}| \\approx 15{,}7\\,\\text{V/m}$ và $|\\vec{a}| \\approx 394\\,\\text{m/s}^2$",
+        "$|\\vec{E}| \\approx 7{,}21\\,\\text{V/m}$ và $|\\vec{a}| \\approx 180\\,\\text{m/s}^2$",
+        "$|\\vec{E}| \\approx 6{,}32\\,\\text{V/m}$ và $|\\vec{a}| \\approx 158\\,\\text{m/s}^2$",
+        "$|\\vec{E}| \\approx 10{,}8\\,\\text{V/m}$ và $|\\vec{a}| \\approx 270\\,\\text{m/s}^2$",
+        "$|\\vec{E}| \\approx 7{,}48\\,\\text{V/m}$ và $|\\vec{a}| \\approx 187\\,\\text{m/s}^2$"
+      ],
+      "correctOption": "E",
+      "answer": "$|\\vec{E}| \\approx 7{,}48\\,\\text{V/m}$ và $|\\vec{a}| \\approx 187\\,\\text{m/s}^2$",
+      "verified": true,
+      "relatedConcepts": [
+        "ch23#potential-gradient"
+      ],
+      "steps": [
+        "Sử dụng mối liên hệ $\\vec{E} = -\\nabla V = \\left(-\\dfrac{\\partial V}{\\partial x}, -\\dfrac{\\partial V}{\\partial y}, -\\dfrac{\\partial V}{\\partial z}\\right)$:",
+        "$$E_x = -(2Ax - By) = -(6x - 4y), \\qquad E_y = -(-Bx) = 4x, \\qquad E_z = -2Cz = -4z$$",
+        "Thay tọa độ $P(1{,}0;\\; 2{,}0;\\; 1{,}5)$:",
+        "$$E_x = -(6(1{,}0) - 4(2{,}0)) = +2{,}0\\,\\text{V/m}, \\quad E_y = +4{,}0\\,\\text{V/m}, \\quad E_z = -6{,}0\\,\\text{V/m}$$",
+        "Độ lớn cường độ điện trường tại $P$:",
+        "$$|\\vec{E}| = \\sqrt{2{,}0^2 + 4{,}0^2 + (-6{,}0)^2} = \\sqrt{56} = 2\\sqrt{14} \\approx 7{,}48\\,\\text{V/m}$$",
+        "Độ lớn gia tốc của hạt mang điện (chịu lực $\\vec{F} = q\\vec{E}$):",
+        "$$|\\vec{a}| = \\frac{|q|\\,|\\vec{E}|}{m} = \\frac{(5{,}0 \\times 10^{-9})\\sqrt{56}}{2{,}0 \\times 10^{-10}} = 25\\sqrt{56} \\approx 187{,}1\\,\\text{m/s}^2$$",
+        "Chọn <strong>E</strong>."
+      ]
+    },
+    {
+      "id": "mcq-adv-02",
+      "code": "TN-NC 23.2",
+      "type": "mcq",
+      "source": "Trắc nghiệm nâng cao tự soạn (mức ≥ Assignment PH1026)",
+      "difficulty": "nang-cao",
+      "tags": [
+        "dien-the",
+        "can-bang-tinh-dien",
+        "dien-truong"
+      ],
+      "title": "Hai quả cầu dẫn điện nối bằng dây mảnh: phân bố lại điện tích và tỉ số điện trường mặt",
+      "statementVi": "Hai quả cầu dẫn điện cô lập có bán kính $R_1 = 4{,}0\\,\\text{cm}$ và $R_2 = 12{,}0\\,\\text{cm}$ đặt rất xa nhau. Ban đầu quả cầu 1 tích điện $Q_1 = +16{,}0\\,\\mu\\text{C}$, quả cầu 2 trung hòa điện. Nối hai quả cầu bằng một dây dẫn mảnh dài cho đến khi đạt cân bằng tĩnh điện. Điện tích cuối cùng $(q_1, q_2)$ trên hai quả cầu và tỉ số độ lớn cường độ điện trường trên bề mặt $E_1/E_2$ lần lượt là:",
+      "options": [
+        "$q_1 = 8{,}0\\,\\mu\\text{C},\\; q_2 = 8{,}0\\,\\mu\\text{C}$ và $E_1/E_2 = 9$",
+        "$q_1 = 4{,}0\\,\\mu\\text{C},\\; q_2 = 12{,}0\\,\\mu\\text{C}$ và $E_1/E_2 = 3$",
+        "$q_1 = 12{,}0\\,\\mu\\text{C},\\; q_2 = 4{,}0\\,\\mu\\text{C}$ và $E_1/E_2 = 27$",
+        "$q_1 = 4{,}0\\,\\mu\\text{C},\\; q_2 = 12{,}0\\,\\mu\\text{C}$ và $E_1/E_2 = 1/3$",
+        "$q_1 = 1{,}6\\,\\mu\\text{C},\\; q_2 = 14{,}4\\,\\mu\\text{C}$ và $E_1/E_2 = 1$"
+      ],
+      "correctOption": "B",
+      "answer": "$q_1 = 4{,}0\\,\\mu\\text{C},\\; q_2 = 12{,}0\\,\\mu\\text{C}$ và $E_1/E_2 = 3$",
+      "verified": true,
+      "relatedConcepts": [
+        "ch23#equipotential-conductors"
+      ],
+      "steps": [
+        "Khi nối hai quả cầu ở rất xa nhau bằng dây dẫn mảnh, điện tích bảo toàn và điện thế hai quả cầu bằng nhau (bỏ qua điện tích trên dây):",
+        "$$q_1 + q_2 = Q_1 = 16{,}0\\,\\mu\\text{C}, \\qquad V_1 = V_2 \\iff \\frac{k_e q_1}{R_1} = \\frac{k_e q_2}{R_2}$$",
+        "Suy ra $\\dfrac{q_1}{q_2} = \\dfrac{R_1}{R_2} = \\dfrac{4{,}0}{12{,}0} = \\dfrac{1}{3}$.",
+        "Giải hệ: $q_1 = \\dfrac{1}{4}(16{,}0) = 4{,}0\\,\\mu\\text{C}$ và $q_2 = 12{,}0\\,\\mu\\text{C}$.",
+        "Cường độ điện trường sát bề mặt mỗi quả cầu là $E_1 = \\dfrac{k_e q_1}{R_1^2}$ và $E_2 = \\dfrac{k_e q_2}{R_2^2}$. Do đó:",
+        "$$\\frac{E_1}{E_2} = \\frac{q_1}{q_2}\\cdot\\frac{R_2^2}{R_1^2} = \\frac{R_1}{R_2}\\cdot\\frac{R_2^2}{R_1^2} = \\frac{R_2}{R_1} = \\frac{12{,}0}{4{,}0} = 3$$",
+        "Nhận xét: Quả cầu bán kính càng nhỏ thì điện trường sát bề mặt càng mạnh (nguyên lý mũi nhọn/cột thu lôi). Chọn <strong>B</strong>."
+      ]
     }
   ]
 }

@@ -535,6 +535,84 @@
         "Để $\\vec{E}_{12} + \\vec{E}_3 = \\vec{0}$, vectơ $\\vec{E}_3$ phải ngược phương với $\\vec{E}_{12}$, tức là hạt thứ ba bắt buộc phải nằm trên đường trung trực đó (độ lớn và dấu của $q_3$ phụ thuộc vào khoảng cách đặt nó).",
         "Chọn <strong>A</strong>."
       ]
+    },
+    {
+      "id": "mcq-adv-01",
+      "code": "TN-NC 21.1",
+      "type": "mcq",
+      "source": "Trắc nghiệm nâng cao tự soạn (mức ≥ Assignment PH1026)",
+      "difficulty": "nang-cao",
+      "tags": [
+        "dien-truong",
+        "phan-bo-lien-tuc",
+        "nguyen-ly-chong-chat"
+      ],
+      "title": "Điện trường của thanh tích điện đều hữu hạn tại điểm trên đường vuông góc ở đầu mút",
+      "statementVi": "Một thanh mảnh cách điện dài $L$ nằm dọc theo trục $Ox$ từ $x = 0$ đến $x = L$, mang điện tích dương $Q$ phân bố đều (mật độ điện tích dài $\\lambda = Q/L$). Xét điểm $P$ nằm trên trục $Oy$ có tọa độ $(0, L)$. Tỉ số độ lớn hai thành phần $|E_x|/|E_y|$ và độ lớn cường độ điện trường $|\\vec{E}|$ tại $P$ lần lượt là:",
+      "options": [
+        "$\\dfrac{1}{\\sqrt{2}}$ và $\\dfrac{k_e Q}{L^2}$",
+        "$\\sqrt{2} - 1$ và $\\dfrac{k_e Q}{L^2}\\sqrt{2 - \\sqrt{2}}$",
+        "$\\sqrt{2} - 1$ và $\\dfrac{k_e Q}{L^2}\\sqrt{2}$",
+        "$1$ và $\\dfrac{k_e Q}{\\sqrt{2}\\,L^2}$",
+        "$\\sqrt{2} + 1$ và $\\dfrac{k_e Q}{L^2}\\sqrt{2 + \\sqrt{2}}$"
+      ],
+      "correctOption": "B",
+      "answer": "$\\sqrt{2} - 1$ và $\\dfrac{k_e Q}{L^2}\\sqrt{2 - \\sqrt{2}}$",
+      "verified": true,
+      "relatedConcepts": [
+        "ch21#continuous-charge"
+      ],
+      "steps": [
+        "Chọn phần tử vi phân $dq = \\lambda\\,dx$ tại vị trí $(x, 0)$. Vectơ từ $dq$ đến điểm $P(0, a)$ là $\\vec{r} = (-x, a)$ với $r = \\sqrt{x^2 + a^2}$.",
+        "Hai thành phần điện trường vi phân tại $P$:",
+        "$$dE_x = -k_e\\lambda\\,\\frac{x\\,dx}{(x^2 + a^2)^{3/2}}, \\qquad dE_y = k_e\\lambda\\,\\frac{a\\,dx}{(x^2 + a^2)^{3/2}}$$",
+        "Tích phân từ $x = 0$ đến $x = L$:",
+        "$$E_x = -k_e\\lambda\\left[\\frac{-1}{\\sqrt{x^2+a^2}}\\right]_0^L = -k_e\\lambda\\left(\\frac{1}{a} - \\frac{1}{\\sqrt{L^2+a^2}}\\right)$$",
+        "$$E_y = k_e\\lambda a\\left[\\frac{x}{a^2\\sqrt{x^2+a^2}}\\right]_0^L = k_e\\lambda\\,\\frac{L}{a\\sqrt{L^2+a^2}}$$",
+        "Thay $a = L$, $\\lambda = Q/L$ và $\\sqrt{L^2+a^2} = L\\sqrt{2}$:",
+        "$$|E_x| = \\frac{k_e Q}{L^2}\\left(1 - \\frac{1}{\\sqrt{2}}\\right) = \\frac{k_e Q}{L^2}\\,\\frac{\\sqrt{2}-1}{\\sqrt{2}}, \\qquad |E_y| = \\frac{k_e Q}{L^2}\\,\\frac{1}{\\sqrt{2}}$$",
+        "Suy ra tỉ số $\\dfrac{|E_x|}{|E_y|} = \\sqrt{2} - 1 \\approx 0{,}414$.",
+        "Độ lớn cường độ điện trường tổng hợp:",
+        "$$|\\vec{E}| = \\sqrt{E_x^2 + E_y^2} = \\frac{k_e Q}{L^2}\\sqrt{\\frac{(\\sqrt{2}-1)^2 + 1}{2}} = \\frac{k_e Q}{L^2}\\sqrt{\\frac{4 - 2\\sqrt{2}}{2}} = \\frac{k_e Q}{L^2}\\sqrt{2 - \\sqrt{2}}$$",
+        "Chọn <strong>B</strong>."
+      ]
+    },
+    {
+      "id": "mcq-adv-02",
+      "code": "TN-NC 21.2",
+      "type": "mcq",
+      "source": "Trắc nghiệm nâng cao tự soạn (mức ≥ Assignment PH1026)",
+      "difficulty": "nang-cao",
+      "tags": [
+        "dien-truong",
+        "dao-dong-dieu-hoa",
+        "dinh-luat-coulomb"
+      ],
+      "title": "Dao động nhỏ của lưỡng cực điện trong điện trường đều",
+      "statementVi": "Một lưỡng cực điện gồm hai điện tích điểm $+q$ và $-q$ ($q = 4{,}0\\,\\mu\\text{C}$) gắn ở hai đầu một thanh cứng nhẹ cách điện dài $d = 2{,}0\\,\\text{cm}$. Mỗi điện tích gắn kèm một chất điểm khối lượng $m = 5{,}0\\,\\text{g}$. Lưỡng cực có thể quay tự do không ma sát quanh trục đi qua trung điểm thanh trong một điện trường đều $E = 2{,}0 \\times 10^4\\,\\text{N/C}$. Kéo lưỡng cực lệch khỏi vị trí cân bằng bền một góc rất nhỏ rồi thả nhẹ. Tần số góc $\\omega$ và chu kỳ $T$ của dao động nhỏ là:",
+      "options": [
+        "$\\omega = 20{,}0\\,\\text{rad/s}$ và $T \\approx 0{,}314\\,\\text{s}$",
+        "$\\omega \\approx 28{,}3\\,\\text{rad/s}$ và $T \\approx 0{,}222\\,\\text{s}$",
+        "$\\omega \\approx 56{,}6\\,\\text{rad/s}$ và $T \\approx 0{,}111\\,\\text{s}$",
+        "$\\omega = 40{,}0\\,\\text{rad/s}$ và $T \\approx 0{,}157\\,\\text{s}$",
+        "$\\omega = 1600\\,\\text{rad/s}$ và $T \\approx 0{,}0039\\,\\text{s}$"
+      ],
+      "correctOption": "D",
+      "answer": "$\\omega = 40{,}0\\,\\text{rad/s}$ và $T \\approx 0{,}157\\,\\text{s}$",
+      "verified": true,
+      "relatedConcepts": [
+        "ch21#electric-dipole"
+      ],
+      "steps": [
+        "Độ lớn mômen lưỡng cực điện: $p = qd = (4{,}0 \\times 10^{-6})(0{,}020) = 8{,}0 \\times 10^{-8}\\,\\text{C}\\cdot\\text{m}$.",
+        "Mômen quán tính của hệ hai chất điểm đối với trục quay qua trung điểm thanh:",
+        "$$I = 2m\\left(\\frac{d}{2}\\right)^2 = \\frac{1}{2}md^2 = \\frac{1}{2}(5{,}0 \\times 10^{-3})(0{,}020)^2 = 1{,}0 \\times 10^{-6}\\,\\text{kg}\\cdot\\text{m}^2$$",
+        "Khi lệch góc nhỏ $\\theta$, mômen lực hồi phục là $\\tau = -pE\\sin\\theta \\approx -pE\\theta$. Phương trình chuyển động quay:",
+        "$$I\\frac{d^2\\theta}{dt^2} + pE\\,\\theta = 0 \\implies \\omega = \\sqrt{\\frac{pE}{I}}$$",
+        "Thay số: $\\omega = \\sqrt{\\dfrac{(8{,}0 \\times 10^{-8})(2{,}0 \\times 10^4)}{1{,}0 \\times 10^{-6}}} = \\sqrt{1600} = 40{,}0\\,\\text{rad/s}$.",
+        "Chu kỳ dao động nhỏ: $T = \\dfrac{2\\pi}{\\omega} = \\dfrac{2\\pi}{40} = \\dfrac{\\pi}{20} \\approx 0{,}157\\,\\text{s}$.",
+        "Chọn <strong>D</strong>."
+      ]
     }
   ]
 }

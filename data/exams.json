@@ -24,7 +24,9 @@
         "topicId": "rt-01",
         "part": "A"
       },
-      "essayRefs": ["ch22:22.39"]
+      "essayRefs": [
+        "ch22:22.39"
+      ]
     },
     {
       "id": "exam-02",
@@ -50,7 +52,9 @@
         "topicId": "rt-05",
         "part": "B"
       },
-      "essayRefs": ["ch27:27.67"]
+      "essayRefs": [
+        "ch27:27.67"
+      ]
     },
     {
       "id": "exam-03",
@@ -76,7 +80,9 @@
         "topicId": "rt-07",
         "part": "A"
       },
-      "essayRefs": ["ch29:29.55"]
+      "essayRefs": [
+        "ch29:29.55"
+      ]
     },
     {
       "id": "exam-04",
@@ -102,7 +108,65 @@
         "topicId": "rt-08",
         "part": "B"
       },
-      "essayRefs": ["ch19:19.63"]
+      "essayRefs": [
+        "ch19:19.63"
+      ]
+    },
+    {
+      "id": "exam-05",
+      "code": "Đề nâng cao 05",
+      "title": "Đề thi mẫu nâng cao 05 — Điện từ học & Nhiệt học (Độ khó ≥ Assignment)",
+      "subtitle": "Cấu trúc PH1026 nâng cao: 12 câu Trắc nghiệm mức ≥ Assignment + Tự luận Câu 1 (Lý thuyết rt-02 Phần B) & Câu 2 (Bài tập giải Ch.23 CRT).",
+      "durationMin": 90,
+      "mcqRefs": [
+        "ch21:mcq-adv-01",
+        "ch22:mcq-adv-01",
+        "ch23:mcq-adv-01",
+        "ch24:mcq-adv-01",
+        "ch25:mcq-adv-01",
+        "ch27:mcq-adv-01",
+        "ch28:mcq-adv-01",
+        "ch29:mcq-adv-01",
+        "ch30:mcq-adv-01",
+        "ch31-32:mcq-adv-01",
+        "ch18:mcq-adv-01",
+        "ch19:mcq-adv-01"
+      ],
+      "theoryRef": {
+        "topicId": "rt-02",
+        "part": "B"
+      },
+      "essayRefs": [
+        "ch23:23.59"
+      ]
+    },
+    {
+      "id": "exam-06",
+      "code": "Đề nâng cao 06",
+      "title": "Đề thi mẫu nâng cao 06 — Tổng hợp chuyên sâu PH1026",
+      "subtitle": "Cấu trúc PH1026 nâng cao: 12 câu Trắc nghiệm mức ≥ Assignment + Tự luận Câu 1 (Lý thuyết rt-06 Phần B) & Câu 2 (Bài tập giải Ch.20 Chu trình Diesel).",
+      "durationMin": 90,
+      "mcqRefs": [
+        "ch21:mcq-adv-02",
+        "ch22:mcq-adv-02",
+        "ch23:mcq-adv-02",
+        "ch24:mcq-adv-02",
+        "ch25:mcq-adv-02",
+        "ch27:mcq-adv-02",
+        "ch28:mcq-adv-02",
+        "ch29:mcq-adv-02",
+        "ch30:mcq-adv-02",
+        "ch31-32:mcq-adv-02",
+        "ch18:mcq-adv-02",
+        "ch20:mcq-adv-02"
+      ],
+      "theoryRef": {
+        "topicId": "rt-06",
+        "part": "B"
+      },
+      "essayRefs": [
+        "ch20:20.63"
+      ]
     }
   ]
 }

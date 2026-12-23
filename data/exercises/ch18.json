@@ -215,6 +215,69 @@
         "<strong>Biến đổi đại số:</strong> Thay $p_{\\text{hơi}} = p_{\\text{bh}}(16{,}0^\\circ\\text{C})$ vào định nghĩa độ ẩm tương đối: $\\text{RH} = \\frac{p_{\\text{bh}}(16{,}0^\\circ\\text{C})}{p_{\\text{bh}}(30{,}0^\\circ\\text{C})} \\times 100\\%$.",
         "<strong>Thay số có đơn vị & đối chiếu đáp án:</strong> $\\text{RH} = \\frac{1{,}81 \\times 10^3\\,\\text{Pa}}{4{,}25 \\times 10^3\\,\\text{Pa}} \\times 100\\% = 0{,}4259 \\times 100\\% \\approx 42{,}6\\%$."
       ]
+    },
+    {
+      "id": "mcq-adv-01",
+      "code": "TN-NC 18.1",
+      "type": "mcq",
+      "source": "Trắc nghiệm nâng cao tự soạn (mức ≥ Assignment PH1026)",
+      "difficulty": "nang-cao",
+      "tags": [
+        "thuyet-dong-hoc",
+        "khi-ly-tuong"
+      ],
+      "title": "Phân bố tốc độ Maxwell của khí N₂: tỉ số v_rms/v_mp và điều kiện tăng gấp đôi v_rms",
+      "statementVi": "Khí nitơ ($\\text{N}_2$, $M = 28{,}0\\,\\text{g/mol}$) ở nhiệt độ $T = 300\\,\\text{K}$. Cho $R = 8{,}314\\,\\text{J/(mol}\\cdot\\text{K)}$. Giá trị tốc độ căn quân phương $v_{\\text{rms}}$ ở $300\\,\\text{K}$, tỉ số $v_{\\text{rms}}/v_{\\text{mp}}$ và nhiệt độ $T'$ cần thiết để tăng gấp đôi $v_{\\text{rms}}$ lần lượt là:",
+      "options": [
+        "$517\\,\\text{m/s};\\; 1{,}225;\\; 600\\,\\text{K}$",
+        "$517\\,\\text{m/s};\\; 1{,}225;\\; 1200\\,\\text{K}$",
+        "$422\\,\\text{m/s};\\; 1{,}225;\\; 1200\\,\\text{K}$",
+        "$517\\,\\text{m/s};\\; 1{,}128;\\; 1200\\,\\text{K}$",
+        "$517\\,\\text{m/s};\\; 1{,}414;\\; 600\\,\\text{K}$"
+      ],
+      "correctOption": "B",
+      "answer": "$517\\,\\text{m/s};\\; 1{,}225;\\; 1200\\,\\text{K}$",
+      "verified": true,
+      "relatedConcepts": [
+        "ch18#maxwell-distribution"
+      ],
+      "steps": [
+        "Tốc độ căn quân phương: $v_{\\text{rms}} = \\sqrt{\\frac{3RT}{M}} = \\sqrt{\\frac{3(8{,}314)(300)}{0{,}0280}} \\approx 517\\,\\text{m/s}$.",
+        "Tốc độ có xác suất cực đại: $v_{\\text{mp}} = \\sqrt{\\frac{2RT}{M}}$, suy ra tỉ số $\\frac{v_{\\text{rms}}}{v_{\\text{mp}}} = \\sqrt{\\frac{3}{2}} \\approx 1{,}225$.",
+        "Vì $v_{\\text{rms}} \\propto \\sqrt{T}$, để $v_{\\text{rms}}$ tăng gấp $2$ lần thì nhiệt độ tuyệt đối phải tăng gấp $4$ lần: $T' = 4T = 1200\\,\\text{K}$. Chọn <strong>B</strong>."
+      ]
+    },
+    {
+      "id": "mcq-adv-02",
+      "code": "TN-NC 18.2",
+      "type": "mcq",
+      "source": "Trắc nghiệm nâng cao tự soạn (mức ≥ Assignment PH1026)",
+      "difficulty": "nang-cao",
+      "tags": [
+        "thuyet-dong-hoc",
+        "khi-ly-tuong"
+      ],
+      "title": "Quãng đường tự do trung bình của phân tử O₂ và sự phụ thuộc vào áp suất",
+      "statementVi": "Xem phân tử oxy ($\\text{O}_2$) là các quả cầu cứng có đường kính hiệu dụng $d = 3{,}60 \\times 10^{-10}\\,\\text{m}$ ở áp suất $P = 1{,}01 \\times 10^5\\,\\text{Pa}$ và nhiệt độ $T = 300\\,\\text{K}$ ($k_B = 1{,}38 \\times 10^{-23}\\,\\text{J/K}$). Quãng đường tự do trung bình $\\lambda$ của phân tử $\\text{O}_2$ ở trạng thái này và khi tăng gấp đôi áp suất ở nhiệt độ không đổi lần lượt là:",
+      "options": [
+        "$71{,}2\\,\\text{nm}$ và $142\\,\\text{nm}$",
+        "$71{,}2\\,\\text{nm}$ và $35{,}6\\,\\text{nm}$",
+        "$101\\,\\text{nm}$ và $50{,}3\\,\\text{nm}$",
+        "$35{,}6\\,\\text{nm}$ và $17{,}8\\,\\text{nm}$",
+        "$71{,}2\\,\\text{nm}$ và $71{,}2\\,\\text{nm}$"
+      ],
+      "correctOption": "B",
+      "answer": "$71{,}2\\,\\text{nm}$ và $35{,}6\\,\\text{nm}$",
+      "verified": true,
+      "relatedConcepts": [
+        "ch18#mean-free-path"
+      ],
+      "steps": [
+        "Từ phương trình khí lý tưởng $P = nk_B T$, mật độ phân tử là $n = \\frac{P}{k_B T}$.",
+        "Quãng đường tự do trung bình: $\\lambda = \\frac{1}{\\sqrt{2}\\pi d^2 n} = \\frac{k_B T}{\\sqrt{2}\\pi d^2 P}$.",
+        "Thay số: $\\lambda = \\frac{(1{,}38 \\times 10^{-23})(300)}{\\sqrt{2}\\pi (3{,}60 \\times 10^{-10})^2 (1{,}01 \\times 10^5)} \\approx 7{,}12 \\times 10^{-8}\\,\\text{m} = 71{,}2\\,\\text{nm}$.",
+        "Ở $T$ không đổi, $\\lambda \\propto 1/P$. Khi áp suất tăng gấp đôi thì $\\lambda' = \\lambda/2 = 35{,}6\\,\\text{nm}$. Chọn <strong>B</strong>."
+      ]
     }
   ]
 }
