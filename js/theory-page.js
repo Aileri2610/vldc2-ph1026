@@ -46,14 +46,70 @@
     } catch (_) {}
   }
 
-  function formatRichText(text) {
-    if (!text) return '';
-    let html = escapeHtml(text);
-    // Bold **...** and italic *...* and inline code `...`
+  function formatInline(raw) {
+    let html = escapeHtml(raw);
     html = html.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
     html = html.replace(/(^|[\s(])\*([^*\n]+)\*(?=[\s).,;:]|$)/g, '$1<em>$2</em>');
     html = html.replace(/`([^`]+)`/g, '<code>$1</code>');
-    // Convert paragraphs and line breaks
+    return html;
+  }
+
+  function boldLeadIn(lineHtml) {
+    // Bold lead-in label before first ':' if not already wrapped in <strong>
+    if (lineHtml.includes('<strong>')) return lineHtml;
+    const colonIdx = lineHtml.indexOf(':');
+    if (colonIdx > 0 && colonIdx <= 85) {
+      const prefix = lineHtml.slice(0, colonIdx + 1);
+      // Avoid breaking inside LaTeX ($...$)
+      if ((prefix.match(/\$/g) || []).length % 2 === 0) {
+        return `<strong class="theory-lead">${prefix}</strong>${lineHtml.slice(colonIdx + 1)}`;
+      }
+    }
+    return lineHtml;
+  }
+
+  function parseBullets(text) {
+    if (!text) return null;
+    const lines = String(text)
+      .split('\n')
+      .map((l) => l.trimEnd())
+      .filter((l) => l.trim().length > 0);
+    if (!lines.length || !lines.some((l) => /^-\s+/.test(l.trim()))) return null;
+
+    const items = [];
+    lines.forEach((line) => {
+      const trimmed = line.trim();
+      if (/^-\s+/.test(trimmed)) {
+        items.push({ main: trimmed.replace(/^-\s+/, ''), subs: [] });
+      } else if (/^\+\s+/.test(trimmed) && items.length) {
+        items[items.length - 1].subs.push(trimmed.replace(/^\+\s+/, ''));
+      } else if (items.length) {
+        items[items.length - 1].main += ' ' + trimmed;
+      } else {
+        items.push({ main: trimmed, subs: [] });
+      }
+    });
+    return items;
+  }
+
+  function renderBulletItemHtml(item) {
+    const mainHtml = boldLeadIn(formatInline(item.main));
+    const subHtml =
+      item.subs && item.subs.length
+        ? `<ul class="theory-sub-list">${item.subs.map((s) => `<li>${formatInline(s)}</li>`).join('')}</ul>`
+        : '';
+    return `${mainHtml}${subHtml}`;
+  }
+
+  function formatRichText(text) {
+    if (!text) return '';
+    const bullets = parseBullets(text);
+    if (bullets) {
+      return `<ul class="theory-bullet-list">${bullets
+        .map((item) => `<li>${renderBulletItemHtml(item)}</li>`)
+        .join('')}</ul>`;
+    }
+    const html = formatInline(text);
     const blocks = html.split(/\n{2,}/);
     return blocks
       .map((blk) => `<p>${blk.replace(/\n/g, '<br>')}</p>`)
@@ -89,6 +145,30 @@
   }
 
   function renderBilingualBlock(enText, viText, roleClass) {
+    if (roleClass === 'is-answer') {
+      const enBullets = parseBullets(enText);
+      const viBullets = parseBullets(viText);
+      if (enBullets && viBullets && enBullets.length === viBullets.length) {
+        const rowsHtml = enBullets
+          .map(
+            (enItem, idx) => `
+              <div class="theory-bilingual-row">
+                <div class="theory-lang theory-lang-en">
+                  ${idx === 0 ? '<span class="theory-lang-tag">EN</span>' : ''}
+                  <div class="theory-lang-body"><div class="theory-point">${renderBulletItemHtml(enItem)}</div></div>
+                </div>
+                <div class="theory-lang theory-lang-vi">
+                  ${idx === 0 ? '<span class="theory-lang-tag">VI</span>' : ''}
+                  <div class="theory-lang-body"><div class="theory-point">${renderBulletItemHtml(viBullets[idx])}</div></div>
+                </div>
+              </div>
+            `
+          )
+          .join('');
+        return `<div class="theory-bilingual-rows is-answer">${rowsHtml}</div>`;
+      }
+    }
+
     return `
       <div class="theory-bilingual ${roleClass || ''}">
         <div class="theory-lang theory-lang-en">
@@ -136,7 +216,7 @@
           <div class="theory-tips">
             <div class="theory-tips-title">Mẹo ghi nhớ nhanh</div>
             <ul>
-              ${topic.memorizeTips.map((tip) => `<li>${escapeHtml(tip)}</li>`).join('')}
+              ${topic.memorizeTips.map((tip) => `<li>${boldLeadIn(formatInline(tip))}</li>`).join('')}
             </ul>
           </div>
         `

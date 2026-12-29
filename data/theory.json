@@ -30,9 +30,9 @@
                                                                 ]
                                             },
                               "memorizeTips":  [
-                                                   "Nhớ 4 ý vàng của cân bằng tĩnh điện: E_in = 0, q dư ở mặt ngoài, E sát mặt vuông góc với mặt (E = σ/ε₀), toàn vật đẳng thế.",
-                                                   "Chứng minh Gauss: vẽ hộp trụ pillbox, flux qua đáy trong = 0, mặt bên = 0, đáy ngoài = EA = σA/ε₀.",
-                                                   "Lồng Faraday: tách biệt rõ trường tĩnh (phân bố lại điện tích làm E_hốc = 0) và sóng EM tần số cao (phản xạ + dòng xoáy + skin depth δ)."
+                                                   "Bộ 4 tính chất vật dẫn cân bằng tĩnh điện: $\\vec{E}_{\\text{trong}} = \\vec{0}$; điện tích dư nằm hoàn toàn trên bề mặt ngoài; $\\vec{E}$ vuông góc bề mặt; ngay sát mặt ngoài $E = \\sigma/\\varepsilon_0$.",
+                                                   "Chứng minh $E = \\sigma/\\varepsilon_0$: dùng mặt Gauss hình trụ nhỏ (pillbox) xuyên qua bề mặt — chỉ đáy ngoài có thông lượng $\\Phi_E = EA = \\sigma A/\\varepsilon_0$.",
+                                                   "Lồng Faraday: điện tích cảm ứng trên vỏ tạo trường phụ triệt tiêu trường ngoài trong khoang rỗng (ứng dụng phòng MRI, vỏ máy bay chống sét)."
                                                ]
                           },
                           {
@@ -64,9 +64,9 @@
                                                                 ]
                                             },
                               "memorizeTips":  [
-                                                   "Dấu trừ trong W = -ΔU = -q₀ΔV và E = -∇V: điện trường luôn chỉ theo chiều điện thế GIẢM nhanh nhất.",
-                                                   "ECG/EEG đo ĐA (điện áp sinh học thụ động); cảm ứng điện dung phát tín hiệu và đo ΔC.",
-                                                   "High-κ (HfO₂): giữ C/A lớn nhưng cho phép d dày hơn → giảm E, giảm xuyên hầm (leakage), chống đánh thủng."
+                                                   "Dấu trừ trong $W_{a\\to b} = -\\Delta U = -q_0\\Delta V$ và $\\vec{E} = -\\nabla V$: vectơ $\\vec{E}$ luôn chỉ theo chiều điện thế $V$ giảm nhanh nhất.",
+                                                   "Vật dẫn là khối đẳng thế: vì $\\vec{E} = \\vec{0}$ bên trong và $E_{\\parallel} = 0$ trên mặt nên $V_b - V_a = -\\int_a^b \\vec{E}\\cdot d\\vec{l} = 0$.",
+                                                   "Phân biệt ứng dụng: ECG/EEG đo trực tiếp hiệu điện thế sinh học trên da; màn hình cảm ứng điện dung phát hiện biến thiên điện dung cục bộ; MOSFET/Flash cần điện môi high-$\\kappa$ để chống đánh thủng và dòng rò xuyên hầm khi lớp oxit mỏng cỡ nanomet."
                                                ]
                           },
                           {
@@ -98,9 +98,9 @@
                                                                 ]
                                             },
                               "memorizeTips":  [
-                                                   "3 bước biến đổi: U = ½CV² → thay C = ε₀A/d và V = Ed → chia thể tích Ad ra u = ½ε₀E².",
-                                                   "Siêu tụ: THẮNG ở công suất (sạc/xả nhanh), tuổi thọ chu kỳ; THUA pin ở mật độ năng lượng.",
-                                                   "DRAM: 1 tụ = 1 bit (đầy điện = 1, cạn = 0), cần refresh vì dòng rò."
+                                                   "Suy ra mật độ năng lượng: từ $U = \\frac{1}{2}CV^2$, thay $C = \\varepsilon_0 A/d$ và $V = Ed$, chia cho thể tích $Ad$ $\\Rightarrow$ $u = \\frac{1}{2}\\varepsilon_0 E^2$ (không phụ thuộc hình học $A, d$).",
+                                                   "Siêu tụ điện vs Pin sạc: siêu tụ tích trữ tĩnh điện (lớp kép) nên sạc/xả cực nhanh, mật độ công suất lớn, tuổi thọ cao nhưng mật độ năng lượng thấp hơn pin hóa học.",
+                                                   "Ô nhớ DRAM: 1 tụ điện + 1 transistor (nạp đầy = bit `1`, phóng cạn = bit `0`), cần làm tươi định kỳ do dòng rò."
                                                ]
                           },
                           {
@@ -131,9 +131,9 @@
                                                                 ]
                                             },
                               "memorizeTips":  [
-                                                   "Lực từ F_B = qv×B luôn vuông góc với v → không sinh công, không đổi tốc độ, chỉ bẻ cong quỹ đạo.",
-                                                   "Người chuyển động cùng điện tích thấy v\u0027 = 0 → F_B\u0027 = 0 nhưng hạt vẫn tăng tốc → phải có điện trường E\u0027.",
-                                                   "Quang phổ khối: |q|vB = mv²/R ⇒ R = mv/(|q|B). Ion nặng hơn → R lớn hơn → tách đồng vị."
+                                                   "Lực Lorentz $\\vec{F} = q(\\vec{E} + \\vec{v}\\times\\vec{B})$: lực điện $q\\vec{E}$ sinh công làm đổi tốc độ; lực từ $q(\\vec{v}\\times\\vec{B}) \\perp \\vec{v}$ nên không sinh công, chỉ bẻ cong quỹ đạo.",
+                                                   "Quỹ đạo tròn khi $\\vec{v} \\perp \\vec{B}$: $|q|vB = \\frac{mv^2}{R} \\Rightarrow R = \\frac{mv}{|q|B}$ — đồng vị nặng hơn có bán kính cong lớn hơn.",
+                                                   "Tính tương đối của $\\vec{E}$ và $\\vec{B}$: người đứng yên thấy lực từ, người chuyển động cùng hạt thấy lực điện — cùng một trường điện từ nhìn từ hai hệ quy chiếu."
                                                ]
                           },
                           {
@@ -164,9 +164,9 @@
                                                                 ]
                                             },
                               "memorizeTips":  [
-                                                   "So sánh E tĩnh vs E cảm ứng: 5 cặp từ khóa — Nguồn gốc, Đường sức (hở/kín), Lưu số (0 / -dΦ/dt), Bảo toàn (có/không), Thế vô hướng (có/không).",
-                                                   "Lực hãm Foucault tỉ lệ B²v (vì ε ~ vB, I ~ ε/R, F ~ IB).",
-                                                   "Foucault → nhiệt Joule (mất mát); Tái sinh (EV) → nạp lại pin."
+                                                   "So sánh trường tĩnh vs trường cảm ứng: trường tĩnh do điện tích đứng yên, đường sức hở, $\\oint \\vec{E}\\cdot d\\vec{l} = 0$ (bảo toàn); trường cảm ứng do $d\\Phi_B/dt$, đường sức kín, $\\oint \\vec{E}\\cdot d\\vec{l} = -d\\Phi_B/dt \\neq 0$ (không bảo toàn, không có thế vô hướng $V$).",
+                                                   "Phanh dòng xoáy Foucault: Faraday tạo dòng xoáy $\\rightarrow$ Lenz tạo lực hãm không tiếp xúc, không mòn má phanh; toàn bộ động năng biến thành nhiệt Joule.",
+                                                   "So với phanh tái sinh xe điện: phanh tái sinh biến động năng thành điện năng nạp ngược vào pin/siêu tụ để tăng tầm hoạt động."
                                                ]
                           },
                           {
@@ -198,9 +198,9 @@
                                                                 ]
                                             },
                               "memorizeTips":  [
-                                                   "Cặp tương đương: L↔m, R↔b, 1/C↔k, q↔x, i↔v.",
-                                                   "Q cao = R nhỏ = lọc sắc nét + giữ năng lượng lâu, nhưng băng thông hẹp \u0026 đáp ứng chậm.",
-                                                   "Lượng tử siêu dẫn → Q siêu cao; 5G/6G băng rộng → Q vừa/thấp."
+                                                   "Bảng tương tự Cơ–Điện: $q \\leftrightarrow x$, $i \\leftrightarrow v$, $L \\leftrightarrow m$ (năng lượng từ), $1/C \\leftrightarrow k$ (năng lượng điện), $R \\leftrightarrow b$ (tiêu tán nhiệt Joule $i^2R$).",
+                                                   "Hệ số phẩm chất $Q = \\frac{\\omega_0 L}{R} = \\frac{1}{R}\\sqrt{\\frac{L}{C}}$: tỉ lệ nghịch với độ rộng băng thông $\\Delta\\omega$; $Q$ càng cao thì chọn lọc tần số càng sắc nét nhưng đáp ứng quá độ càng chậm.",
+                                                   "Đánh đổi thiết kế: máy tính lượng tử siêu dẫn cần $Q$ cực cao (giữ thời gian kết hợp lâu); viễn thông băng rộng 5G/6G cần $Q$ vừa phải (truyền dữ liệu nhanh)."
                                                ]
                           },
                           {
@@ -232,9 +232,9 @@
                                                                 ]
                                             },
                               "memorizeTips":  [
-                                                   "Thứ tự tốc độ: v_mp (√2) \u003c v_avg (√8/π) \u003c v_rms (√3) ≈ 1.414 \u003c 1.596 \u003c 1.732 √(kT/m).",
-                                                   "Thoát khí Φ = ¼ n v_avg ∝ P / √(MT): nhẹ hơn (M nhỏ) thoát nhanh hơn (Heli dùng dò rò rỉ).",
-                                                   "Cẩn thận câu bẫy: giữ P cố định mà tăng T thì Φ giảm (~1/√T); giữ n cố định mà tăng T thì Φ tăng (~√T)."
+                                                   "Thứ tự 3 tốc độ đặc trưng: $v_{\\text{mp}} \\lt \\bar{v} \\lt v_{\\text{rms}}$ ứng với $\\sqrt{2} \\lt \\sqrt{8/\\pi} \\lt \\sqrt{3}$ ($\\approx 1{,}414 \\lt 1{,}596 \\lt 1{,}732\\sqrt{kT/m}$).",
+                                                   "Thoát khí (effusion): thông lượng tỉ lệ với mật độ số và tốc độ trung bình ($\\Phi = \\frac{1}{4}n\\bar{v} \\propto P/\\sqrt{MT}$) — phân tử nhẹ hơn ($M$ nhỏ) thoát nhanh hơn (ứng dụng khí Heli dò rò và tách đồng vị).",
+                                                   "Cẩn thận câu bẫy: giữ áp suất $P$ cố định mà tăng $T$ thì $\\Phi$ giảm ($\\propto 1/\\sqrt{T}$); giữ mật độ $n$ cố định mà tăng $T$ thì $\\Phi$ tăng ($\\propto \\sqrt{T}$)."
                                                ]
                           },
                           {
@@ -266,9 +266,9 @@
                                                                 ]
                                             },
                               "memorizeTips":  [
-                                                   "Quy ước dấu: ΔU = Q - W (Q \u003e 0 nhận nhiệt, W \u003e 0 sinh công).",
-                                                   "Trên giản đồ PV, đường đoạn nhiệt DỐC HƠN đẳng nhiệt đúng γ lần (γ = C_P/C_V \u003e 1).",
-                                                   "Nén → thích tản nhiệt (intercooling) cho đỡ tốn công; Giãn nở sinh công → thích đoạn nhiệt cho đỡ mất công."
+                                                   "Định luật I $\\Delta U = Q - W$: đẳng nhiệt ($\\Delta U = 0$) lấy toàn bộ nhiệt $Q$ để sinh công $W = nRT\\ln(V_f/V_i)$; đoạn nhiệt ($Q = 0$) lấy từ nội năng ($\\Delta U = -W \\lt 0$) nên nhiệt độ $T$ giảm.",
+                                                   "Độ dốc trên giản đồ $PV$: đường đoạn nhiệt ($P \\propto V^{-\\gamma}$) luôn dốc hơn đường đẳng nhiệt ($P \\propto V^{-1}$) vì $\\gamma = C_P/C_V \u003e 1$.",
+                                                   "Đánh đổi kỹ thuật: động cơ nhiệt tránh mất nhiệt ở kỳ giãn nở để giữ áp suất sinh công; máy nén nhiều cấp chủ động làm mát giữa các cấp (intercooling) để giảm công nén và hạ nhiệt độ đầu ra."
                                                ]
                           }
                       ],
