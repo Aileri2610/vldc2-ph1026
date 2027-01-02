@@ -523,6 +523,83 @@
         "Tần số góc dao động tắt dần: $\\omega' = \\sqrt{\\omega_0^2 - \\beta^2} = \\sqrt{1000^2 - 600^2} = 800\\,\\text{rad/s}$.",
         "Điều kiện tắt dần tới hạn $\\beta = \\omega_0$ cho $R_c = 2\\sqrt{\\frac{L}{C}} = 2\\sqrt{\\frac{0{,}0500}{20{,}0 \\times 10^{-6}}} = 100\\,\\Omega$. Chọn <strong>B</strong>."
       ]
+    },
+    {
+      "id": "mcq-std-01",
+      "code": "TN-C 30.1",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "co-ban",
+      "tags": [
+        "mach-lc"
+      ],
+      "title": "Tần số dao động tự do của mạch LC lý tưởng",
+      "statementVi": "Một mạch dao động $LC$ lý tưởng có độ tự cảm $L = 4{,}0\\text{ mH}$ và điện dung $C = 2{,}5\\text{ nF}$. Tần số dao động tự do của mạch là:",
+      "options": [
+        "$50{,}4\\text{ kHz}$",
+        "$15{,}9\\text{ kHz}$",
+        "$316\\text{ kHz}$",
+        "$159\\text{ kHz}$"
+      ],
+      "correctOption": "A",
+      "answer": "$50{,}4\\text{ kHz}$",
+      "verified": true,
+      "steps": [
+        "Tần số dao động tự do của mạch $LC$: $f = \\dfrac{1}{2\\pi\\sqrt{LC}}$.",
+        "Thay số: $LC = (4{,}0 \\times 10^{-3})(2{,}5 \\times 10^{-9}) = 10^{-11}\\text{ s}^2 \\Rightarrow \\sqrt{LC} = \\sqrt{10} \\times 10^{-6}\\text{ s}$.",
+        "Suy ra: $f = \\dfrac{1}{2\\pi\\sqrt{10} \\times 10^{-6}} \\approx 50{,}33\\text{ kHz} \\approx 50{,}4\\text{ kHz}$. Chọn <strong>A</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-02",
+      "code": "TN-C 30.2",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "trung-binh",
+      "tags": [
+        "mach-lc",
+        "nang-luong-tu-truong"
+      ],
+      "title": "Thời gian ngắn nhất để năng lượng điện bằng năng lượng từ",
+      "statementVi": "Một mạch $LC$ lý tưởng có $L = 2{,}0\\text{ mH}$, $C = 8{,}0\\text{ nF}$. Tại thời điểm $t = 0$, điện tích trên tụ điện đạt cực đại. Thời gian ngắn nhất kể từ $t = 0$ để năng lượng điện trường bằng năng lượng từ trường là:",
+      "options": [
+        "$3{,}14\\ \\mu\\text{s}$",
+        "$6{,}28\\ \\mu\\text{s}$",
+        "$12{,}56\\ \\mu\\text{s}$",
+        "$25{,}12\\ \\mu\\text{s}$"
+      ],
+      "correctOption": "A",
+      "answer": "$3{,}14\\ \\mu\\text{s}$",
+      "verified": true,
+      "steps": [
+        "Chu kì dao động riêng: $T = 2\\pi\\sqrt{LC} = 2\\pi\\sqrt{(2{,}0\\times 10^{-3})(8{,}0\\times 10^{-9})} = 2\\pi \\times 4 \\times 10^{-6} \\approx 25{,}13\\ \\mu\\text{s}$.",
+        "Khi năng lượng điện trường bằng năng lượng từ trường: $W_C = \\dfrac{W}{2} \\Rightarrow q = \\pm \\dfrac{Q_0}{\\sqrt{2}}$, ứng với góc pha $\\dfrac{\\pi}{4}$ kể từ vị trí biên $q = Q_0$.",
+        "Thời gian ngắn nhất tương ứng là: $t = \\dfrac{T}{8} = \\dfrac{25{,}13}{8} \\approx 3{,}14\\ \\mu\\text{s}$. Chọn <strong>A</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-03",
+      "code": "TN-C 30.3",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "co-ban",
+      "tags": [
+        "do-tu-cam"
+      ],
+      "title": "Độ tự cảm của ống dây solenoid lõi không khí",
+      "statementVi": "Một ống dây solenoid dài $\\ell = 50\\text{ cm}$, gồm $N = 1\\,000$ vòng dây, tiết diện $S = 20\\text{ cm}^2$, lõi không khí. Độ tự cảm $L$ của ống dây xấp xỉ:",
+      "options": [
+        "$5{,}0\\text{ mH}$",
+        "$2{,}5\\text{ mH}$",
+        "$10\\text{ mH}$",
+        "$0{,}5\\text{ mH}$"
+      ],
+      "correctOption": "A",
+      "answer": "$5{,}0\\text{ mH}$",
+      "verified": true,
+      "steps": [
+        "Độ tự cảm của ống dây solenoid lõi không khí: $L = \\mu_0 \\dfrac{N^2 S}{\\ell} = (4\\pi \\times 10^{-7}) \\dfrac{1\\,000^2 \\times 20 \\times 10^{-4}}{0{,}50} \\approx 5{,}03 \\times 10^{-3}\\text{ H} \\approx 5{,}0\\text{ mH}$. Chọn <strong>A</strong>."
+      ]
     }
   ]
 }

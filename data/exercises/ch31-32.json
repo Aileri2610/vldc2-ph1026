@@ -409,6 +409,85 @@
         "Liên hệ giữa cường độ và biên độ điện trường: $I = \\frac{1}{2}\\varepsilon_0 c E_0^2 \\Rightarrow E_0 = \\sqrt{\\frac{2I}{\\varepsilon_0 c}} = \\sqrt{\\frac{2(6{,}366 \\times 10^6)}{(8{,}85 \\times 10^{-12})(3{,}00 \\times 10^8)}} \\approx 6{,}93 \\times 10^4\\,\\text{V/m}$.",
         "Do gương phản xạ hoàn toàn, áp suất bức xạ gấp đôi trường hợp hấp thụ hoàn toàn: $p_r = \\frac{2I}{c} = \\frac{2(6{,}366 \\times 10^6)}{3{,}00 \\times 10^8} \\approx 4{,}24 \\times 10^{-2}\\,\\text{Pa} = 42{,}4\\,\\text{mPa}$. Chọn <strong>B</strong>."
       ]
+    },
+    {
+      "id": "mcq-std-01",
+      "code": "TN-C 31.1",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "co-ban",
+      "tags": [
+        "song-dien-tu",
+        "poynting",
+        "ly-thuyet-co-ban"
+      ],
+      "title": "Xác định chiều vectơ điện trường trong sóng điện từ phẳng",
+      "statementVi": "Một sóng điện từ phẳng truyền theo chiều $+Ox$ trong chân không. Tại một điểm và một thời điểm nào đó, vectơ cảm ứng từ $\\vec{B}$ hướng theo $+Oz$. Khi đó vectơ cường độ điện trường $\\vec{E}$ hướng theo:",
+      "options": [
+        "$-Oy$",
+        "$+Oy$",
+        "$+Oz$",
+        "$-Ox$"
+      ],
+      "correctOption": "B",
+      "answer": "$+Oy$",
+      "verified": true,
+      "steps": [
+        "Trong sóng điện từ phẳng, bộ ba $(\\vec{E},\\,\\vec{B},\\,\\vec{k})$ tạo thành một tam diện thuận: chiều truyền sóng cùng chiều với vectơ Poynting $\\vec{S} \\propto \\vec{E} \\times \\vec{B}$.",
+        "Với $\\vec{B}$ hướng theo $+Oz$ ($+\\hat{k}$) và hướng truyền sóng là $+Ox$ ($+\\hat{i}$), ta cần $\\vec{E} \\times (+\\hat{k}) = +\\hat{i}$.",
+        "Vì $(+\\hat{j}) \\times (+\\hat{k}) = +\\hat{i}$ nên $\\vec{E}$ hướng theo $+Oy$. Chọn <strong>B</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-02",
+      "code": "TN-C 31.2",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "co-ban",
+      "tags": [
+        "song-dien-tu"
+      ],
+      "title": "Tần số và biên độ điện trường của sóng điện từ trong chân không",
+      "statementVi": "Một sóng điện từ phẳng truyền trong chân không có bước sóng $\\lambda = 2{,}00\\text{ m}$ và biên độ cảm ứng từ $B_0 = 0{,}40\\ \\mu\\text{T}$. Tần số $f$ và biên độ cường độ điện trường $E_0$ của sóng là:",
+      "options": [
+        "$150\\text{ MHz}$ và $60\\text{ V/m}$",
+        "$150\\text{ MHz}$ và $120\\text{ V/m}$",
+        "$600\\text{ MHz}$ và $120\\text{ V/m}$",
+        "$75\\text{ MHz}$ và $240\\text{ V/m}$"
+      ],
+      "correctOption": "B",
+      "answer": "$150\\text{ MHz}$ và $120\\text{ V/m}$",
+      "verified": true,
+      "steps": [
+        "Tần số sóng điện từ trong chân không: $f = \\dfrac{c}{\\lambda} = \\dfrac{3{,}00 \\times 10^8}{2{,}00} = 1{,}50 \\times 10^8\\text{ Hz} = 150\\text{ MHz}$.",
+        "Biên độ cường độ điện trường: $E_0 = c B_0 = (3{,}00 \\times 10^8)(0{,}40 \\times 10^{-6}) = 120\\text{ V/m}$. Chọn <strong>B</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-03",
+      "code": "TN-C 31.3",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "co-ban",
+      "tags": [
+        "cam-ung-dien-tu",
+        "song-dien-tu",
+        "ly-thuyet-co-ban"
+      ],
+      "title": "Phương trình Maxwell diễn tả từ trường biến thiên sinh điện trường xoáy",
+      "statementVi": "Phương trình Maxwell diễn tả khẳng định \"từ trường biến thiên theo thời gian sinh ra điện trường xoáy\" là:",
+      "options": [
+        "$\\operatorname{div}\\vec{D} = \\rho$",
+        "$\\operatorname{rot}\\vec{E} = -\\dfrac{\\partial\\vec{B}}{\\partial t}$",
+        "$\\operatorname{div}\\vec{B} = 0$",
+        "$\\operatorname{rot}\\vec{H} = \\vec{j} + \\dfrac{\\partial\\vec{D}}{\\partial t}$"
+      ],
+      "correctOption": "B",
+      "answer": "$\\operatorname{rot}\\vec{E} = -\\dfrac{\\partial\\vec{B}}{\\partial t}$",
+      "verified": true,
+      "steps": [
+        "Phương trình Maxwell–Faraday $\\operatorname{rot}\\vec{E} = -\\dfrac{\\partial\\vec{B}}{\\partial t}$ liên hệ trực tiếp sự biến thiên theo thời gian của từ trường với tính xoáy ($\\operatorname{rot}\\vec{E} \\neq 0$) của điện trường. Chọn <strong>B</strong>."
+      ]
     }
   ]
 }

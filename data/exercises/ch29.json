@@ -558,6 +558,160 @@
         "Bên ngoài ống dây ($r_2 = 10{,}0\\,\\text{cm} > R$): từ thông chỉ tồn tại trong vùng $r \\le R$, nên $E_2 \\cdot 2\\pi r_2 = \\pi R^2 \\frac{dB}{dt} \\Rightarrow E_2 = \\frac{R^2}{2r_2}\\frac{dB}{dt}$.",
         "Thay số: $E_2 = \\frac{(0{,}0400)^2}{2(0{,}100)}(0{,}500) = 4{,}00 \\times 10^{-3}\\,\\text{V/m} = 4{,}00\\,\\text{mV/m}$. Chọn <strong>B</strong>."
       ]
+    },
+    {
+      "id": "mcq-std-01",
+      "code": "TN-C 29.1",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "co-ban",
+      "tags": [
+        "cam-ung-dien-tu",
+        "tu-truong"
+      ],
+      "title": "Suất điện động cảm ứng trong cuộn dây khi từ thông biến thiên",
+      "statementVi": "Một cuộn dây gồm $N = 200$ vòng, từ thông qua mỗi vòng biến thiên theo thời gian theo quy luật $\\Phi = (5 - 3t) \\cdot 10^{-4}\\text{ Wb}$ ($t$ tính bằng giây). Độ lớn suất điện động cảm ứng xuất hiện trong cuộn dây là:",
+      "options": [
+        "$60\\text{ mV}$",
+        "$0{,}30\\text{ mV}$",
+        "$100\\text{ mV}$",
+        "$6{,}0\\text{ mV}$"
+      ],
+      "correctOption": "A",
+      "answer": "$60\\text{ mV}$",
+      "verified": true,
+      "steps": [
+        "Theo định luật Faraday: $|\\mathcal{E}_c| = N\\left|\\dfrac{d\\Phi}{dt}\\right|$.",
+        "Ta có $\\dfrac{d\\Phi}{dt} = -3 \\times 10^{-4}\\text{ Wb/s}$, suy ra $|\\mathcal{E}_c| = 200 \\times 3 \\times 10^{-4} = 0{,}060\\text{ V} = 60\\text{ mV}$. Chọn <strong>A</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-02",
+      "code": "TN-C 29.2",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "co-ban",
+      "tags": [
+        "dien-truong-xoay",
+        "cam-ung-dien-tu",
+        "ly-thuyet-co-ban"
+      ],
+      "title": "Hệ quả của phương trình Maxwell–Faraday",
+      "statementVi": "Theo phương trình Maxwell–Faraday, một từ trường biến thiên theo thời gian sẽ sinh ra:",
+      "options": [
+        "điện trường xoáy",
+        "điện trường tĩnh",
+        "điện tích tự do",
+        "từ tích cô lập"
+      ],
+      "correctOption": "A",
+      "answer": "điện trường xoáy",
+      "verified": true,
+      "steps": [
+        "Phương trình Maxwell–Faraday $\\operatorname{rot}\\vec{E} = -\\dfrac{\\partial\\vec{B}}{\\partial t}$ khẳng định rằng ở đâu có từ trường biến thiên theo thời gian thì ở đó xuất hiện điện trường xoáy (có đường sức khép kín). Chọn <strong>A</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-03",
+      "code": "TN-C 29.3",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "co-ban",
+      "tags": [
+        "quy-tac-lenz",
+        "cam-ung-dien-tu",
+        "ly-thuyet-co-ban"
+      ],
+      "title": "Nội dung định luật Lenz về chiều dòng điện cảm ứng",
+      "statementVi": "Theo định luật Lenz, dòng điện cảm ứng xuất hiện trong mạch kín có chiều sao cho từ trường do nó sinh ra có tác dụng:",
+      "options": [
+        "tăng cường sự biến thiên từ thông ban đầu",
+        "chống lại nguyên nhân đã sinh ra nó",
+        "làm cho từ thông qua mạch luôn bằng $0$",
+        "làm cho từ thông qua mạch đạt cực đại"
+      ],
+      "correctOption": "B",
+      "answer": "chống lại nguyên nhân đã sinh ra nó",
+      "verified": true,
+      "steps": [
+        "Định luật Lenz biểu diễn dấu trừ trong định luật Faraday $\\mathcal{E}_c = -\\dfrac{d\\Phi}{dt}$: dòng điện cảm ứng có chiều sao cho từ trường của nó chống lại nguyên nhân (sự biến thiên từ thông) đã sinh ra nó. Chọn <strong>B</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-04",
+      "code": "TN-C 29.4",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "co-ban",
+      "tags": [
+        "suat-dien-dong-chuyen-dong",
+        "cam-ung-dien-tu"
+      ],
+      "title": "Suất điện động cảm ứng trên thanh kim loại trượt trên ray",
+      "statementVi": "Một thanh kim loại $MN$ dài $\\ell = 20\\text{ cm}$ trượt không ma sát trên hai ray song song với vận tốc $v = 5\\text{ m/s}$ vuông góc với thanh trong từ trường đều $B = 0{,}4\\text{ T}$ hướng thẳng đứng, hai ray nối với điện trở $R = 0{,}5\\ \\Omega$. Độ lớn suất điện động cảm ứng xuất hiện trong thanh là:",
+      "options": [
+        "$0{,}2\\text{ V}$",
+        "$0{,}4\\text{ V}$",
+        "$4{,}0\\text{ V}$",
+        "$0{,}8\\text{ V}$"
+      ],
+      "correctOption": "B",
+      "answer": "$0{,}4\\text{ V}$",
+      "verified": true,
+      "steps": [
+        "Suất điện động cảm ứng do chuyển động: $|\\mathcal{E}| = B\\ell v = 0{,}4 \\times 0{,}20 \\times 5 = 0{,}4\\text{ V}$. Chọn <strong>B</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-05",
+      "code": "TN-C 29.5",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "co-ban",
+      "tags": [
+        "suat-dien-dong-chuyen-dong",
+        "cam-ung-dien-tu"
+      ],
+      "title": "Cường độ dòng điện cảm ứng trong mạch thanh trượt",
+      "statementVi": "Với mạch ở câu trên ($|\\mathcal{E}| = 0{,}4\\text{ V}$, $R = 0{,}5\\ \\Omega$, bỏ qua điện trở thanh và ray), cường độ dòng điện cảm ứng chạy trong mạch là:",
+      "options": [
+        "$0{,}8\\text{ A}$",
+        "$0{,}2\\text{ A}$",
+        "$1{,}25\\text{ A}$",
+        "$2{,}0\\text{ A}$"
+      ],
+      "correctOption": "A",
+      "answer": "$0{,}8\\text{ A}$",
+      "verified": true,
+      "steps": [
+        "Theo định luật Ohm cho toàn mạch: $I = \\dfrac{|\\mathcal{E}|}{R} = \\dfrac{0{,}4}{0{,}5} = 0{,}8\\text{ A}$. Chọn <strong>A</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-06",
+      "code": "TN-C 29.6",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "co-ban",
+      "tags": [
+        "suat-dien-dong-chuyen-dong",
+        "cam-ung-dien-tu",
+        "tu-truong"
+      ],
+      "title": "Ngoại lực giữ thanh kim loại chuyển động đều",
+      "statementVi": "Để thanh kim loại $MN$ ở các câu trên ($\\ell = 0{,}2\\text{ m}$, $B = 0{,}4\\text{ T}$, $I = 0{,}8\\text{ A}$) chuyển động thẳng đều không ma sát trên hai ray, ngoại lực kéo cần tác dụng có độ lớn:",
+      "options": [
+        "$0{,}032\\text{ N}$",
+        "$0{,}16\\text{ N}$",
+        "$0{,}064\\text{ N}$",
+        "$0{,}08\\text{ N}$"
+      ],
+      "correctOption": "C",
+      "answer": "$0{,}064\\text{ N}$",
+      "verified": true,
+      "steps": [
+        "Để thanh chuyển động đều, ngoại lực kéo cân bằng với lực từ cản chuyển động của thanh: $F_{\\text{kéo}} = F_t = B I \\ell = 0{,}4 \\times 0{,}8 \\times 0{,}2 = 0{,}064\\text{ N}$. Chọn <strong>C</strong>."
+      ]
     }
   ]
 }

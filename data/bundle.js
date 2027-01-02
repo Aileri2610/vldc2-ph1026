@@ -4407,6 +4407,531 @@
         "Chu kỳ dao động nhỏ: $T = \\dfrac{2\\pi}{\\omega} = \\dfrac{2\\pi}{40} = \\dfrac{\\pi}{20} \\approx 0{,}157\\,\\text{s}$.",
         "Chọn <strong>D</strong>."
       ]
+    },
+    {
+      "id": "mcq-std-01",
+      "code": "TN-C 21.1",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "co-ban",
+      "tags": [
+        "dien-truong",
+        "tu-cuc-dien",
+        "nguyen-ly-chong-chat"
+      ],
+      "title": "Điện thế và cường độ điện trường tại trung điểm hai điện tích đối dấu",
+      "statementVi": "Hai điện tích điểm $+q$ và $-q$ đặt lần lượt tại $A$ và $B$ trong chân không ($q > 0$, chọn mốc điện thế $V(\\infty) = 0$). Tại trung điểm của đoạn $AB$:",
+      "options": [
+        "$V = 0$, $\\vec{E}$ hướng từ $A$ đến $B$",
+        "$V = 0$, $\\vec{E} = \\vec{0}$",
+        "$V > 0$, $\\vec{E} = \\vec{0}$",
+        "$V = 0$, $\\vec{E}$ hướng từ $B$ đến $A$"
+      ],
+      "correctOption": "A",
+      "answer": "$V = 0$, $\\vec{E}$ hướng từ $A$ đến $B$",
+      "verified": true,
+      "steps": [
+        "Gọi $M$ là trung điểm của $AB$, nên $AM = BM = r$.",
+        "Điện thế tổng hợp tại $M$:",
+        "$$V_M = \\frac{k q}{r} + \\frac{k(-q)}{r} = 0.$$",
+        "Vectơ $\\vec{E}_1$ do $+q$ gây ra tại $M$ hướng ra xa $A$ (tức hướng từ $A$ đến $B$).",
+        "Vectơ $\\vec{E}_2$ do $-q$ gây ra tại $M$ hướng về phía $B$ (cũng hướng từ $A$ đến $B$).",
+        "Hai vectơ cùng phương cùng chiều nên $\\vec{E}_M = \\vec{E}_1 + \\vec{E}_2 \\neq \\vec{0}$, hướng từ $A$ đến $B$.",
+        "Chọn <strong>A</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-02",
+      "code": "TN-C 21.2",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "trung-binh",
+      "tags": [
+        "dien-truong",
+        "can-bang-tinh-dien",
+        "chuyen-dong-hat-tich-dien"
+      ],
+      "title": "Điện tích hạt bụi lơ lửng trong tụ điện phẳng nằm ngang",
+      "statementVi": "Một hạt bụi khối lượng $m = 4{,}0\\cdot 10^{-10}\\text{ kg}$ đứng yên giữa hai bản tụ điện phẳng nằm ngang cách nhau $d = 1{,}0\\text{ cm}$. Điện trường đều hướng thẳng đứng xuống dưới, hiệu điện thế giữa hai bản là $U = 19{,}62\\text{ V}$. Lấy $g = 9{,}81\\text{ m/s}^2$. Điện tích của hạt bụi là:",
+      "options": [
+        "$+2{,}0\\text{ pC}$",
+        "$-0{,}20\\text{ pC}$",
+        "$-2{,}0\\text{ pC}$",
+        "$-20\\text{ pC}$"
+      ],
+      "correctOption": "C",
+      "answer": "$-2{,}0\\text{ pC}$",
+      "verified": true,
+      "steps": [
+        "Cường độ điện trường đều giữa hai bản tụ:",
+        "$$E = \\frac{U}{d} = \\frac{19{,}62}{0{,}010} = 1962\\text{ V/m}.$$",
+        "Hạt bụi đứng yên cân bằng nên lực điện $\\vec{F}_e$ phải hướng thẳng đứng lên trên (ngược chiều trọng lực $\\vec{P}$).",
+        "Vì $\\vec{E}$ hướng xuống dưới nên điện tích hạt bụi phải âm: $q \\lt 0$.",
+        "Điều kiện cân bằng độ lớn: $|q|E = mg \\Rightarrow$",
+        "$$|q| = \\frac{mg}{E} = \\frac{4{,}0\\cdot 10^{-10}\\cdot 9{,}81}{1962} = 2{,}0\\cdot 10^{-12}\\text{ C} = 2{,}0\\text{ pC}.$$",
+        "Do đó $q = -2{,}0\\text{ pC}$. Chọn <strong>C</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-03",
+      "code": "TN-C 21.3",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "trung-binh",
+      "tags": [
+        "dien-truong",
+        "phan-bo-lien-tuc"
+      ],
+      "title": "Cường độ điện trường tại tâm cung tròn tích điện đều",
+      "statementVi": "Một cung tròn mảnh bán kính $R = 10\\text{ cm}$, góc ở tâm $\\alpha = 120^\\circ$, tích điện đều với mật độ điện dài $\\lambda = 2{,}0\\text{ nC/m}$ đặt trong chân không. Độ lớn cường độ điện trường $E$ tại tâm $O$ của cung tròn gần nhất với giá trị nào?",
+      "options": [
+        "$180\\text{ V/m}$",
+        "$311\\text{ V/m}$",
+        "$359\\text{ V/m}$",
+        "$156\\text{ V/m}$"
+      ],
+      "correctOption": "B",
+      "answer": "$311\\text{ V/m}$",
+      "verified": true,
+      "steps": [
+        "Do tính đối xứng, thành phần điện trường vuông góc với trục phân giác của cung bị triệt tiêu.",
+        "Độ lớn cường độ điện trường tổng hợp tại tâm $O$:",
+        "$$E = \\int_{-\\alpha/2}^{\\alpha/2} \\frac{k\\lambda\\,ds}{R^2}\\cos\\theta = \\frac{k\\lambda}{R}\\int_{-\\alpha/2}^{\\alpha/2} \\cos\\theta\\,d\\theta = \\frac{2k\\lambda\\sin(\\alpha/2)}{R}.$$",
+        "Thay số $\\alpha/2 = 60^\\circ$, $\\lambda = 2{,}0\\cdot 10^{-9}\\text{ C/m}$, $R = 0{,}10\\text{ m}$ và $k = 8{,}988\\cdot 10^9\\text{ N}\\cdot\\text{m}^2/\\text{C}^2$:",
+        "$$E = \\frac{2\\cdot 8{,}988\\cdot 10^9\\cdot 2{,}0\\cdot 10^{-9}\\cdot \\sin 60^\\circ}{0{,}10} \\approx 311{,}3\\text{ V/m}.$$",
+        "(Nếu lấy $k = 9\\cdot 10^9$ cho $E \\approx 311{,}8\\text{ V/m}$.) Chọn <strong>B</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-04",
+      "code": "TN-C 21.4",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "trung-binh",
+      "tags": [
+        "dien-truong",
+        "phan-bo-lien-tuc"
+      ],
+      "title": "Cường độ điện trường trên trục vòng dây tích điện đều",
+      "statementVi": "Một vòng dây mảnh bán kính $R = 3{,}0\\text{ cm}$, tích điện đều $Q = +5{,}0\\text{ nC}$ trong chân không. Xét điểm $M$ trên trục vòng dây cách tâm một đoạn $x = 4{,}0\\text{ cm}$. Độ lớn cường độ điện trường tại $M$ (tính bằng $\\text{kV/m}$) là:",
+      "options": [
+        "$14{,}4$",
+        "$18{,}0$",
+        "$28{,}1$",
+        "$0$"
+      ],
+      "correctOption": "A",
+      "answer": "$14{,}4$",
+      "verified": true,
+      "steps": [
+        "Cường độ điện trường trên trục của vòng dây mảnh tích điện đều:",
+        "$$E = \\frac{k Q x}{(R^2 + x^2)^{3/2}}.$$",
+        "Với $R = 0{,}03\\text{ m}$, $x = 0{,}04\\text{ m} \\Rightarrow \\sqrt{R^2 + x^2} = 0{,}05\\text{ m}$.",
+        "Thay số với $k = 9\\cdot 10^9\\text{ N}\\cdot\\text{m}^2/\\text{C}^2$:",
+        "$$E = \\frac{9\\cdot 10^9 \\cdot 5{,}0\\cdot 10^{-9} \\cdot 0{,}04}{(0{,}05)^3} = \\frac{1{,}8}{1{,}25\\cdot 10^{-4}} = 14\\,400\\text{ V/m} = 14{,}4\\text{ kV/m}.$$",
+        "Chọn <strong>A</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-05",
+      "code": "TN-C 21.5",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "co-ban",
+      "tags": [
+        "duong-suc-dien",
+        "ly-thuyet-co-ban"
+      ],
+      "title": "Tính chất của đường sức điện trường tĩnh",
+      "statementVi": "Phát biểu nào sau đây là đúng về đường sức điện trường tĩnh?",
+      "options": [
+        "Là những đường cong kín",
+        "Xuất phát từ điện tích dương và tận cùng ở điện tích âm hoặc ở vô cùng",
+        "Có thể cắt nhau ở nơi điện trường mạnh",
+        "Mật độ đường sức tỉ lệ nghịch với độ lớn cường độ điện trường $E$"
+      ],
+      "correctOption": "B",
+      "answer": "Xuất phát từ điện tích dương và tận cùng ở điện tích âm hoặc ở vô cùng",
+      "verified": true,
+      "steps": [
+        "Điện trường tĩnh là trường thế (không xoáy), nên đường sức điện trường tĩnh không khép kín.",
+        "Các đường sức không bao giờ cắt nhau (vì tại mỗi điểm vectơ $\\vec{E}$ chỉ có một hướng xác định).",
+        "Mật độ đường sức tỉ lệ thuận với độ lớn $E$.",
+        "Đường sức xuất phát từ điện tích dương và kết thúc ở điện tích âm hoặc đi ra vô cùng. Chọn <strong>B</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-06",
+      "code": "TN-C 21.6",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "co-ban",
+      "tags": [
+        "dinh-luat-coulomb"
+      ],
+      "title": "Lực tĩnh điện giữa hai điện tích điểm",
+      "statementVi": "Hai điện tích điểm $q_1 = 2\\cdot 10^{-8}\\text{ C}$ và $q_2 = -2\\cdot 10^{-8}\\text{ C}$ đặt cách nhau $r = 6\\text{ cm}$ trong chân không (lấy $k = 9\\cdot 10^9\\text{ N}\\cdot\\text{m}^2/\\text{C}^2$). Độ lớn lực tĩnh điện giữa chúng là:",
+      "options": [
+        "$10^{-3}\\text{ N}$",
+        "$10^{-4}\\text{ N}$",
+        "$3{,}6\\cdot 10^{-4}\\text{ N}$",
+        "$6\\cdot 10^{-5}\\text{ N}$"
+      ],
+      "correctOption": "A",
+      "answer": "$10^{-3}\\text{ N}$",
+      "verified": true,
+      "steps": [
+        "Áp dụng định luật Coulomb:",
+        "$$F = k\\frac{|q_1 q_2|}{r^2} = 9\\cdot 10^9 \\cdot \\frac{2\\cdot 10^{-8}\\cdot 2\\cdot 10^{-8}}{(0{,}06)^2} = \\frac{3{,}6\\cdot 10^{-6}}{3{,}6\\cdot 10^{-3}} = 10^{-3}\\text{ N}.$$",
+        "Chọn <strong>A</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-07",
+      "code": "TN-C 21.7",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "co-ban",
+      "tags": [
+        "dien-truong",
+        "nguyen-ly-chong-chat"
+      ],
+      "title": "Điện trường tổng hợp tại trung điểm hai điện tích trái dấu",
+      "statementVi": "Tại hai điểm $A$ và $B$ cách nhau $10\\text{ cm}$ trong chân không đặt hai điện tích điểm $q_1 = +16\\cdot 10^{-9}\\text{ C}$ và $q_2 = -9\\cdot 10^{-9}\\text{ C}$. Độ lớn cường độ điện trường tổng hợp tại trung điểm $M$ của $AB$ là:",
+      "options": [
+        "$9\\,000\\text{ V/m}$",
+        "$36\\,000\\text{ V/m}$",
+        "$57\\,600\\text{ V/m}$",
+        "$90\\,000\\text{ V/m}$"
+      ],
+      "correctOption": "D",
+      "answer": "$90\\,000\\text{ V/m}$",
+      "verified": true,
+      "steps": [
+        "Khoảng cách từ $M$ đến mỗi điện tích là $r = AB/2 = 0{,}05\\text{ m}$.",
+        "Vì $q_1 > 0$ và $q_2 \\lt 0$, hai vectơ $\\vec{E}_1$ và $\\vec{E}_2$ tại $M$ đều hướng từ $A$ sang $B$ (cùng chiều).",
+        "Độ lớn cường độ điện trường tổng hợp:",
+        "$$E = E_1 + E_2 = \\frac{k(|q_1| + |q_2|)}{r^2} = \\frac{9\\cdot 10^9 \\cdot (16 + 9)\\cdot 10^{-9}}{(0{,}05)^2} = \\frac{225}{2{,}5\\cdot 10^{-3}} = 90\\,000\\text{ V/m}.$$",
+        "Chọn <strong>D</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-08",
+      "code": "TN-C 21.8",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "co-ban",
+      "tags": [
+        "dien-truong",
+        "nguyen-ly-chong-chat",
+        "ly-thuyet-co-ban"
+      ],
+      "title": "Phát biểu nguyên lý chồng chất điện trường",
+      "statementVi": "Theo nguyên lý chồng chất điện trường, cường độ điện trường tổng hợp tại một điểm do hệ nhiều điện tích điểm gây ra:",
+      "options": [
+        "Bằng tổng các vectơ cường độ điện trường do từng điện tích điểm gây ra tại điểm đó",
+        "Bằng tổng đại số độ lớn cường độ điện trường do từng điện tích gây ra",
+        "Luôn trùng hướng với vectơ điện trường của điện tích có độ lớn lớn nhất",
+        "Chỉ phụ thuộc vào điện tích gần điểm đó nhất"
+      ],
+      "correctOption": "A",
+      "answer": "Bằng tổng các vectơ cường độ điện trường do từng điện tích điểm gây ra tại điểm đó",
+      "verified": true,
+      "steps": [
+        "Nguyên lý chồng chất điện trường phát biểu rằng: $\\vec{E} = \\sum_i \\vec{E}_i$, trong đó $\\vec{E}_i$ là vectơ cường độ điện trường do riêng điện tích thứ $i$ gây ra tại điểm xét.",
+        "Chọn <strong>A</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-09",
+      "code": "TN-C 21.9",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "co-ban",
+      "tags": [
+        "dien-truong",
+        "nguyen-ly-chong-chat",
+        "tu-cuc-dien"
+      ],
+      "title": "Cường độ điện trường tại trung điểm hai điện tích đối nhau",
+      "statementVi": "Hai điện tích điểm $q_1 = 8{,}0\\cdot 10^{-9}\\text{ C}$ và $q_2 = -8{,}0\\cdot 10^{-9}\\text{ C}$ đặt tại hai điểm $A, B$ cách nhau $10\\text{ cm}$ trong chân không. Độ lớn cường độ điện trường tại trung điểm $M$ của $AB$ là:",
+      "options": [
+        "$0\\text{ V/m}$",
+        "$28\\,800\\text{ V/m}$",
+        "$57\\,600\\text{ V/m}$",
+        "$14\\,400\\text{ V/m}$"
+      ],
+      "correctOption": "C",
+      "answer": "$57\\,600\\text{ V/m}$",
+      "verified": true,
+      "steps": [
+        "Khoảng cách $AM = BM = r = 0{,}05\\text{ m}$.",
+        "Hai vectơ $\\vec{E}_1$ (ra xa $A$) và $\\vec{E}_2$ (về phía $B$) cùng hướng từ $A$ đến $B$.",
+        "$$E = E_1 + E_2 = \\frac{k(|q_1| + |q_2|)}{r^2} = \\frac{9\\cdot 10^9 \\cdot 16\\cdot 10^{-9}}{(0{,}05)^2} = 57\\,600\\text{ V/m}.$$",
+        "Chọn <strong>C</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-10",
+      "code": "TN-C 21.10",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "co-ban",
+      "tags": [
+        "dien-truong",
+        "dinh-luat-coulomb",
+        "nguyen-ly-chong-chat"
+      ],
+      "title": "Lực điện tác dụng lên điện tích đặt tại trung điểm lưỡng cực",
+      "statementVi": "Trong cấu hình ở câu trước ($q_1 = 8{,}0\\cdot 10^{-9}\\text{ C}$, $q_2 = -8{,}0\\cdot 10^{-9}\\text{ C}$, $AB = 10\\text{ cm}$ trong chân không), đặt thêm điện tích điểm $q_3 = 2{,}0\\cdot 10^{-9}\\text{ C}$ tại trung điểm $M$. Lực điện tác dụng lên $q_3$ là:",
+      "options": [
+        "$1{,}152\\cdot 10^{-4}\\text{ N}$, hướng về $q_2$",
+        "$1{,}152\\cdot 10^{-4}\\text{ N}$, hướng về $q_1$",
+        "$5{,}760\\cdot 10^{-5}\\text{ N}$, hướng về $q_2$",
+        "$0\\text{ N}$"
+      ],
+      "correctOption": "A",
+      "answer": "$1{,}152\\cdot 10^{-4}\\text{ N}$, hướng về $q_2$",
+      "verified": true,
+      "steps": [
+        "Tại $M$, cường độ điện trường tổng hợp do $q_1, q_2$ gây ra có độ lớn $E = 57\\,600\\text{ V/m}$ và hướng từ $A$ đến $B$ (hướng về phía $q_2$).",
+        "Độ lớn lực điện tác dụng lên $q_3 = 2{,}0\\cdot 10^{-9}\\text{ C}$:",
+        "$$F = |q_3| E = 2{,}0\\cdot 10^{-9} \\cdot 57\\,600 = 1{,}152\\cdot 10^{-4}\\text{ N}.$$",
+        "Vì $q_3 > 0$, lực $\\vec{F} = q_3\\vec{E}$ cùng hướng với $\\vec{E}$, tức hướng về phía $q_2$. Chọn <strong>A</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-11",
+      "code": "TN-C 21.11",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "trung-binh",
+      "tags": [
+        "dinh-luat-coulomb",
+        "nguyen-ly-chong-chat"
+      ],
+      "title": "Lực điện tổng hợp tại đỉnh tam giác đều",
+      "statementVi": "Ba điện tích điểm $q_A = q_B = 3{,}0\\cdot 10^{-8}\\text{ C}$ và $q_C = 1{,}0\\cdot 10^{-8}\\text{ C}$ đặt tại ba đỉnh của tam giác đều $ABC$ cạnh $a = 10\\text{ cm}$ trong chân không. Độ lớn lực điện tổng hợp tác dụng lên $q_C$ là:",
+      "options": [
+        "$2{,}7\\sqrt{3}\\cdot 10^{-4}\\text{ N}$",
+        "$2{,}7\\cdot 10^{-4}\\text{ N}$",
+        "$5{,}4\\cdot 10^{-4}\\text{ N}$",
+        "$1{,}35\\sqrt{3}\\cdot 10^{-4}\\text{ N}$"
+      ],
+      "correctOption": "A",
+      "answer": "$2{,}7\\sqrt{3}\\cdot 10^{-4}\\text{ N}$",
+      "verified": true,
+      "steps": [
+        "Độ lớn lực đẩy do mỗi điện tích $q_A, q_B$ tác dụng lên $q_C$ là bằng nhau:",
+        "$$F_A = F_B = \\frac{k|q_A q_C|}{a^2} = \\frac{9\\cdot 10^9 \\cdot 3{,}0\\cdot 10^{-8}\\cdot 1{,}0\\cdot 10^{-8}}{(0{,}10)^2} = 2{,}7\\cdot 10^{-4}\\text{ N}.$$",
+        "Góc hợp bởi hai vectơ $\\vec{F}_A$ và $\\vec{F}_B$ bằng $60^\\circ$.",
+        "Độ lớn hợp lực:",
+        "$$F = 2F_A\\cos 30^\\circ = F_A\\sqrt{3} = 2{,}7\\sqrt{3}\\cdot 10^{-4}\\text{ N}.$$",
+        "Chọn <strong>A</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-12",
+      "code": "TN-C 21.12",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "co-ban",
+      "tags": [
+        "dinh-luat-coulomb"
+      ],
+      "title": "Khoảng cách hai điện tích trong điện môi để lực không đổi",
+      "statementVi": "Hai điện tích điểm đặt trong không khí cách nhau $r_1 = 30\\text{ cm}$ tương tác với nhau một lực $F$. Nhúng cả hai vào dầu có hằng số điện môi $\\varepsilon = 2{,}89$; để lực tương tác giữa chúng vẫn bằng $F$ thì khoảng cách giữa hai điện tích phải là:",
+      "options": [
+        "$17{,}6\\text{ cm}$",
+        "$12{,}5\\text{ cm}$",
+        "$15{,}6\\text{ cm}$",
+        "$20{,}0\\text{ cm}$"
+      ],
+      "correctOption": "A",
+      "answer": "$17{,}6\\text{ cm}$",
+      "verified": true,
+      "steps": [
+        "Lực tương tác không đổi nên:",
+        "$$\\frac{k|q_1 q_2|}{r_1^2} = \\frac{k|q_1 q_2|}{\\varepsilon r_2^2} \\Rightarrow r_2 = \\frac{r_1}{\\sqrt{\\varepsilon}}.$$",
+        "Thay số: $r_2 = \\dfrac{30}{\\sqrt{2{,}89}} = \\dfrac{30}{1{,}7} \\approx 17{,}65\\text{ cm} \\approx 17{,}6\\text{ cm}$.",
+        "Chọn <strong>A</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-13",
+      "code": "TN-C 21.13",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "trung-binh",
+      "tags": [
+        "dinh-luat-coulomb",
+        "can-bang-tinh-dien"
+      ],
+      "title": "Hai quả cầu kim loại treo chung điểm bị đẩy lệch góc $60^\\circ$",
+      "statementVi": "Hai quả cầu kim loại nhỏ giống nhau có khối lượng $m = 5\\text{ g}$ được treo cùng một điểm $O$ bằng hai sợi dây mảnh dài $\\ell = 20\\text{ cm}$, ban đầu tiếp xúc nhau. Tích điện $Q$ cho một quả cầu thì chúng đẩy nhau và ở trạng thái cân bằng hai dây hợp với nhau một góc $60^\\circ$. Độ lớn điện tích ban đầu $Q$ đã tích (với $Q = 2q$) gần nhất với:",
+      "options": [
+        "$0{,}35\\times 10^{-6}\\text{ C}$",
+        "$0{,}23\\times 10^{-6}\\text{ C}$",
+        "$0{,}46\\times 10^{-6}\\text{ C}$",
+        "$0{,}71\\times 10^{-6}\\text{ C}$"
+      ],
+      "correctOption": "D",
+      "answer": "$0{,}71\\times 10^{-6}\\text{ C}$",
+      "verified": true,
+      "steps": [
+        "Sau khi tiếp xúc, điện tích $Q$ chia đều cho hai quả cầu giống nhau: mỗi quả mang điện tích $q = Q/2$.",
+        "Hai dây hợp góc $60^\\circ$ nên mỗi dây lệch phương thẳng đứng góc $\\alpha = 30^\\circ$ và khoảng cách giữa hai quả cầu là $r = 2\\ell\\sin 30^\\circ = \\ell = 0{,}20\\text{ m}$.",
+        "Điều kiện cân bằng lực cho mỗi quả cầu: $\\tan\\alpha = \\dfrac{F_e}{mg} = \\dfrac{kq^2}{mg r^2}$.",
+        "Suy ra (lấy $g = 9{,}8\\text{ m/s}^2$, $k = 9\\cdot 10^9$):",
+        "$$q = r\\sqrt{\\frac{mg\\tan 30^\\circ}{k}} = 0{,}20\\sqrt{\\frac{0{,}005\\cdot 9{,}8\\cdot \\frac{1}{\\sqrt{3}}}{9\\cdot 10^9}} \\approx 3{,}55\\times 10^{-7}\\text{ C} \\approx 0{,}35\\times 10^{-6}\\text{ C}.$$",
+        "Điện tích ban đầu đã truyền cho một quả cầu là $Q = 2q \\approx 7{,}09\\times 10^{-7}\\text{ C} \\approx 0{,}71\\times 10^{-6}\\text{ C}$. Chọn <strong>D</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-14",
+      "code": "TN-C 21.14",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "trung-binh",
+      "tags": [
+        "dinh-luat-coulomb",
+        "can-bang-tinh-dien"
+      ],
+      "title": "Điện tích đặt tại điểm treo làm lực căng dây giảm một nửa",
+      "statementVi": "Một quả cầu nhỏ khối lượng $m = 36\\text{ g}$ mang điện tích $q_1 = 4\\cdot 10^{-6}\\text{ C}$ treo ở đầu một sợi dây dài $\\ell = 20\\text{ cm}$. Đặt điện tích điểm $q_2$ tại điểm treo thì lực căng dây giảm đi một nửa (lấy $g = 9{,}8\\text{ m/s}^2$). Giá trị của $q_2$ là:",
+      "options": [
+        "$294\\times 10^{-9}\\text{ C}$",
+        "$196\\times 10^{-9}\\text{ C}$",
+        "$98\\times 10^{-9}\\text{ C}$",
+        "$392\\times 10^{-9}\\text{ C}$"
+      ],
+      "correctOption": "B",
+      "answer": "$196\\times 10^{-9}\\text{ C}$",
+      "verified": true,
+      "steps": [
+        "Khi chưa có $q_2$, lực căng dây là $T_0 = mg$.",
+        "Khi đặt $q_2$ tại điểm treo, lực căng giảm một nửa nên $q_2$ phải đẩy $q_1$ (tức $q_2 > 0$) với lực điện độ lớn:",
+        "$$F = T_0 - \\frac{T_0}{2} = \\frac{mg}{2}.$$",
+        "Áp dụng định luật Coulomb với $r = \\ell = 0{,}20\\text{ m}$:",
+        "$$\\frac{k q_1 q_2}{\\ell^2} = \\frac{mg}{2} \\Rightarrow q_2 = \\frac{mg\\ell^2}{2 k q_1} = \\frac{0{,}036\\cdot 9{,}8\\cdot (0{,}20)^2}{2\\cdot 9\\cdot 10^9\\cdot 4\\cdot 10^{-6}} = 1{,}96\\times 10^{-7}\\text{ C} = 196\\times 10^{-9}\\text{ C}.$$",
+        "Chọn <strong>B</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-15",
+      "code": "TN-C 21.15",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "nang-cao",
+      "tags": [
+        "dien-truong",
+        "chuyen-dong-hat-tich-dien",
+        "can-bang-tinh-dien"
+      ],
+      "title": "Thời gian giọt thủy ngân rơi xuống bản dưới khi giảm nhẹ hiệu điện thế",
+      "statementVi": "Một tụ điện phẳng đặt nằm ngang có hiệu điện thế $U = 1000\\text{ V}$, khoảng cách giữa hai bản là $d = 2\\text{ cm}$. Ở chính giữa hai bản có một giọt thủy ngân mang điện tích $q = 0{,}13\\times 10^{-9}\\text{ C}$ nằm lơ lửng. Đột nhiên hiệu điện thế giảm xuống còn $U' = 995\\text{ V}$ làm giọt rơi xuống dưới. Thời gian để giọt chạm bản dưới gần nhất với:",
+      "options": [
+        "$0{,}368\\text{ s}$",
+        "$0{,}179\\text{ s}$",
+        "$0{,}639\\text{ s}$",
+        "$0{,}452\\text{ s}$"
+      ],
+      "correctOption": "C",
+      "answer": "$0{,}639\\text{ s}$",
+      "verified": true,
+      "steps": [
+        "Ban đầu giọt lơ lửng nên lực điện cân bằng trọng lực: $q\\dfrac{U}{d} = mg$.",
+        "Khi hiệu điện thế giảm xuống $U' = 995\\text{ V}$, hợp lực hướng xuống gây gia tốc:",
+        "$$a = \\frac{mg - qU'/d}{m} = g\\left(1 - \\frac{U'}{U}\\right) = g\\frac{U - U'}{U} = \\frac{5}{1000}g = 0{,}005\\,g.$$",
+        "Quãng đường rơi từ chính giữa hai bản đến bản dưới là $s = d/2 = 0{,}01\\text{ m}$.",
+        "Thời gian rơi (với $g = 9{,}8\\text{ m/s}^2$, $a = 0{,}049\\text{ m/s}^2$):",
+        "$$t = \\sqrt{\\frac{2s}{a}} = \\sqrt{\\frac{2\\cdot 0{,}01}{0{,}049}} \\approx 0{,}6389\\text{ s} \\approx 0{,}639\\text{ s}.$$",
+        "(Với $g = 9{,}81\\text{ m/s}^2$ cũng cho $t \\approx 0{,}6386\\text{ s}$.) Chọn <strong>C</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-16",
+      "code": "TN-C 21.16",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "co-ban",
+      "tags": [
+        "dien-truong",
+        "nguyen-ly-chong-chat"
+      ],
+      "title": "Vị trí triệt tiêu điện trường giữa hai điện tích cùng dấu",
+      "statementVi": "Hai điện tích điểm $q_1 = 10^{-8}\\text{ C}$ và $q_2 = 4\\cdot 10^{-8}\\text{ C}$ đặt cách nhau $15\\text{ cm}$. Điểm có cường độ điện trường bằng không trên đoạn nối hai điện tích cách $q_1$ một đoạn:",
+      "options": [
+        "$4{,}14\\text{ cm}$",
+        "$5{,}00\\text{ cm}$",
+        "$6{,}74\\text{ cm}$",
+        "$4{,}49\\text{ cm}$"
+      ],
+      "correctOption": "B",
+      "answer": "$5{,}00\\text{ cm}$",
+      "verified": true,
+      "steps": [
+        "Vì hai điện tích cùng dấu nên điểm $M$ có $\\vec{E}_M = \\vec{0}$ nằm trong đoạn nối giữa chúng.",
+        "Gọi $x$ là khoảng cách từ $q_1$ đến $M$ ($0 \\lt x \\lt 15\\text{ cm}$). Điều kiện $E_1 = E_2$:",
+        "$$\\frac{k q_1}{x^2} = \\frac{k q_2}{(15 - x)^2} \\Rightarrow \\frac{15 - x}{x} = \\sqrt{\\frac{q_2}{q_1}} = \\sqrt{4} = 2.$$",
+        "Giải ra $15 - x = 2x \\Rightarrow x = 5{,}00\\text{ cm}$. Chọn <strong>B</strong>."
+      ]
+    },
+    {
+      "id": "std-prob-01",
+      "code": "TL-C 21.1",
+      "type": "problem",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "trung-binh",
+      "tags": [
+        "dien-truong",
+        "chuyen-dong-hat-tich-dien"
+      ],
+      "title": "Chuyển động của electron bay vào tụ điện phẳng nằm ngang",
+      "statementVi": "Một tụ điện phẳng gồm hai bản song song đặt nằm ngang (bản dương ở trên, bản âm ở dưới), chiều dài mỗi bản $L = 10\\text{ cm}$, khoảng cách giữa hai bản $d = 2\\text{ cm}$, hiệu điện thế $U = 40\\text{ V}$. Một electron ($m = 9{,}1\\cdot 10^{-31}\\text{ kg}$, $q = -1{,}6\\cdot 10^{-19}\\text{ C}$) bay vào chính giữa hai bản theo phương ngang song song với hai bản với vận tốc ban đầu $v_0 = 2\\cdot 10^7\\text{ m/s}$. Bỏ qua tác dụng của trọng lực. Tính gia tốc $\\vec{a}$ của electron và độ lệch theo phương thẳng đứng khi nó vừa ra khỏi tụ điện.",
+      "answer": "$a \\approx 3{,}52\\cdot 10^{14}\\text{ m/s}^2$ (hướng lên trên); độ lệch $y_L \\approx 4{,}40\\text{ mm}$ (lệch về phía bản dương).",
+      "verified": true,
+      "steps": [
+        "<strong>1. Cường độ điện trường giữa hai bản tụ:</strong> Bản dương ở trên, bản âm ở dưới nên $\\vec{E}$ hướng thẳng đứng xuống dưới với độ lớn:",
+        "$$E = \\frac{U}{d} = \\frac{40}{0{,}02} = 2\\,000\\text{ V/m}.$$",
+        "<strong>2. Gia tốc của electron:</strong> Vì $q \\lt 0$, lực điện $\\vec{F} = q\\vec{E}$ và gia tốc $\\vec{a}$ hướng thẳng đứng <em>lên trên</em> (về phía bản dương). Độ lớn:",
+        "$$a = \\frac{|q|E}{m} = \\frac{1{,}6\\cdot 10^{-19}\\cdot 2000}{9{,}1\\cdot 10^{-31}} \\approx 3{,}516\\cdot 10^{14}\\text{ m/s}^2 \\approx 3{,}52\\cdot 10^{14}\\text{ m/s}^2.$$",
+        "<strong>3. Thời gian bay trong tụ:</strong> Chuyển động theo phương ngang là thẳng đều với vận tốc $v_0$:",
+        "$$t = \\frac{L}{v_0} = \\frac{0{,}10}{2\\cdot 10^7} = 5{,}0\\cdot 10^{-9}\\text{ s}.$$",
+        "<strong>4. Độ lệch thẳng đứng khi ra khỏi tụ:</strong> Chọn trục $Oy$ hướng lên trên, gốc tại điểm vào:",
+        "$$y_L = \\frac{1}{2}at^2 = \\frac{1}{2}\\cdot 3{,}516\\cdot 10^{14}\\cdot (5{,}0\\cdot 10^{-9})^2 \\approx 4{,}396\\cdot 10^{-3}\\text{ m} \\approx 4{,}40\\text{ mm}.$$",
+        "Kiểm tra điều kiện không chạm bản: $y_L = 4{,}40\\text{ mm} \\lt d/2 = 10\\text{ mm}$, nên electron thoát ra ngoài tụ điện."
+      ]
+    },
+    {
+      "id": "std-prob-02",
+      "code": "TL-C 21.2",
+      "type": "problem",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "nang-cao",
+      "tags": [
+        "dien-truong",
+        "phan-bo-lien-tuc",
+        "nguyen-ly-chong-chat"
+      ],
+      "title": "Cường độ điện trường tại tâm bán nguyệt mang hai điện tích đối dấu",
+      "statementVi": "Một thanh thủy tinh mảnh uốn thành nửa đường tròn bán kính $R = 5{,}0\\text{ cm}$ tâm $P$ (tương ứng góc cực $\\theta \\in [-\\pi/2, \\pi/2]$). Nửa cung phần tư trên $[0, \\pi/2]$ tích điện đều $+q$ và nửa cung phần tư dưới $[-\\pi/2, 0]$ tích điện đều $-q$, với $q = 2{,}0\\cdot 10^{-9}\\text{ C}$. Xác định độ lớn và hướng của vectơ cường độ điện trường $\\vec{E}$ tại tâm $P$.",
+      "answer": "$E = \\dfrac{4kq}{\\pi R^2} \\approx 9{,}17\\text{ kV/m}$, hướng dọc theo chiều âm trục $Oy$ (từ trên xuống dưới).",
+      "verified": true,
+      "steps": [
+        "<strong>1. Mật độ điện dài trên mỗi cung phần tư:</strong> Chiều dài mỗi cung tư là $s = \\dfrac{\\pi R}{2}$, nên:",
+        "$$\\lambda = \\frac{q}{\\pi R/2} = \\frac{2q}{\\pi R}.$$",
+        "Cung trên có mật độ $+\\lambda$, cung dưới có mật độ $-\\lambda$.",
+        "<strong>2. Xét tính đối xứng:</strong> Với mỗi phần tử $+dq$ ở góc $\\theta \\in [0, \\pi/2]$ có một phần tử đối xứng $-dq$ ở góc $-\\theta$. Điện trường $d\\vec{E}_+$ hướng vào góc phần tư thứ ba $(-\\cos\\theta, -\\sin\\theta)$, còn $d\\vec{E}_-$ hướng vào góc phần tư thứ tư $(+\\cos\\theta, -\\sin\\theta)$.",
+        "Do đó thành phần ngang $E_x$ triệt tiêu hoàn toàn: $E_x = 0$. Hai thành phần thẳng đứng cùng hướng theo chiều âm trục $Oy$.",
+        "<strong>3. Tích phân tính $E_y$:</strong>",
+        "$$E_y = -2\\int_0^{\\pi/2} \\frac{k\\lambda\\,R\\,d\\theta}{R^2}\\sin\\theta = -\\frac{2k\\lambda}{R}\\Big[-\\cos\\theta\\Big]_0^{\\pi/2} = -\\frac{2k\\lambda}{R}.$$",
+        "Thay $\\lambda = \\dfrac{2q}{\\pi R}$:",
+        "$$E_y = -\\frac{4kq}{\\pi R^2}.$$",
+        "<strong>4. Thay số:</strong> Với $k = 9\\cdot 10^9\\text{ N}\\cdot\\text{m}^2/\\text{C}^2$, $q = 2{,}0\\cdot 10^{-9}\\text{ C}$, $R = 0{,}05\\text{ m}$:",
+        "$$E = |E_y| = \\frac{4\\cdot 9\\cdot 10^9\\cdot 2{,}0\\cdot 10^{-9}}{\\pi\\cdot (0{,}05)^2} \\approx 9\\,167\\text{ V/m} \\approx 9{,}17\\text{ kV/m}.$$",
+        "(Nếu dùng $k = 8{,}988\\cdot 10^9$ cho $E \\approx 9\\,155\\text{ V/m}$.) Vectơ $\\vec{E}$ hướng dọc theo chiều $-Oy$."
+      ]
     }
   ]
 }
@@ -4942,6 +5467,198 @@
         "Tại $r = 0{,}30\\,\\text{m} > b$, tổng điện tích bao bởi mặt Gauss là $q_{\\text{tot}} = q + Q_{\\text{vỏ}} = -2{,}0 + 6{,}0 = +4{,}0\\,\\mu\\text{C}$.",
         "$$E(0{,}30) = \\frac{k_e |q_{\\text{tot}}|}{r^2} = \\frac{8{,}99 \\times 10^9 \\times 4{,}0 \\times 10^{-6}}{(0{,}30)^2} \\approx 4{,}00 \\times 10^5\\,\\text{N/C}$$",
         "Chọn <strong>A</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-01",
+      "code": "TN-C 22.1",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "co-ban",
+      "tags": [
+        "thong-luong-dien",
+        "ly-thuyet-co-ban"
+      ],
+      "title": "Đơn vị của thông lượng điện trường trong hệ SI",
+      "statementVi": "Trong hệ SI, đơn vị của thông lượng điện trường $\\Phi_E = \\int_S \\vec{E}\\cdot d\\vec{S}$ là:",
+      "options": [
+        "$\\text{V/m}$",
+        "$\\text{C/m}^2$",
+        "$\\text{V}\\cdot\\text{m}$",
+        "$\\text{Wb}$"
+      ],
+      "correctOption": "C",
+      "answer": "$\\text{V}\\cdot\\text{m}$",
+      "verified": true,
+      "steps": [
+        "Vì $[E] = \\text{V/m}$ và $[S] = \\text{m}^2$, nên đơn vị của thông lượng điện trường là:",
+        "$$[\\Phi_E] = (\\text{V/m})\\cdot \\text{m}^2 = \\text{V}\\cdot\\text{m}.$$",
+        "Chọn <strong>C</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-02",
+      "code": "TN-C 22.2",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "trung-binh",
+      "tags": [
+        "dinh-luat-gauss",
+        "thong-luong-dien"
+      ],
+      "title": "Thông lượng điện trường qua một mặt hình lập phương",
+      "statementVi": "Một điện tích điểm $q = +12{,}0\\text{ nC}$ đặt tại tâm một hình lập phương tưởng tượng trong chân không. Thông lượng điện trường $\\Phi_E$ gửi qua một mặt của hình lập phương (hướng ra ngoài) là:",
+      "options": [
+        "$1\\,354\\text{ V}\\cdot\\text{m}$",
+        "$113\\text{ V}\\cdot\\text{m}$",
+        "$677\\text{ V}\\cdot\\text{m}$",
+        "$226\\text{ V}\\cdot\\text{m}$"
+      ],
+      "correctOption": "D",
+      "answer": "$226\\text{ V}\\cdot\\text{m}$",
+      "verified": true,
+      "steps": [
+        "Theo định luật Gauss, tổng thông lượng qua cả 6 mặt kín của hình lập phương là $\\Phi_{\\text{toàn phần}} = \\dfrac{q}{\\varepsilon_0}$.",
+        "Do tính đối xứng, thông lượng qua mỗi mặt bằng $1/6$ tổng thông lượng:",
+        "$$\\Phi_{\\text{1 mặt}} = \\frac{q}{6\\varepsilon_0} = \\frac{12{,}0\\cdot 10^{-9}}{6\\cdot 8{,}854\\cdot 10^{-12}} \\approx 225{,}9\\text{ V}\\cdot\\text{m} \\approx 226\\text{ V}\\cdot\\text{m}.$$",
+        "Chọn <strong>D</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-03",
+      "code": "TN-C 22.3",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "co-ban",
+      "tags": [
+        "dinh-luat-gauss",
+        "thong-luong-dien",
+        "ly-thuyet-co-ban"
+      ],
+      "title": "Định lý Ostrogradsky–Gauss đối với vectơ điện cảm",
+      "statementVi": "Theo định lý Ostrogradsky–Gauss đối với điện trường trong điện môi, thông lượng điện cảm $\\Phi_D = \\oint_S \\vec{D}\\cdot d\\vec{S}$ qua một mặt kín bất kỳ bằng:",
+      "options": [
+        "Tổng đại số các điện tích nằm bên ngoài mặt kín",
+        "Tổng đại số các điện tích tự do nằm bên trong mặt kín",
+        "Tổng đại số các điện tích bên trong mặt kín chia cho $\\varepsilon_0$",
+        "Tổng đại số các điện tích bên trong mặt kín nhân với $\\varepsilon_0$"
+      ],
+      "correctOption": "B",
+      "answer": "Tổng đại số các điện tích tự do nằm bên trong mặt kín",
+      "verified": true,
+      "steps": [
+        "Định lý Ostrogradsky–Gauss cho vectơ điện cảm $\\vec{D}$ phát biểu:",
+        "$$\\oint_S \\vec{D}\\cdot d\\vec{S} = \\sum q_{\\text{tự do, trong}}.$$",
+        "Chọn <strong>B</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-04",
+      "code": "TN-C 22.4",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "co-ban",
+      "tags": [
+        "dinh-luat-gauss",
+        "mat-phang-vo-han"
+      ],
+      "title": "Cường độ điện trường của mặt phẳng vô hạn tích điện đều trong điện môi",
+      "statementVi": "Độ lớn cường độ điện trường $E$ do một mặt phẳng vô hạn mang điện đều mật độ mặt $\\sigma > 0$ gây ra trong môi trường đồng nhất có hằng số điện môi $\\varepsilon$ tại điểm cách mặt phẳng một đoạn $h$ là:",
+      "options": [
+        "$\\dfrac{\\sigma}{\\varepsilon_0\\varepsilon}$",
+        "$\\dfrac{\\sigma}{2\\varepsilon_0\\varepsilon}$",
+        "$\\dfrac{\\sigma}{4\\pi\\varepsilon_0\\varepsilon h^2}$",
+        "$\\dfrac{\\sigma}{2\\pi\\varepsilon_0\\varepsilon h}$"
+      ],
+      "correctOption": "B",
+      "answer": "$\\dfrac{\\sigma}{2\\varepsilon_0\\varepsilon}$",
+      "verified": true,
+      "steps": [
+        "Áp dụng định lý Gauss cho mặt trụ có hai đáy song song mặt phẳng tích điện, diện tích mỗi đáy $S$:",
+        "$$2DS = \\sigma S \\Rightarrow D = \\frac{\\sigma}{2} \\Rightarrow E = \\frac{D}{\\varepsilon_0\\varepsilon} = \\frac{\\sigma}{2\\varepsilon_0\\varepsilon}.$$",
+        "Điện trường đều, không phụ thuộc khoảng cách $h$. Chọn <strong>B</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-05",
+      "code": "TN-C 22.5",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "trung-binh",
+      "tags": [
+        "dinh-luat-gauss",
+        "phan-bo-lien-tuc"
+      ],
+      "title": "Cường độ điện trường tại bề mặt khối cầu có mật độ điện biến thiên",
+      "statementVi": "Một khối cầu cách điện bán kính $R = 5{,}0\\text{ cm}$ đặt trong chân không có mật độ điện khối phụ thuộc bán kính theo quy luật $\\rho(r) = a r^2$ với $a = 1{,}77\\cdot 10^{-4}\\text{ C/m}^5$. Độ lớn cường độ điện trường $E$ tại bề mặt khối cầu xấp xỉ:",
+      "options": [
+        "$500\\text{ V/m}$",
+        "$250\\text{ V/m}$",
+        "$1000\\text{ V/m}$",
+        "$750\\text{ V/m}$"
+      ],
+      "correctOption": "A",
+      "answer": "$500\\text{ V/m}$",
+      "verified": true,
+      "steps": [
+        "Tổng điện tích chứa trong khối cầu bán kính $R$:",
+        "$$Q = \\int_0^R \\rho(r)\\cdot 4\\pi r^2\\,dr = 4\\pi a\\int_0^R r^4\\,dr = \\frac{4\\pi a R^5}{5}.$$",
+        "Áp dụng định luật Gauss cho mặt cầu bán kính $R$:",
+        "$$E\\cdot 4\\pi R^2 = \\frac{Q}{\\varepsilon_0} \\Rightarrow E = \\frac{a R^3}{5\\varepsilon_0}.$$",
+        "Thay số: $E = \\dfrac{1{,}77\\cdot 10^{-4}\\cdot (0{,}05)^3}{5\\cdot 8{,}854\\cdot 10^{-12}} \\approx 499{,}8\\text{ V/m} \\approx 500\\text{ V/m}$. Chọn <strong>A</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-06",
+      "code": "TN-C 22.6",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "co-ban",
+      "tags": [
+        "dinh-luat-gauss",
+        "thong-luong-dien"
+      ],
+      "title": "Thông lượng điện trường không phụ thuộc bán kính mặt Gauss bên ngoài",
+      "statementVi": "Một quả cầu bán kính $4\\text{ cm}$ mang điện tích $Q$. Mặt Gauss đồng tâm bán kính $10\\text{ cm}$ có thông lượng điện trường $\\Phi = 720\\text{ V}\\cdot\\text{m}$. Nếu chọn mặt Gauss đồng tâm bán kính $15\\text{ cm}$ thì thông lượng điện trường qua mặt đó là:",
+      "options": [
+        "$0{,}54\\times 10^3\\text{ V}\\cdot\\text{m}$",
+        "$0{,}64\\times 10^3\\text{ V}\\cdot\\text{m}$",
+        "$0{,}45\\times 10^3\\text{ V}\\cdot\\text{m}$",
+        "$0{,}72\\times 10^3\\text{ V}\\cdot\\text{m}$"
+      ],
+      "correctOption": "D",
+      "answer": "$0{,}72\\times 10^3\\text{ V}\\cdot\\text{m}$",
+      "verified": true,
+      "steps": [
+        "Theo định luật Gauss, thông lượng điện trường qua mặt kín chỉ phụ thuộc tổng điện tích chứa bên trong nó: $\\Phi = Q_{\\text{trong}}/\\varepsilon_0$.",
+        "Cả hai mặt Gauss ($10\\text{ cm}$ và $15\\text{ cm}$) đều bao toàn bộ quả cầu bán kính $4\\text{ cm}$, nên thông lượng không đổi và bằng $720\\text{ V}\\cdot\\text{m} = 0{,}72\\times 10^3\\text{ V}\\cdot\\text{m}$. Chọn <strong>D</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-07",
+      "code": "TN-C 22.7",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "co-ban",
+      "tags": [
+        "dinh-luat-gauss",
+        "phan-bo-lien-tuc"
+      ],
+      "title": "Cường độ điện trường bên trong khối cầu tích điện đều theo thể tích",
+      "statementVi": "Một quả cầu cách điện bán kính $R = 10\\text{ cm}$ tích điện đều theo thể tích với tổng điện tích $Q = 4\\cdot 10^{-9}\\text{ C}$ trong chân không. Tại vị trí cách tâm $r = 5\\text{ cm}$, độ lớn cường độ điện trường là:",
+      "options": [
+        "$1350\\text{ V/m}$",
+        "$1800\\text{ V/m}$",
+        "$2637\\text{ V/m}$",
+        "$2160\\text{ V/m}$"
+      ],
+      "correctOption": "B",
+      "answer": "$1800\\text{ V/m}$",
+      "verified": true,
+      "steps": [
+        "Áp dụng định luật Gauss cho mặt cầu bán kính $r \\lt R$ đồng tâm với quả cầu:",
+        "$$q_{\\text{trong}} = Q\\frac{r^3}{R^3} \\Rightarrow E = \\frac{k q_{\\text{trong}}}{r^2} = \\frac{k Q r}{R^3}.$$",
+        "Thay số: $E = \\dfrac{9\\cdot 10^9\\cdot 4\\cdot 10^{-9}\\cdot 0{,}05}{(0{,}10)^3} = 1800\\text{ V/m}$. Chọn <strong>B</strong>."
       ]
     }
   ]
@@ -5530,6 +6247,317 @@
         "$$\\frac{E_1}{E_2} = \\frac{q_1}{q_2}\\cdot\\frac{R_2^2}{R_1^2} = \\frac{R_1}{R_2}\\cdot\\frac{R_2^2}{R_1^2} = \\frac{R_2}{R_1} = \\frac{12{,}0}{4{,}0} = 3$$",
         "Nhận xét: Quả cầu bán kính càng nhỏ thì điện trường sát bề mặt càng mạnh (nguyên lý mũi nhọn/cột thu lôi). Chọn <strong>B</strong>."
       ]
+    },
+    {
+      "id": "mcq-std-01",
+      "code": "TN-C 23.1",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "co-ban",
+      "tags": [
+        "dien-the"
+      ],
+      "title": "Điện thế của điện tích điểm trong điện môi",
+      "statementVi": "Trong một điện môi đồng nhất có hằng số điện môi $\\varepsilon_r = 2$, một điện tích điểm $q = -4{,}0\\text{ nC}$ gây ra điện thế tại điểm cách nó $r = 9{,}0\\text{ cm}$ (chọn $V(\\infty) = 0$) bằng:",
+      "options": [
+        "$+200\\text{ V}$",
+        "$-400\\text{ V}$",
+        "$+400\\text{ V}$",
+        "$-200\\text{ V}$"
+      ],
+      "correctOption": "D",
+      "answer": "$-200\\text{ V}$",
+      "verified": true,
+      "steps": [
+        "Điện thế do điện tích điểm gây ra trong điện môi đồng nhất:",
+        "$$V = \\frac{k q}{\\varepsilon_r r} = \\frac{9\\cdot 10^9\\cdot (-4{,}0\\cdot 10^{-9})}{2\\cdot 0{,}09} = -200\\text{ V}.$$",
+        "Chọn <strong>D</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-02",
+      "code": "TN-C 23.2",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "co-ban",
+      "tags": [
+        "dien-the",
+        "cong-luc-dien",
+        "chuyen-dong-hat-tich-dien"
+      ],
+      "title": "Tốc độ của proton sau khi tăng tốc qua hiệu điện thế",
+      "statementVi": "Một proton ($m_p = 1{,}673\\cdot 10^{-27}\\text{ kg}$, $e = 1{,}602\\cdot 10^{-19}\\text{ C}$) ban đầu đứng yên được tăng tốc qua hiệu điện thế $U = 1\\,200\\text{ V}$. Tốc độ của proton đạt được gần nhất với:",
+      "options": [
+        "$2{,}40\\cdot 10^5\\text{ m/s}$",
+        "$6{,}78\\cdot 10^5\\text{ m/s}$",
+        "$4{,}80\\cdot 10^5\\text{ m/s}$",
+        "$9{,}59\\cdot 10^5\\text{ m/s}$"
+      ],
+      "correctOption": "C",
+      "answer": "$4{,}80\\cdot 10^5\\text{ m/s}$",
+      "verified": true,
+      "steps": [
+        "Theo định lý động năng: $\\dfrac{1}{2}m_p v^2 = eU$.",
+        "$$v = \\sqrt{\\frac{2eU}{m_p}} = \\sqrt{\\frac{2\\cdot 1{,}602\\cdot 10^{-19}\\cdot 1200}{1{,}673\\cdot 10^{-27}}} \\approx 4{,}795\\cdot 10^5\\text{ m/s} \\approx 4{,}80\\cdot 10^5\\text{ m/s}.$$",
+        "Chọn <strong>C</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-03",
+      "code": "TN-C 23.3",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "co-ban",
+      "tags": [
+        "dien-the",
+        "can-bang-tinh-dien",
+        "dien-truong"
+      ],
+      "title": "Điện trường và điện thế bên trong quả cầu kim loại cân bằng tĩnh điện",
+      "statementVi": "Một quả cầu kim loại đặc đang ở trạng thái cân bằng tĩnh điện có điện thế trên bề mặt là $120\\text{ V}$. Tại một điểm nằm bên trong quả cầu cách tâm nửa bán kính, cường độ điện trường $E$ và điện thế $V$ lần lượt là:",
+      "options": [
+        "$E = 0,\\; V = 0$",
+        "$E \\neq 0,\\; V = 60\\text{ V}$",
+        "$E = 0,\\; V = 120\\text{ V}$",
+        "$E \\neq 0,\\; V = 240\\text{ V}$"
+      ],
+      "correctOption": "C",
+      "answer": "$E = 0,\\; V = 120\\text{ V}$",
+      "verified": true,
+      "steps": [
+        "Bên trong vật dẫn đang cân bằng tĩnh điện, cường độ điện trường luôn bằng không ($E = 0$).",
+        "Do đó cả khối vật dẫn là một khối đẳng thế: điện thế tại mọi điểm bên trong bằng điện thế trên bề mặt, tức $V = 120\\text{ V}$. Chọn <strong>C</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-04",
+      "code": "TN-C 23.4",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "co-ban",
+      "tags": [
+        "dien-the",
+        "dien-truong"
+      ],
+      "title": "Liên hệ giữa cường độ điện trường và đạo hàm điện thế",
+      "statementVi": "Trong một vùng không gian, điện thế phụ thuộc tọa độ $x$ theo hàm $V(x) = 5x^2 - 6x + 10$ ($x$ tính bằng $\\text{m}$, $V$ tính bằng $\\text{V}$). Thành phần cường độ điện trường $E_x$ tại $x = 2\\text{ m}$ là:",
+      "options": [
+        "$+14\\text{ V/m}$",
+        "$-4\\text{ V/m}$",
+        "$+18\\text{ V/m}$",
+        "$-14\\text{ V/m}$"
+      ],
+      "correctOption": "D",
+      "answer": "$-14\\text{ V/m}$",
+      "verified": true,
+      "steps": [
+        "Sử dụng liên hệ $\\vec{E} = -\\nabla V \\Rightarrow E_x = -\\dfrac{dV}{dx}$.",
+        "$$E_x = -(10x - 6).$$",
+        "Tại $x = 2\\text{ m}$: $E_x = -(20 - 6) = -14\\text{ V/m}$. Chọn <strong>D</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-05",
+      "code": "TN-C 23.5",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "co-ban",
+      "tags": [
+        "dien-the",
+        "cong-luc-dien"
+      ],
+      "title": "Tính hiệu điện thế từ công của lực điện",
+      "statementVi": "Một điện tích điểm $q = 5\\cdot 10^{-9}\\text{ C}$ di chuyển từ điểm $M$ đến điểm $N$ trong điện trường đều, công của lực điện thực hiện là $A_{MN} = 2\\cdot 10^{-6}\\text{ J}$. Hiệu điện thế $U_{MN} = V_M - V_N$ bằng:",
+      "options": [
+        "$200\\text{ V}$",
+        "$250\\text{ V}$",
+        "$400\\text{ V}$",
+        "$100\\text{ V}$"
+      ],
+      "correctOption": "C",
+      "answer": "$400\\text{ V}$",
+      "verified": true,
+      "steps": [
+        "$$U_{MN} = \\frac{A_{MN}}{q} = \\frac{2\\cdot 10^{-6}}{5\\cdot 10^{-9}} = 400\\text{ V}.$$",
+        "Chọn <strong>C</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-06",
+      "code": "TN-C 23.6",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "co-ban",
+      "tags": [
+        "dien-the",
+        "nguyen-ly-chong-chat"
+      ],
+      "title": "Điện thế tại trung điểm hai điện tích điểm",
+      "statementVi": "Hai điện tích điểm $q_1 = +16\\cdot 10^{-9}\\text{ C}$ và $q_2 = -9\\cdot 10^{-9}\\text{ C}$ đặt tại hai điểm $A, B$ cách nhau $10\\text{ cm}$ trong chân không. Điện thế tại trung điểm $M$ của $AB$ (chọn $V(\\infty) = 0$) là:",
+      "options": [
+        "$1\\,260\\text{ V}$",
+        "$4\\,500\\text{ V}$",
+        "$2\\,520\\text{ V}$",
+        "$0\\text{ V}$"
+      ],
+      "correctOption": "A",
+      "answer": "$1\\,260\\text{ V}$",
+      "verified": true,
+      "steps": [
+        "Khoảng cách $AM = BM = r = 0{,}05\\text{ m}$.",
+        "Áp dụng nguyên lý chồng chất điện thế:",
+        "$$V_M = \\frac{k(q_1 + q_2)}{r} = \\frac{9\\cdot 10^9\\cdot (16 - 9)\\cdot 10^{-9}}{0{,}05} = \\frac{63}{0{,}05} = 1\\,260\\text{ V}.$$",
+        "Chọn <strong>A</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-07",
+      "code": "TN-C 23.7",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "trung-binh",
+      "tags": [
+        "dien-the",
+        "can-bang-tinh-dien"
+      ],
+      "title": "Mật độ điện mặt của quả cầu kim loại cô lập từ điện thế bề mặt",
+      "statementVi": "Một quả cầu kim loại cô lập bán kính $R = 10\\text{ cm}$ trong chân không có điện thế trên bề mặt là $V = 900\\text{ V}$ (chọn $V(\\infty) = 0$). Mật độ điện mặt $\\sigma$ trên quả cầu là:",
+      "options": [
+        "$\\dfrac{10^{-6}}{4\\pi}\\text{ C/m}^2$",
+        "$\\dfrac{10^{-6}}{2\\pi}\\text{ C/m}^2$",
+        "$\\dfrac{10^{-5}}{4\\pi}\\text{ C/m}^2$",
+        "$10^{-6}\\text{ C/m}^2$"
+      ],
+      "correctOption": "A",
+      "answer": "$\\dfrac{10^{-6}}{4\\pi}\\text{ C/m}^2$",
+      "verified": true,
+      "steps": [
+        "Từ điện thế bề mặt quả cầu dẫn cô lập $V = \\dfrac{kQ}{R}$, ta tìm được điện tích:",
+        "$$Q = \\frac{VR}{k} = \\frac{900\\cdot 0{,}10}{9\\cdot 10^9} = 10^{-8}\\text{ C}.$$",
+        "Mật độ điện mặt phân bố đều trên mặt cầu:",
+        "$$\\sigma = \\frac{Q}{4\\pi R^2} = \\frac{10^{-8}}{4\\pi (0{,}10)^2} = \\frac{10^{-6}}{4\\pi}\\text{ C/m}^2.$$",
+        "Chọn <strong>A</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-08",
+      "code": "TN-C 23.8",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "nang-cao",
+      "tags": [
+        "dien-the",
+        "dien-truong",
+        "can-bang-tinh-dien"
+      ],
+      "title": "Hiệu điện thế xuất hiện giữa tâm và mép đĩa kim loại đang quay",
+      "statementVi": "Một đĩa kim loại bán kính $R = 20\\text{ cm}$ quay đều quanh trục qua tâm với tốc độ góc $\\omega = 150\\text{ rad/s}$. Lực quán tính li tâm làm các electron tự do dồn nhẹ về mép đĩa tạo nên điện trường cân bằng. Hiệu điện thế giữa tâm và mép đĩa là:",
+      "options": [
+        "$4{,}55\\times 10^{-9}\\text{ V}$",
+        "$5{,}76\\times 10^{-9}\\text{ V}$",
+        "$2{,}56\\times 10^{-9}\\text{ V}$",
+        "$10{,}24\\times 10^{-9}\\text{ V}$"
+      ],
+      "correctOption": "C",
+      "answer": "$2{,}56\\times 10^{-9}\\text{ V}$",
+      "verified": true,
+      "steps": [
+        "Ở trạng thái cân bằng trong hệ quy chiếu gắn với đĩa quay, lực điện cân bằng lực quán tính li tâm lên mỗi electron tự do tại bán kính $r$:",
+        "$$eE(r) = m_e\\omega^2 r \\Rightarrow E(r) = \\frac{m_e\\omega^2 r}{e}.$$",
+        "Hiệu điện thế giữa tâm và mép đĩa:",
+        "$$U = \\int_0^R E(r)\\,dr = \\frac{m_e\\omega^2 R^2}{2e}.$$",
+        "Thay $m_e = 9{,}109\\cdot 10^{-31}\\text{ kg}$, $e = 1{,}602\\cdot 10^{-19}\\text{ C}$, $\\omega = 150\\text{ rad/s}$, $R = 0{,}20\\text{ m}$:",
+        "$$U = \\frac{9{,}109\\cdot 10^{-31}\\cdot 150^2\\cdot 0{,}20^2}{2\\cdot 1{,}602\\cdot 10^{-19}} \\approx 2{,}56\\times 10^{-9}\\text{ V}.$$",
+        "Chọn <strong>C</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-09",
+      "code": "TN-C 23.9",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "nang-cao",
+      "tags": [
+        "dien-the",
+        "cong-luc-dien",
+        "chuyen-dong-hat-tich-dien"
+      ],
+      "title": "Vận tốc electron chuyển động trong tụ điện hình trụ đồng trục",
+      "statementVi": "Một tụ điện hình trụ đồng trục có bán kính bản trong $a = 1\\text{ cm}$, bản ngoài $b = 5\\text{ cm}$, đặt hiệu điện thế $U = 1000\\text{ V}$ giữa hai bản. Một electron (ban đầu đứng yên) di chuyển dưới tác dụng lực điện từ khoảng cách $r_1 = 3\\text{ cm}$ đến $r_2 = 2{,}5\\text{ cm}$. Vận tốc electron đạt được là:",
+      "options": [
+        "$6{,}31\\cdot 10^6\\text{ m/s}$",
+        "$14{,}49\\cdot 10^6\\text{ m/s}$",
+        "$10{,}93\\cdot 10^6\\text{ m/s}$",
+        "$8{,}36\\cdot 10^6\\text{ m/s}$"
+      ],
+      "correctOption": "A",
+      "answer": "$6{,}31\\cdot 10^6\\text{ m/s}$",
+      "verified": true,
+      "steps": [
+        "Điện trường trong tụ hình trụ là $E(r) = \\dfrac{U}{r\\ln(b/a)}$.",
+        "Hiệu điện thế giữa hai vị trí $r_2 = 2{,}5\\text{ cm}$ và $r_1 = 3\\text{ cm}$:",
+        "$$\\Delta V = \\int_{r_2}^{r_1} E(r)\\,dr = U\\frac{\\ln(r_1/r_2)}{\\ln(b/a)} = 1000\\cdot \\frac{\\ln(3/2{,}5)}{\\ln 5} \\approx 113{,}28\\text{ V}.$$",
+        "Áp dụng định lý động năng $\\dfrac{1}{2}m_e v^2 = e\\Delta V$:",
+        "$$v = \\sqrt{\\frac{2e\\Delta V}{m_e}} = \\sqrt{\\frac{2\\cdot 1{,}602\\cdot 10^{-19}\\cdot 113{,}28}{9{,}109\\cdot 10^{-31}}} \\approx 6{,}31\\cdot 10^6\\text{ m/s}.$$",
+        "Chọn <strong>A</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-10",
+      "code": "TN-C 23.10",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "trung-binh",
+      "tags": [
+        "cong-luc-dien",
+        "dien-the"
+      ],
+      "title": "Công của lực điện khi dịch chuyển hai điện tích cùng dấu trong dầu",
+      "statementVi": "Hai quả cầu tích điện $q_1 = q_2 = 2\\cdot 10^{-8}\\text{ C}$ đặt cách nhau $r_1 = 3\\text{ cm}$ trong dầu ($\\varepsilon = 4$). Nếu $q_2$ dịch ra xa thêm $8\\text{ cm}$ (tức đến khoảng cách $r_2 = 11\\text{ cm}$) thì công của lực điện là bao nhiêu? (Lưu ý: giá trị tính chính xác là $A \\approx +0{,}0218\\text{ mJ}$; các đáp án gốc của đề nguồn bị lệch số liệu.)",
+      "options": [
+        "$-0{,}102\\text{ mJ}$",
+        "$-0{,}194\\text{ mJ}$",
+        "$0{,}140\\text{ mJ}$",
+        "$0{,}272\\text{ mJ}$"
+      ],
+      "correctOption": "C",
+      "answer": "$A \\approx +0{,}0218\\text{ mJ}$ (đề gốc lệch số liệu; dấu dương tương ứng C)",
+      "verified": false,
+      "steps": [
+        "Công của lực điện bằng độ giảm thế năng tĩnh điện của hệ hai điện tích điểm trong điện môi $\\varepsilon$:",
+        "$$A = W_1 - W_2 = \\frac{k q_1 q_2}{\\varepsilon}\\left(\\frac{1}{r_1} - \\frac{1}{r_2}\\right).$$",
+        "Với $q_1 = q_2 = 2\\cdot 10^{-8}\\text{ C}$, $\\varepsilon = 4$, $r_1 = 0{,}03\\text{ m}$, $r_2 = 0{,}11\\text{ m}$:",
+        "$$A = \\frac{9\\cdot 10^9\\cdot (2\\cdot 10^{-8})^2}{4}\\left(\\frac{1}{0{,}03} - \\frac{1}{0{,}11}\\right) = 9\\cdot 10^{-7}\\cdot 24{,}242 \\approx 2{,}18\\cdot 10^{-5}\\text{ J} = +0{,}0218\\text{ mJ}.$$",
+        "<em>Ghi chú kiểm chứng:</em> Hai điện tích cùng dấu đẩy nhau nên khi dịch ra xa lực điện sinh công dương ($A > 0$). Cả 4 phương án gốc đều lệch so với giá trị tính trực tiếp $+0{,}0218\\text{ mJ}$ (khả năng đề gốc bị lỗi OCR ở giá trị $q$ hoặc $r$). Cần đối chiếu lại ảnh gốc Img 29 Câu 9."
+      ]
+    },
+    {
+      "id": "mcq-std-11",
+      "code": "TN-C 23.11",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "co-ban",
+      "tags": [
+        "dien-the",
+        "can-bang-tinh-dien"
+      ],
+      "title": "Chia điện tích giữa hai quả cầu kim loại khác bán kính",
+      "statementVi": "Hai quả cầu kim loại bán kính $r = 6\\text{ cm}$ và $R = 9\\text{ cm}$ cho tiếp xúc nhau, tích tổng điện tích $Q = 300\\text{ nC}$ rồi tách ra rất xa nhau. Điện tích trên quả cầu bán kính $r$ là:",
+      "options": [
+        "$120\\text{ nC}$",
+        "$100\\text{ nC}$",
+        "$88\\text{ nC}$",
+        "$153\\text{ nC}$"
+      ],
+      "correctOption": "A",
+      "answer": "$120\\text{ nC}$",
+      "verified": true,
+      "steps": [
+        "Khi tiếp xúc, hai quả cầu có cùng điện thế: $\\dfrac{k q_r}{r} = \\dfrac{k q_R}{R} \\Rightarrow \\dfrac{q_r}{r} = \\dfrac{q_R}{R}$.",
+        "Theo tính chất tỉ lệ thức và bảo toàn điện tích $q_r + q_R = Q$:",
+        "$$q_r = Q\\frac{r}{r + R} = 300\\cdot \\frac{6}{6 + 9} = 120\\text{ nC}.$$",
+        "Chọn <strong>A</strong>."
+      ]
     }
   ]
 }
@@ -5941,6 +6969,349 @@
         "$$U_i = \\frac{1}{2}C_1 V_1^2 + \\frac{1}{2}C_2 V_2^2 = \\frac{1}{2}(6)(6400) + \\frac{1}{2}(12)(400) = 21{,}6\\,\\text{mJ}$$",
         "$$U_f = \\frac{1}{2}C_{\\text{eq}} V_f^2 = \\frac{1}{2}(18)\\left(\\frac{40}{3}\\right)^2 = 1{,}6\\,\\text{mJ}$$",
         "Năng lượng bị mất: $\\Delta U = U_i - U_f = 21{,}6 - 1{,}6 = 20{,}0\\,\\text{mJ}$ (kiểm chứng nhanh: $\\Delta U = \\dfrac{1}{2}\\dfrac{C_1 C_2}{C_1+C_2}(V_1+V_2)^2 = 20{,}0\\,\\text{mJ}$). Chọn <strong>D</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-01",
+      "code": "TN-C 24.1",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "co-ban",
+      "tags": [
+        "tu-dien",
+        "dien-moi"
+      ],
+      "title": "Hiệu điện thế tụ phẳng khi ngắt nguồn rồi lấp đầy điện môi",
+      "statementVi": "Một tụ điện phẳng chân không có khoảng cách hai bản $d = 1{,}5\\text{ mm}$ được nạp đến hiệu điện thế $U_0 = 90\\text{ V}$ rồi ngắt khỏi nguồn. Sau đó đưa một tấm điện môi có hằng số điện môi $\\varepsilon_r = 3{,}0$ vào lấp đầy không gian giữa hai bản. Hiệu điện thế mới giữa hai bản tụ là:",
+      "options": [
+        "$270\\text{ V}$",
+        "$90\\text{ V}$",
+        "$10\\text{ V}$",
+        "$30\\text{ V}$"
+      ],
+      "correctOption": "D",
+      "answer": "$30\\text{ V}$",
+      "verified": true,
+      "steps": [
+        "Vì tụ đã ngắt khỏi nguồn nên điện tích $Q$ trên mỗi bản được bảo toàn.",
+        "Khi lấp đầy điện môi $\\varepsilon_r = 3{,}0$, điện dung tăng lên $C = \\varepsilon_r C_0$.",
+        "Do đó hiệu điện thế giảm đi $\\varepsilon_r$ lần:",
+        "$$U = \\frac{Q}{C} = \\frac{Q}{\\varepsilon_r C_0} = \\frac{U_0}{\\varepsilon_r} = \\frac{90}{3{,}0} = 30\\text{ V}.$$",
+        "Chọn <strong>D</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-02",
+      "code": "TN-C 24.2",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "trung-binh",
+      "tags": [
+        "tu-dien",
+        "dien-moi",
+        "nang-luong-dien-truong"
+      ],
+      "title": "Mật độ năng lượng điện trường trong tụ sau khi lấp đầy điện môi",
+      "statementVi": "Với tụ điện ở câu trước ($d = 1{,}5\\text{ mm}$, $U_0 = 90\\text{ V}$, ngắt nguồn rồi đưa tấm điện môi $\\varepsilon_r = 3{,}0$ lấp đầy), mật độ năng lượng điện trường trong điện môi sau khi đưa tấm vào là:",
+      "options": [
+        "$1{,}77\\text{ mJ/m}^3$",
+        "$5{,}32\\text{ mJ/m}^3$",
+        "$15{,}95\\text{ mJ/m}^3$",
+        "$47{,}84\\text{ mJ/m}^3$"
+      ],
+      "correctOption": "B",
+      "answer": "$5{,}32\\text{ mJ/m}^3$",
+      "verified": true,
+      "steps": [
+        "Sau khi đưa điện môi vào, $U = 30\\text{ V}$, nên cường độ điện trường trong tụ là:",
+        "$$E = \\frac{U}{d} = \\frac{30}{1{,}5\\cdot 10^{-3}} = 2\\cdot 10^4\\text{ V/m}.$$",
+        "Mật độ năng lượng điện trường:",
+        "$$w_e = \\frac{1}{2}\\varepsilon_0\\varepsilon_r E^2 = \\frac{1}{2}\\cdot 8{,}854\\cdot 10^{-12}\\cdot 3{,}0\\cdot (2\\cdot 10^4)^2 \\approx 5{,}31\\cdot 10^{-3}\\text{ J/m}^3 \\approx 5{,}32\\text{ mJ/m}^3.$$",
+        "Chọn <strong>B</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-03",
+      "code": "TN-C 24.3",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "co-ban",
+      "tags": [
+        "dien-moi"
+      ],
+      "title": "Đơn vị của vectơ phân cực điện môi trong hệ SI",
+      "statementVi": "Trong hệ SI, đơn vị của vectơ phân cực điện môi $\\vec{P}$ là:",
+      "options": [
+        "$\\text{C}\\cdot\\text{m}$",
+        "$\\text{C/m}^2$",
+        "$\\text{C/m}^3$",
+        "$\\text{V/m}$"
+      ],
+      "correctOption": "B",
+      "answer": "$\\text{C/m}^2$",
+      "verified": true,
+      "steps": [
+        "Vectơ phân cực điện môi là tổng mômen lưỡng cực điện trên một đơn vị thể tích: $\\vec{P} = \\dfrac{\\sum \\vec{p}_e}{\\Delta V}$.",
+        "Vì $[p_e] = \\text{C}\\cdot\\text{m}$ và $[V] = \\text{m}^3$, nên $[P] = \\dfrac{\\text{C}\\cdot\\text{m}}{\\text{m}^3} = \\text{C/m}^2$ (cùng thứ nguyên với mật độ điện mặt liên kết $\\sigma_{\\text{lk}}$). Chọn <strong>B</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-04",
+      "code": "TN-C 24.4",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "co-ban",
+      "tags": [
+        "ghep-tu",
+        "tu-dien"
+      ],
+      "title": "Hiệu điện thế trên tụ trong bộ hai tụ mắc nối tiếp",
+      "statementVi": "Hai tụ điện phẳng $C_1 = 3{,}0\\ \\mu\\text{F}$ và $C_2 = 6{,}0\\ \\mu\\text{F}$ được mắc nối tiếp vào nguồn điện có hiệu điện thế $U = 90\\text{ V}$. Hiệu điện thế trên tụ $C_1$ là:",
+      "options": [
+        "$30\\text{ V}$",
+        "$45\\text{ V}$",
+        "$60\\text{ V}$",
+        "$90\\text{ V}$"
+      ],
+      "correctOption": "C",
+      "answer": "$60\\text{ V}$",
+      "verified": true,
+      "steps": [
+        "Điện dung tương đương của bộ mắc nối tiếp:",
+        "$$C_b = \\frac{C_1 C_2}{C_1 + C_2} = \\frac{3\\cdot 6}{3 + 6} = 2{,}0\\ \\mu\\text{F}.$$",
+        "Điện tích trên mỗi tụ bằng điện tích bộ: $Q = C_b U = 2{,}0\\cdot 90 = 180\\ \\mu\\text{C}$.",
+        "Hiệu điện thế trên $C_1$: $U_1 = \\dfrac{Q}{C_1} = \\dfrac{180}{3{,}0} = 60\\text{ V}$. Chọn <strong>C</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-05",
+      "code": "TN-C 24.5",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "trung-binh",
+      "tags": [
+        "ghep-tu",
+        "dien-moi",
+        "nang-luong-dien-truong"
+      ],
+      "title": "Độ giảm năng lượng bộ tụ nối tiếp khi lấp điện môi vào một tụ",
+      "statementVi": "Từ hệ hai tụ $C_1 = 3{,}0\\ \\mu\\text{F}$ và $C_2 = 6{,}0\\ \\mu\\text{F}$ mắc nối tiếp vào nguồn $U = 90\\text{ V}$, sau khi ngắt nguồn người ta đưa điện môi vào lấp đầy $C_1$ làm điện dung tăng gấp đôi ($C_1' = 2C_1$). Năng lượng của cả bộ tụ giảm đi một lượng là:",
+      "options": [
+        "$8{,}10\\text{ mJ}$",
+        "$5{,}40\\text{ mJ}$",
+        "$1{,}35\\text{ mJ}$",
+        "$2{,}70\\text{ mJ}$"
+      ],
+      "correctOption": "D",
+      "answer": "$2{,}70\\text{ mJ}$",
+      "verified": true,
+      "steps": [
+        "Ban đầu: $C_b = 2{,}0\\ \\mu\\text{F}$, điện tích $Q = C_b U = 180\\ \\mu\\text{C}$.",
+        "Năng lượng ban đầu:",
+        "$$W_0 = \\frac{Q^2}{2C_b} = \\frac{(180\\cdot 10^{-6})^2}{2\\cdot 2{,}0\\cdot 10^{-6}} = 8{,}10\\cdot 10^{-3}\\text{ J} = 8{,}10\\text{ mJ}.$$",
+        "Sau khi ngắt nguồn, điện tích $Q$ trên bộ không đổi. Với $C_1' = 6{,}0\\ \\mu\\text{F}$, $C_2 = 6{,}0\\ \\mu\\text{F}$:",
+        "$$C_b' = \\frac{6\\cdot 6}{6 + 6} = 3{,}0\\ \\mu\\text{F} \\Rightarrow W' = \\frac{Q^2}{2C_b'} = \\frac{(180\\cdot 10^{-6})^2}{2\\cdot 3{,}0\\cdot 10^{-6}} = 5{,}40\\text{ mJ}.$$",
+        "Độ giảm năng lượng: $\\Delta W = W_0 - W' = 8{,}10 - 5{,}40 = 2{,}70\\text{ mJ}$. Chọn <strong>D</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-06",
+      "code": "TN-C 24.6",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "co-ban",
+      "tags": [
+        "tu-dien"
+      ],
+      "title": "Hiệu điện thế tụ phẳng từ mật độ điện mặt",
+      "statementVi": "Một tụ điện phẳng đặt trong chân không có khoảng cách hai bản $d = 5{,}0\\text{ mm}$, hai bản tích điện đều với mật độ mặt $+\\sigma$ và $-\\sigma$ với $\\sigma = 1{,}77\\cdot 10^{-8}\\text{ C/m}^2$. Hiệu điện thế giữa hai bản tụ là:",
+      "options": [
+        "$5{,}0\\text{ V}$",
+        "$10{,}0\\text{ V}$",
+        "$2{,}5\\text{ V}$",
+        "$20{,}0\\text{ V}$"
+      ],
+      "correctOption": "B",
+      "answer": "$10{,}0\\text{ V}$",
+      "verified": true,
+      "steps": [
+        "Cường độ điện trường đều giữa hai bản tụ phẳng chân không là $E = \\dfrac{\\sigma}{\\varepsilon_0}$.",
+        "Hiệu điện thế giữa hai bản:",
+        "$$U = Ed = \\frac{\\sigma d}{\\varepsilon_0} = \\frac{1{,}77\\cdot 10^{-8}\\cdot 5{,}0\\cdot 10^{-3}}{8{,}854\\cdot 10^{-12}} \\approx 10{,}0\\text{ V}.$$",
+        "Chọn <strong>B</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-07",
+      "code": "TN-C 24.7",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "trung-binh",
+      "tags": [
+        "tu-dien",
+        "dien-moi"
+      ],
+      "title": "Hệ số phân cực điện môi (độ cảm điện) của mica",
+      "statementVi": "Một tụ điện phẳng có điện dung $C = 200\\text{ pF}$, diện tích mỗi bản $S = 150\\text{ cm}^2$, lấp đầy bởi tấm mica dày $d = 2\\text{ mm}$. Hệ số phân cực điện môi (độ cảm điện $\\chi_e = \\varepsilon_r - 1$) của mica là:",
+      "options": [
+        "$5{,}77$",
+        "$4{,}08$",
+        "$2{,}01$",
+        "$3{,}23$"
+      ],
+      "correctOption": "C",
+      "answer": "$2{,}01$",
+      "verified": true,
+      "steps": [
+        "Từ công thức điện dung tụ điện phẳng $C = \\dfrac{\\varepsilon_0\\varepsilon_r S}{d}$:",
+        "$$\\varepsilon_r = \\frac{Cd}{\\varepsilon_0 S} = \\frac{200\\cdot 10^{-12}\\cdot 2\\cdot 10^{-3}}{8{,}854\\cdot 10^{-12}\\cdot 150\\cdot 10^{-4}} \\approx 3{,}012.$$",
+        "Hệ số phân cực điện môi (độ cảm điện):",
+        "$$\\chi_e = \\varepsilon_r - 1 = 3{,}012 - 1 \\approx 2{,}01.$$",
+        "Chọn <strong>C</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-08",
+      "code": "TN-C 24.8",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "co-ban",
+      "tags": [
+        "tu-dien"
+      ],
+      "title": "Bán kính bản tròn của tụ điện phẳng không khí",
+      "statementVi": "Một tụ điện phẳng không khí có hai bản hình tròn giống nhau. Khi tụ tích điện $Q = 200\\text{ nC}$ thì cường độ điện trường giữa hai bản là $E = 5\\times 10^5\\text{ V/m}$. Bán kính mỗi bản tụ gần nhất với:",
+      "options": [
+        "$0{,}120\\text{ m}$",
+        "$0{,}109\\text{ m}$",
+        "$0{,}077\\text{ m}$",
+        "$0{,}085\\text{ m}$"
+      ],
+      "correctOption": "A",
+      "answer": "$0{,}120\\text{ m}$",
+      "verified": true,
+      "steps": [
+        "Trong tụ điện phẳng không khí: $E = \\dfrac{\\sigma}{\\varepsilon_0} = \\dfrac{Q}{\\pi R^2\\varepsilon_0}$.",
+        "Suy ra bán kính mỗi bản tròn:",
+        "$$R = \\sqrt{\\frac{Q}{\\pi\\varepsilon_0 E}} = \\sqrt{\\frac{200\\cdot 10^{-9}}{\\pi\\cdot 8{,}854\\cdot 10^{-12}\\cdot 5\\cdot 10^5}} \\approx 0{,}1199\\text{ m} \\approx 0{,}120\\text{ m}.$$",
+        "Chọn <strong>A</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-09",
+      "code": "TN-C 24.9",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "nang-cao",
+      "tags": [
+        "nang-luong-dien-truong",
+        "dinh-luat-gauss",
+        "dien-moi"
+      ],
+      "title": "Năng lượng điện trường bên ngoài quả cầu tích điện đều trong điện môi",
+      "statementVi": "Điện tích $Q = 3\\times 10^{-8}\\text{ C}$ phân bố đều trong một quả cầu cách điện bán kính $R = 30\\text{ cm}$ có hằng số điện môi $\\varepsilon_1 = 1{,}5$, đặt trong môi trường đồng nhất vô hạn có $\\varepsilon_2 = 4$. Năng lượng điện trường tồn tại bên ngoài quả cầu là:",
+      "options": [
+        "$1{,}35\\times 10^{-6}\\text{ J}$",
+        "$2{,}25\\times 10^{-6}\\text{ J}$",
+        "$0{,}90\\times 10^{-6}\\text{ J}$",
+        "$3{,}38\\times 10^{-6}\\text{ J}$"
+      ],
+      "correctOption": "D",
+      "answer": "$3{,}38\\times 10^{-6}\\text{ J}$",
+      "verified": true,
+      "steps": [
+        "Ở bên ngoài quả cầu ($r \\ge R$), theo định luật Gauss: $E(r) = \\dfrac{Q}{4\\pi\\varepsilon_0\\varepsilon_2 r^2}$.",
+        "Mật độ năng lượng điện trường: $w_e = \\dfrac{1}{2}\\varepsilon_0\\varepsilon_2 E^2 = \\dfrac{Q^2}{32\\pi^2\\varepsilon_0\\varepsilon_2 r^4}$.",
+        "Tích phân trên toàn bộ không gian ngoài quả cầu ($r$ từ $R$ đến $\\infty$):",
+        "$$W_{\\text{ngoài}} = \\int_R^{\\infty} w_e\\cdot 4\\pi r^2\\,dr = \\frac{Q^2}{8\\pi\\varepsilon_0\\varepsilon_2}\\int_R^{\\infty} \\frac{dr}{r^2} = \\frac{Q^2}{8\\pi\\varepsilon_0\\varepsilon_2 R}.$$",
+        "Thay số: $W_{\\text{ngoài}} = \\dfrac{(3\\cdot 10^{-8})^2}{8\\pi\\cdot 8{,}854\\cdot 10^{-12}\\cdot 4\\cdot 0{,}30} \\approx 3{,}37\\times 10^{-6}\\text{ J} \\approx 3{,}38\\times 10^{-6}\\text{ J}$. Chọn <strong>D</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-10",
+      "code": "TN-C 24.10",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "co-ban",
+      "tags": [
+        "tu-dien",
+        "nang-luong-dien-truong"
+      ],
+      "title": "Nhiệt lượng tỏa ra trên điện trở khi tụ điện phóng điện",
+      "statementVi": "Một tụ điện có điện dung $C = 1\\ \\mu\\text{F}$ được tích điện đến hiệu điện thế $U = 16\\text{ V}$, sau đó nối kín với một điện trở $R = 5\\ \\Omega$. Toàn bộ nhiệt lượng tỏa ra trên điện trở cho đến khi tụ phóng hết điện là:",
+      "options": [
+        "$173\\ \\mu\\text{J}$",
+        "$97\\ \\mu\\text{J}$",
+        "$128\\ \\mu\\text{J}$",
+        "$72\\ \\mu\\text{J}$"
+      ],
+      "correctOption": "C",
+      "answer": "$128\\ \\mu\\text{J}$",
+      "verified": true,
+      "steps": [
+        "Theo định luật bảo toàn năng lượng, toàn bộ năng lượng điện trường tích trữ trong tụ chuyển hóa thành nhiệt tỏa ra trên điện trở:",
+        "$$Q_{\\text{nhiệt}} = W = \\frac{1}{2}CU^2 = \\frac{1}{2}\\cdot 1\\cdot 10^{-6}\\cdot 16^2 = 1{,}28\\cdot 10^{-4}\\text{ J} = 128\\ \\mu\\text{J}.$$",
+        "Chọn <strong>C</strong>."
+      ]
+    },
+    {
+      "id": "std-prob-01",
+      "code": "TL-C 24.1",
+      "type": "problem",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "trung-binh",
+      "tags": [
+        "tu-dien",
+        "dien-moi",
+        "dinh-luat-gauss",
+        "nang-luong-dien-truong"
+      ],
+      "title": "Thiết lập điện dung và năng lượng tụ điện hình trụ đồng trục",
+      "statementVi": "Một tụ điện hình trụ đồng trục gồm hai mặt trụ kim loại dài $\\ell$ ($\\ell \\gg b$), bán kính trong $a$ và bán kính ngoài $b$ ($a \\lt b$), khoảng không gian giữa hai mặt trụ lấp đầy chất điện môi đồng nhất có hằng số điện môi $\\varepsilon_r$. (a) Dùng định lý Ostrogradsky–Gauss tìm biểu thức $\\vec{E}(r)$, hiệu điện thế $U$ và điện dung $C$ của tụ. (b) Áp dụng số với $\\ell = 1{,}00\\text{ m}$, $a = 1{,}00\\text{ cm}$, $b = 3{,}00\\text{ cm}$, $\\varepsilon_r = 2{,}00$, $U = 300\\text{ V}$, tính $C$ và năng lượng điện trường $W$ tích trữ trong tụ.",
+      "answer": "$C = \\dfrac{2\\pi\\varepsilon_0\\varepsilon_r\\ell}{\\ln(b/a)} \\approx 101{,}3\\text{ pF}$; $W \\approx 4{,}56\\ \\mu\\text{J}$.",
+      "verified": true,
+      "steps": [
+        "<strong>(a) Thiết lập công thức:</strong> Giả sử bản trụ trong mang điện tích $+Q$, bản trụ ngoài mang điện tích $-Q$ ($Q > 0$). Do đối xứng trụ, $\\vec{E}$ hướng dọc theo bán kính ra ngoài và có độ lớn chỉ phụ thuộc khoảng cách $r$ đến trục.",
+        "Chọn mặt Gauss hình trụ đồng trục bán kính $r$ ($a \\lt r \\lt b$), chiều dài $\\ell$. Áp dụng định lý Gauss cho vectơ điện cảm $\\vec{D}$:",
+        "$$D(r)\\cdot 2\\pi r\\ell = Q \\Rightarrow E(r) = \\frac{D(r)}{\\varepsilon_0\\varepsilon_r} = \\frac{Q}{2\\pi\\varepsilon_0\\varepsilon_r\\ell\\,r}.$$",
+        "Hiệu điện thế giữa bản trong và bản ngoài:",
+        "$$U = \\int_a^b E(r)\\,dr = \\frac{Q}{2\\pi\\varepsilon_0\\varepsilon_r\\ell}\\int_a^b \\frac{dr}{r} = \\frac{Q}{2\\pi\\varepsilon_0\\varepsilon_r\\ell}\\ln\\left(\\frac{b}{a}\\right).$$",
+        "Suy ra điện dung của tụ điện hình trụ:",
+        "$$C = \\frac{Q}{U} = \\frac{2\\pi\\varepsilon_0\\varepsilon_r\\ell}{\\ln(b/a)}.$$",
+        "<strong>(b) Áp dụng số:</strong>",
+        "$$C = \\frac{2\\pi\\cdot 8{,}854\\cdot 10^{-12}\\cdot 2{,}00\\cdot 1{,}00}{\\ln(3{,}00/1{,}00)} \\approx 1{,}0128\\cdot 10^{-10}\\text{ F} \\approx 101{,}3\\text{ pF}.$$",
+        "Năng lượng điện trường tích trữ trong tụ:",
+        "$$W = \\frac{1}{2}CU^2 = \\frac{1}{2}\\cdot 1{,}0128\\cdot 10^{-10}\\cdot 300^2 \\approx 4{,}557\\cdot 10^{-6}\\text{ J} \\approx 4{,}56\\ \\mu\\text{J}.$$"
+      ]
+    },
+    {
+      "id": "std-prob-02",
+      "code": "TL-C 24.2",
+      "type": "problem",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "trung-binh",
+      "tags": [
+        "dien-moi",
+        "tu-dien"
+      ],
+      "title": "Phân cực điện môi và điện tích liên kết trong tụ điện phẳng",
+      "statementVi": "(a) Nêu hiện tượng phân cực điện môi, định nghĩa vectơ phân cực điện môi $\\vec{P}$ và viết hệ thức liên hệ giữa mật độ điện mặt liên kết $\\sigma_{\\text{lk}}$ với $\\vec{P}$. (b) Một tụ điện phẳng có diện tích mỗi bản $S = 100\\text{ cm}^2$, khoảng cách hai bản $d = 3{,}00\\text{ mm}$, lấp đầy chất điện môi đồng nhất $\\varepsilon_r = 4{,}00$, đặt hiệu điện thế $U = 300\\text{ V}$. Tính độ lớn cường độ điện trường $E$, độ lớn vectơ phân cực $P$, điện tích tự do $Q_+$ trên bản dương và điện tích liên kết $Q_{\\text{lk}}$ trên mặt điện môi áp sát bản dương.",
+      "answer": "$E = 10^5\\text{ V/m}$; $P \\approx 2{,}66\\ \\mu\\text{C/m}^2$; $Q_+ \\approx +35{,}42\\text{ nC}$; $Q_{\\text{lk}} \\approx -26{,}56\\text{ nC}$.",
+      "verified": true,
+      "steps": [
+        "<strong>(a) Lý thuyết phân cực điện môi:</strong> Khi đặt chất điện môi vào điện trường ngoài, các phân tử điện môi bị biến dạng (lệch tâm điện tích dương và âm) hoặc bị định hướng dọc theo điện trường, làm xuất hiện các điện tích liên kết trái dấu trên các mặt giới hạn của điện môi. Đó là hiện tượng phân cực điện môi.",
+        "Vectơ phân cực điện môi $\\vec{P}$ được định nghĩa là tổng vectơ mômen lưỡng cực điện của các phân tử trong một đơn vị thể tích:",
+        "$$\\vec{P} = \\frac{\\sum \\vec{p}_e}{\\Delta V} = \\varepsilon_0(\\varepsilon_r - 1)\\vec{E}.$$",
+        "Mật độ điện mặt liên kết trên mặt điện môi có vectơ pháp tuyến đơn vị hướng ra ngoài $\\vec{n}$ thỏa mãn: $\\sigma_{\\text{lk}} = \\vec{P}\\cdot\\vec{n}$.",
+        "<strong>(b) Áp dụng số:</strong>",
+        "Cường độ điện trường trong điện môi:",
+        "$$E = \\frac{U}{d} = \\frac{300}{3{,}00\\cdot 10^{-3}} = 1{,}00\\cdot 10^5\\text{ V/m}.$$",
+        "Độ lớn vectơ phân cực điện môi:",
+        "$$P = \\varepsilon_0(\\varepsilon_r - 1)E = 8{,}854\\cdot 10^{-12}\\cdot (4{,}00 - 1)\\cdot 10^5 \\approx 2{,}656\\cdot 10^{-6}\\text{ C/m}^2 \\approx 2{,}66\\ \\mu\\text{C/m}^2.$$",
+        "Điện tích tự do trên bản dương ($D = \\varepsilon_0\\varepsilon_r E$):",
+        "$$Q_+ = DS = \\varepsilon_0\\varepsilon_r E S = 8{,}854\\cdot 10^{-12}\\cdot 4{,}00\\cdot 10^5\\cdot 100\\cdot 10^{-4} \\approx +35{,}42\\text{ nC}.$$",
+        "Trên mặt điện môi áp sát bản dương, điện tích liên kết trái dấu với bản dương nên:",
+        "$$Q_{\\text{lk}} = -PS = -2{,}656\\cdot 10^{-6}\\cdot 100\\cdot 10^{-4} \\approx -26{,}56\\text{ nC}.$$"
       ]
     }
   ]
@@ -7290,6 +8661,461 @@
         "Tính từng bán kính: $R_1 = \\frac{1}{0{,}500}\\sqrt{\\frac{2(35 \\times 1{,}66 \\times 10^{-27})(2000)}{1{,}60 \\times 10^{-19}}} \\approx 0{,}07622\\,\\text{m}$ và $R_2 = R_1\\sqrt{\\frac{37}{35}} \\approx 0{,}07837\\,\\text{m}$.",
         "Khoảng cách giữa hai vạch: $\\Delta d = 2(R_2 - R_1) = 2(0{,}07837 - 0{,}07622) \\approx 4{,}30 \\times 10^{-3}\\,\\text{m} = 4{,}30\\,\\text{mm}$. Chọn <strong>B</strong>."
       ]
+    },
+    {
+      "id": "mcq-std-01",
+      "code": "TN-C 27.1",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "co-ban",
+      "tags": [
+        "luc-tu-day-dan",
+        "tu-truong"
+      ],
+      "title": "Cảm ứng từ nhỏ nhất để cân bằng trọng lực thanh dẫn",
+      "statementVi": "Một đoạn dây thẳng dài $50\\text{ cm}$, khối lượng $m = 25\\text{ g}$, mang dòng điện $I = 5{,}0\\text{ A}$ nằm ngang trong một từ trường đều (lấy $g = 9{,}81\\text{ m/s}^2$). Để lực từ cân bằng với trọng lực của dây, độ lớn cảm ứng từ nhỏ nhất phải bằng:",
+      "options": [
+        "$49{,}1\\text{ mT}$",
+        "$98{,}1\\text{ mT}$",
+        "$196\\text{ mT}$",
+        "$9{,}81\\text{ mT}$"
+      ],
+      "correctOption": "B",
+      "answer": "$98{,}1\\text{ mT}$",
+      "verified": true,
+      "steps": [
+        "Độ lớn lực từ tác dụng lên đoạn dây thẳng là $F = I\\ell B\\sin\\alpha$.",
+        "Để cảm ứng từ $B$ nhỏ nhất mà lực từ vẫn cân bằng trọng lực $P = mg$, ta cần $\\sin\\alpha = 1$ (tức $\\vec{B} \\perp$ dây và hướng nằm ngang sao cho lực từ hướng thẳng đứng lên trên).",
+        "Khi đó: $B_{\\min} = \\dfrac{mg}{I\\ell} = \\dfrac{0{,}025 \\times 9{,}81}{5{,}0 \\times 0{,}50} = 0{,}0981\\text{ T} = 98{,}1\\text{ mT}$. Chọn <strong>B</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-02",
+      "code": "TN-C 27.2",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "trung-binh",
+      "tags": [
+        "luc-lorentz",
+        "chuyen-dong-hat-tich-dien",
+        "tu-truong"
+      ],
+      "title": "Bán kính quỹ đạo đinh ốc của proton",
+      "statementVi": "Một proton ($q = 1{,}602 \\times 10^{-19}\\text{ C}$, $m = 1{,}673 \\times 10^{-27}\\text{ kg}$) được tăng tốc từ trạng thái nghỉ qua hiệu điện thế $U = 1\\,200\\text{ V}$, rồi bay vào từ trường đều $B = 0{,}080\\text{ T}$ dưới góc $\\theta = 30^\\circ$ so với $\\vec{B}$. Bán kính đường đinh ốc của proton là:",
+      "options": [
+        "$3{,}13\\text{ cm}$",
+        "$6{,}26\\text{ cm}$",
+        "$5{,}42\\text{ cm}$",
+        "$1{,}56\\text{ cm}$"
+      ],
+      "correctOption": "A",
+      "answer": "$3{,}13\\text{ cm}$",
+      "verified": true,
+      "steps": [
+        "Tốc độ proton sau khi tăng tốc qua $U = 1\\,200\\text{ V}$: $v = \\sqrt{\\dfrac{2eU}{m_p}} = \\sqrt{\\dfrac{2(1{,}602\\times 10^{-19})(1\\,200)}{1{,}673\\times 10^{-27}}} \\approx 4{,}795 \\times 10^5\\text{ m/s}$.",
+        "Thành phần vận tốc vuông góc với $\\vec{B}$: $v_\\perp = v\\sin 30^\\circ \\approx 2{,}397 \\times 10^5\\text{ m/s}$.",
+        "Bán kính đường đinh ốc: $R = \\dfrac{m_p v_\\perp}{eB} = \\dfrac{(1{,}673\\times 10^{-27})(2{,}397\\times 10^5)}{(1{,}602\\times 10^{-19})(0{,}080)} \\approx 0{,}03128\\text{ m} \\approx 3{,}13\\text{ cm}$. Chọn <strong>A</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-03",
+      "code": "TN-C 27.3",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "trung-binh",
+      "tags": [
+        "luc-lorentz",
+        "chuyen-dong-hat-tich-dien",
+        "tu-truong"
+      ],
+      "title": "Bước xoắn của quỹ đạo đinh ốc proton",
+      "statementVi": "Với proton ở câu trên ($U = 1\\,200\\text{ V}$, $B = 0{,}080\\text{ T}$, $\\theta = 30^\\circ$), bước xoắn (đoạn dịch chuyển dọc theo $\\vec{B}$ sau một vòng quay) bằng:",
+      "options": [
+        "$19{,}6\\text{ cm}$",
+        "$39{,}3\\text{ cm}$",
+        "$34{,}0\\text{ cm}$",
+        "$17{,}0\\text{ cm}$"
+      ],
+      "correctOption": "C",
+      "answer": "$34{,}0\\text{ cm}$",
+      "verified": true,
+      "steps": [
+        "Chu kì quay của proton trong từ trường: $T = \\dfrac{2\\pi m_p}{eB} = \\dfrac{2\\pi (1{,}673\\times 10^{-27})}{(1{,}602\\times 10^{-19})(0{,}080)} \\approx 8{,}199 \\times 10^{-7}\\text{ s}$.",
+        "Thành phần vận tốc song song với $\\vec{B}$: $v_\\parallel = v\\cos 30^\\circ \\approx 4{,}795\\times 10^5 \\cdot \\dfrac{\\sqrt{3}}{2} \\approx 4{,}152 \\times 10^5\\text{ m/s}$.",
+        "Bước xoắn: $p = v_\\parallel T \\approx (4{,}152\\times 10^5)(8{,}199\\times 10^{-7}) \\approx 0{,}3405\\text{ m} \\approx 34{,}0\\text{ cm}$. Chọn <strong>C</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-04",
+      "code": "TN-C 27.4",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "co-ban",
+      "tags": [
+        "momen-tu",
+        "tu-truong"
+      ],
+      "title": "Mômen lực từ tác dụng lên khung dây chữ nhật",
+      "statementVi": "Một khung dây chữ nhật gồm $N = 50$ vòng, diện tích mỗi vòng $S = 60\\text{ cm}^2$, mang dòng điện $I = 2{,}0\\text{ A}$, đặt trong từ trường đều $B = 0{,}20\\text{ T}$ sao cho vectơ pháp tuyến của khung hợp với $\\vec{B}$ một góc $30^\\circ$. Mômen lực từ tác dụng lên khung có độ lớn:",
+      "options": [
+        "$0{,}120\\text{ N}\\cdot\\text{m}$",
+        "$0{,}060\\text{ N}\\cdot\\text{m}$",
+        "$0{,}104\\text{ N}\\cdot\\text{m}$",
+        "$0{,}012\\text{ N}\\cdot\\text{m}$"
+      ],
+      "correctOption": "B",
+      "answer": "$0{,}060\\text{ N}\\cdot\\text{m}$",
+      "verified": true,
+      "steps": [
+        "Mômen từ của khung dây: $\\mu = NIS = 50 \\times 2{,}0 \\times 60 \\times 10^{-4} = 0{,}60\\text{ A}\\cdot\\text{m}^2$.",
+        "Độ lớn mômen lực từ: $\\tau = \\mu B\\sin\\theta = 0{,}60 \\times 0{,}20 \\times \\sin 30^\\circ = 0{,}060\\text{ N}\\cdot\\text{m}$. Chọn <strong>B</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-05",
+      "code": "TN-C 27.5",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "co-ban",
+      "tags": [
+        "luc-lorentz",
+        "chuyen-dong-hat-tich-dien",
+        "tu-truong"
+      ],
+      "title": "Chiều từ trường trong bộ lọc vận tốc",
+      "statementVi": "Một chùm ion dương ($q = +e$) bay theo phương ngang từ trái sang phải đi vào bộ lọc vận tốc có điện trường đều $\\vec{E}$ hướng thẳng đứng xuống dưới ($E = 2{,}00 \\cdot 10^4\\text{ V/m}$) và từ trường đều $\\vec{B}_1$ vuông góc với mặt giấy ($B_1 = 0{,}100\\text{ T}$). Để các ion đi thẳng không lệch hướng, chiều của $\\vec{B}_1$ phải là:",
+      "options": [
+        "Từ trong ra ngoài mặt giấy",
+        "Từ ngoài vào trong mặt giấy",
+        "Từ dưới lên trên",
+        "Từ phải sang trái"
+      ],
+      "correctOption": "B",
+      "answer": "Từ ngoài vào trong mặt giấy",
+      "verified": true,
+      "steps": [
+        "Vì ion mang điện dương ($q = +e$) nên lực điện $\\vec{F}_e = q\\vec{E}$ hướng thẳng đứng xuống dưới.",
+        "Để ion đi thẳng, lực từ $\\vec{F}_B = q(\\vec{v} \\times \\vec{B}_1)$ phải hướng thẳng đứng lên trên.",
+        "Theo quy tắc bàn tay phải (với $\\vec{v}$ sang phải, $\\vec{F}_B$ hướng lên), $\\vec{v} \\times \\vec{B}_1$ hướng lên khi $\\vec{B}_1$ hướng từ ngoài vào trong mặt giấy. Chọn <strong>B</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-06",
+      "code": "TN-C 27.6",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "co-ban",
+      "tags": [
+        "luc-lorentz",
+        "chuyen-dong-hat-tich-dien",
+        "tu-truong"
+      ],
+      "title": "Tốc độ ion đi thẳng qua bộ lọc vận tốc",
+      "statementVi": "Trong bộ lọc vận tốc ở câu trên ($E = 2{,}00 \\cdot 10^4\\text{ V/m}$, $B_1 = 0{,}100\\text{ T}$), tốc độ của các ion đi thẳng qua bộ lọc là:",
+      "options": [
+        "$2{,}00 \\cdot 10^5\\text{ m/s}$",
+        "$2{,}00 \\cdot 10^3\\text{ m/s}$",
+        "$1{,}00 \\cdot 10^5\\text{ m/s}$",
+        "$4{,}00 \\cdot 10^5\\text{ m/s}$"
+      ],
+      "correctOption": "A",
+      "answer": "$2{,}00 \\cdot 10^5\\text{ m/s}$",
+      "verified": true,
+      "steps": [
+        "Điều kiện để hạt đi thẳng qua bộ lọc vận tốc là độ lớn lực điện bằng độ lớn lực từ: $qE = qvB_1$.",
+        "Suy ra: $v = \\dfrac{E}{B_1} = \\dfrac{2{,}00 \\times 10^4}{0{,}100} = 2{,}00 \\times 10^5\\text{ m/s}$. Chọn <strong>A</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-07",
+      "code": "TN-C 27.7",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "trung-binh",
+      "tags": [
+        "luc-lorentz",
+        "chuyen-dong-hat-tich-dien",
+        "tu-truong"
+      ],
+      "title": "Đường kính quỹ đạo trong khối phổ kế",
+      "statementVi": "Sau khi rời khỏi bộ lọc vận tốc ($v = 2{,}00 \\cdot 10^5\\text{ m/s}$), ion ($q = +e$, $m = 3{,}34 \\cdot 10^{-27}\\text{ kg}$) bay vuông góc vào vùng từ trường đều $B_2 = 0{,}250\\text{ T}$. Khoảng cách giữa điểm vào và điểm ra sau khi đi hết nửa vòng tròn ($2R$) bằng:",
+      "options": [
+        "$1{,}67\\text{ cm}$",
+        "$5{,}24\\text{ cm}$",
+        "$3{,}34\\text{ cm}$",
+        "$6{,}68\\text{ cm}$"
+      ],
+      "correctOption": "C",
+      "answer": "$3{,}34\\text{ cm}$",
+      "verified": true,
+      "steps": [
+        "Bán kính quỹ đạo tròn trong từ trường $B_2$: $R = \\dfrac{mv}{qB_2} = \\dfrac{(3{,}34\\times 10^{-27})(2{,}00\\times 10^5)}{(1{,}60\\times 10^{-19})(0{,}250)} = 0{,}0167\\text{ m} = 1{,}67\\text{ cm}$.",
+        "Khoảng cách giữa điểm vào và điểm ra sau nửa vòng tròn là đường kính quỹ đạo: $2R = 2 \\times 1{,}67 = 3{,}34\\text{ cm}$. Chọn <strong>C</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-08",
+      "code": "TN-C 27.8",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "co-ban",
+      "tags": [
+        "luc-tu-day-dan",
+        "ly-thuyet-co-ban",
+        "tu-truong"
+      ],
+      "title": "Phương của lực từ tác dụng lên phần tử dòng điện",
+      "statementVi": "Lực từ $d\\vec{F}$ tác dụng lên phần tử dòng điện $I\\,d\\vec{\\ell}$ đặt trong từ trường đều $\\vec{B}$ có phương:",
+      "options": [
+        "trùng với phương của $I\\,d\\vec{\\ell}$",
+        "trùng với phương của $\\vec{B}$",
+        "vuông góc với mặt phẳng chứa $I\\,d\\vec{\\ell}$ và $\\vec{B}$",
+        "hợp với $I\\,d\\vec{\\ell}$ một góc $45^\\circ$"
+      ],
+      "correctOption": "C",
+      "answer": "vuông góc với mặt phẳng chứa $I\\,d\\vec{\\ell}$ và $\\vec{B}$",
+      "verified": true,
+      "steps": [
+        "Theo công thức Ampère, lực từ tác dụng lên phần tử dòng điện là $d\\vec{F} = I\\,d\\vec{\\ell} \\times \\vec{B}$.",
+        "Theo định nghĩa tích có hướng, $d\\vec{F}$ luôn vuông góc với mặt phẳng chứa hai vectơ $I\\,d\\vec{\\ell}$ và $\\vec{B}$. Chọn <strong>C</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-09",
+      "code": "TN-C 27.9",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "co-ban",
+      "tags": [
+        "luc-lorentz",
+        "tu-truong"
+      ],
+      "title": "Độ lớn lực Lorentz tác dụng lên proton",
+      "statementVi": "Một proton ($q = 1{,}60 \\cdot 10^{-19}\\text{ C}$) bay vuông góc vào từ trường đều $B = 0{,}5\\text{ T}$ với tốc độ $v = 2 \\cdot 10^6\\text{ m/s}$. Độ lớn lực Lorentz tác dụng lên proton là:",
+      "options": [
+        "$3{,}2 \\cdot 10^{-13}\\text{ N}$",
+        "$1{,}6 \\cdot 10^{-13}\\text{ N}$",
+        "$1{,}6 \\cdot 10^{-19}\\text{ N}$",
+        "$8{,}0 \\cdot 10^{-14}\\text{ N}$"
+      ],
+      "correctOption": "B",
+      "answer": "$1{,}6 \\cdot 10^{-13}\\text{ N}$",
+      "verified": true,
+      "steps": [
+        "Vì $\\vec{v} \\perp \\vec{B}$ nên độ lớn lực Lorentz là: $F = |q|vB\\sin 90^\\circ = (1{,}60 \\times 10^{-19})(2 \\times 10^6)(0{,}5) = 1{,}6 \\times 10^{-13}\\text{ N}$. Chọn <strong>B</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-10",
+      "code": "TN-C 27.10",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "co-ban",
+      "tags": [
+        "luc-lorentz",
+        "ly-thuyet-co-ban",
+        "tu-truong"
+      ],
+      "title": "Đặc điểm hướng của lực Lorentz",
+      "statementVi": "Đặc điểm đúng về hướng của lực Lorentz $\\vec{F} = q(\\vec{v} \\times \\vec{B})$ tác dụng lên hạt mang điện chuyển động trong từ trường là:",
+      "options": [
+        "Luôn vuông góc với mặt phẳng chứa $\\vec{v}$ và $\\vec{B}$",
+        "Luôn cùng chiều với chiều chuyển động của hạt",
+        "Nằm trong mặt phẳng chứa $\\vec{v}$ và $\\vec{B}$",
+        "Luôn ngược chiều với $\\vec{B}$"
+      ],
+      "correctOption": "A",
+      "answer": "Luôn vuông góc với mặt phẳng chứa $\\vec{v}$ và $\\vec{B}$",
+      "verified": true,
+      "steps": [
+        "Từ $\\vec{F} = q(\\vec{v} \\times \\vec{B})$, lực Lorentz là tích có hướng của $\\vec{v}$ và $\\vec{B}$ nên luôn vuông góc với mặt phẳng chứa $\\vec{v}$ và $\\vec{B}$ (và do đó không sinh công). Chọn <strong>A</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-11",
+      "code": "TN-C 27.11",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "trung-binh",
+      "tags": [
+        "luc-lorentz",
+        "tu-truong"
+      ],
+      "title": "Lực Lorentz tác dụng lên electron bay song song đoạn dây thẳng",
+      "statementVi": "Một đoạn dây thẳng $AB = 20\\text{ cm}$ mang dòng điện $I = 10\\text{ A}$. Tại điểm $M$ nằm trên đường trung trực của $AB$ và cách dây $10\\text{ cm}$ (có $B = 14{,}14\\ \\mu\\text{T}$), một electron bay qua $M$ với vận tốc $v = 3{,}0 \\cdot 10^6\\text{ m/s}$ song song với $AB$. Độ lớn lực Lorentz tác dụng lên electron là:",
+      "options": [
+        "$6{,}79 \\cdot 10^{-18}\\text{ N}$",
+        "$4{,}80 \\cdot 10^{-18}\\text{ N}$",
+        "$9{,}60 \\cdot 10^{-18}\\text{ N}$",
+        "$0\\text{ N}$"
+      ],
+      "correctOption": "A",
+      "answer": "$6{,}79 \\cdot 10^{-18}\\text{ N}$",
+      "verified": true,
+      "steps": [
+        "Tại $M$, vectơ cảm ứng từ $\\vec{B}$ vuông góc với mặt phẳng chứa đoạn dây $AB$ và điểm $M$.",
+        "Vì electron bay song song với $AB$ nên $\\vec{v} \\perp \\vec{B}$ ($\\sin 90^\\circ = 1$).",
+        "Độ lớn lực Lorentz: $F = e v B = (1{,}60 \\times 10^{-19})(3{,}0 \\times 10^6)(14{,}14 \\times 10^{-6}) \\approx 6{,}79 \\times 10^{-18}\\text{ N}$. Chọn <strong>A</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-12",
+      "code": "TN-C 27.12",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "trung-binh",
+      "tags": [
+        "luc-lorentz",
+        "chuyen-dong-hat-tich-dien",
+        "tu-truong"
+      ],
+      "title": "Bán kính quỹ đạo của hạt alpha sau bộ lọc vận tốc",
+      "statementVi": "Một hạt alpha ($q = +2e$, $m = 6{,}64 \\cdot 10^{-27}\\text{ kg}$) đi thẳng qua bộ lọc vận tốc có $E = 4{,}0 \\cdot 10^4\\text{ V/m}$, $B = 0{,}020\\text{ T}$ rồi bay vào vùng chỉ có từ trường đều $B$ đó (vuông góc với $\\vec{B}$). Bán kính quỹ đạo tròn của hạt alpha là:",
+      "options": [
+        "$2{,}075\\text{ m}$",
+        "$1{,}038\\text{ m}$",
+        "$4{,}150\\text{ m}$",
+        "$0{,}519\\text{ m}$"
+      ],
+      "correctOption": "A",
+      "answer": "$2{,}075\\text{ m}$",
+      "verified": true,
+      "steps": [
+        "Tốc độ hạt alpha đi thẳng qua bộ lọc: $v = \\dfrac{E}{B} = \\dfrac{4{,}0 \\times 10^4}{0{,}020} = 2{,}0 \\times 10^6\\text{ m/s}$.",
+        "Bán kính quỹ đạo tròn trong từ trường $B$: $R = \\dfrac{mv}{qB} = \\dfrac{(6{,}64 \\times 10^{-27})(2{,}0 \\times 10^6)}{2(1{,}60 \\times 10^{-19})(0{,}020)} = 2{,}075\\text{ m}$. Chọn <strong>A</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-13",
+      "code": "TN-C 27.13",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "trung-binh",
+      "tags": [
+        "luc-lorentz",
+        "chuyen-dong-hat-tich-dien",
+        "tu-truong"
+      ],
+      "title": "Mômen động lượng của proton đối với tâm quỹ đạo tròn",
+      "statementVi": "Một proton ($m_p = 1{,}67 \\times 10^{-27}\\text{ kg}$) được gia tốc qua hiệu điện thế $U = 800\\text{ V}$ rồi bay vuông góc vào từ trường đều $B = 0{,}20\\text{ T}$. Mômen động lượng của proton đối với tâm quỹ đạo tròn có giá trị nào dưới đây (lưu ý: đề gốc in nhầm lũy thừa $10^{-27}$ thay vì $10^{-24}$)?",
+      "options": [
+        "$20{,}88 \\times 10^{-27}\\text{ kg}\\cdot\\text{m}^2/\\text{s}$",
+        "$13{,}36 \\times 10^{-27}\\text{ kg}\\cdot\\text{m}^2/\\text{s}$",
+        "$10{,}02 \\times 10^{-27}\\text{ kg}\\cdot\\text{m}^2/\\text{s}$",
+        "$16{,}70 \\times 10^{-27}\\text{ kg}\\cdot\\text{m}^2/\\text{s}$"
+      ],
+      "correctOption": "B",
+      "answer": "$13{,}36 \\times 10^{-24}\\text{ kg}\\cdot\\text{m}^2/\\text{s}$ (đề gốc in nhầm $10^{-27}$)",
+      "verified": true,
+      "steps": [
+        "Bán kính quỹ đạo: $R = \\dfrac{m_p v}{eB}$, do đó mômen động lượng đối với tâm quỹ đạo là $L = m_p v R = \\dfrac{m_p^2 v^2}{eB}$.",
+        "Từ định lí động năng $\\dfrac{1}{2}m_p v^2 = eU \\Rightarrow m_p v^2 = 2eU$, ta thu được $L = \\dfrac{2m_p U}{B}$.",
+        "Thay số: $L = \\dfrac{2(1{,}67 \\times 10^{-27})(800)}{0{,}20} = 1{,}336 \\times 10^{-23} = 13{,}36 \\times 10^{-24}\\text{ kg}\\cdot\\text{m}^2/\\text{s}$. (Lưu ý: đề gốc in nhầm bậc $10^{-27}$ thay cho $10^{-24}$). Chọn <strong>B</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-14",
+      "code": "TN-C 27.14",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "trung-binh",
+      "tags": [
+        "luc-tu-day-dan",
+        "tu-truong"
+      ],
+      "title": "Tổng lực căng của hai dây treo thanh đồng trong từ trường",
+      "statementVi": "Một thanh đồng có khối lượng $m = 200\\text{ g}$, dài $\\ell = 1\\text{ m}$ được treo nằm ngang bằng hai sợi dây nhẹ thẳng đứng trong từ trường đều $B = 0{,}2\\text{ T}$ hướng thẳng đứng lên trên. Cho dòng điện $I = 10\\text{ A}$ chạy qua thanh (lấy $g = 9{,}8\\text{ m/s}^2$). Khi thanh cân bằng, tổng lực căng của hai dây treo là:",
+      "options": [
+        "$2{,}80\\text{ N}$",
+        "$3{,}16\\text{ N}$",
+        "$2{,}12\\text{ N}$",
+        "$1{,}88\\text{ N}$"
+      ],
+      "correctOption": "A",
+      "answer": "$2{,}80\\text{ N}$",
+      "verified": true,
+      "steps": [
+        "Trọng lực tác dụng lên thanh hướng thẳng đứng xuống dưới: $P = mg = 0{,}2 \\times 9{,}8 = 1{,}96\\text{ N}$.",
+        "Vì $\\vec{B}$ thẳng đứng và thanh nằm ngang nên lực từ $\\vec{F}_t$ có phương nằm ngang (vuông góc với $\\vec{P}$) và độ lớn: $F_t = I\\ell B = 10 \\times 1 \\times 0{,}2 = 2{,}00\\text{ N}$.",
+        "Khi thanh cân bằng, tổng lực căng $\\vec{T} = -(\\vec{P} + \\vec{F}_t)$ có độ lớn: $T = \\sqrt{P^2 + F_t^2} = \\sqrt{1{,}96^2 + 2{,}00^2} = \\sqrt{7{,}8416} \\approx 2{,}80\\text{ N}$. Chọn <strong>A</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-15",
+      "code": "TN-C 27.15",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "trung-binh",
+      "tags": [
+        "momen-tu",
+        "tu-truong"
+      ],
+      "title": "Công của lực từ khi quay khung dây tròn",
+      "statementVi": "Một khung dây tròn đường kính $d = 15\\text{ cm}$ đặt trong từ trường đều $B = 5 \\cdot 10^{-3}\\text{ T}$ sao cho mặt phẳng khung hợp với $\\vec{B}$ một góc $45^\\circ$. Cho dòng điện $I = 5\\text{ A}$ chạy qua khung. Công của lực từ khi quay khung một góc $90^\\circ$ theo chiều tăng từ thông là:",
+      "options": [
+        "$0{,}44\\text{ mJ}$",
+        "$0{,}38\\text{ mJ}$",
+        "$0{,}23\\text{ mJ}$",
+        "$0{,}62\\text{ mJ}$"
+      ],
+      "correctOption": "D",
+      "answer": "$0{,}62\\text{ mJ}$",
+      "verified": true,
+      "steps": [
+        "Diện tích khung dây tròn: $S = \\dfrac{\\pi d^2}{4} = \\dfrac{\\pi (0{,}15)^2}{4} \\approx 0{,}01767\\text{ m}^2$.",
+        "Ban đầu mặt phẳng khung hợp với $\\vec{B}$ góc $45^\\circ$ nên pháp tuyến $\\vec{n}$ hợp với $\\vec{B}$ góc $135^\\circ$ (hoặc $45^\\circ$). Để quay khung $90^\\circ$ theo chiều tăng từ thông, góc giữa $\\vec{n}$ và $\\vec{B}$ thay đổi từ $\\theta_1 = 135^\\circ$ đến $\\theta_2 = 45^\\circ$.",
+        "Độ biến thiên từ thông: $\\Delta\\Phi = BS(\\cos 45^\\circ - \\cos 135^\\circ) = 2BS\\cos 45^\\circ = \\sqrt{2}\\,BS$.",
+        "Công của lực từ: $A = I\\Delta\\Phi = \\sqrt{2} \\times 5 \\times (5 \\times 10^{-3}) \\times 0{,}01767 \\approx 6{,}25 \\times 10^{-4}\\text{ J} \\approx 0{,}62\\text{ mJ}$. Chọn <strong>D</strong>."
+      ]
+    },
+    {
+      "id": "std-prob-01",
+      "code": "TL-C 27.1",
+      "type": "problem",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "nang-cao",
+      "tags": [
+        "luc-lorentz",
+        "chuyen-dong-hat-tich-dien",
+        "tu-truong"
+      ],
+      "title": "Khảo sát quỹ đạo electron trong từ trường đều từ đồ thị $r^2(U)$",
+      "statementVi": "Một chùm electron được tăng tốc từ trạng thái nghỉ qua hiệu điện thế $U$ rồi bay vào miền $x \\gt 0$ theo phương $+Ox$, nơi có từ trường đều $\\vec{B}$ vuông góc hướng vào trong mặt giấy. Đồ thị thực nghiệm biểu diễn bình phương bán kính quỹ đạo $r^2\\ (\\text{cm}^2)$ theo $U\\ (\\text{V})$ là một đường thẳng đi qua gốc tọa độ $(0;\\,0)$ và điểm $(600\\text{ V};\\,6\\text{ cm}^2)$. (a) Thiết lập hệ thức giữa $r^2$ và $U$, từ đó tính độ lớn cảm ứng từ $B$. (b) Với $U = 900\\text{ V}$, tìm tọa độ điểm $M$ nơi electron trở lại biên $x = 0$ và thời gian electron chuyển động trong từ trường.",
+      "answer": "(a) $r^2 = \\dfrac{2m_e}{eB^2}U$, $B \\approx 3{,}37\\text{ mT}$; (b) $M(0,\\,-6{,}00\\text{ cm})$, $t \\approx 5{,}30\\text{ ns}$",
+      "verified": true,
+      "steps": [
+        "<strong>Câu (a):</strong> Động năng của electron sau khi tăng tốc qua $U$: $\\dfrac{1}{2}m_e v^2 = eU \\Rightarrow v = \\sqrt{\\dfrac{2eU}{m_e}}$.",
+        "Khi bay vuông góc vào từ trường đều $\\vec{B}$, lực Lorentz đóng vai trò lực hướng tâm: $evB = \\dfrac{m_e v^2}{r} \\Rightarrow r = \\dfrac{m_e v}{eB}$.",
+        "Bình phương hai vế và thế $v^2 = \\dfrac{2eU}{m_e}$: $r^2 = \\dfrac{m_e^2}{e^2 B^2}\\cdot\\dfrac{2eU}{m_e} = \\dfrac{2m_e}{eB^2}U$.",
+        "Từ đồ thị đi qua $(0;\\,0)$ và $(600\\text{ V};\\,6\\text{ cm}^2)$, hệ số góc là $k = \\dfrac{6 \\times 10^{-4}\\text{ m}^2}{600\\text{ V}} = 10^{-6}\\text{ m}^2/\\text{V}$.",
+        "Suy ra độ lớn cảm ứng từ: $B = \\sqrt{\\dfrac{2m_e}{ek}} = \\sqrt{\\dfrac{2(9{,}109\\times 10^{-31})}{(1{,}602\\times 10^{-19})(10^{-6})}} \\approx 3{,}372 \\times 10^{-3}\\text{ T} \\approx 3{,}37\\text{ mT}$ (với $m_e = 9{,}11\\times 10^{-31}\\text{ kg}$, $e = 1{,}60\\times 10^{-19}\\text{ C}$ cho $3{,}375\\text{ mT}$).",
+        "<strong>Câu (b):</strong> Với $U = 900\\text{ V}$: $r^2 = kU = 10^{-6} \\times 900 = 9 \\times 10^{-4}\\text{ m}^2 \\Rightarrow r = 0{,}0300\\text{ m} = 3{,}00\\text{ cm}$.",
+        "Electron bay theo $+Ox$ và $\\vec{B}$ hướng vào trong ($-Oz$). Do $q = -e \\lt 0$, lực Lorentz $\\vec{F} = -e(\\vec{v}\\times\\vec{B})$ hướng theo $-Oy$ nên electron uốn cong xuống dưới theo nửa đường tròn đường kính $2r = 6{,}00\\text{ cm}$ và trở lại biên $x = 0$ tại $M(0,\\,-6{,}00\\text{ cm})$.",
+        "Thời gian electron chuyển động trong từ trường bằng nửa chu kì cyclotron: $t = \\dfrac{T}{2} = \\dfrac{\\pi m_e}{eB} = \\dfrac{\\pi(9{,}109\\times 10^{-31})}{(1{,}602\\times 10^{-19})(3{,}372\\times 10^{-3})} \\approx 5{,}30\\text{ ns}$."
+      ]
+    },
+    {
+      "id": "std-prob-02",
+      "code": "TL-C 27.2",
+      "type": "problem",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "nang-cao",
+      "tags": [
+        "luc-tu-day-dan",
+        "tu-truong"
+      ],
+      "title": "Thanh dẫn nằm trên ray nghiêng trong từ trường thẳng đứng",
+      "statementVi": "Một thanh dẫn có khối lượng $m = 40{,}0\\text{ g}$, dài $\\ell = 25{,}0\\text{ cm}$ nằm ngang trên hai thanh ray song song không ma sát nghiêng góc $\\theta = 30^\\circ$ so với mặt phẳng ngang. Toàn bộ hệ đặt trong từ trường đều $B = 0{,}400\\text{ T}$ hướng thẳng đứng lên trên (lấy $g = 9{,}81\\text{ m/s}^2$). (a) Xác định chiều dòng điện trong thanh để thanh đứng yên cân bằng. (b) Tính cường độ dòng điện $I$ khi cân bằng và tổng phản lực $N$ của hai ray. (c) Giữ nguyên cường độ dòng điện $I$, giảm $B$ còn $0{,}200\\text{ T}$, xác định chiều và độ lớn gia tốc của thanh.",
+      "answer": "(a) Dòng điện hướng sao cho lực từ nằm ngang hướng vào phía dốc lên; (b) $I \\approx 2{,}27\\text{ A}$, $N \\approx 0{,}453\\text{ N}$; (c) Trượt xuống dốc với $a \\approx 2{,}45\\text{ m/s}^2$",
+      "verified": true,
+      "steps": [
+        "<strong>Câu (a):</strong> Trọng lực $\\vec{P}$ hướng thẳng đứng xuống dưới có thành phần kéo thanh trượt xuống dốc là $P\\sin\\theta$. Để thanh đứng yên, lực từ $\\vec{F}_t = I\\vec{\\ell} \\times \\vec{B}$ (nằm ngang vì $\\vec{B}$ thẳng đứng) phải hướng vào trong dốc (có thành phần hướng lên dọc theo mặt nghiêng). Áp dụng quy tắc bàn tay phải: nếu mặt dốc đi lên sang phải và $\\vec{B}$ hướng lên thì dòng điện phải hướng từ trong ra ngoài mặt phẳng hình vẽ (sao cho $\\vec{\\ell} \\times \\vec{B}$ hướng sang phải).",
+        "<strong>Câu (b):</strong> Chiếu phương trình cân bằng $\\vec{P} + \\vec{N} + \\vec{F}_t = \\vec{0}$ lên phương dọc theo mặt nghiêng (lên dốc) và phương vuông góc với mặt nghiêng:",
+        "• Dọc mặt nghiêng: $F_t\\cos\\theta = mg\\sin\\theta \\Rightarrow I\\ell B\\cos\\theta = mg\\sin\\theta \\Rightarrow I = \\dfrac{mg\\tan\\theta}{\\ell B} = \\dfrac{0{,}040 \\times 9{,}81 \\times \\tan 30^\\circ}{0{,}250 \\times 0{,}400} \\approx 2{,}266\\text{ A} \\approx 2{,}27\\text{ A}$.",
+        "• Vuông góc mặt nghiêng: $N = mg\\cos\\theta + F_t\\sin\\theta = mg\\cos\\theta + mg\\dfrac{\\sin^2\\theta}{\\cos\\theta} = \\dfrac{mg}{\\cos\\theta} = \\dfrac{0{,}040 \\times 9{,}81}{\\cos 30^\\circ} \\approx 0{,}453\\text{ N}$.",
+        "<strong>Câu (c):</strong> Khi giảm $B$ còn $B' = \\dfrac{B}{2} = 0{,}200\\text{ T}$ (giữ nguyên $I$), lực từ giảm còn $F_t' = \\dfrac{F_t}{2}$, nên $F_t'\\cos\\theta = \\dfrac{1}{2}mg\\sin\\theta \\lt mg\\sin\\theta$. Thanh trượt xuống dọc theo ray.",
+        "Độ lớn gia tốc của thanh: $a = \\dfrac{mg\\sin\\theta - F_t'\\cos\\theta}{m} = \\dfrac{1}{2}g\\sin 30^\\circ = \\dfrac{9{,}81 \\times 0{,}5}{2} \\approx 2{,}45\\text{ m/s}^2$."
+      ]
     }
   ]
 }
@@ -7730,6 +9556,390 @@
         "Hai cung tròn đồng tâm có dòng điện chạy ngược chiều nhau nên vectơ cảm ứng từ tại $O$ ngược chiều nhau; góc chắn $\\theta = 120^\\circ = \\frac{2\\pi}{3}\\,\\text{rad}$.",
         "Theo định luật Biot–Savart và nguyên lí chồng chất: $B = \\frac{\\mu_0 I \\theta}{4\\pi}\\left(\\frac{1}{R_1} - \\frac{1}{R_2}\\right) = 10^{-7} \\cdot 6{,}00 \\cdot \\frac{2\\pi}{3}\\left(\\frac{1}{0{,}050} - \\frac{1}{0{,}100}\\right)$.",
         "Suy ra $B = 4\\pi \\times 10^{-7} \\cdot 10 \\approx 1{,}257 \\times 10^{-5}\\,\\text{T} \\approx 12{,}6\\,\\mu\\text{T}$. Chọn <strong>B</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-01",
+      "code": "TN-C 28.1",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "trung-binh",
+      "tags": [
+        "dinh-luat-ampere",
+        "tu-truong"
+      ],
+      "title": "Cường độ từ trường bên trong dây dẫn trụ đặc",
+      "statementVi": "Một dây dẫn trụ đặc bán kính $R = 2{,}0\\text{ mm}$ mang dòng điện $I = 6{,}28\\text{ A}$ phân bố đều trên tiết diện. Cường độ từ trường $H$ tại điểm bên trong dây cách trục $r = 1{,}0\\text{ mm}$ bằng:",
+      "options": [
+        "$1\\,000\\text{ A/m}$",
+        "$500\\text{ A/m}$",
+        "$125\\text{ A/m}$",
+        "$250\\text{ A/m}$"
+      ],
+      "correctOption": "D",
+      "answer": "$250\\text{ A/m}$",
+      "verified": true,
+      "steps": [
+        "Áp dụng định lý Ampère cho đường tròn đồng trục bán kính $r \\lt R$: $H \\cdot 2\\pi r = I_{\\text{trong}} = I\\dfrac{r^2}{R^2}$.",
+        "Suy ra: $H = \\dfrac{Ir}{2\\pi R^2} = \\dfrac{6{,}28 \\times 1{,}0\\times 10^{-3}}{2\\pi (2{,}0\\times 10^{-3})^2} \\approx 250\\text{ A/m}$. Chọn <strong>D</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-02",
+      "code": "TN-C 28.2",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "co-ban",
+      "tags": [
+        "biot-savart",
+        "tu-truong"
+      ],
+      "title": "Cảm ứng từ tại tâm cuộn dây tròn",
+      "statementVi": "Một cuộn dây tròn gồm $N = 25$ vòng quấn khít nhau, bán kính $R = 5{,}0\\text{ cm}$, mang dòng điện $I = 0{,}40\\text{ A}$ đặt trong không khí. Độ lớn cảm ứng từ tại tâm cuộn dây là:",
+      "options": [
+        "$5{,}02\\ \\mu\\text{T}$",
+        "$62{,}8\\ \\mu\\text{T}$",
+        "$125{,}6\\ \\mu\\text{T}$",
+        "$251{,}2\\ \\mu\\text{T}$"
+      ],
+      "correctOption": "C",
+      "answer": "$125{,}6\\ \\mu\\text{T}$",
+      "verified": true,
+      "steps": [
+        "Cảm ứng từ tại tâm cuộn dây tròn: $B = \\dfrac{\\mu_0 NI}{2R} = \\dfrac{4\\pi \\times 10^{-7} \\times 25 \\times 0{,}40}{2 \\times 0{,}050} = 4\\pi \\times 10^{-5}\\text{ T} \\approx 125{,}6\\ \\mu\\text{T}$. Chọn <strong>C</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-03",
+      "code": "TN-C 28.3",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "co-ban",
+      "tags": [
+        "biot-savart",
+        "tu-truong"
+      ],
+      "title": "Cảm ứng từ do dây thẳng dài vô hạn gây ra",
+      "statementVi": "Một dây dẫn thẳng dài vô hạn mang dòng điện $I = 5\\text{ A}$ đặt trong không khí. Cảm ứng từ tại điểm $M$ cách dây $10\\text{ cm}$ có độ lớn:",
+      "options": [
+        "$10^{-6}\\text{ T}$",
+        "$5 \\cdot 10^{-6}\\text{ T}$",
+        "$10^{-5}\\text{ T}$",
+        "$2 \\cdot 10^{-5}\\text{ T}$"
+      ],
+      "correctOption": "C",
+      "answer": "$10^{-5}\\text{ T}$",
+      "verified": true,
+      "steps": [
+        "Áp dụng công thức cảm ứng từ của dây thẳng dài vô hạn: $B = \\dfrac{\\mu_0 I}{2\\pi r} = \\dfrac{2 \\times 10^{-7} \\times 5}{0{,}10} = 10^{-5}\\text{ T}$. Chọn <strong>C</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-04",
+      "code": "TN-C 28.4",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "co-ban",
+      "tags": [
+        "ly-thuyet-co-ban",
+        "tu-truong"
+      ],
+      "title": "Đặc điểm đường sức từ trường",
+      "statementVi": "Phát biểu đúng về đặc điểm của các đường sức từ trường là:",
+      "options": [
+        "Là các đường cong khép kín hoặc trải dài vô tận, thể hiện từ trường không có nguồn (không có từ tích độc lập)",
+        "Luôn đi từ cực nam sang cực bắc ở bên ngoài nam châm",
+        "Có thể cắt chéo nhau tại các điểm có từ trường mạnh",
+        "Luôn là các đường thẳng song song cách đều nhau"
+      ],
+      "correctOption": "A",
+      "answer": "Là các đường cong khép kín hoặc trải dài vô tận, thể hiện từ trường không có nguồn (không có từ tích độc lập)",
+      "verified": true,
+      "steps": [
+        "Theo định lý Gauss cho từ trường $\\oint \\vec{B}\\cdot d\\vec{S} = 0$, không tồn tại từ tích độc lập. Vì vậy đường sức từ luôn là những đường cong khép kín (hoặc kéo dài ra vô cùng), không bao giờ bắt đầu hay kết thúc ở một điểm trong không gian. Chọn <strong>A</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-05",
+      "code": "TN-C 28.5",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "trung-binh",
+      "tags": [
+        "biot-savart",
+        "tu-truong"
+      ],
+      "title": "Cảm ứng từ của đoạn dây thẳng hữu hạn",
+      "statementVi": "Một đoạn dây thẳng $AB = 20\\text{ cm}$ mang dòng điện $I = 10\\text{ A}$ đặt trong chân không. Độ lớn cảm ứng từ $B$ tại điểm $M$ nằm trên đường trung trực của $AB$ và cách dây $10\\text{ cm}$ là:",
+      "options": [
+        "$14{,}1\\ \\mu\\text{T}$",
+        "$20{,}0\\ \\mu\\text{T}$",
+        "$10{,}0\\ \\mu\\text{T}$",
+        "$28{,}2\\ \\mu\\text{T}$"
+      ],
+      "correctOption": "A",
+      "answer": "$14{,}1\\ \\mu\\text{T}$",
+      "verified": true,
+      "steps": [
+        "Do $M$ nằm trên trung trực cách dây $d = 10\\text{ cm} = \\dfrac{AB}{2}$, hai góc nhìn hai đầu đoạn dây bằng nhau và có $\\sin\\theta_1 = \\sin\\theta_2 = \\dfrac{10}{\\sqrt{10^2 + 10^2}} = \\dfrac{\\sqrt{2}}{2}$.",
+        "Áp dụng định luật Biot–Savart: $B = \\dfrac{\\mu_0 I}{4\\pi d}(\\sin\\theta_1 + \\sin\\theta_2) = \\dfrac{10^{-7} \\times 10}{0{,}10} \\cdot \\sqrt{2} = 10^{-5}\\sqrt{2}\\text{ T} \\approx 14{,}1\\ \\mu\\text{T}$. Chọn <strong>A</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-06",
+      "code": "TN-C 28.6",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "co-ban",
+      "tags": [
+        "dinh-luat-ampere",
+        "tu-truong"
+      ],
+      "title": "Cảm ứng từ trong lòng ống dây solenoid",
+      "statementVi": "Một ống dây solenoid dài $\\ell = 40\\text{ cm}$, gồm $N = 800$ vòng dây, mang dòng điện $I = 5{,}0\\text{ A}$. Cảm ứng từ trong lòng ống dây là:",
+      "options": [
+        "$4\\pi \\cdot 10^{-3}\\text{ T}$",
+        "$2\\pi \\cdot 10^{-3}\\text{ T}$",
+        "$8\\pi \\cdot 10^{-3}\\text{ T}$",
+        "$\\pi \\cdot 10^{-3}\\text{ T}$"
+      ],
+      "correctOption": "A",
+      "answer": "$4\\pi \\cdot 10^{-3}\\text{ T}$",
+      "verified": true,
+      "steps": [
+        "Cảm ứng từ bên trong solenoid: $B = \\mu_0 \\dfrac{N}{\\ell} I = (4\\pi \\times 10^{-7}) \\dfrac{800}{0{,}40} \\times 5{,}0 = 4\\pi \\times 10^{-3}\\text{ T}$. Chọn <strong>A</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-07",
+      "code": "TN-C 28.7",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "trung-binh",
+      "tags": [
+        "biot-savart",
+        "nguyen-ly-chong-chat",
+        "tu-truong"
+      ],
+      "title": "Từ trường tổng hợp của dây thẳng và vòng tròn đồng phẳng",
+      "statementVi": "Một dây dẫn thẳng rất dài mang dòng điện $I = 10\\text{ A}$, ở giữa được uốn thành một vòng tròn khép kín bán kính $R = 5{,}0\\text{ cm}$ (sao cho từ trường do phần thẳng và phần tròn gây ra tại tâm vòng cùng chiều). Độ lớn cảm ứng từ tổng hợp tại tâm vòng tròn là:",
+      "options": [
+        "$(4\\pi + 4) \\cdot 10^{-5}\\text{ T}$",
+        "$(4\\pi - 4) \\cdot 10^{-5}\\text{ T}$",
+        "$4\\pi \\cdot 10^{-5}\\text{ T}$",
+        "$4 \\cdot 10^{-5}\\text{ T}$"
+      ],
+      "correctOption": "A",
+      "answer": "$(4\\pi + 4) \\cdot 10^{-5}\\text{ T}$",
+      "verified": true,
+      "steps": [
+        "Cảm ứng từ do phần dây thẳng dài vô hạn tại tâm (cách dây $R = 0{,}050\\text{ m}$): $B_1 = \\dfrac{\\mu_0 I}{2\\pi R} = \\dfrac{2 \\times 10^{-7} \\times 10}{0{,}050} = 4 \\times 10^{-5}\\text{ T}$.",
+        "Cảm ứng từ do vòng dây tròn tại tâm: $B_2 = \\dfrac{\\mu_0 I}{2R} = \\dfrac{4\\pi \\times 10^{-7} \\times 10}{2 \\times 0{,}050} = 4\\pi \\times 10^{-5}\\text{ T}$.",
+        "Vì hai vectơ cùng chiều nên $B = B_1 + B_2 = (4\\pi + 4) \\times 10^{-5}\\text{ T}$. Chọn <strong>A</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-08",
+      "code": "TN-C 28.8",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "trung-binh",
+      "tags": [
+        "biot-savart",
+        "nguyen-ly-chong-chat",
+        "tu-truong"
+      ],
+      "title": "Cường độ từ trường của dây thẳng dài vô hạn uốn góc $74^\\circ$",
+      "statementVi": "Một dây dẫn thẳng dài vô hạn mang dòng điện $I = 4\\text{ A}$ được uốn tại điểm $O$ tạo thành góc $74^\\circ$. Cường độ từ trường $H$ tại điểm $P$ nằm trên tia phân giác góc trong và cách $O$ một khoảng $10\\text{ cm}$ là:",
+      "options": [
+        "$16{,}54\\text{ A/m}$",
+        "$10{,}64\\text{ A/m}$",
+        "$13{,}86\\text{ A/m}$",
+        "$19{,}03\\text{ A/m}$"
+      ],
+      "correctOption": "D",
+      "answer": "$19{,}03\\text{ A/m}$",
+      "verified": true,
+      "steps": [
+        "Nửa góc uốn là $\\alpha = \\dfrac{74^\\circ}{2} = 37^\\circ$. Khoảng cách từ $P$ đến mỗi nửa đường thẳng là $d = OP\\sin 37^\\circ = 0{,}10\\sin 37^\\circ \\approx 0{,}06018\\text{ m}$.",
+        "Cường độ từ trường do một tia bán vô hạn gây ra tại $P$: $H_1 = \\dfrac{I}{4\\pi d}(1 + \\cos 37^\\circ)$.",
+        "Hai tia gây ra từ trường cùng chiều tại $P$ nên: $H = 2H_1 = \\dfrac{I}{2\\pi d}(1 + \\cos 37^\\circ) = \\dfrac{4}{2\\pi \\times 0{,}06018}(1 + \\cos 37^\\circ) \\approx 19{,}03\\text{ A/m}$. Chọn <strong>D</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-09",
+      "code": "TN-C 28.9",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "trung-binh",
+      "tags": [
+        "luc-tu-day-dan",
+        "tu-truong"
+      ],
+      "title": "Lực từ tổng hợp tác dụng lên khung dây chữ nhật đồng phẳng",
+      "statementVi": "Một khung dây chữ nhật $ABCD$ ($AB = CD = 20\\text{ cm}$, $AD = BC = 10\\text{ cm}$) mang dòng điện $I_2 = 3\\text{ A}$, đặt đồng phẳng với một dây dẫn thẳng dài mang dòng điện $I_1 = 3\\text{ A}$ song song với $AB$ và cách $AB$ một khoảng $5\\text{ cm}$. Độ lớn lực từ tổng hợp tác dụng lên khung dây là:",
+      "options": [
+        "$4{,}80 \\times 10^{-6}\\text{ N}$",
+        "$3{,}20 \\times 10^{-6}\\text{ N}$",
+        "$2{,}40 \\times 10^{-6}\\text{ N}$",
+        "$3{,}60 \\times 10^{-6}\\text{ N}$"
+      ],
+      "correctOption": "A",
+      "answer": "$4{,}80 \\times 10^{-6}\\text{ N}$",
+      "verified": true,
+      "steps": [
+        "Hai lực từ tác dụng lên hai cạnh $AD$ và $BC$ bằng nhau và ngược chiều nên triệt tiêu nhau.",
+        "Hai cạnh song song $AB$ (cách dây $c = 5\\text{ cm}$) và $CD$ (cách dây $c + a = 15\\text{ cm}$) chịu hai lực ngược chiều nhau, nên độ lớn lực tổng hợp là:",
+        "$F = \\dfrac{\\mu_0 I_1 I_2 \\cdot AB}{2\\pi}\\left(\\dfrac{1}{c} - \\dfrac{1}{c+a}\\right) = (2\\times 10^{-7})(3)(3)(0{,}20)\\left(\\dfrac{1}{0{,}05} - \\dfrac{1}{0{,}15}\\right) = 4{,}80 \\times 10^{-6}\\text{ N}$. Chọn <strong>A</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-10",
+      "code": "TN-C 28.10",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "co-ban",
+      "tags": [
+        "luc-tu-day-dan",
+        "tu-truong"
+      ],
+      "title": "Lực từ giữa hai dây dẫn thẳng dài song song",
+      "statementVi": "Hai dây dẫn thẳng dài song song đặt cách nhau $10\\text{ cm}$ trong chân không, mang hai dòng điện cùng chiều $I_1 = 1\\text{ A}$ và $I_2 = 4\\text{ A}$. Lực từ tác dụng lên mỗi đoạn dài $20\\text{ cm}$ của mỗi dây có độ lớn:",
+      "options": [
+        "$3{,}20 \\times 10^{-6}\\text{ N}$",
+        "$4{,}00 \\times 10^{-6}\\text{ N}$",
+        "$1{,}60 \\times 10^{-6}\\text{ N}$",
+        "$1{,}00 \\times 10^{-6}\\text{ N}$"
+      ],
+      "correctOption": "C",
+      "answer": "$1{,}60 \\times 10^{-6}\\text{ N}$",
+      "verified": true,
+      "steps": [
+        "Lực tương tác giữa hai dây thẳng dài song song trên chiều dài $\\ell$: $F = \\dfrac{\\mu_0 I_1 I_2 \\ell}{2\\pi d}$.",
+        "Thay số: $F = \\dfrac{2\\times 10^{-7} \\times 1 \\times 4 \\times 0{,}20}{0{,}10} = 1{,}60 \\times 10^{-6}\\text{ N}$. Chọn <strong>C</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-11",
+      "code": "TN-C 28.11",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "co-ban",
+      "tags": [
+        "ly-thuyet-co-ban",
+        "tu-truong"
+      ],
+      "title": "Dạng vi phân của định lý Ostrogradsky–Gauss cho từ trường",
+      "statementVi": "Định lý Ostrogradsky–Gauss cho từ trường được viết ở dạng vi phân là:",
+      "options": [
+        "$\\oint \\vec{B}\\cdot d\\vec{S} = 0$",
+        "$\\int \\operatorname{div}\\vec{B}\\,dV = 0$",
+        "$\\oint \\vec{B}\\cdot d\\vec{S} = \\sum q$",
+        "$\\operatorname{div}\\vec{B} = 0$"
+      ],
+      "correctOption": "D",
+      "answer": "$\\operatorname{div}\\vec{B} = 0$",
+      "verified": true,
+      "steps": [
+        "Dạng tích phân của định lý Gauss cho từ trường là $\\oint \\vec{B}\\cdot d\\vec{S} = 0$. Áp dụng định lý phân kì Gauss: $\\int \\operatorname{div}\\vec{B}\\,dV = 0$ với mọi thể tích $V$, nên dạng vi phân là $\\operatorname{div}\\vec{B} = 0$. Chọn <strong>D</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-12",
+      "code": "TN-C 28.12",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "trung-binh",
+      "tags": [
+        "dinh-luat-ampere",
+        "tu-truong"
+      ],
+      "title": "Số lớp dây cần quấn cho ống solenoid",
+      "statementVi": "Một ống dây thẳng dài được quấn sát nhau bằng dây dẫn có đường kính $d = 0{,}5\\text{ mm}$, chịu được dòng điện tối đa $I_{\\max} = 250\\text{ mA}$. Để tạo ra cường độ từ trường $H = 400\\text{ A/m}$ trong lòng ống dây thì số lớp dây ít nhất cần quấn là:",
+      "options": [
+        "$1$",
+        "$2$",
+        "$3$",
+        "$4$"
+      ],
+      "correctOption": "A",
+      "answer": "$1$",
+      "verified": true,
+      "steps": [
+        "Mật độ vòng dây trên một đơn vị chiều dài của $1$ lớp dây quấn sát nhau: $n_1 = \\dfrac{1}{d} = \\dfrac{1}{0{,}5 \\times 10^{-3}} = 2\\,000\\text{ vòng/m}$.",
+        "Cường độ từ trường cực đại mà $1$ lớp dây có thể tạo ra: $H_1 = n_1 I_{\\max} = 2\\,000 \\times 0{,}250 = 500\\text{ A/m}$.",
+        "Vì $H_1 = 500\\text{ A/m} \\gt 400\\text{ A/m}$ nên chỉ cần $1$ lớp dây là đủ tạo ra $H = 400\\text{ A/m}$. Chọn <strong>A</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-13",
+      "code": "TN-C 28.13",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "trung-binh",
+      "tags": [
+        "biot-savart",
+        "nguyen-ly-chong-chat",
+        "tu-truong"
+      ],
+      "title": "Cường độ từ trường tại tâm hai vòng dây tròn vuông góc",
+      "statementVi": "Hai vòng dây tròn đồng tâm có mặt phẳng vuông góc với nhau: vòng 1 có bán kính $r_1 = 3\\text{ cm}$, dòng điện $I_1 = 2\\text{ A}$; vòng 2 có bán kính $r_2 = 2\\text{ cm}$, dòng điện $I_2 = 3\\text{ A}$. Cường độ từ trường $H$ tổng hợp tại tâm chung của hai vòng là:",
+      "options": [
+        "$70{,}71\\text{ A/m}$",
+        "$82{,}07\\text{ A/m}$",
+        "$106{,}07\\text{ A/m}$",
+        "$47{,}14\\text{ A/m}$"
+      ],
+      "correctOption": "B",
+      "answer": "$82{,}07\\text{ A/m}$",
+      "verified": true,
+      "steps": [
+        "Cường độ từ trường tại tâm do mỗi vòng dây gây ra: $H_1 = \\dfrac{I_1}{2r_1} = \\dfrac{2}{2\\times 0{,}03} = 33{,}33\\text{ A/m}$; $H_2 = \\dfrac{I_2}{2r_2} = \\dfrac{3}{2\\times 0{,}02} = 75{,}00\\text{ A/m}$.",
+        "Do hai mặt phẳng vòng dây vuông góc nhau nên $\\vec{H}_1 \\perp \\vec{H}_2$. Vậy $H = \\sqrt{H_1^2 + H_2^2} = \\sqrt{33{,}33^2 + 75{,}00^2} \\approx 82{,}07\\text{ A/m}$. Chọn <strong>B</strong>."
+      ]
+    },
+    {
+      "id": "std-prob-01",
+      "code": "TL-C 28.1",
+      "type": "problem",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "co-ban",
+      "tags": [
+        "dinh-luat-ampere",
+        "tu-truong"
+      ],
+      "title": "Phát biểu định lý Ampère và tính từ trường trong lòng solenoid",
+      "statementVi": "Phát biểu định lý Ampère về lưu số của cường độ từ trường $\\vec{H}$ và áp dụng để thiết lập biểu thức cường độ từ trường $H$ và cảm ứng từ $B$ bên trong lòng một ống dây solenoid thẳng dài vô hạn có mật độ vòng dây $n_0$ (vòng/m) mang dòng điện $I$.",
+      "answer": "$H = n_0 I$; $B = \\mu_0 n_0 I$",
+      "verified": true,
+      "steps": [
+        "<strong>Phát biểu định lý Ampère:</strong> Lưu số của vectơ cường độ từ trường $\\vec{H}$ dọc theo một đường cong kín $(C)$ bất kì bằng tổng đại số các dòng điện xuyên qua diện tích giới hạn bởi đường cong kín đó: $\\oint_{(C)} \\vec{H}\\cdot d\\vec{\\ell} = \\sum I_{\\text{xuyên qua}}$.",
+        "<strong>Áp dụng cho solenoid thẳng dài vô hạn:</strong> Do tính đối xứng, từ trường trong lòng ống dây là đều, song song với trục ống dây; từ trường bên ngoài ống dây coi như bằng $0$.",
+        "Chọn vòng Ampère là hình chữ nhật $ABCD$ có cạnh $AB = \\ell$ nằm trong lòng ống dây song song với trục, cạnh $CD$ nằm ngoài ống dây, hai cạnh $BC$ và $DA$ vuông góc với trục.",
+        "Lưu số của $\\vec{H}$ dọc theo $ABCD$: $\\oint \\vec{H}\\cdot d\\vec{\\ell} = \\int_A^B H\\,d\\ell + 0 + 0 + 0 = H\\ell$.",
+        "Tổng dòng điện xuyên qua hình chữ nhật $ABCD$ là $n_0 \\ell I$. Theo định lý Ampère: $H\\ell = n_0 \\ell I \\Rightarrow H = n_0 I$.",
+        "Cảm ứng từ trong lòng ống dây (lõi không khí/chân không): $B = \\mu_0 H = \\mu_0 n_0 I$."
+      ]
+    },
+    {
+      "id": "std-prob-02",
+      "code": "TL-C 28.2",
+      "type": "problem",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "trung-binh",
+      "tags": [
+        "luc-tu-day-dan",
+        "tu-truong"
+      ],
+      "title": "Lực từ tổng hợp của dây thẳng dài lên khung chữ nhật đồng phẳng",
+      "statementVi": "Một dây dẫn thẳng dài vô hạn mang dòng điện $I_1 = 30\\text{ A}$ đặt đồng phẳng với một khung dây chữ nhật có các cạnh $a = 10\\text{ cm}$, $b = 20\\text{ cm}$ mang dòng điện $I_2 = 20\\text{ A}$. Cạnh $b$ song song với dây thẳng, cạnh gần dây nhất cách dây một khoảng $c = 5{,}0\\text{ cm}$ và mang dòng điện cùng chiều với $I_1$. Tính độ lớn và xác định chiều của lực từ tổng hợp tác dụng lên khung dây.",
+      "answer": "$F = 3{,}2 \\times 10^{-4}\\text{ N}$, hướng lại gần dây thẳng",
+      "verified": true,
+      "steps": [
+        "Hai cạnh có chiều dài $a$ chịu hai lực từ đối xứng có cùng độ lớn nhưng ngược chiều nhau nên tổng hợp lực lên hai cạnh này bằng $0$.",
+        "Cạnh $b$ gần dây (cách $c = 0{,}050\\text{ m}$) có dòng điện cùng chiều $I_1$ nên bị hút về phía dây thẳng với lực: $F_1 = \\dfrac{\\mu_0 I_1 I_2 b}{2\\pi c} = \\dfrac{(2\\times 10^{-7})(30)(20)(0{,}20)}{0{,}050} = 4{,}8 \\times 10^{-4}\\text{ N}$.",
+        "Cạnh $b$ xa dây (cách $c + a = 0{,}150\\text{ m}$) có dòng điện ngược chiều $I_1$ nên bị đẩy ra xa dây thẳng với lực: $F_2 = \\dfrac{\\mu_0 I_1 I_2 b}{2\\pi (c+a)} = \\dfrac{(2\\times 10^{-7})(30)(20)(0{,}20)}{0{,}150} = 1{,}6 \\times 10^{-4}\\text{ N}$.",
+        "Vì $F_1 \\gt F_2$ và hai lực ngược chiều nhau, lực từ tổng hợp tác dụng lên khung dây có độ lớn: $F = F_1 - F_2 = 4{,}8 \\times 10^{-4} - 1{,}6 \\times 10^{-4} = 3{,}2 \\times 10^{-4}\\text{ N}$ và có chiều hướng về phía dây thẳng."
       ]
     }
   ]
@@ -8295,6 +10505,160 @@
         "Bên ngoài ống dây ($r_2 = 10{,}0\\,\\text{cm} > R$): từ thông chỉ tồn tại trong vùng $r \\le R$, nên $E_2 \\cdot 2\\pi r_2 = \\pi R^2 \\frac{dB}{dt} \\Rightarrow E_2 = \\frac{R^2}{2r_2}\\frac{dB}{dt}$.",
         "Thay số: $E_2 = \\frac{(0{,}0400)^2}{2(0{,}100)}(0{,}500) = 4{,}00 \\times 10^{-3}\\,\\text{V/m} = 4{,}00\\,\\text{mV/m}$. Chọn <strong>B</strong>."
       ]
+    },
+    {
+      "id": "mcq-std-01",
+      "code": "TN-C 29.1",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "co-ban",
+      "tags": [
+        "cam-ung-dien-tu",
+        "tu-truong"
+      ],
+      "title": "Suất điện động cảm ứng trong cuộn dây khi từ thông biến thiên",
+      "statementVi": "Một cuộn dây gồm $N = 200$ vòng, từ thông qua mỗi vòng biến thiên theo thời gian theo quy luật $\\Phi = (5 - 3t) \\cdot 10^{-4}\\text{ Wb}$ ($t$ tính bằng giây). Độ lớn suất điện động cảm ứng xuất hiện trong cuộn dây là:",
+      "options": [
+        "$60\\text{ mV}$",
+        "$0{,}30\\text{ mV}$",
+        "$100\\text{ mV}$",
+        "$6{,}0\\text{ mV}$"
+      ],
+      "correctOption": "A",
+      "answer": "$60\\text{ mV}$",
+      "verified": true,
+      "steps": [
+        "Theo định luật Faraday: $|\\mathcal{E}_c| = N\\left|\\dfrac{d\\Phi}{dt}\\right|$.",
+        "Ta có $\\dfrac{d\\Phi}{dt} = -3 \\times 10^{-4}\\text{ Wb/s}$, suy ra $|\\mathcal{E}_c| = 200 \\times 3 \\times 10^{-4} = 0{,}060\\text{ V} = 60\\text{ mV}$. Chọn <strong>A</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-02",
+      "code": "TN-C 29.2",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "co-ban",
+      "tags": [
+        "dien-truong-xoay",
+        "cam-ung-dien-tu",
+        "ly-thuyet-co-ban"
+      ],
+      "title": "Hệ quả của phương trình Maxwell–Faraday",
+      "statementVi": "Theo phương trình Maxwell–Faraday, một từ trường biến thiên theo thời gian sẽ sinh ra:",
+      "options": [
+        "điện trường xoáy",
+        "điện trường tĩnh",
+        "điện tích tự do",
+        "từ tích cô lập"
+      ],
+      "correctOption": "A",
+      "answer": "điện trường xoáy",
+      "verified": true,
+      "steps": [
+        "Phương trình Maxwell–Faraday $\\operatorname{rot}\\vec{E} = -\\dfrac{\\partial\\vec{B}}{\\partial t}$ khẳng định rằng ở đâu có từ trường biến thiên theo thời gian thì ở đó xuất hiện điện trường xoáy (có đường sức khép kín). Chọn <strong>A</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-03",
+      "code": "TN-C 29.3",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "co-ban",
+      "tags": [
+        "quy-tac-lenz",
+        "cam-ung-dien-tu",
+        "ly-thuyet-co-ban"
+      ],
+      "title": "Nội dung định luật Lenz về chiều dòng điện cảm ứng",
+      "statementVi": "Theo định luật Lenz, dòng điện cảm ứng xuất hiện trong mạch kín có chiều sao cho từ trường do nó sinh ra có tác dụng:",
+      "options": [
+        "tăng cường sự biến thiên từ thông ban đầu",
+        "chống lại nguyên nhân đã sinh ra nó",
+        "làm cho từ thông qua mạch luôn bằng $0$",
+        "làm cho từ thông qua mạch đạt cực đại"
+      ],
+      "correctOption": "B",
+      "answer": "chống lại nguyên nhân đã sinh ra nó",
+      "verified": true,
+      "steps": [
+        "Định luật Lenz biểu diễn dấu trừ trong định luật Faraday $\\mathcal{E}_c = -\\dfrac{d\\Phi}{dt}$: dòng điện cảm ứng có chiều sao cho từ trường của nó chống lại nguyên nhân (sự biến thiên từ thông) đã sinh ra nó. Chọn <strong>B</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-04",
+      "code": "TN-C 29.4",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "co-ban",
+      "tags": [
+        "suat-dien-dong-chuyen-dong",
+        "cam-ung-dien-tu"
+      ],
+      "title": "Suất điện động cảm ứng trên thanh kim loại trượt trên ray",
+      "statementVi": "Một thanh kim loại $MN$ dài $\\ell = 20\\text{ cm}$ trượt không ma sát trên hai ray song song với vận tốc $v = 5\\text{ m/s}$ vuông góc với thanh trong từ trường đều $B = 0{,}4\\text{ T}$ hướng thẳng đứng, hai ray nối với điện trở $R = 0{,}5\\ \\Omega$. Độ lớn suất điện động cảm ứng xuất hiện trong thanh là:",
+      "options": [
+        "$0{,}2\\text{ V}$",
+        "$0{,}4\\text{ V}$",
+        "$4{,}0\\text{ V}$",
+        "$0{,}8\\text{ V}$"
+      ],
+      "correctOption": "B",
+      "answer": "$0{,}4\\text{ V}$",
+      "verified": true,
+      "steps": [
+        "Suất điện động cảm ứng do chuyển động: $|\\mathcal{E}| = B\\ell v = 0{,}4 \\times 0{,}20 \\times 5 = 0{,}4\\text{ V}$. Chọn <strong>B</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-05",
+      "code": "TN-C 29.5",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "co-ban",
+      "tags": [
+        "suat-dien-dong-chuyen-dong",
+        "cam-ung-dien-tu"
+      ],
+      "title": "Cường độ dòng điện cảm ứng trong mạch thanh trượt",
+      "statementVi": "Với mạch ở câu trên ($|\\mathcal{E}| = 0{,}4\\text{ V}$, $R = 0{,}5\\ \\Omega$, bỏ qua điện trở thanh và ray), cường độ dòng điện cảm ứng chạy trong mạch là:",
+      "options": [
+        "$0{,}8\\text{ A}$",
+        "$0{,}2\\text{ A}$",
+        "$1{,}25\\text{ A}$",
+        "$2{,}0\\text{ A}$"
+      ],
+      "correctOption": "A",
+      "answer": "$0{,}8\\text{ A}$",
+      "verified": true,
+      "steps": [
+        "Theo định luật Ohm cho toàn mạch: $I = \\dfrac{|\\mathcal{E}|}{R} = \\dfrac{0{,}4}{0{,}5} = 0{,}8\\text{ A}$. Chọn <strong>A</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-06",
+      "code": "TN-C 29.6",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "co-ban",
+      "tags": [
+        "suat-dien-dong-chuyen-dong",
+        "cam-ung-dien-tu",
+        "tu-truong"
+      ],
+      "title": "Ngoại lực giữ thanh kim loại chuyển động đều",
+      "statementVi": "Để thanh kim loại $MN$ ở các câu trên ($\\ell = 0{,}2\\text{ m}$, $B = 0{,}4\\text{ T}$, $I = 0{,}8\\text{ A}$) chuyển động thẳng đều không ma sát trên hai ray, ngoại lực kéo cần tác dụng có độ lớn:",
+      "options": [
+        "$0{,}032\\text{ N}$",
+        "$0{,}16\\text{ N}$",
+        "$0{,}064\\text{ N}$",
+        "$0{,}08\\text{ N}$"
+      ],
+      "correctOption": "C",
+      "answer": "$0{,}064\\text{ N}$",
+      "verified": true,
+      "steps": [
+        "Để thanh chuyển động đều, ngoại lực kéo cân bằng với lực từ cản chuyển động của thanh: $F_{\\text{kéo}} = F_t = B I \\ell = 0{,}4 \\times 0{,}8 \\times 0{,}2 = 0{,}064\\text{ N}$. Chọn <strong>C</strong>."
+      ]
     }
   ]
 }
@@ -8824,6 +11188,83 @@
         "Tần số góc dao động tắt dần: $\\omega' = \\sqrt{\\omega_0^2 - \\beta^2} = \\sqrt{1000^2 - 600^2} = 800\\,\\text{rad/s}$.",
         "Điều kiện tắt dần tới hạn $\\beta = \\omega_0$ cho $R_c = 2\\sqrt{\\frac{L}{C}} = 2\\sqrt{\\frac{0{,}0500}{20{,}0 \\times 10^{-6}}} = 100\\,\\Omega$. Chọn <strong>B</strong>."
       ]
+    },
+    {
+      "id": "mcq-std-01",
+      "code": "TN-C 30.1",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "co-ban",
+      "tags": [
+        "mach-lc"
+      ],
+      "title": "Tần số dao động tự do của mạch LC lý tưởng",
+      "statementVi": "Một mạch dao động $LC$ lý tưởng có độ tự cảm $L = 4{,}0\\text{ mH}$ và điện dung $C = 2{,}5\\text{ nF}$. Tần số dao động tự do của mạch là:",
+      "options": [
+        "$50{,}4\\text{ kHz}$",
+        "$15{,}9\\text{ kHz}$",
+        "$316\\text{ kHz}$",
+        "$159\\text{ kHz}$"
+      ],
+      "correctOption": "A",
+      "answer": "$50{,}4\\text{ kHz}$",
+      "verified": true,
+      "steps": [
+        "Tần số dao động tự do của mạch $LC$: $f = \\dfrac{1}{2\\pi\\sqrt{LC}}$.",
+        "Thay số: $LC = (4{,}0 \\times 10^{-3})(2{,}5 \\times 10^{-9}) = 10^{-11}\\text{ s}^2 \\Rightarrow \\sqrt{LC} = \\sqrt{10} \\times 10^{-6}\\text{ s}$.",
+        "Suy ra: $f = \\dfrac{1}{2\\pi\\sqrt{10} \\times 10^{-6}} \\approx 50{,}33\\text{ kHz} \\approx 50{,}4\\text{ kHz}$. Chọn <strong>A</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-02",
+      "code": "TN-C 30.2",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "trung-binh",
+      "tags": [
+        "mach-lc",
+        "nang-luong-tu-truong"
+      ],
+      "title": "Thời gian ngắn nhất để năng lượng điện bằng năng lượng từ",
+      "statementVi": "Một mạch $LC$ lý tưởng có $L = 2{,}0\\text{ mH}$, $C = 8{,}0\\text{ nF}$. Tại thời điểm $t = 0$, điện tích trên tụ điện đạt cực đại. Thời gian ngắn nhất kể từ $t = 0$ để năng lượng điện trường bằng năng lượng từ trường là:",
+      "options": [
+        "$3{,}14\\ \\mu\\text{s}$",
+        "$6{,}28\\ \\mu\\text{s}$",
+        "$12{,}56\\ \\mu\\text{s}$",
+        "$25{,}12\\ \\mu\\text{s}$"
+      ],
+      "correctOption": "A",
+      "answer": "$3{,}14\\ \\mu\\text{s}$",
+      "verified": true,
+      "steps": [
+        "Chu kì dao động riêng: $T = 2\\pi\\sqrt{LC} = 2\\pi\\sqrt{(2{,}0\\times 10^{-3})(8{,}0\\times 10^{-9})} = 2\\pi \\times 4 \\times 10^{-6} \\approx 25{,}13\\ \\mu\\text{s}$.",
+        "Khi năng lượng điện trường bằng năng lượng từ trường: $W_C = \\dfrac{W}{2} \\Rightarrow q = \\pm \\dfrac{Q_0}{\\sqrt{2}}$, ứng với góc pha $\\dfrac{\\pi}{4}$ kể từ vị trí biên $q = Q_0$.",
+        "Thời gian ngắn nhất tương ứng là: $t = \\dfrac{T}{8} = \\dfrac{25{,}13}{8} \\approx 3{,}14\\ \\mu\\text{s}$. Chọn <strong>A</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-03",
+      "code": "TN-C 30.3",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "co-ban",
+      "tags": [
+        "do-tu-cam"
+      ],
+      "title": "Độ tự cảm của ống dây solenoid lõi không khí",
+      "statementVi": "Một ống dây solenoid dài $\\ell = 50\\text{ cm}$, gồm $N = 1\\,000$ vòng dây, tiết diện $S = 20\\text{ cm}^2$, lõi không khí. Độ tự cảm $L$ của ống dây xấp xỉ:",
+      "options": [
+        "$5{,}0\\text{ mH}$",
+        "$2{,}5\\text{ mH}$",
+        "$10\\text{ mH}$",
+        "$0{,}5\\text{ mH}$"
+      ],
+      "correctOption": "A",
+      "answer": "$5{,}0\\text{ mH}$",
+      "verified": true,
+      "steps": [
+        "Độ tự cảm của ống dây solenoid lõi không khí: $L = \\mu_0 \\dfrac{N^2 S}{\\ell} = (4\\pi \\times 10^{-7}) \\dfrac{1\\,000^2 \\times 20 \\times 10^{-4}}{0{,}50} \\approx 5{,}03 \\times 10^{-3}\\text{ H} \\approx 5{,}0\\text{ mH}$. Chọn <strong>A</strong>."
+      ]
     }
   ]
 }
@@ -9238,6 +11679,85 @@
         "Cường độ chùm sáng: $I = \\frac{P}{\\pi r^2} = \\frac{20{,}0}{\\pi(1{,}00 \\times 10^{-3})^2} \\approx 6{,}366 \\times 10^6\\,\\text{W/m}^2$.",
         "Liên hệ giữa cường độ và biên độ điện trường: $I = \\frac{1}{2}\\varepsilon_0 c E_0^2 \\Rightarrow E_0 = \\sqrt{\\frac{2I}{\\varepsilon_0 c}} = \\sqrt{\\frac{2(6{,}366 \\times 10^6)}{(8{,}85 \\times 10^{-12})(3{,}00 \\times 10^8)}} \\approx 6{,}93 \\times 10^4\\,\\text{V/m}$.",
         "Do gương phản xạ hoàn toàn, áp suất bức xạ gấp đôi trường hợp hấp thụ hoàn toàn: $p_r = \\frac{2I}{c} = \\frac{2(6{,}366 \\times 10^6)}{3{,}00 \\times 10^8} \\approx 4{,}24 \\times 10^{-2}\\,\\text{Pa} = 42{,}4\\,\\text{mPa}$. Chọn <strong>B</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-01",
+      "code": "TN-C 31.1",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "co-ban",
+      "tags": [
+        "song-dien-tu",
+        "poynting",
+        "ly-thuyet-co-ban"
+      ],
+      "title": "Xác định chiều vectơ điện trường trong sóng điện từ phẳng",
+      "statementVi": "Một sóng điện từ phẳng truyền theo chiều $+Ox$ trong chân không. Tại một điểm và một thời điểm nào đó, vectơ cảm ứng từ $\\vec{B}$ hướng theo $+Oz$. Khi đó vectơ cường độ điện trường $\\vec{E}$ hướng theo:",
+      "options": [
+        "$-Oy$",
+        "$+Oy$",
+        "$+Oz$",
+        "$-Ox$"
+      ],
+      "correctOption": "B",
+      "answer": "$+Oy$",
+      "verified": true,
+      "steps": [
+        "Trong sóng điện từ phẳng, bộ ba $(\\vec{E},\\,\\vec{B},\\,\\vec{k})$ tạo thành một tam diện thuận: chiều truyền sóng cùng chiều với vectơ Poynting $\\vec{S} \\propto \\vec{E} \\times \\vec{B}$.",
+        "Với $\\vec{B}$ hướng theo $+Oz$ ($+\\hat{k}$) và hướng truyền sóng là $+Ox$ ($+\\hat{i}$), ta cần $\\vec{E} \\times (+\\hat{k}) = +\\hat{i}$.",
+        "Vì $(+\\hat{j}) \\times (+\\hat{k}) = +\\hat{i}$ nên $\\vec{E}$ hướng theo $+Oy$. Chọn <strong>B</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-02",
+      "code": "TN-C 31.2",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "co-ban",
+      "tags": [
+        "song-dien-tu"
+      ],
+      "title": "Tần số và biên độ điện trường của sóng điện từ trong chân không",
+      "statementVi": "Một sóng điện từ phẳng truyền trong chân không có bước sóng $\\lambda = 2{,}00\\text{ m}$ và biên độ cảm ứng từ $B_0 = 0{,}40\\ \\mu\\text{T}$. Tần số $f$ và biên độ cường độ điện trường $E_0$ của sóng là:",
+      "options": [
+        "$150\\text{ MHz}$ và $60\\text{ V/m}$",
+        "$150\\text{ MHz}$ và $120\\text{ V/m}$",
+        "$600\\text{ MHz}$ và $120\\text{ V/m}$",
+        "$75\\text{ MHz}$ và $240\\text{ V/m}$"
+      ],
+      "correctOption": "B",
+      "answer": "$150\\text{ MHz}$ và $120\\text{ V/m}$",
+      "verified": true,
+      "steps": [
+        "Tần số sóng điện từ trong chân không: $f = \\dfrac{c}{\\lambda} = \\dfrac{3{,}00 \\times 10^8}{2{,}00} = 1{,}50 \\times 10^8\\text{ Hz} = 150\\text{ MHz}$.",
+        "Biên độ cường độ điện trường: $E_0 = c B_0 = (3{,}00 \\times 10^8)(0{,}40 \\times 10^{-6}) = 120\\text{ V/m}$. Chọn <strong>B</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-03",
+      "code": "TN-C 31.3",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "co-ban",
+      "tags": [
+        "cam-ung-dien-tu",
+        "song-dien-tu",
+        "ly-thuyet-co-ban"
+      ],
+      "title": "Phương trình Maxwell diễn tả từ trường biến thiên sinh điện trường xoáy",
+      "statementVi": "Phương trình Maxwell diễn tả khẳng định \"từ trường biến thiên theo thời gian sinh ra điện trường xoáy\" là:",
+      "options": [
+        "$\\operatorname{div}\\vec{D} = \\rho$",
+        "$\\operatorname{rot}\\vec{E} = -\\dfrac{\\partial\\vec{B}}{\\partial t}$",
+        "$\\operatorname{div}\\vec{B} = 0$",
+        "$\\operatorname{rot}\\vec{H} = \\vec{j} + \\dfrac{\\partial\\vec{D}}{\\partial t}$"
+      ],
+      "correctOption": "B",
+      "answer": "$\\operatorname{rot}\\vec{E} = -\\dfrac{\\partial\\vec{B}}{\\partial t}$",
+      "verified": true,
+      "steps": [
+        "Phương trình Maxwell–Faraday $\\operatorname{rot}\\vec{E} = -\\dfrac{\\partial\\vec{B}}{\\partial t}$ liên hệ trực tiếp sự biến thiên theo thời gian của từ trường với tính xoáy ($\\operatorname{rot}\\vec{E} \\neq 0$) của điện trường. Chọn <strong>B</strong>."
       ]
     }
   ]

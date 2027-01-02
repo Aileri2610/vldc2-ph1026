@@ -613,6 +613,531 @@
         "Chu kỳ dao động nhỏ: $T = \\dfrac{2\\pi}{\\omega} = \\dfrac{2\\pi}{40} = \\dfrac{\\pi}{20} \\approx 0{,}157\\,\\text{s}$.",
         "Chọn <strong>D</strong>."
       ]
+    },
+    {
+      "id": "mcq-std-01",
+      "code": "TN-C 21.1",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "co-ban",
+      "tags": [
+        "dien-truong",
+        "tu-cuc-dien",
+        "nguyen-ly-chong-chat"
+      ],
+      "title": "Điện thế và cường độ điện trường tại trung điểm hai điện tích đối dấu",
+      "statementVi": "Hai điện tích điểm $+q$ và $-q$ đặt lần lượt tại $A$ và $B$ trong chân không ($q > 0$, chọn mốc điện thế $V(\\infty) = 0$). Tại trung điểm của đoạn $AB$:",
+      "options": [
+        "$V = 0$, $\\vec{E}$ hướng từ $A$ đến $B$",
+        "$V = 0$, $\\vec{E} = \\vec{0}$",
+        "$V > 0$, $\\vec{E} = \\vec{0}$",
+        "$V = 0$, $\\vec{E}$ hướng từ $B$ đến $A$"
+      ],
+      "correctOption": "A",
+      "answer": "$V = 0$, $\\vec{E}$ hướng từ $A$ đến $B$",
+      "verified": true,
+      "steps": [
+        "Gọi $M$ là trung điểm của $AB$, nên $AM = BM = r$.",
+        "Điện thế tổng hợp tại $M$:",
+        "$$V_M = \\frac{k q}{r} + \\frac{k(-q)}{r} = 0.$$",
+        "Vectơ $\\vec{E}_1$ do $+q$ gây ra tại $M$ hướng ra xa $A$ (tức hướng từ $A$ đến $B$).",
+        "Vectơ $\\vec{E}_2$ do $-q$ gây ra tại $M$ hướng về phía $B$ (cũng hướng từ $A$ đến $B$).",
+        "Hai vectơ cùng phương cùng chiều nên $\\vec{E}_M = \\vec{E}_1 + \\vec{E}_2 \\neq \\vec{0}$, hướng từ $A$ đến $B$.",
+        "Chọn <strong>A</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-02",
+      "code": "TN-C 21.2",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "trung-binh",
+      "tags": [
+        "dien-truong",
+        "can-bang-tinh-dien",
+        "chuyen-dong-hat-tich-dien"
+      ],
+      "title": "Điện tích hạt bụi lơ lửng trong tụ điện phẳng nằm ngang",
+      "statementVi": "Một hạt bụi khối lượng $m = 4{,}0\\cdot 10^{-10}\\text{ kg}$ đứng yên giữa hai bản tụ điện phẳng nằm ngang cách nhau $d = 1{,}0\\text{ cm}$. Điện trường đều hướng thẳng đứng xuống dưới, hiệu điện thế giữa hai bản là $U = 19{,}62\\text{ V}$. Lấy $g = 9{,}81\\text{ m/s}^2$. Điện tích của hạt bụi là:",
+      "options": [
+        "$+2{,}0\\text{ pC}$",
+        "$-0{,}20\\text{ pC}$",
+        "$-2{,}0\\text{ pC}$",
+        "$-20\\text{ pC}$"
+      ],
+      "correctOption": "C",
+      "answer": "$-2{,}0\\text{ pC}$",
+      "verified": true,
+      "steps": [
+        "Cường độ điện trường đều giữa hai bản tụ:",
+        "$$E = \\frac{U}{d} = \\frac{19{,}62}{0{,}010} = 1962\\text{ V/m}.$$",
+        "Hạt bụi đứng yên cân bằng nên lực điện $\\vec{F}_e$ phải hướng thẳng đứng lên trên (ngược chiều trọng lực $\\vec{P}$).",
+        "Vì $\\vec{E}$ hướng xuống dưới nên điện tích hạt bụi phải âm: $q \\lt 0$.",
+        "Điều kiện cân bằng độ lớn: $|q|E = mg \\Rightarrow$",
+        "$$|q| = \\frac{mg}{E} = \\frac{4{,}0\\cdot 10^{-10}\\cdot 9{,}81}{1962} = 2{,}0\\cdot 10^{-12}\\text{ C} = 2{,}0\\text{ pC}.$$",
+        "Do đó $q = -2{,}0\\text{ pC}$. Chọn <strong>C</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-03",
+      "code": "TN-C 21.3",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "trung-binh",
+      "tags": [
+        "dien-truong",
+        "phan-bo-lien-tuc"
+      ],
+      "title": "Cường độ điện trường tại tâm cung tròn tích điện đều",
+      "statementVi": "Một cung tròn mảnh bán kính $R = 10\\text{ cm}$, góc ở tâm $\\alpha = 120^\\circ$, tích điện đều với mật độ điện dài $\\lambda = 2{,}0\\text{ nC/m}$ đặt trong chân không. Độ lớn cường độ điện trường $E$ tại tâm $O$ của cung tròn gần nhất với giá trị nào?",
+      "options": [
+        "$180\\text{ V/m}$",
+        "$311\\text{ V/m}$",
+        "$359\\text{ V/m}$",
+        "$156\\text{ V/m}$"
+      ],
+      "correctOption": "B",
+      "answer": "$311\\text{ V/m}$",
+      "verified": true,
+      "steps": [
+        "Do tính đối xứng, thành phần điện trường vuông góc với trục phân giác của cung bị triệt tiêu.",
+        "Độ lớn cường độ điện trường tổng hợp tại tâm $O$:",
+        "$$E = \\int_{-\\alpha/2}^{\\alpha/2} \\frac{k\\lambda\\,ds}{R^2}\\cos\\theta = \\frac{k\\lambda}{R}\\int_{-\\alpha/2}^{\\alpha/2} \\cos\\theta\\,d\\theta = \\frac{2k\\lambda\\sin(\\alpha/2)}{R}.$$",
+        "Thay số $\\alpha/2 = 60^\\circ$, $\\lambda = 2{,}0\\cdot 10^{-9}\\text{ C/m}$, $R = 0{,}10\\text{ m}$ và $k = 8{,}988\\cdot 10^9\\text{ N}\\cdot\\text{m}^2/\\text{C}^2$:",
+        "$$E = \\frac{2\\cdot 8{,}988\\cdot 10^9\\cdot 2{,}0\\cdot 10^{-9}\\cdot \\sin 60^\\circ}{0{,}10} \\approx 311{,}3\\text{ V/m}.$$",
+        "(Nếu lấy $k = 9\\cdot 10^9$ cho $E \\approx 311{,}8\\text{ V/m}$.) Chọn <strong>B</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-04",
+      "code": "TN-C 21.4",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "trung-binh",
+      "tags": [
+        "dien-truong",
+        "phan-bo-lien-tuc"
+      ],
+      "title": "Cường độ điện trường trên trục vòng dây tích điện đều",
+      "statementVi": "Một vòng dây mảnh bán kính $R = 3{,}0\\text{ cm}$, tích điện đều $Q = +5{,}0\\text{ nC}$ trong chân không. Xét điểm $M$ trên trục vòng dây cách tâm một đoạn $x = 4{,}0\\text{ cm}$. Độ lớn cường độ điện trường tại $M$ (tính bằng $\\text{kV/m}$) là:",
+      "options": [
+        "$14{,}4$",
+        "$18{,}0$",
+        "$28{,}1$",
+        "$0$"
+      ],
+      "correctOption": "A",
+      "answer": "$14{,}4$",
+      "verified": true,
+      "steps": [
+        "Cường độ điện trường trên trục của vòng dây mảnh tích điện đều:",
+        "$$E = \\frac{k Q x}{(R^2 + x^2)^{3/2}}.$$",
+        "Với $R = 0{,}03\\text{ m}$, $x = 0{,}04\\text{ m} \\Rightarrow \\sqrt{R^2 + x^2} = 0{,}05\\text{ m}$.",
+        "Thay số với $k = 9\\cdot 10^9\\text{ N}\\cdot\\text{m}^2/\\text{C}^2$:",
+        "$$E = \\frac{9\\cdot 10^9 \\cdot 5{,}0\\cdot 10^{-9} \\cdot 0{,}04}{(0{,}05)^3} = \\frac{1{,}8}{1{,}25\\cdot 10^{-4}} = 14\\,400\\text{ V/m} = 14{,}4\\text{ kV/m}.$$",
+        "Chọn <strong>A</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-05",
+      "code": "TN-C 21.5",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "co-ban",
+      "tags": [
+        "duong-suc-dien",
+        "ly-thuyet-co-ban"
+      ],
+      "title": "Tính chất của đường sức điện trường tĩnh",
+      "statementVi": "Phát biểu nào sau đây là đúng về đường sức điện trường tĩnh?",
+      "options": [
+        "Là những đường cong kín",
+        "Xuất phát từ điện tích dương và tận cùng ở điện tích âm hoặc ở vô cùng",
+        "Có thể cắt nhau ở nơi điện trường mạnh",
+        "Mật độ đường sức tỉ lệ nghịch với độ lớn cường độ điện trường $E$"
+      ],
+      "correctOption": "B",
+      "answer": "Xuất phát từ điện tích dương và tận cùng ở điện tích âm hoặc ở vô cùng",
+      "verified": true,
+      "steps": [
+        "Điện trường tĩnh là trường thế (không xoáy), nên đường sức điện trường tĩnh không khép kín.",
+        "Các đường sức không bao giờ cắt nhau (vì tại mỗi điểm vectơ $\\vec{E}$ chỉ có một hướng xác định).",
+        "Mật độ đường sức tỉ lệ thuận với độ lớn $E$.",
+        "Đường sức xuất phát từ điện tích dương và kết thúc ở điện tích âm hoặc đi ra vô cùng. Chọn <strong>B</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-06",
+      "code": "TN-C 21.6",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "co-ban",
+      "tags": [
+        "dinh-luat-coulomb"
+      ],
+      "title": "Lực tĩnh điện giữa hai điện tích điểm",
+      "statementVi": "Hai điện tích điểm $q_1 = 2\\cdot 10^{-8}\\text{ C}$ và $q_2 = -2\\cdot 10^{-8}\\text{ C}$ đặt cách nhau $r = 6\\text{ cm}$ trong chân không (lấy $k = 9\\cdot 10^9\\text{ N}\\cdot\\text{m}^2/\\text{C}^2$). Độ lớn lực tĩnh điện giữa chúng là:",
+      "options": [
+        "$10^{-3}\\text{ N}$",
+        "$10^{-4}\\text{ N}$",
+        "$3{,}6\\cdot 10^{-4}\\text{ N}$",
+        "$6\\cdot 10^{-5}\\text{ N}$"
+      ],
+      "correctOption": "A",
+      "answer": "$10^{-3}\\text{ N}$",
+      "verified": true,
+      "steps": [
+        "Áp dụng định luật Coulomb:",
+        "$$F = k\\frac{|q_1 q_2|}{r^2} = 9\\cdot 10^9 \\cdot \\frac{2\\cdot 10^{-8}\\cdot 2\\cdot 10^{-8}}{(0{,}06)^2} = \\frac{3{,}6\\cdot 10^{-6}}{3{,}6\\cdot 10^{-3}} = 10^{-3}\\text{ N}.$$",
+        "Chọn <strong>A</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-07",
+      "code": "TN-C 21.7",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "co-ban",
+      "tags": [
+        "dien-truong",
+        "nguyen-ly-chong-chat"
+      ],
+      "title": "Điện trường tổng hợp tại trung điểm hai điện tích trái dấu",
+      "statementVi": "Tại hai điểm $A$ và $B$ cách nhau $10\\text{ cm}$ trong chân không đặt hai điện tích điểm $q_1 = +16\\cdot 10^{-9}\\text{ C}$ và $q_2 = -9\\cdot 10^{-9}\\text{ C}$. Độ lớn cường độ điện trường tổng hợp tại trung điểm $M$ của $AB$ là:",
+      "options": [
+        "$9\\,000\\text{ V/m}$",
+        "$36\\,000\\text{ V/m}$",
+        "$57\\,600\\text{ V/m}$",
+        "$90\\,000\\text{ V/m}$"
+      ],
+      "correctOption": "D",
+      "answer": "$90\\,000\\text{ V/m}$",
+      "verified": true,
+      "steps": [
+        "Khoảng cách từ $M$ đến mỗi điện tích là $r = AB/2 = 0{,}05\\text{ m}$.",
+        "Vì $q_1 > 0$ và $q_2 \\lt 0$, hai vectơ $\\vec{E}_1$ và $\\vec{E}_2$ tại $M$ đều hướng từ $A$ sang $B$ (cùng chiều).",
+        "Độ lớn cường độ điện trường tổng hợp:",
+        "$$E = E_1 + E_2 = \\frac{k(|q_1| + |q_2|)}{r^2} = \\frac{9\\cdot 10^9 \\cdot (16 + 9)\\cdot 10^{-9}}{(0{,}05)^2} = \\frac{225}{2{,}5\\cdot 10^{-3}} = 90\\,000\\text{ V/m}.$$",
+        "Chọn <strong>D</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-08",
+      "code": "TN-C 21.8",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "co-ban",
+      "tags": [
+        "dien-truong",
+        "nguyen-ly-chong-chat",
+        "ly-thuyet-co-ban"
+      ],
+      "title": "Phát biểu nguyên lý chồng chất điện trường",
+      "statementVi": "Theo nguyên lý chồng chất điện trường, cường độ điện trường tổng hợp tại một điểm do hệ nhiều điện tích điểm gây ra:",
+      "options": [
+        "Bằng tổng các vectơ cường độ điện trường do từng điện tích điểm gây ra tại điểm đó",
+        "Bằng tổng đại số độ lớn cường độ điện trường do từng điện tích gây ra",
+        "Luôn trùng hướng với vectơ điện trường của điện tích có độ lớn lớn nhất",
+        "Chỉ phụ thuộc vào điện tích gần điểm đó nhất"
+      ],
+      "correctOption": "A",
+      "answer": "Bằng tổng các vectơ cường độ điện trường do từng điện tích điểm gây ra tại điểm đó",
+      "verified": true,
+      "steps": [
+        "Nguyên lý chồng chất điện trường phát biểu rằng: $\\vec{E} = \\sum_i \\vec{E}_i$, trong đó $\\vec{E}_i$ là vectơ cường độ điện trường do riêng điện tích thứ $i$ gây ra tại điểm xét.",
+        "Chọn <strong>A</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-09",
+      "code": "TN-C 21.9",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "co-ban",
+      "tags": [
+        "dien-truong",
+        "nguyen-ly-chong-chat",
+        "tu-cuc-dien"
+      ],
+      "title": "Cường độ điện trường tại trung điểm hai điện tích đối nhau",
+      "statementVi": "Hai điện tích điểm $q_1 = 8{,}0\\cdot 10^{-9}\\text{ C}$ và $q_2 = -8{,}0\\cdot 10^{-9}\\text{ C}$ đặt tại hai điểm $A, B$ cách nhau $10\\text{ cm}$ trong chân không. Độ lớn cường độ điện trường tại trung điểm $M$ của $AB$ là:",
+      "options": [
+        "$0\\text{ V/m}$",
+        "$28\\,800\\text{ V/m}$",
+        "$57\\,600\\text{ V/m}$",
+        "$14\\,400\\text{ V/m}$"
+      ],
+      "correctOption": "C",
+      "answer": "$57\\,600\\text{ V/m}$",
+      "verified": true,
+      "steps": [
+        "Khoảng cách $AM = BM = r = 0{,}05\\text{ m}$.",
+        "Hai vectơ $\\vec{E}_1$ (ra xa $A$) và $\\vec{E}_2$ (về phía $B$) cùng hướng từ $A$ đến $B$.",
+        "$$E = E_1 + E_2 = \\frac{k(|q_1| + |q_2|)}{r^2} = \\frac{9\\cdot 10^9 \\cdot 16\\cdot 10^{-9}}{(0{,}05)^2} = 57\\,600\\text{ V/m}.$$",
+        "Chọn <strong>C</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-10",
+      "code": "TN-C 21.10",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "co-ban",
+      "tags": [
+        "dien-truong",
+        "dinh-luat-coulomb",
+        "nguyen-ly-chong-chat"
+      ],
+      "title": "Lực điện tác dụng lên điện tích đặt tại trung điểm lưỡng cực",
+      "statementVi": "Trong cấu hình ở câu trước ($q_1 = 8{,}0\\cdot 10^{-9}\\text{ C}$, $q_2 = -8{,}0\\cdot 10^{-9}\\text{ C}$, $AB = 10\\text{ cm}$ trong chân không), đặt thêm điện tích điểm $q_3 = 2{,}0\\cdot 10^{-9}\\text{ C}$ tại trung điểm $M$. Lực điện tác dụng lên $q_3$ là:",
+      "options": [
+        "$1{,}152\\cdot 10^{-4}\\text{ N}$, hướng về $q_2$",
+        "$1{,}152\\cdot 10^{-4}\\text{ N}$, hướng về $q_1$",
+        "$5{,}760\\cdot 10^{-5}\\text{ N}$, hướng về $q_2$",
+        "$0\\text{ N}$"
+      ],
+      "correctOption": "A",
+      "answer": "$1{,}152\\cdot 10^{-4}\\text{ N}$, hướng về $q_2$",
+      "verified": true,
+      "steps": [
+        "Tại $M$, cường độ điện trường tổng hợp do $q_1, q_2$ gây ra có độ lớn $E = 57\\,600\\text{ V/m}$ và hướng từ $A$ đến $B$ (hướng về phía $q_2$).",
+        "Độ lớn lực điện tác dụng lên $q_3 = 2{,}0\\cdot 10^{-9}\\text{ C}$:",
+        "$$F = |q_3| E = 2{,}0\\cdot 10^{-9} \\cdot 57\\,600 = 1{,}152\\cdot 10^{-4}\\text{ N}.$$",
+        "Vì $q_3 > 0$, lực $\\vec{F} = q_3\\vec{E}$ cùng hướng với $\\vec{E}$, tức hướng về phía $q_2$. Chọn <strong>A</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-11",
+      "code": "TN-C 21.11",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "trung-binh",
+      "tags": [
+        "dinh-luat-coulomb",
+        "nguyen-ly-chong-chat"
+      ],
+      "title": "Lực điện tổng hợp tại đỉnh tam giác đều",
+      "statementVi": "Ba điện tích điểm $q_A = q_B = 3{,}0\\cdot 10^{-8}\\text{ C}$ và $q_C = 1{,}0\\cdot 10^{-8}\\text{ C}$ đặt tại ba đỉnh của tam giác đều $ABC$ cạnh $a = 10\\text{ cm}$ trong chân không. Độ lớn lực điện tổng hợp tác dụng lên $q_C$ là:",
+      "options": [
+        "$2{,}7\\sqrt{3}\\cdot 10^{-4}\\text{ N}$",
+        "$2{,}7\\cdot 10^{-4}\\text{ N}$",
+        "$5{,}4\\cdot 10^{-4}\\text{ N}$",
+        "$1{,}35\\sqrt{3}\\cdot 10^{-4}\\text{ N}$"
+      ],
+      "correctOption": "A",
+      "answer": "$2{,}7\\sqrt{3}\\cdot 10^{-4}\\text{ N}$",
+      "verified": true,
+      "steps": [
+        "Độ lớn lực đẩy do mỗi điện tích $q_A, q_B$ tác dụng lên $q_C$ là bằng nhau:",
+        "$$F_A = F_B = \\frac{k|q_A q_C|}{a^2} = \\frac{9\\cdot 10^9 \\cdot 3{,}0\\cdot 10^{-8}\\cdot 1{,}0\\cdot 10^{-8}}{(0{,}10)^2} = 2{,}7\\cdot 10^{-4}\\text{ N}.$$",
+        "Góc hợp bởi hai vectơ $\\vec{F}_A$ và $\\vec{F}_B$ bằng $60^\\circ$.",
+        "Độ lớn hợp lực:",
+        "$$F = 2F_A\\cos 30^\\circ = F_A\\sqrt{3} = 2{,}7\\sqrt{3}\\cdot 10^{-4}\\text{ N}.$$",
+        "Chọn <strong>A</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-12",
+      "code": "TN-C 21.12",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "co-ban",
+      "tags": [
+        "dinh-luat-coulomb"
+      ],
+      "title": "Khoảng cách hai điện tích trong điện môi để lực không đổi",
+      "statementVi": "Hai điện tích điểm đặt trong không khí cách nhau $r_1 = 30\\text{ cm}$ tương tác với nhau một lực $F$. Nhúng cả hai vào dầu có hằng số điện môi $\\varepsilon = 2{,}89$; để lực tương tác giữa chúng vẫn bằng $F$ thì khoảng cách giữa hai điện tích phải là:",
+      "options": [
+        "$17{,}6\\text{ cm}$",
+        "$12{,}5\\text{ cm}$",
+        "$15{,}6\\text{ cm}$",
+        "$20{,}0\\text{ cm}$"
+      ],
+      "correctOption": "A",
+      "answer": "$17{,}6\\text{ cm}$",
+      "verified": true,
+      "steps": [
+        "Lực tương tác không đổi nên:",
+        "$$\\frac{k|q_1 q_2|}{r_1^2} = \\frac{k|q_1 q_2|}{\\varepsilon r_2^2} \\Rightarrow r_2 = \\frac{r_1}{\\sqrt{\\varepsilon}}.$$",
+        "Thay số: $r_2 = \\dfrac{30}{\\sqrt{2{,}89}} = \\dfrac{30}{1{,}7} \\approx 17{,}65\\text{ cm} \\approx 17{,}6\\text{ cm}$.",
+        "Chọn <strong>A</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-13",
+      "code": "TN-C 21.13",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "trung-binh",
+      "tags": [
+        "dinh-luat-coulomb",
+        "can-bang-tinh-dien"
+      ],
+      "title": "Hai quả cầu kim loại treo chung điểm bị đẩy lệch góc $60^\\circ$",
+      "statementVi": "Hai quả cầu kim loại nhỏ giống nhau có khối lượng $m = 5\\text{ g}$ được treo cùng một điểm $O$ bằng hai sợi dây mảnh dài $\\ell = 20\\text{ cm}$, ban đầu tiếp xúc nhau. Tích điện $Q$ cho một quả cầu thì chúng đẩy nhau và ở trạng thái cân bằng hai dây hợp với nhau một góc $60^\\circ$. Độ lớn điện tích ban đầu $Q$ đã tích (với $Q = 2q$) gần nhất với:",
+      "options": [
+        "$0{,}35\\times 10^{-6}\\text{ C}$",
+        "$0{,}23\\times 10^{-6}\\text{ C}$",
+        "$0{,}46\\times 10^{-6}\\text{ C}$",
+        "$0{,}71\\times 10^{-6}\\text{ C}$"
+      ],
+      "correctOption": "D",
+      "answer": "$0{,}71\\times 10^{-6}\\text{ C}$",
+      "verified": true,
+      "steps": [
+        "Sau khi tiếp xúc, điện tích $Q$ chia đều cho hai quả cầu giống nhau: mỗi quả mang điện tích $q = Q/2$.",
+        "Hai dây hợp góc $60^\\circ$ nên mỗi dây lệch phương thẳng đứng góc $\\alpha = 30^\\circ$ và khoảng cách giữa hai quả cầu là $r = 2\\ell\\sin 30^\\circ = \\ell = 0{,}20\\text{ m}$.",
+        "Điều kiện cân bằng lực cho mỗi quả cầu: $\\tan\\alpha = \\dfrac{F_e}{mg} = \\dfrac{kq^2}{mg r^2}$.",
+        "Suy ra (lấy $g = 9{,}8\\text{ m/s}^2$, $k = 9\\cdot 10^9$):",
+        "$$q = r\\sqrt{\\frac{mg\\tan 30^\\circ}{k}} = 0{,}20\\sqrt{\\frac{0{,}005\\cdot 9{,}8\\cdot \\frac{1}{\\sqrt{3}}}{9\\cdot 10^9}} \\approx 3{,}55\\times 10^{-7}\\text{ C} \\approx 0{,}35\\times 10^{-6}\\text{ C}.$$",
+        "Điện tích ban đầu đã truyền cho một quả cầu là $Q = 2q \\approx 7{,}09\\times 10^{-7}\\text{ C} \\approx 0{,}71\\times 10^{-6}\\text{ C}$. Chọn <strong>D</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-14",
+      "code": "TN-C 21.14",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "trung-binh",
+      "tags": [
+        "dinh-luat-coulomb",
+        "can-bang-tinh-dien"
+      ],
+      "title": "Điện tích đặt tại điểm treo làm lực căng dây giảm một nửa",
+      "statementVi": "Một quả cầu nhỏ khối lượng $m = 36\\text{ g}$ mang điện tích $q_1 = 4\\cdot 10^{-6}\\text{ C}$ treo ở đầu một sợi dây dài $\\ell = 20\\text{ cm}$. Đặt điện tích điểm $q_2$ tại điểm treo thì lực căng dây giảm đi một nửa (lấy $g = 9{,}8\\text{ m/s}^2$). Giá trị của $q_2$ là:",
+      "options": [
+        "$294\\times 10^{-9}\\text{ C}$",
+        "$196\\times 10^{-9}\\text{ C}$",
+        "$98\\times 10^{-9}\\text{ C}$",
+        "$392\\times 10^{-9}\\text{ C}$"
+      ],
+      "correctOption": "B",
+      "answer": "$196\\times 10^{-9}\\text{ C}$",
+      "verified": true,
+      "steps": [
+        "Khi chưa có $q_2$, lực căng dây là $T_0 = mg$.",
+        "Khi đặt $q_2$ tại điểm treo, lực căng giảm một nửa nên $q_2$ phải đẩy $q_1$ (tức $q_2 > 0$) với lực điện độ lớn:",
+        "$$F = T_0 - \\frac{T_0}{2} = \\frac{mg}{2}.$$",
+        "Áp dụng định luật Coulomb với $r = \\ell = 0{,}20\\text{ m}$:",
+        "$$\\frac{k q_1 q_2}{\\ell^2} = \\frac{mg}{2} \\Rightarrow q_2 = \\frac{mg\\ell^2}{2 k q_1} = \\frac{0{,}036\\cdot 9{,}8\\cdot (0{,}20)^2}{2\\cdot 9\\cdot 10^9\\cdot 4\\cdot 10^{-6}} = 1{,}96\\times 10^{-7}\\text{ C} = 196\\times 10^{-9}\\text{ C}.$$",
+        "Chọn <strong>B</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-15",
+      "code": "TN-C 21.15",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "nang-cao",
+      "tags": [
+        "dien-truong",
+        "chuyen-dong-hat-tich-dien",
+        "can-bang-tinh-dien"
+      ],
+      "title": "Thời gian giọt thủy ngân rơi xuống bản dưới khi giảm nhẹ hiệu điện thế",
+      "statementVi": "Một tụ điện phẳng đặt nằm ngang có hiệu điện thế $U = 1000\\text{ V}$, khoảng cách giữa hai bản là $d = 2\\text{ cm}$. Ở chính giữa hai bản có một giọt thủy ngân mang điện tích $q = 0{,}13\\times 10^{-9}\\text{ C}$ nằm lơ lửng. Đột nhiên hiệu điện thế giảm xuống còn $U' = 995\\text{ V}$ làm giọt rơi xuống dưới. Thời gian để giọt chạm bản dưới gần nhất với:",
+      "options": [
+        "$0{,}368\\text{ s}$",
+        "$0{,}179\\text{ s}$",
+        "$0{,}639\\text{ s}$",
+        "$0{,}452\\text{ s}$"
+      ],
+      "correctOption": "C",
+      "answer": "$0{,}639\\text{ s}$",
+      "verified": true,
+      "steps": [
+        "Ban đầu giọt lơ lửng nên lực điện cân bằng trọng lực: $q\\dfrac{U}{d} = mg$.",
+        "Khi hiệu điện thế giảm xuống $U' = 995\\text{ V}$, hợp lực hướng xuống gây gia tốc:",
+        "$$a = \\frac{mg - qU'/d}{m} = g\\left(1 - \\frac{U'}{U}\\right) = g\\frac{U - U'}{U} = \\frac{5}{1000}g = 0{,}005\\,g.$$",
+        "Quãng đường rơi từ chính giữa hai bản đến bản dưới là $s = d/2 = 0{,}01\\text{ m}$.",
+        "Thời gian rơi (với $g = 9{,}8\\text{ m/s}^2$, $a = 0{,}049\\text{ m/s}^2$):",
+        "$$t = \\sqrt{\\frac{2s}{a}} = \\sqrt{\\frac{2\\cdot 0{,}01}{0{,}049}} \\approx 0{,}6389\\text{ s} \\approx 0{,}639\\text{ s}.$$",
+        "(Với $g = 9{,}81\\text{ m/s}^2$ cũng cho $t \\approx 0{,}6386\\text{ s}$.) Chọn <strong>C</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-16",
+      "code": "TN-C 21.16",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "co-ban",
+      "tags": [
+        "dien-truong",
+        "nguyen-ly-chong-chat"
+      ],
+      "title": "Vị trí triệt tiêu điện trường giữa hai điện tích cùng dấu",
+      "statementVi": "Hai điện tích điểm $q_1 = 10^{-8}\\text{ C}$ và $q_2 = 4\\cdot 10^{-8}\\text{ C}$ đặt cách nhau $15\\text{ cm}$. Điểm có cường độ điện trường bằng không trên đoạn nối hai điện tích cách $q_1$ một đoạn:",
+      "options": [
+        "$4{,}14\\text{ cm}$",
+        "$5{,}00\\text{ cm}$",
+        "$6{,}74\\text{ cm}$",
+        "$4{,}49\\text{ cm}$"
+      ],
+      "correctOption": "B",
+      "answer": "$5{,}00\\text{ cm}$",
+      "verified": true,
+      "steps": [
+        "Vì hai điện tích cùng dấu nên điểm $M$ có $\\vec{E}_M = \\vec{0}$ nằm trong đoạn nối giữa chúng.",
+        "Gọi $x$ là khoảng cách từ $q_1$ đến $M$ ($0 \\lt x \\lt 15\\text{ cm}$). Điều kiện $E_1 = E_2$:",
+        "$$\\frac{k q_1}{x^2} = \\frac{k q_2}{(15 - x)^2} \\Rightarrow \\frac{15 - x}{x} = \\sqrt{\\frac{q_2}{q_1}} = \\sqrt{4} = 2.$$",
+        "Giải ra $15 - x = 2x \\Rightarrow x = 5{,}00\\text{ cm}$. Chọn <strong>B</strong>."
+      ]
+    },
+    {
+      "id": "std-prob-01",
+      "code": "TL-C 21.1",
+      "type": "problem",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "trung-binh",
+      "tags": [
+        "dien-truong",
+        "chuyen-dong-hat-tich-dien"
+      ],
+      "title": "Chuyển động của electron bay vào tụ điện phẳng nằm ngang",
+      "statementVi": "Một tụ điện phẳng gồm hai bản song song đặt nằm ngang (bản dương ở trên, bản âm ở dưới), chiều dài mỗi bản $L = 10\\text{ cm}$, khoảng cách giữa hai bản $d = 2\\text{ cm}$, hiệu điện thế $U = 40\\text{ V}$. Một electron ($m = 9{,}1\\cdot 10^{-31}\\text{ kg}$, $q = -1{,}6\\cdot 10^{-19}\\text{ C}$) bay vào chính giữa hai bản theo phương ngang song song với hai bản với vận tốc ban đầu $v_0 = 2\\cdot 10^7\\text{ m/s}$. Bỏ qua tác dụng của trọng lực. Tính gia tốc $\\vec{a}$ của electron và độ lệch theo phương thẳng đứng khi nó vừa ra khỏi tụ điện.",
+      "answer": "$a \\approx 3{,}52\\cdot 10^{14}\\text{ m/s}^2$ (hướng lên trên); độ lệch $y_L \\approx 4{,}40\\text{ mm}$ (lệch về phía bản dương).",
+      "verified": true,
+      "steps": [
+        "<strong>1. Cường độ điện trường giữa hai bản tụ:</strong> Bản dương ở trên, bản âm ở dưới nên $\\vec{E}$ hướng thẳng đứng xuống dưới với độ lớn:",
+        "$$E = \\frac{U}{d} = \\frac{40}{0{,}02} = 2\\,000\\text{ V/m}.$$",
+        "<strong>2. Gia tốc của electron:</strong> Vì $q \\lt 0$, lực điện $\\vec{F} = q\\vec{E}$ và gia tốc $\\vec{a}$ hướng thẳng đứng <em>lên trên</em> (về phía bản dương). Độ lớn:",
+        "$$a = \\frac{|q|E}{m} = \\frac{1{,}6\\cdot 10^{-19}\\cdot 2000}{9{,}1\\cdot 10^{-31}} \\approx 3{,}516\\cdot 10^{14}\\text{ m/s}^2 \\approx 3{,}52\\cdot 10^{14}\\text{ m/s}^2.$$",
+        "<strong>3. Thời gian bay trong tụ:</strong> Chuyển động theo phương ngang là thẳng đều với vận tốc $v_0$:",
+        "$$t = \\frac{L}{v_0} = \\frac{0{,}10}{2\\cdot 10^7} = 5{,}0\\cdot 10^{-9}\\text{ s}.$$",
+        "<strong>4. Độ lệch thẳng đứng khi ra khỏi tụ:</strong> Chọn trục $Oy$ hướng lên trên, gốc tại điểm vào:",
+        "$$y_L = \\frac{1}{2}at^2 = \\frac{1}{2}\\cdot 3{,}516\\cdot 10^{14}\\cdot (5{,}0\\cdot 10^{-9})^2 \\approx 4{,}396\\cdot 10^{-3}\\text{ m} \\approx 4{,}40\\text{ mm}.$$",
+        "Kiểm tra điều kiện không chạm bản: $y_L = 4{,}40\\text{ mm} \\lt d/2 = 10\\text{ mm}$, nên electron thoát ra ngoài tụ điện."
+      ]
+    },
+    {
+      "id": "std-prob-02",
+      "code": "TL-C 21.2",
+      "type": "problem",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "nang-cao",
+      "tags": [
+        "dien-truong",
+        "phan-bo-lien-tuc",
+        "nguyen-ly-chong-chat"
+      ],
+      "title": "Cường độ điện trường tại tâm bán nguyệt mang hai điện tích đối dấu",
+      "statementVi": "Một thanh thủy tinh mảnh uốn thành nửa đường tròn bán kính $R = 5{,}0\\text{ cm}$ tâm $P$ (tương ứng góc cực $\\theta \\in [-\\pi/2, \\pi/2]$). Nửa cung phần tư trên $[0, \\pi/2]$ tích điện đều $+q$ và nửa cung phần tư dưới $[-\\pi/2, 0]$ tích điện đều $-q$, với $q = 2{,}0\\cdot 10^{-9}\\text{ C}$. Xác định độ lớn và hướng của vectơ cường độ điện trường $\\vec{E}$ tại tâm $P$.",
+      "answer": "$E = \\dfrac{4kq}{\\pi R^2} \\approx 9{,}17\\text{ kV/m}$, hướng dọc theo chiều âm trục $Oy$ (từ trên xuống dưới).",
+      "verified": true,
+      "steps": [
+        "<strong>1. Mật độ điện dài trên mỗi cung phần tư:</strong> Chiều dài mỗi cung tư là $s = \\dfrac{\\pi R}{2}$, nên:",
+        "$$\\lambda = \\frac{q}{\\pi R/2} = \\frac{2q}{\\pi R}.$$",
+        "Cung trên có mật độ $+\\lambda$, cung dưới có mật độ $-\\lambda$.",
+        "<strong>2. Xét tính đối xứng:</strong> Với mỗi phần tử $+dq$ ở góc $\\theta \\in [0, \\pi/2]$ có một phần tử đối xứng $-dq$ ở góc $-\\theta$. Điện trường $d\\vec{E}_+$ hướng vào góc phần tư thứ ba $(-\\cos\\theta, -\\sin\\theta)$, còn $d\\vec{E}_-$ hướng vào góc phần tư thứ tư $(+\\cos\\theta, -\\sin\\theta)$.",
+        "Do đó thành phần ngang $E_x$ triệt tiêu hoàn toàn: $E_x = 0$. Hai thành phần thẳng đứng cùng hướng theo chiều âm trục $Oy$.",
+        "<strong>3. Tích phân tính $E_y$:</strong>",
+        "$$E_y = -2\\int_0^{\\pi/2} \\frac{k\\lambda\\,R\\,d\\theta}{R^2}\\sin\\theta = -\\frac{2k\\lambda}{R}\\Big[-\\cos\\theta\\Big]_0^{\\pi/2} = -\\frac{2k\\lambda}{R}.$$",
+        "Thay $\\lambda = \\dfrac{2q}{\\pi R}$:",
+        "$$E_y = -\\frac{4kq}{\\pi R^2}.$$",
+        "<strong>4. Thay số:</strong> Với $k = 9\\cdot 10^9\\text{ N}\\cdot\\text{m}^2/\\text{C}^2$, $q = 2{,}0\\cdot 10^{-9}\\text{ C}$, $R = 0{,}05\\text{ m}$:",
+        "$$E = |E_y| = \\frac{4\\cdot 9\\cdot 10^9\\cdot 2{,}0\\cdot 10^{-9}}{\\pi\\cdot (0{,}05)^2} \\approx 9\\,167\\text{ V/m} \\approx 9{,}17\\text{ kV/m}.$$",
+        "(Nếu dùng $k = 8{,}988\\cdot 10^9$ cho $E \\approx 9\\,155\\text{ V/m}$.) Vectơ $\\vec{E}$ hướng dọc theo chiều $-Oy$."
+      ]
     }
   ]
 }

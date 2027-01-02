@@ -581,6 +581,317 @@
         "$$\\frac{E_1}{E_2} = \\frac{q_1}{q_2}\\cdot\\frac{R_2^2}{R_1^2} = \\frac{R_1}{R_2}\\cdot\\frac{R_2^2}{R_1^2} = \\frac{R_2}{R_1} = \\frac{12{,}0}{4{,}0} = 3$$",
         "Nhận xét: Quả cầu bán kính càng nhỏ thì điện trường sát bề mặt càng mạnh (nguyên lý mũi nhọn/cột thu lôi). Chọn <strong>B</strong>."
       ]
+    },
+    {
+      "id": "mcq-std-01",
+      "code": "TN-C 23.1",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "co-ban",
+      "tags": [
+        "dien-the"
+      ],
+      "title": "Điện thế của điện tích điểm trong điện môi",
+      "statementVi": "Trong một điện môi đồng nhất có hằng số điện môi $\\varepsilon_r = 2$, một điện tích điểm $q = -4{,}0\\text{ nC}$ gây ra điện thế tại điểm cách nó $r = 9{,}0\\text{ cm}$ (chọn $V(\\infty) = 0$) bằng:",
+      "options": [
+        "$+200\\text{ V}$",
+        "$-400\\text{ V}$",
+        "$+400\\text{ V}$",
+        "$-200\\text{ V}$"
+      ],
+      "correctOption": "D",
+      "answer": "$-200\\text{ V}$",
+      "verified": true,
+      "steps": [
+        "Điện thế do điện tích điểm gây ra trong điện môi đồng nhất:",
+        "$$V = \\frac{k q}{\\varepsilon_r r} = \\frac{9\\cdot 10^9\\cdot (-4{,}0\\cdot 10^{-9})}{2\\cdot 0{,}09} = -200\\text{ V}.$$",
+        "Chọn <strong>D</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-02",
+      "code": "TN-C 23.2",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "co-ban",
+      "tags": [
+        "dien-the",
+        "cong-luc-dien",
+        "chuyen-dong-hat-tich-dien"
+      ],
+      "title": "Tốc độ của proton sau khi tăng tốc qua hiệu điện thế",
+      "statementVi": "Một proton ($m_p = 1{,}673\\cdot 10^{-27}\\text{ kg}$, $e = 1{,}602\\cdot 10^{-19}\\text{ C}$) ban đầu đứng yên được tăng tốc qua hiệu điện thế $U = 1\\,200\\text{ V}$. Tốc độ của proton đạt được gần nhất với:",
+      "options": [
+        "$2{,}40\\cdot 10^5\\text{ m/s}$",
+        "$6{,}78\\cdot 10^5\\text{ m/s}$",
+        "$4{,}80\\cdot 10^5\\text{ m/s}$",
+        "$9{,}59\\cdot 10^5\\text{ m/s}$"
+      ],
+      "correctOption": "C",
+      "answer": "$4{,}80\\cdot 10^5\\text{ m/s}$",
+      "verified": true,
+      "steps": [
+        "Theo định lý động năng: $\\dfrac{1}{2}m_p v^2 = eU$.",
+        "$$v = \\sqrt{\\frac{2eU}{m_p}} = \\sqrt{\\frac{2\\cdot 1{,}602\\cdot 10^{-19}\\cdot 1200}{1{,}673\\cdot 10^{-27}}} \\approx 4{,}795\\cdot 10^5\\text{ m/s} \\approx 4{,}80\\cdot 10^5\\text{ m/s}.$$",
+        "Chọn <strong>C</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-03",
+      "code": "TN-C 23.3",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "co-ban",
+      "tags": [
+        "dien-the",
+        "can-bang-tinh-dien",
+        "dien-truong"
+      ],
+      "title": "Điện trường và điện thế bên trong quả cầu kim loại cân bằng tĩnh điện",
+      "statementVi": "Một quả cầu kim loại đặc đang ở trạng thái cân bằng tĩnh điện có điện thế trên bề mặt là $120\\text{ V}$. Tại một điểm nằm bên trong quả cầu cách tâm nửa bán kính, cường độ điện trường $E$ và điện thế $V$ lần lượt là:",
+      "options": [
+        "$E = 0,\\; V = 0$",
+        "$E \\neq 0,\\; V = 60\\text{ V}$",
+        "$E = 0,\\; V = 120\\text{ V}$",
+        "$E \\neq 0,\\; V = 240\\text{ V}$"
+      ],
+      "correctOption": "C",
+      "answer": "$E = 0,\\; V = 120\\text{ V}$",
+      "verified": true,
+      "steps": [
+        "Bên trong vật dẫn đang cân bằng tĩnh điện, cường độ điện trường luôn bằng không ($E = 0$).",
+        "Do đó cả khối vật dẫn là một khối đẳng thế: điện thế tại mọi điểm bên trong bằng điện thế trên bề mặt, tức $V = 120\\text{ V}$. Chọn <strong>C</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-04",
+      "code": "TN-C 23.4",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "co-ban",
+      "tags": [
+        "dien-the",
+        "dien-truong"
+      ],
+      "title": "Liên hệ giữa cường độ điện trường và đạo hàm điện thế",
+      "statementVi": "Trong một vùng không gian, điện thế phụ thuộc tọa độ $x$ theo hàm $V(x) = 5x^2 - 6x + 10$ ($x$ tính bằng $\\text{m}$, $V$ tính bằng $\\text{V}$). Thành phần cường độ điện trường $E_x$ tại $x = 2\\text{ m}$ là:",
+      "options": [
+        "$+14\\text{ V/m}$",
+        "$-4\\text{ V/m}$",
+        "$+18\\text{ V/m}$",
+        "$-14\\text{ V/m}$"
+      ],
+      "correctOption": "D",
+      "answer": "$-14\\text{ V/m}$",
+      "verified": true,
+      "steps": [
+        "Sử dụng liên hệ $\\vec{E} = -\\nabla V \\Rightarrow E_x = -\\dfrac{dV}{dx}$.",
+        "$$E_x = -(10x - 6).$$",
+        "Tại $x = 2\\text{ m}$: $E_x = -(20 - 6) = -14\\text{ V/m}$. Chọn <strong>D</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-05",
+      "code": "TN-C 23.5",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "co-ban",
+      "tags": [
+        "dien-the",
+        "cong-luc-dien"
+      ],
+      "title": "Tính hiệu điện thế từ công của lực điện",
+      "statementVi": "Một điện tích điểm $q = 5\\cdot 10^{-9}\\text{ C}$ di chuyển từ điểm $M$ đến điểm $N$ trong điện trường đều, công của lực điện thực hiện là $A_{MN} = 2\\cdot 10^{-6}\\text{ J}$. Hiệu điện thế $U_{MN} = V_M - V_N$ bằng:",
+      "options": [
+        "$200\\text{ V}$",
+        "$250\\text{ V}$",
+        "$400\\text{ V}$",
+        "$100\\text{ V}$"
+      ],
+      "correctOption": "C",
+      "answer": "$400\\text{ V}$",
+      "verified": true,
+      "steps": [
+        "$$U_{MN} = \\frac{A_{MN}}{q} = \\frac{2\\cdot 10^{-6}}{5\\cdot 10^{-9}} = 400\\text{ V}.$$",
+        "Chọn <strong>C</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-06",
+      "code": "TN-C 23.6",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "co-ban",
+      "tags": [
+        "dien-the",
+        "nguyen-ly-chong-chat"
+      ],
+      "title": "Điện thế tại trung điểm hai điện tích điểm",
+      "statementVi": "Hai điện tích điểm $q_1 = +16\\cdot 10^{-9}\\text{ C}$ và $q_2 = -9\\cdot 10^{-9}\\text{ C}$ đặt tại hai điểm $A, B$ cách nhau $10\\text{ cm}$ trong chân không. Điện thế tại trung điểm $M$ của $AB$ (chọn $V(\\infty) = 0$) là:",
+      "options": [
+        "$1\\,260\\text{ V}$",
+        "$4\\,500\\text{ V}$",
+        "$2\\,520\\text{ V}$",
+        "$0\\text{ V}$"
+      ],
+      "correctOption": "A",
+      "answer": "$1\\,260\\text{ V}$",
+      "verified": true,
+      "steps": [
+        "Khoảng cách $AM = BM = r = 0{,}05\\text{ m}$.",
+        "Áp dụng nguyên lý chồng chất điện thế:",
+        "$$V_M = \\frac{k(q_1 + q_2)}{r} = \\frac{9\\cdot 10^9\\cdot (16 - 9)\\cdot 10^{-9}}{0{,}05} = \\frac{63}{0{,}05} = 1\\,260\\text{ V}.$$",
+        "Chọn <strong>A</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-07",
+      "code": "TN-C 23.7",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "trung-binh",
+      "tags": [
+        "dien-the",
+        "can-bang-tinh-dien"
+      ],
+      "title": "Mật độ điện mặt của quả cầu kim loại cô lập từ điện thế bề mặt",
+      "statementVi": "Một quả cầu kim loại cô lập bán kính $R = 10\\text{ cm}$ trong chân không có điện thế trên bề mặt là $V = 900\\text{ V}$ (chọn $V(\\infty) = 0$). Mật độ điện mặt $\\sigma$ trên quả cầu là:",
+      "options": [
+        "$\\dfrac{10^{-6}}{4\\pi}\\text{ C/m}^2$",
+        "$\\dfrac{10^{-6}}{2\\pi}\\text{ C/m}^2$",
+        "$\\dfrac{10^{-5}}{4\\pi}\\text{ C/m}^2$",
+        "$10^{-6}\\text{ C/m}^2$"
+      ],
+      "correctOption": "A",
+      "answer": "$\\dfrac{10^{-6}}{4\\pi}\\text{ C/m}^2$",
+      "verified": true,
+      "steps": [
+        "Từ điện thế bề mặt quả cầu dẫn cô lập $V = \\dfrac{kQ}{R}$, ta tìm được điện tích:",
+        "$$Q = \\frac{VR}{k} = \\frac{900\\cdot 0{,}10}{9\\cdot 10^9} = 10^{-8}\\text{ C}.$$",
+        "Mật độ điện mặt phân bố đều trên mặt cầu:",
+        "$$\\sigma = \\frac{Q}{4\\pi R^2} = \\frac{10^{-8}}{4\\pi (0{,}10)^2} = \\frac{10^{-6}}{4\\pi}\\text{ C/m}^2.$$",
+        "Chọn <strong>A</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-08",
+      "code": "TN-C 23.8",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "nang-cao",
+      "tags": [
+        "dien-the",
+        "dien-truong",
+        "can-bang-tinh-dien"
+      ],
+      "title": "Hiệu điện thế xuất hiện giữa tâm và mép đĩa kim loại đang quay",
+      "statementVi": "Một đĩa kim loại bán kính $R = 20\\text{ cm}$ quay đều quanh trục qua tâm với tốc độ góc $\\omega = 150\\text{ rad/s}$. Lực quán tính li tâm làm các electron tự do dồn nhẹ về mép đĩa tạo nên điện trường cân bằng. Hiệu điện thế giữa tâm và mép đĩa là:",
+      "options": [
+        "$4{,}55\\times 10^{-9}\\text{ V}$",
+        "$5{,}76\\times 10^{-9}\\text{ V}$",
+        "$2{,}56\\times 10^{-9}\\text{ V}$",
+        "$10{,}24\\times 10^{-9}\\text{ V}$"
+      ],
+      "correctOption": "C",
+      "answer": "$2{,}56\\times 10^{-9}\\text{ V}$",
+      "verified": true,
+      "steps": [
+        "Ở trạng thái cân bằng trong hệ quy chiếu gắn với đĩa quay, lực điện cân bằng lực quán tính li tâm lên mỗi electron tự do tại bán kính $r$:",
+        "$$eE(r) = m_e\\omega^2 r \\Rightarrow E(r) = \\frac{m_e\\omega^2 r}{e}.$$",
+        "Hiệu điện thế giữa tâm và mép đĩa:",
+        "$$U = \\int_0^R E(r)\\,dr = \\frac{m_e\\omega^2 R^2}{2e}.$$",
+        "Thay $m_e = 9{,}109\\cdot 10^{-31}\\text{ kg}$, $e = 1{,}602\\cdot 10^{-19}\\text{ C}$, $\\omega = 150\\text{ rad/s}$, $R = 0{,}20\\text{ m}$:",
+        "$$U = \\frac{9{,}109\\cdot 10^{-31}\\cdot 150^2\\cdot 0{,}20^2}{2\\cdot 1{,}602\\cdot 10^{-19}} \\approx 2{,}56\\times 10^{-9}\\text{ V}.$$",
+        "Chọn <strong>C</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-09",
+      "code": "TN-C 23.9",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "nang-cao",
+      "tags": [
+        "dien-the",
+        "cong-luc-dien",
+        "chuyen-dong-hat-tich-dien"
+      ],
+      "title": "Vận tốc electron chuyển động trong tụ điện hình trụ đồng trục",
+      "statementVi": "Một tụ điện hình trụ đồng trục có bán kính bản trong $a = 1\\text{ cm}$, bản ngoài $b = 5\\text{ cm}$, đặt hiệu điện thế $U = 1000\\text{ V}$ giữa hai bản. Một electron (ban đầu đứng yên) di chuyển dưới tác dụng lực điện từ khoảng cách $r_1 = 3\\text{ cm}$ đến $r_2 = 2{,}5\\text{ cm}$. Vận tốc electron đạt được là:",
+      "options": [
+        "$6{,}31\\cdot 10^6\\text{ m/s}$",
+        "$14{,}49\\cdot 10^6\\text{ m/s}$",
+        "$10{,}93\\cdot 10^6\\text{ m/s}$",
+        "$8{,}36\\cdot 10^6\\text{ m/s}$"
+      ],
+      "correctOption": "A",
+      "answer": "$6{,}31\\cdot 10^6\\text{ m/s}$",
+      "verified": true,
+      "steps": [
+        "Điện trường trong tụ hình trụ là $E(r) = \\dfrac{U}{r\\ln(b/a)}$.",
+        "Hiệu điện thế giữa hai vị trí $r_2 = 2{,}5\\text{ cm}$ và $r_1 = 3\\text{ cm}$:",
+        "$$\\Delta V = \\int_{r_2}^{r_1} E(r)\\,dr = U\\frac{\\ln(r_1/r_2)}{\\ln(b/a)} = 1000\\cdot \\frac{\\ln(3/2{,}5)}{\\ln 5} \\approx 113{,}28\\text{ V}.$$",
+        "Áp dụng định lý động năng $\\dfrac{1}{2}m_e v^2 = e\\Delta V$:",
+        "$$v = \\sqrt{\\frac{2e\\Delta V}{m_e}} = \\sqrt{\\frac{2\\cdot 1{,}602\\cdot 10^{-19}\\cdot 113{,}28}{9{,}109\\cdot 10^{-31}}} \\approx 6{,}31\\cdot 10^6\\text{ m/s}.$$",
+        "Chọn <strong>A</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-10",
+      "code": "TN-C 23.10",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "trung-binh",
+      "tags": [
+        "cong-luc-dien",
+        "dien-the"
+      ],
+      "title": "Công của lực điện khi dịch chuyển hai điện tích cùng dấu trong dầu",
+      "statementVi": "Hai quả cầu tích điện $q_1 = q_2 = 2\\cdot 10^{-8}\\text{ C}$ đặt cách nhau $r_1 = 3\\text{ cm}$ trong dầu ($\\varepsilon = 4$). Nếu $q_2$ dịch ra xa thêm $8\\text{ cm}$ (tức đến khoảng cách $r_2 = 11\\text{ cm}$) thì công của lực điện là bao nhiêu? (Lưu ý: giá trị tính chính xác là $A \\approx +0{,}0218\\text{ mJ}$; các đáp án gốc của đề nguồn bị lệch số liệu.)",
+      "options": [
+        "$-0{,}102\\text{ mJ}$",
+        "$-0{,}194\\text{ mJ}$",
+        "$0{,}140\\text{ mJ}$",
+        "$0{,}272\\text{ mJ}$"
+      ],
+      "correctOption": "C",
+      "answer": "$A \\approx +0{,}0218\\text{ mJ}$ (đề gốc lệch số liệu; dấu dương tương ứng C)",
+      "verified": false,
+      "steps": [
+        "Công của lực điện bằng độ giảm thế năng tĩnh điện của hệ hai điện tích điểm trong điện môi $\\varepsilon$:",
+        "$$A = W_1 - W_2 = \\frac{k q_1 q_2}{\\varepsilon}\\left(\\frac{1}{r_1} - \\frac{1}{r_2}\\right).$$",
+        "Với $q_1 = q_2 = 2\\cdot 10^{-8}\\text{ C}$, $\\varepsilon = 4$, $r_1 = 0{,}03\\text{ m}$, $r_2 = 0{,}11\\text{ m}$:",
+        "$$A = \\frac{9\\cdot 10^9\\cdot (2\\cdot 10^{-8})^2}{4}\\left(\\frac{1}{0{,}03} - \\frac{1}{0{,}11}\\right) = 9\\cdot 10^{-7}\\cdot 24{,}242 \\approx 2{,}18\\cdot 10^{-5}\\text{ J} = +0{,}0218\\text{ mJ}.$$",
+        "<em>Ghi chú kiểm chứng:</em> Hai điện tích cùng dấu đẩy nhau nên khi dịch ra xa lực điện sinh công dương ($A > 0$). Cả 4 phương án gốc đều lệch so với giá trị tính trực tiếp $+0{,}0218\\text{ mJ}$ (khả năng đề gốc bị lỗi OCR ở giá trị $q$ hoặc $r$). Cần đối chiếu lại ảnh gốc Img 29 Câu 9."
+      ]
+    },
+    {
+      "id": "mcq-std-11",
+      "code": "TN-C 23.11",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "co-ban",
+      "tags": [
+        "dien-the",
+        "can-bang-tinh-dien"
+      ],
+      "title": "Chia điện tích giữa hai quả cầu kim loại khác bán kính",
+      "statementVi": "Hai quả cầu kim loại bán kính $r = 6\\text{ cm}$ và $R = 9\\text{ cm}$ cho tiếp xúc nhau, tích tổng điện tích $Q = 300\\text{ nC}$ rồi tách ra rất xa nhau. Điện tích trên quả cầu bán kính $r$ là:",
+      "options": [
+        "$120\\text{ nC}$",
+        "$100\\text{ nC}$",
+        "$88\\text{ nC}$",
+        "$153\\text{ nC}$"
+      ],
+      "correctOption": "A",
+      "answer": "$120\\text{ nC}$",
+      "verified": true,
+      "steps": [
+        "Khi tiếp xúc, hai quả cầu có cùng điện thế: $\\dfrac{k q_r}{r} = \\dfrac{k q_R}{R} \\Rightarrow \\dfrac{q_r}{r} = \\dfrac{q_R}{R}$.",
+        "Theo tính chất tỉ lệ thức và bảo toàn điện tích $q_r + q_R = Q$:",
+        "$$q_r = Q\\frac{r}{r + R} = 300\\cdot \\frac{6}{6 + 9} = 120\\text{ nC}.$$",
+        "Chọn <strong>A</strong>."
+      ]
     }
   ]
 }

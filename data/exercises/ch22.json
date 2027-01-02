@@ -530,6 +530,198 @@
         "$$E(0{,}30) = \\frac{k_e |q_{\\text{tot}}|}{r^2} = \\frac{8{,}99 \\times 10^9 \\times 4{,}0 \\times 10^{-6}}{(0{,}30)^2} \\approx 4{,}00 \\times 10^5\\,\\text{N/C}$$",
         "Chọn <strong>A</strong>."
       ]
+    },
+    {
+      "id": "mcq-std-01",
+      "code": "TN-C 22.1",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "co-ban",
+      "tags": [
+        "thong-luong-dien",
+        "ly-thuyet-co-ban"
+      ],
+      "title": "Đơn vị của thông lượng điện trường trong hệ SI",
+      "statementVi": "Trong hệ SI, đơn vị của thông lượng điện trường $\\Phi_E = \\int_S \\vec{E}\\cdot d\\vec{S}$ là:",
+      "options": [
+        "$\\text{V/m}$",
+        "$\\text{C/m}^2$",
+        "$\\text{V}\\cdot\\text{m}$",
+        "$\\text{Wb}$"
+      ],
+      "correctOption": "C",
+      "answer": "$\\text{V}\\cdot\\text{m}$",
+      "verified": true,
+      "steps": [
+        "Vì $[E] = \\text{V/m}$ và $[S] = \\text{m}^2$, nên đơn vị của thông lượng điện trường là:",
+        "$$[\\Phi_E] = (\\text{V/m})\\cdot \\text{m}^2 = \\text{V}\\cdot\\text{m}.$$",
+        "Chọn <strong>C</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-02",
+      "code": "TN-C 22.2",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "trung-binh",
+      "tags": [
+        "dinh-luat-gauss",
+        "thong-luong-dien"
+      ],
+      "title": "Thông lượng điện trường qua một mặt hình lập phương",
+      "statementVi": "Một điện tích điểm $q = +12{,}0\\text{ nC}$ đặt tại tâm một hình lập phương tưởng tượng trong chân không. Thông lượng điện trường $\\Phi_E$ gửi qua một mặt của hình lập phương (hướng ra ngoài) là:",
+      "options": [
+        "$1\\,354\\text{ V}\\cdot\\text{m}$",
+        "$113\\text{ V}\\cdot\\text{m}$",
+        "$677\\text{ V}\\cdot\\text{m}$",
+        "$226\\text{ V}\\cdot\\text{m}$"
+      ],
+      "correctOption": "D",
+      "answer": "$226\\text{ V}\\cdot\\text{m}$",
+      "verified": true,
+      "steps": [
+        "Theo định luật Gauss, tổng thông lượng qua cả 6 mặt kín của hình lập phương là $\\Phi_{\\text{toàn phần}} = \\dfrac{q}{\\varepsilon_0}$.",
+        "Do tính đối xứng, thông lượng qua mỗi mặt bằng $1/6$ tổng thông lượng:",
+        "$$\\Phi_{\\text{1 mặt}} = \\frac{q}{6\\varepsilon_0} = \\frac{12{,}0\\cdot 10^{-9}}{6\\cdot 8{,}854\\cdot 10^{-12}} \\approx 225{,}9\\text{ V}\\cdot\\text{m} \\approx 226\\text{ V}\\cdot\\text{m}.$$",
+        "Chọn <strong>D</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-03",
+      "code": "TN-C 22.3",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "co-ban",
+      "tags": [
+        "dinh-luat-gauss",
+        "thong-luong-dien",
+        "ly-thuyet-co-ban"
+      ],
+      "title": "Định lý Ostrogradsky–Gauss đối với vectơ điện cảm",
+      "statementVi": "Theo định lý Ostrogradsky–Gauss đối với điện trường trong điện môi, thông lượng điện cảm $\\Phi_D = \\oint_S \\vec{D}\\cdot d\\vec{S}$ qua một mặt kín bất kỳ bằng:",
+      "options": [
+        "Tổng đại số các điện tích nằm bên ngoài mặt kín",
+        "Tổng đại số các điện tích tự do nằm bên trong mặt kín",
+        "Tổng đại số các điện tích bên trong mặt kín chia cho $\\varepsilon_0$",
+        "Tổng đại số các điện tích bên trong mặt kín nhân với $\\varepsilon_0$"
+      ],
+      "correctOption": "B",
+      "answer": "Tổng đại số các điện tích tự do nằm bên trong mặt kín",
+      "verified": true,
+      "steps": [
+        "Định lý Ostrogradsky–Gauss cho vectơ điện cảm $\\vec{D}$ phát biểu:",
+        "$$\\oint_S \\vec{D}\\cdot d\\vec{S} = \\sum q_{\\text{tự do, trong}}.$$",
+        "Chọn <strong>B</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-04",
+      "code": "TN-C 22.4",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "co-ban",
+      "tags": [
+        "dinh-luat-gauss",
+        "mat-phang-vo-han"
+      ],
+      "title": "Cường độ điện trường của mặt phẳng vô hạn tích điện đều trong điện môi",
+      "statementVi": "Độ lớn cường độ điện trường $E$ do một mặt phẳng vô hạn mang điện đều mật độ mặt $\\sigma > 0$ gây ra trong môi trường đồng nhất có hằng số điện môi $\\varepsilon$ tại điểm cách mặt phẳng một đoạn $h$ là:",
+      "options": [
+        "$\\dfrac{\\sigma}{\\varepsilon_0\\varepsilon}$",
+        "$\\dfrac{\\sigma}{2\\varepsilon_0\\varepsilon}$",
+        "$\\dfrac{\\sigma}{4\\pi\\varepsilon_0\\varepsilon h^2}$",
+        "$\\dfrac{\\sigma}{2\\pi\\varepsilon_0\\varepsilon h}$"
+      ],
+      "correctOption": "B",
+      "answer": "$\\dfrac{\\sigma}{2\\varepsilon_0\\varepsilon}$",
+      "verified": true,
+      "steps": [
+        "Áp dụng định lý Gauss cho mặt trụ có hai đáy song song mặt phẳng tích điện, diện tích mỗi đáy $S$:",
+        "$$2DS = \\sigma S \\Rightarrow D = \\frac{\\sigma}{2} \\Rightarrow E = \\frac{D}{\\varepsilon_0\\varepsilon} = \\frac{\\sigma}{2\\varepsilon_0\\varepsilon}.$$",
+        "Điện trường đều, không phụ thuộc khoảng cách $h$. Chọn <strong>B</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-05",
+      "code": "TN-C 22.5",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "trung-binh",
+      "tags": [
+        "dinh-luat-gauss",
+        "phan-bo-lien-tuc"
+      ],
+      "title": "Cường độ điện trường tại bề mặt khối cầu có mật độ điện biến thiên",
+      "statementVi": "Một khối cầu cách điện bán kính $R = 5{,}0\\text{ cm}$ đặt trong chân không có mật độ điện khối phụ thuộc bán kính theo quy luật $\\rho(r) = a r^2$ với $a = 1{,}77\\cdot 10^{-4}\\text{ C/m}^5$. Độ lớn cường độ điện trường $E$ tại bề mặt khối cầu xấp xỉ:",
+      "options": [
+        "$500\\text{ V/m}$",
+        "$250\\text{ V/m}$",
+        "$1000\\text{ V/m}$",
+        "$750\\text{ V/m}$"
+      ],
+      "correctOption": "A",
+      "answer": "$500\\text{ V/m}$",
+      "verified": true,
+      "steps": [
+        "Tổng điện tích chứa trong khối cầu bán kính $R$:",
+        "$$Q = \\int_0^R \\rho(r)\\cdot 4\\pi r^2\\,dr = 4\\pi a\\int_0^R r^4\\,dr = \\frac{4\\pi a R^5}{5}.$$",
+        "Áp dụng định luật Gauss cho mặt cầu bán kính $R$:",
+        "$$E\\cdot 4\\pi R^2 = \\frac{Q}{\\varepsilon_0} \\Rightarrow E = \\frac{a R^3}{5\\varepsilon_0}.$$",
+        "Thay số: $E = \\dfrac{1{,}77\\cdot 10^{-4}\\cdot (0{,}05)^3}{5\\cdot 8{,}854\\cdot 10^{-12}} \\approx 499{,}8\\text{ V/m} \\approx 500\\text{ V/m}$. Chọn <strong>A</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-06",
+      "code": "TN-C 22.6",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "co-ban",
+      "tags": [
+        "dinh-luat-gauss",
+        "thong-luong-dien"
+      ],
+      "title": "Thông lượng điện trường không phụ thuộc bán kính mặt Gauss bên ngoài",
+      "statementVi": "Một quả cầu bán kính $4\\text{ cm}$ mang điện tích $Q$. Mặt Gauss đồng tâm bán kính $10\\text{ cm}$ có thông lượng điện trường $\\Phi = 720\\text{ V}\\cdot\\text{m}$. Nếu chọn mặt Gauss đồng tâm bán kính $15\\text{ cm}$ thì thông lượng điện trường qua mặt đó là:",
+      "options": [
+        "$0{,}54\\times 10^3\\text{ V}\\cdot\\text{m}$",
+        "$0{,}64\\times 10^3\\text{ V}\\cdot\\text{m}$",
+        "$0{,}45\\times 10^3\\text{ V}\\cdot\\text{m}$",
+        "$0{,}72\\times 10^3\\text{ V}\\cdot\\text{m}$"
+      ],
+      "correctOption": "D",
+      "answer": "$0{,}72\\times 10^3\\text{ V}\\cdot\\text{m}$",
+      "verified": true,
+      "steps": [
+        "Theo định luật Gauss, thông lượng điện trường qua mặt kín chỉ phụ thuộc tổng điện tích chứa bên trong nó: $\\Phi = Q_{\\text{trong}}/\\varepsilon_0$.",
+        "Cả hai mặt Gauss ($10\\text{ cm}$ và $15\\text{ cm}$) đều bao toàn bộ quả cầu bán kính $4\\text{ cm}$, nên thông lượng không đổi và bằng $720\\text{ V}\\cdot\\text{m} = 0{,}72\\times 10^3\\text{ V}\\cdot\\text{m}$. Chọn <strong>D</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-07",
+      "code": "TN-C 22.7",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "co-ban",
+      "tags": [
+        "dinh-luat-gauss",
+        "phan-bo-lien-tuc"
+      ],
+      "title": "Cường độ điện trường bên trong khối cầu tích điện đều theo thể tích",
+      "statementVi": "Một quả cầu cách điện bán kính $R = 10\\text{ cm}$ tích điện đều theo thể tích với tổng điện tích $Q = 4\\cdot 10^{-9}\\text{ C}$ trong chân không. Tại vị trí cách tâm $r = 5\\text{ cm}$, độ lớn cường độ điện trường là:",
+      "options": [
+        "$1350\\text{ V/m}$",
+        "$1800\\text{ V/m}$",
+        "$2637\\text{ V/m}$",
+        "$2160\\text{ V/m}$"
+      ],
+      "correctOption": "B",
+      "answer": "$1800\\text{ V/m}$",
+      "verified": true,
+      "steps": [
+        "Áp dụng định luật Gauss cho mặt cầu bán kính $r \\lt R$ đồng tâm với quả cầu:",
+        "$$q_{\\text{trong}} = Q\\frac{r^3}{R^3} \\Rightarrow E = \\frac{k q_{\\text{trong}}}{r^2} = \\frac{k Q r}{R^3}.$$",
+        "Thay số: $E = \\dfrac{9\\cdot 10^9\\cdot 4\\cdot 10^{-9}\\cdot 0{,}05}{(0{,}10)^3} = 1800\\text{ V/m}$. Chọn <strong>B</strong>."
+      ]
     }
   ]
 }

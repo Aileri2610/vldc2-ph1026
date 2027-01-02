@@ -435,6 +435,390 @@
         "Theo định luật Biot–Savart và nguyên lí chồng chất: $B = \\frac{\\mu_0 I \\theta}{4\\pi}\\left(\\frac{1}{R_1} - \\frac{1}{R_2}\\right) = 10^{-7} \\cdot 6{,}00 \\cdot \\frac{2\\pi}{3}\\left(\\frac{1}{0{,}050} - \\frac{1}{0{,}100}\\right)$.",
         "Suy ra $B = 4\\pi \\times 10^{-7} \\cdot 10 \\approx 1{,}257 \\times 10^{-5}\\,\\text{T} \\approx 12{,}6\\,\\mu\\text{T}$. Chọn <strong>B</strong>."
       ]
+    },
+    {
+      "id": "mcq-std-01",
+      "code": "TN-C 28.1",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "trung-binh",
+      "tags": [
+        "dinh-luat-ampere",
+        "tu-truong"
+      ],
+      "title": "Cường độ từ trường bên trong dây dẫn trụ đặc",
+      "statementVi": "Một dây dẫn trụ đặc bán kính $R = 2{,}0\\text{ mm}$ mang dòng điện $I = 6{,}28\\text{ A}$ phân bố đều trên tiết diện. Cường độ từ trường $H$ tại điểm bên trong dây cách trục $r = 1{,}0\\text{ mm}$ bằng:",
+      "options": [
+        "$1\\,000\\text{ A/m}$",
+        "$500\\text{ A/m}$",
+        "$125\\text{ A/m}$",
+        "$250\\text{ A/m}$"
+      ],
+      "correctOption": "D",
+      "answer": "$250\\text{ A/m}$",
+      "verified": true,
+      "steps": [
+        "Áp dụng định lý Ampère cho đường tròn đồng trục bán kính $r \\lt R$: $H \\cdot 2\\pi r = I_{\\text{trong}} = I\\dfrac{r^2}{R^2}$.",
+        "Suy ra: $H = \\dfrac{Ir}{2\\pi R^2} = \\dfrac{6{,}28 \\times 1{,}0\\times 10^{-3}}{2\\pi (2{,}0\\times 10^{-3})^2} \\approx 250\\text{ A/m}$. Chọn <strong>D</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-02",
+      "code": "TN-C 28.2",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "co-ban",
+      "tags": [
+        "biot-savart",
+        "tu-truong"
+      ],
+      "title": "Cảm ứng từ tại tâm cuộn dây tròn",
+      "statementVi": "Một cuộn dây tròn gồm $N = 25$ vòng quấn khít nhau, bán kính $R = 5{,}0\\text{ cm}$, mang dòng điện $I = 0{,}40\\text{ A}$ đặt trong không khí. Độ lớn cảm ứng từ tại tâm cuộn dây là:",
+      "options": [
+        "$5{,}02\\ \\mu\\text{T}$",
+        "$62{,}8\\ \\mu\\text{T}$",
+        "$125{,}6\\ \\mu\\text{T}$",
+        "$251{,}2\\ \\mu\\text{T}$"
+      ],
+      "correctOption": "C",
+      "answer": "$125{,}6\\ \\mu\\text{T}$",
+      "verified": true,
+      "steps": [
+        "Cảm ứng từ tại tâm cuộn dây tròn: $B = \\dfrac{\\mu_0 NI}{2R} = \\dfrac{4\\pi \\times 10^{-7} \\times 25 \\times 0{,}40}{2 \\times 0{,}050} = 4\\pi \\times 10^{-5}\\text{ T} \\approx 125{,}6\\ \\mu\\text{T}$. Chọn <strong>C</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-03",
+      "code": "TN-C 28.3",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "co-ban",
+      "tags": [
+        "biot-savart",
+        "tu-truong"
+      ],
+      "title": "Cảm ứng từ do dây thẳng dài vô hạn gây ra",
+      "statementVi": "Một dây dẫn thẳng dài vô hạn mang dòng điện $I = 5\\text{ A}$ đặt trong không khí. Cảm ứng từ tại điểm $M$ cách dây $10\\text{ cm}$ có độ lớn:",
+      "options": [
+        "$10^{-6}\\text{ T}$",
+        "$5 \\cdot 10^{-6}\\text{ T}$",
+        "$10^{-5}\\text{ T}$",
+        "$2 \\cdot 10^{-5}\\text{ T}$"
+      ],
+      "correctOption": "C",
+      "answer": "$10^{-5}\\text{ T}$",
+      "verified": true,
+      "steps": [
+        "Áp dụng công thức cảm ứng từ của dây thẳng dài vô hạn: $B = \\dfrac{\\mu_0 I}{2\\pi r} = \\dfrac{2 \\times 10^{-7} \\times 5}{0{,}10} = 10^{-5}\\text{ T}$. Chọn <strong>C</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-04",
+      "code": "TN-C 28.4",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "co-ban",
+      "tags": [
+        "ly-thuyet-co-ban",
+        "tu-truong"
+      ],
+      "title": "Đặc điểm đường sức từ trường",
+      "statementVi": "Phát biểu đúng về đặc điểm của các đường sức từ trường là:",
+      "options": [
+        "Là các đường cong khép kín hoặc trải dài vô tận, thể hiện từ trường không có nguồn (không có từ tích độc lập)",
+        "Luôn đi từ cực nam sang cực bắc ở bên ngoài nam châm",
+        "Có thể cắt chéo nhau tại các điểm có từ trường mạnh",
+        "Luôn là các đường thẳng song song cách đều nhau"
+      ],
+      "correctOption": "A",
+      "answer": "Là các đường cong khép kín hoặc trải dài vô tận, thể hiện từ trường không có nguồn (không có từ tích độc lập)",
+      "verified": true,
+      "steps": [
+        "Theo định lý Gauss cho từ trường $\\oint \\vec{B}\\cdot d\\vec{S} = 0$, không tồn tại từ tích độc lập. Vì vậy đường sức từ luôn là những đường cong khép kín (hoặc kéo dài ra vô cùng), không bao giờ bắt đầu hay kết thúc ở một điểm trong không gian. Chọn <strong>A</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-05",
+      "code": "TN-C 28.5",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "trung-binh",
+      "tags": [
+        "biot-savart",
+        "tu-truong"
+      ],
+      "title": "Cảm ứng từ của đoạn dây thẳng hữu hạn",
+      "statementVi": "Một đoạn dây thẳng $AB = 20\\text{ cm}$ mang dòng điện $I = 10\\text{ A}$ đặt trong chân không. Độ lớn cảm ứng từ $B$ tại điểm $M$ nằm trên đường trung trực của $AB$ và cách dây $10\\text{ cm}$ là:",
+      "options": [
+        "$14{,}1\\ \\mu\\text{T}$",
+        "$20{,}0\\ \\mu\\text{T}$",
+        "$10{,}0\\ \\mu\\text{T}$",
+        "$28{,}2\\ \\mu\\text{T}$"
+      ],
+      "correctOption": "A",
+      "answer": "$14{,}1\\ \\mu\\text{T}$",
+      "verified": true,
+      "steps": [
+        "Do $M$ nằm trên trung trực cách dây $d = 10\\text{ cm} = \\dfrac{AB}{2}$, hai góc nhìn hai đầu đoạn dây bằng nhau và có $\\sin\\theta_1 = \\sin\\theta_2 = \\dfrac{10}{\\sqrt{10^2 + 10^2}} = \\dfrac{\\sqrt{2}}{2}$.",
+        "Áp dụng định luật Biot–Savart: $B = \\dfrac{\\mu_0 I}{4\\pi d}(\\sin\\theta_1 + \\sin\\theta_2) = \\dfrac{10^{-7} \\times 10}{0{,}10} \\cdot \\sqrt{2} = 10^{-5}\\sqrt{2}\\text{ T} \\approx 14{,}1\\ \\mu\\text{T}$. Chọn <strong>A</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-06",
+      "code": "TN-C 28.6",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "co-ban",
+      "tags": [
+        "dinh-luat-ampere",
+        "tu-truong"
+      ],
+      "title": "Cảm ứng từ trong lòng ống dây solenoid",
+      "statementVi": "Một ống dây solenoid dài $\\ell = 40\\text{ cm}$, gồm $N = 800$ vòng dây, mang dòng điện $I = 5{,}0\\text{ A}$. Cảm ứng từ trong lòng ống dây là:",
+      "options": [
+        "$4\\pi \\cdot 10^{-3}\\text{ T}$",
+        "$2\\pi \\cdot 10^{-3}\\text{ T}$",
+        "$8\\pi \\cdot 10^{-3}\\text{ T}$",
+        "$\\pi \\cdot 10^{-3}\\text{ T}$"
+      ],
+      "correctOption": "A",
+      "answer": "$4\\pi \\cdot 10^{-3}\\text{ T}$",
+      "verified": true,
+      "steps": [
+        "Cảm ứng từ bên trong solenoid: $B = \\mu_0 \\dfrac{N}{\\ell} I = (4\\pi \\times 10^{-7}) \\dfrac{800}{0{,}40} \\times 5{,}0 = 4\\pi \\times 10^{-3}\\text{ T}$. Chọn <strong>A</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-07",
+      "code": "TN-C 28.7",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "trung-binh",
+      "tags": [
+        "biot-savart",
+        "nguyen-ly-chong-chat",
+        "tu-truong"
+      ],
+      "title": "Từ trường tổng hợp của dây thẳng và vòng tròn đồng phẳng",
+      "statementVi": "Một dây dẫn thẳng rất dài mang dòng điện $I = 10\\text{ A}$, ở giữa được uốn thành một vòng tròn khép kín bán kính $R = 5{,}0\\text{ cm}$ (sao cho từ trường do phần thẳng và phần tròn gây ra tại tâm vòng cùng chiều). Độ lớn cảm ứng từ tổng hợp tại tâm vòng tròn là:",
+      "options": [
+        "$(4\\pi + 4) \\cdot 10^{-5}\\text{ T}$",
+        "$(4\\pi - 4) \\cdot 10^{-5}\\text{ T}$",
+        "$4\\pi \\cdot 10^{-5}\\text{ T}$",
+        "$4 \\cdot 10^{-5}\\text{ T}$"
+      ],
+      "correctOption": "A",
+      "answer": "$(4\\pi + 4) \\cdot 10^{-5}\\text{ T}$",
+      "verified": true,
+      "steps": [
+        "Cảm ứng từ do phần dây thẳng dài vô hạn tại tâm (cách dây $R = 0{,}050\\text{ m}$): $B_1 = \\dfrac{\\mu_0 I}{2\\pi R} = \\dfrac{2 \\times 10^{-7} \\times 10}{0{,}050} = 4 \\times 10^{-5}\\text{ T}$.",
+        "Cảm ứng từ do vòng dây tròn tại tâm: $B_2 = \\dfrac{\\mu_0 I}{2R} = \\dfrac{4\\pi \\times 10^{-7} \\times 10}{2 \\times 0{,}050} = 4\\pi \\times 10^{-5}\\text{ T}$.",
+        "Vì hai vectơ cùng chiều nên $B = B_1 + B_2 = (4\\pi + 4) \\times 10^{-5}\\text{ T}$. Chọn <strong>A</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-08",
+      "code": "TN-C 28.8",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "trung-binh",
+      "tags": [
+        "biot-savart",
+        "nguyen-ly-chong-chat",
+        "tu-truong"
+      ],
+      "title": "Cường độ từ trường của dây thẳng dài vô hạn uốn góc $74^\\circ$",
+      "statementVi": "Một dây dẫn thẳng dài vô hạn mang dòng điện $I = 4\\text{ A}$ được uốn tại điểm $O$ tạo thành góc $74^\\circ$. Cường độ từ trường $H$ tại điểm $P$ nằm trên tia phân giác góc trong và cách $O$ một khoảng $10\\text{ cm}$ là:",
+      "options": [
+        "$16{,}54\\text{ A/m}$",
+        "$10{,}64\\text{ A/m}$",
+        "$13{,}86\\text{ A/m}$",
+        "$19{,}03\\text{ A/m}$"
+      ],
+      "correctOption": "D",
+      "answer": "$19{,}03\\text{ A/m}$",
+      "verified": true,
+      "steps": [
+        "Nửa góc uốn là $\\alpha = \\dfrac{74^\\circ}{2} = 37^\\circ$. Khoảng cách từ $P$ đến mỗi nửa đường thẳng là $d = OP\\sin 37^\\circ = 0{,}10\\sin 37^\\circ \\approx 0{,}06018\\text{ m}$.",
+        "Cường độ từ trường do một tia bán vô hạn gây ra tại $P$: $H_1 = \\dfrac{I}{4\\pi d}(1 + \\cos 37^\\circ)$.",
+        "Hai tia gây ra từ trường cùng chiều tại $P$ nên: $H = 2H_1 = \\dfrac{I}{2\\pi d}(1 + \\cos 37^\\circ) = \\dfrac{4}{2\\pi \\times 0{,}06018}(1 + \\cos 37^\\circ) \\approx 19{,}03\\text{ A/m}$. Chọn <strong>D</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-09",
+      "code": "TN-C 28.9",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "trung-binh",
+      "tags": [
+        "luc-tu-day-dan",
+        "tu-truong"
+      ],
+      "title": "Lực từ tổng hợp tác dụng lên khung dây chữ nhật đồng phẳng",
+      "statementVi": "Một khung dây chữ nhật $ABCD$ ($AB = CD = 20\\text{ cm}$, $AD = BC = 10\\text{ cm}$) mang dòng điện $I_2 = 3\\text{ A}$, đặt đồng phẳng với một dây dẫn thẳng dài mang dòng điện $I_1 = 3\\text{ A}$ song song với $AB$ và cách $AB$ một khoảng $5\\text{ cm}$. Độ lớn lực từ tổng hợp tác dụng lên khung dây là:",
+      "options": [
+        "$4{,}80 \\times 10^{-6}\\text{ N}$",
+        "$3{,}20 \\times 10^{-6}\\text{ N}$",
+        "$2{,}40 \\times 10^{-6}\\text{ N}$",
+        "$3{,}60 \\times 10^{-6}\\text{ N}$"
+      ],
+      "correctOption": "A",
+      "answer": "$4{,}80 \\times 10^{-6}\\text{ N}$",
+      "verified": true,
+      "steps": [
+        "Hai lực từ tác dụng lên hai cạnh $AD$ và $BC$ bằng nhau và ngược chiều nên triệt tiêu nhau.",
+        "Hai cạnh song song $AB$ (cách dây $c = 5\\text{ cm}$) và $CD$ (cách dây $c + a = 15\\text{ cm}$) chịu hai lực ngược chiều nhau, nên độ lớn lực tổng hợp là:",
+        "$F = \\dfrac{\\mu_0 I_1 I_2 \\cdot AB}{2\\pi}\\left(\\dfrac{1}{c} - \\dfrac{1}{c+a}\\right) = (2\\times 10^{-7})(3)(3)(0{,}20)\\left(\\dfrac{1}{0{,}05} - \\dfrac{1}{0{,}15}\\right) = 4{,}80 \\times 10^{-6}\\text{ N}$. Chọn <strong>A</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-10",
+      "code": "TN-C 28.10",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "co-ban",
+      "tags": [
+        "luc-tu-day-dan",
+        "tu-truong"
+      ],
+      "title": "Lực từ giữa hai dây dẫn thẳng dài song song",
+      "statementVi": "Hai dây dẫn thẳng dài song song đặt cách nhau $10\\text{ cm}$ trong chân không, mang hai dòng điện cùng chiều $I_1 = 1\\text{ A}$ và $I_2 = 4\\text{ A}$. Lực từ tác dụng lên mỗi đoạn dài $20\\text{ cm}$ của mỗi dây có độ lớn:",
+      "options": [
+        "$3{,}20 \\times 10^{-6}\\text{ N}$",
+        "$4{,}00 \\times 10^{-6}\\text{ N}$",
+        "$1{,}60 \\times 10^{-6}\\text{ N}$",
+        "$1{,}00 \\times 10^{-6}\\text{ N}$"
+      ],
+      "correctOption": "C",
+      "answer": "$1{,}60 \\times 10^{-6}\\text{ N}$",
+      "verified": true,
+      "steps": [
+        "Lực tương tác giữa hai dây thẳng dài song song trên chiều dài $\\ell$: $F = \\dfrac{\\mu_0 I_1 I_2 \\ell}{2\\pi d}$.",
+        "Thay số: $F = \\dfrac{2\\times 10^{-7} \\times 1 \\times 4 \\times 0{,}20}{0{,}10} = 1{,}60 \\times 10^{-6}\\text{ N}$. Chọn <strong>C</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-11",
+      "code": "TN-C 28.11",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "co-ban",
+      "tags": [
+        "ly-thuyet-co-ban",
+        "tu-truong"
+      ],
+      "title": "Dạng vi phân của định lý Ostrogradsky–Gauss cho từ trường",
+      "statementVi": "Định lý Ostrogradsky–Gauss cho từ trường được viết ở dạng vi phân là:",
+      "options": [
+        "$\\oint \\vec{B}\\cdot d\\vec{S} = 0$",
+        "$\\int \\operatorname{div}\\vec{B}\\,dV = 0$",
+        "$\\oint \\vec{B}\\cdot d\\vec{S} = \\sum q$",
+        "$\\operatorname{div}\\vec{B} = 0$"
+      ],
+      "correctOption": "D",
+      "answer": "$\\operatorname{div}\\vec{B} = 0$",
+      "verified": true,
+      "steps": [
+        "Dạng tích phân của định lý Gauss cho từ trường là $\\oint \\vec{B}\\cdot d\\vec{S} = 0$. Áp dụng định lý phân kì Gauss: $\\int \\operatorname{div}\\vec{B}\\,dV = 0$ với mọi thể tích $V$, nên dạng vi phân là $\\operatorname{div}\\vec{B} = 0$. Chọn <strong>D</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-12",
+      "code": "TN-C 28.12",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "trung-binh",
+      "tags": [
+        "dinh-luat-ampere",
+        "tu-truong"
+      ],
+      "title": "Số lớp dây cần quấn cho ống solenoid",
+      "statementVi": "Một ống dây thẳng dài được quấn sát nhau bằng dây dẫn có đường kính $d = 0{,}5\\text{ mm}$, chịu được dòng điện tối đa $I_{\\max} = 250\\text{ mA}$. Để tạo ra cường độ từ trường $H = 400\\text{ A/m}$ trong lòng ống dây thì số lớp dây ít nhất cần quấn là:",
+      "options": [
+        "$1$",
+        "$2$",
+        "$3$",
+        "$4$"
+      ],
+      "correctOption": "A",
+      "answer": "$1$",
+      "verified": true,
+      "steps": [
+        "Mật độ vòng dây trên một đơn vị chiều dài của $1$ lớp dây quấn sát nhau: $n_1 = \\dfrac{1}{d} = \\dfrac{1}{0{,}5 \\times 10^{-3}} = 2\\,000\\text{ vòng/m}$.",
+        "Cường độ từ trường cực đại mà $1$ lớp dây có thể tạo ra: $H_1 = n_1 I_{\\max} = 2\\,000 \\times 0{,}250 = 500\\text{ A/m}$.",
+        "Vì $H_1 = 500\\text{ A/m} \\gt 400\\text{ A/m}$ nên chỉ cần $1$ lớp dây là đủ tạo ra $H = 400\\text{ A/m}$. Chọn <strong>A</strong>."
+      ]
+    },
+    {
+      "id": "mcq-std-13",
+      "code": "TN-C 28.13",
+      "type": "mcq",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "trung-binh",
+      "tags": [
+        "biot-savart",
+        "nguyen-ly-chong-chat",
+        "tu-truong"
+      ],
+      "title": "Cường độ từ trường tại tâm hai vòng dây tròn vuông góc",
+      "statementVi": "Hai vòng dây tròn đồng tâm có mặt phẳng vuông góc với nhau: vòng 1 có bán kính $r_1 = 3\\text{ cm}$, dòng điện $I_1 = 2\\text{ A}$; vòng 2 có bán kính $r_2 = 2\\text{ cm}$, dòng điện $I_2 = 3\\text{ A}$. Cường độ từ trường $H$ tổng hợp tại tâm chung của hai vòng là:",
+      "options": [
+        "$70{,}71\\text{ A/m}$",
+        "$82{,}07\\text{ A/m}$",
+        "$106{,}07\\text{ A/m}$",
+        "$47{,}14\\text{ A/m}$"
+      ],
+      "correctOption": "B",
+      "answer": "$82{,}07\\text{ A/m}$",
+      "verified": true,
+      "steps": [
+        "Cường độ từ trường tại tâm do mỗi vòng dây gây ra: $H_1 = \\dfrac{I_1}{2r_1} = \\dfrac{2}{2\\times 0{,}03} = 33{,}33\\text{ A/m}$; $H_2 = \\dfrac{I_2}{2r_2} = \\dfrac{3}{2\\times 0{,}02} = 75{,}00\\text{ A/m}$.",
+        "Do hai mặt phẳng vòng dây vuông góc nhau nên $\\vec{H}_1 \\perp \\vec{H}_2$. Vậy $H = \\sqrt{H_1^2 + H_2^2} = \\sqrt{33{,}33^2 + 75{,}00^2} \\approx 82{,}07\\text{ A/m}$. Chọn <strong>B</strong>."
+      ]
+    },
+    {
+      "id": "std-prob-01",
+      "code": "TL-C 28.1",
+      "type": "problem",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "co-ban",
+      "tags": [
+        "dinh-luat-ampere",
+        "tu-truong"
+      ],
+      "title": "Phát biểu định lý Ampère và tính từ trường trong lòng solenoid",
+      "statementVi": "Phát biểu định lý Ampère về lưu số của cường độ từ trường $\\vec{H}$ và áp dụng để thiết lập biểu thức cường độ từ trường $H$ và cảm ứng từ $B$ bên trong lòng một ống dây solenoid thẳng dài vô hạn có mật độ vòng dây $n_0$ (vòng/m) mang dòng điện $I$.",
+      "answer": "$H = n_0 I$; $B = \\mu_0 n_0 I$",
+      "verified": true,
+      "steps": [
+        "<strong>Phát biểu định lý Ampère:</strong> Lưu số của vectơ cường độ từ trường $\\vec{H}$ dọc theo một đường cong kín $(C)$ bất kì bằng tổng đại số các dòng điện xuyên qua diện tích giới hạn bởi đường cong kín đó: $\\oint_{(C)} \\vec{H}\\cdot d\\vec{\\ell} = \\sum I_{\\text{xuyên qua}}$.",
+        "<strong>Áp dụng cho solenoid thẳng dài vô hạn:</strong> Do tính đối xứng, từ trường trong lòng ống dây là đều, song song với trục ống dây; từ trường bên ngoài ống dây coi như bằng $0$.",
+        "Chọn vòng Ampère là hình chữ nhật $ABCD$ có cạnh $AB = \\ell$ nằm trong lòng ống dây song song với trục, cạnh $CD$ nằm ngoài ống dây, hai cạnh $BC$ và $DA$ vuông góc với trục.",
+        "Lưu số của $\\vec{H}$ dọc theo $ABCD$: $\\oint \\vec{H}\\cdot d\\vec{\\ell} = \\int_A^B H\\,d\\ell + 0 + 0 + 0 = H\\ell$.",
+        "Tổng dòng điện xuyên qua hình chữ nhật $ABCD$ là $n_0 \\ell I$. Theo định lý Ampère: $H\\ell = n_0 \\ell I \\Rightarrow H = n_0 I$.",
+        "Cảm ứng từ trong lòng ống dây (lõi không khí/chân không): $B = \\mu_0 H = \\mu_0 n_0 I$."
+      ]
+    },
+    {
+      "id": "std-prob-02",
+      "code": "TL-C 28.2",
+      "type": "problem",
+      "source": "Đề thi thử chương trình chuẩn HUST (PH1120/PH1121)",
+      "difficulty": "trung-binh",
+      "tags": [
+        "luc-tu-day-dan",
+        "tu-truong"
+      ],
+      "title": "Lực từ tổng hợp của dây thẳng dài lên khung chữ nhật đồng phẳng",
+      "statementVi": "Một dây dẫn thẳng dài vô hạn mang dòng điện $I_1 = 30\\text{ A}$ đặt đồng phẳng với một khung dây chữ nhật có các cạnh $a = 10\\text{ cm}$, $b = 20\\text{ cm}$ mang dòng điện $I_2 = 20\\text{ A}$. Cạnh $b$ song song với dây thẳng, cạnh gần dây nhất cách dây một khoảng $c = 5{,}0\\text{ cm}$ và mang dòng điện cùng chiều với $I_1$. Tính độ lớn và xác định chiều của lực từ tổng hợp tác dụng lên khung dây.",
+      "answer": "$F = 3{,}2 \\times 10^{-4}\\text{ N}$, hướng lại gần dây thẳng",
+      "verified": true,
+      "steps": [
+        "Hai cạnh có chiều dài $a$ chịu hai lực từ đối xứng có cùng độ lớn nhưng ngược chiều nhau nên tổng hợp lực lên hai cạnh này bằng $0$.",
+        "Cạnh $b$ gần dây (cách $c = 0{,}050\\text{ m}$) có dòng điện cùng chiều $I_1$ nên bị hút về phía dây thẳng với lực: $F_1 = \\dfrac{\\mu_0 I_1 I_2 b}{2\\pi c} = \\dfrac{(2\\times 10^{-7})(30)(20)(0{,}20)}{0{,}050} = 4{,}8 \\times 10^{-4}\\text{ N}$.",
+        "Cạnh $b$ xa dây (cách $c + a = 0{,}150\\text{ m}$) có dòng điện ngược chiều $I_1$ nên bị đẩy ra xa dây thẳng với lực: $F_2 = \\dfrac{\\mu_0 I_1 I_2 b}{2\\pi (c+a)} = \\dfrac{(2\\times 10^{-7})(30)(20)(0{,}20)}{0{,}150} = 1{,}6 \\times 10^{-4}\\text{ N}$.",
+        "Vì $F_1 \\gt F_2$ và hai lực ngược chiều nhau, lực từ tổng hợp tác dụng lên khung dây có độ lớn: $F = F_1 - F_2 = 4{,}8 \\times 10^{-4} - 1{,}6 \\times 10^{-4} = 3{,}2 \\times 10^{-4}\\text{ N}$ và có chiều hướng về phía dây thẳng."
+      ]
     }
   ]
 }
